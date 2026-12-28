@@ -3,6 +3,168 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi ARTI: [8/9] Syarat Pemulihan Rampung, Denda Tersisa",
+  "deck": "ARTI melaporkan delapan dari sembilan syarat pemulihan kondisi penyebab suspensi saham sudah 100 persen rampung, hanya pelunasan denda keterlambatan yang masih diupayakan hingga akhir Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T16:31:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ARTI_E019_58f30507-56fb-4e26-bc02-fe3adf28f8a7-20261228163126.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARTI",
+  "tags": [
+   "ARTI",
+   "suspensi saham",
+   "Ratu Prabu Energi",
+   "pemulihan kondisi"
+  ],
+  "body": [
+   "Ratu Prabu Energi Tbk (ARTI) menyampaikan laporan perkembangan realisasi rencana pemulihan kondisi penyebab suspensi saham periode Desember 2026 kepada Bursa Efek Indonesia, tertanggal 28 Desember 2026. Dari sembilan butir rencana pemulihan, delapan sudah rampung 100 persen, yaitu penyampaian laporan keuangan tahunan 2025 serta laporan keuangan kuartal I, II, dan III tahun 2026 yang semuanya telah dilaporkan lewat sistem pelaporan elektronik (SPE) berformat XBRL, pembayaran annual fee tahun 2026 kepada Bursa Efek Indonesia, Kustodian Sentral Efek Indonesia, dan PT Ficomindo Buana Registrar selaku biro administrasi efek, serta laporan bulanan registrasi efek periode November 2026.",
+   "Satu-satunya butir yang belum tuntas adalah penyelesaian denda keterlambatan yang menjadi salah satu penyebab suspensi saham ARTI, dengan target waktu hingga akhir Desember 2026. Perseroan menyatakan akan mengatur dana yang ada dengan menerapkan sistem prioritas untuk melunasi kewajiban tersebut, tanpa menyebut nilai denda atau tanggal pelunasan yang pasti. Direktur Utama ARTI, Agus C. Baskoro, menjelaskan bahwa keterlambatan penyampaian laporan keuangan tahunan 2025 terjadi karena adanya pergantian auditor dan kantor akuntan publik, dan bahwa suspensi saham ARTI terutama dipicu oleh belum selesainya kewajiban annual fee serta sanksi denda atas keterlambatan laporan keuangan tersebut.",
+   "Perseroan menegaskan akan memprioritaskan penyampaian laporan keuangan tepat waktu, dengan fokus menyelesaikan laporan keuangan tahunan 2026, sebagai bagian dari langkah pemulihan kondisi agar saham ARTI dapat kembali diperdagangkan secara normal di bursa."
+  ],
+  "fotoAdegan": "Oil pump jacks operating across a rural Indonesian field at dusk, a worker inspecting equipment nearby",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham ARTI karena delapan dari sembilan syarat pemulihan suspensi sudah tuntas 100 persen, termasuk seluruh kewajiban pelaporan keuangan dan pembayaran annual fee, sehingga hanya tersisa satu ganjalan. Yang tersentuh di sini bukan angka di laporan keuangan, melainkan status perdagangan saham ARTI di bursa, karena selama suspensi berlangsung investor sama sekali tidak bisa menjual atau membeli saham itu, jadi progres pemulihan ini yang menentukan kapan perdagangan bisa dibuka kembali. Yang perlu dipantau berikutnya adalah realisasi pelunasan denda keterlambatan yang ditarget rampung akhir Desember 2026 serta penyelesaian laporan keuangan tahunan 2026 yang disebut perseroan jadi prioritas, karena keduanya menentukan apakah Bursa Efek Indonesia bersedia mencabut suspensi saham ARTI.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi mengenai Perkembangan Realisasi Pemulihan Kondisi"
+ },
+ {
+  "slug": "obligasi-palm-seri-a-jatuh-tempo-26-desember-pelunasan-rp100-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi PALM Seri A Jatuh Tempo 26 Desember: [Pelunasan] Rp100 Miliar",
+  "deck": "Obligasi Berkelanjutan III Provident Investasi Bersama Tahap I 2025 Seri A senilai Rp100 miliar jatuh tempo dan dilunasi penuh 26 Desember 2026; BEI hentikan pencatatan mulai 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T16:27:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PALM_B012_567be658-e176-4d84-a898-1d12d936d4ae-20261228162716.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PALM",
+  "tags": [
+   "PALM",
+   "obligasi",
+   "jatuh tempo",
+   "Provident Investasi Bersama"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa mulai 28 Desember 2026, obligasi dengan kode PALM03ACN1 tidak lagi tercatat dan tidak dapat diperdagangkan di bursa. Obligasi ini adalah Seri A dari Obligasi Berkelanjutan III Provident Investasi Bersama Tahap I Tahun 2025 milik PT Provident Investasi Bersama Tbk (PALM), dengan nilai pokok Rp100 miliar, dan statusnya berubah karena sudah jatuh tempo pada 26 Desember 2026.",
+   "Obligasi Seri A ini diterbitkan pada 19 Desember 2025 dengan tenor 367 hari kalender dan bunga tetap 5,75 persen per tahun, dibayarkan setiap tiga bulan. Bunga terakhir dibayarkan bersamaan dengan pelunasan penuh pokok utang (bullet payment) pada 26 Desember 2026. Seri A merupakan bagian dari penerbitan Obligasi Berkelanjutan III Tahap I yang totalnya Rp400 miliar dalam tiga seri: Seri A Rp100 miliar (367 hari, bunga 5,75 persen), Seri B Rp200 miliar (3 tahun, bunga 6,95 persen), dan Seri C Rp100 miliar (5 tahun, bunga 7,35 persen). Program Obligasi Berkelanjutan III secara keseluruhan menargetkan dana Rp5 triliun, dengan tahap selanjutnya akan ditetapkan kemudian.",
+   "Obligasi ini mendapat peringkat idA (single A) dari PT Pemeringkat Efek Indonesia (Pefindo), dengan PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat yang mewakili kepentingan pemegang obligasi. Penjaminan emisi dilakukan oleh PT Indo Premier Sekuritas, PT Trimegah Sekuritas Indonesia Tbk, dan PT Sucor Sekuritas dengan skema kesanggupan penuh (full commitment)."
+  ],
+  "fotoAdegan": "Wide shot of a modern bank office lobby in Jakarta with tellers assisting customers at counters, soft morning light",
+  "takeaway": "Pelunasan Seri A ini netral bagi penilaian kinerja PALM, karena ini murni menjalankan jadwal pembayaran yang sudah ditetapkan sejak penerbitan setahun lalu, bukan keputusan baru yang mencerminkan kondisi keuangan terkini perusahaan. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar masuk perusahaan, karena PALM harus menyiapkan dana Rp100 miliar untuk membayar pokok sekaligus bunga terakhir, dan setelah ini beban utang obligasi di neraca perusahaan berkurang sebesar itu. Dua seri lain dari penerbitan yang sama, Seri B senilai Rp200 miliar dan Seri C senilai Rp100 miliar, belum jatuh tempo dan baru akan dilunasi masing-masing pada 19 Desember 2028 dan 19 Desember 2030, sehingga kewajiban utang dari tahap pertama program ini belum sepenuhnya tuntas. Yang perlu dipantau berikutnya adalah apakah dan kapan PALM menerbitkan Tahap II dari Obligasi Berkelanjutan III, mengingat target dana keseluruhan program ini mencapai Rp5 triliun sementara tahap pertama baru menyerap Rp400 miliar.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-26",
+    "acara": "Pembayaran bunga terakhir dan pelunasan penuh pokok Obligasi Seri A"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Obligasi PALM03ACN1 berhenti tercatat dan diperdagangkan di BEI"
+   },
+   {
+    "tanggal": "2028-12-19",
+    "acara": "Jatuh tempo Obligasi Seri B senilai Rp200 miliar"
+   },
+   {
+    "tanggal": "2030-12-19",
+    "acara": "Jatuh tempo Obligasi Seri C senilai Rp100 miliar"
+   }
+  ]
+ },
+ {
+  "slug": "asbi-rugi-imbas-dugaan-pidana-siapkan-rights-issue-2027",
+  "category": "Aksi Korporasi",
+  "title": "ASBI Rugi Imbas Dugaan Pidana, Siapkan [Rights Issue] 2027",
+  "deck": "Hasil bersih ASBI sampai November 2026 masih negatif akibat dugaan tindak pidana yang tengah diaudit investigatif, perseroan siapkan rights issue pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T16:24:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ASBI_E019_5a5c30e6-bef0-44ba-9611-b48c2e300571-20261228162417.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASBI",
+  "tags": [
+   "ASBI",
+   "Asuransi Bintang",
+   "rights issue",
+   "restatement laporan keuangan"
+  ],
+  "body": [
+   "PT Asuransi Bintang Tbk (ASBI) mengungkapkan bahwa hasil bersih kumulatif perseroan sampai November 2026 masih negatif, setelah memperhitungkan seluruh beban termasuk dampak dugaan tindak pidana yang nilainya masih difinalisasi oleh auditor investigatif independen. Dalam Public Expose Tahunan yang digelar secara elektronik di Jakarta pada Senin, 28 Desember 2026, perseroan menyatakan akan menyajikan kembali sebagian laporan keuangannya mengikuti arahan Otoritas Jasa Keuangan, agar dampak kejadian itu tercermin secara tepat baik dari sisi nilai maupun waktunya. Hasil penyajian ulang ini akan masuk ke laporan keuangan 2026 yang telah diaudit dan baru akan diterbitkan pada 2027. Perseroan juga berencana melakukan penambahan modal lewat skema Hak Memesan Efek Terlebih Dahulu atau rights issue pada tahun 2027.",
+   "Terlepas dari persoalan itu, kinerja operasional ASBI sampai akhir November 2026 tercatat tumbuh 9,73 persen. Pendapatan jasa asuransi mencapai Rp249,94 miliar dengan hasil jasa asuransi positif Rp39,84 miliar. Total aset perseroan tercatat Rp1,02 triliun, dengan kas dan setara kas sebesar Rp103,02 miliar. Liabilitas kontrak asuransi tercatat Rp436,10 miliar, didukung aset kontrak reasuransi Rp313,24 miliar dari 11 perusahaan reasuransi, terdiri dari lima reasuradur internasional yaitu Korean Re, Hannover Re, Echo Re, Peak Re, dan Saudi Re yang menanggung 30,5 persen risiko, serta reasuradur nasional yang menanggung sisanya 69,5 persen. Perseroan menyatakan ekuitasnya berada di atas ketentuan minimum yang berlaku berdasarkan Peraturan OJK Nomor 23 Tahun 2023, dengan rasio pencapaian solvabilitas (RBC) sebesar 140,31 persen.",
+   "Untuk memperbaiki likuiditas dan struktur permodalan, ASBI mendapat dukungan dana dari Pemegang Saham Pengendali sekaligus melepas saham penyertaannya di anak usaha PT Bintang Graha Loka kepada PT Samudera Indonesia Tangguh, perusahaan yang berada dalam satu kelompok usaha dengan salah satu Pemegang Saham Pengendali ASBI. Langkah konkret yang sudah berjalan antara lain konversi aset gedung kantor di Surabaya yang diambil alih afiliasi Pemegang Saham senilai bersih Rp22,5 miliar pada September 2026, pinjaman dari pemegang saham senilai Rp31 miliar sepanjang Agustus hingga Oktober 2026, serta kesepakatan pengalihan penyertaan di anak usaha kepada PT Samudera Indonesia Tangguh senilai Rp145,57 miliar, dengan uang muka Rp85 miliar yang sudah diterima perseroan pada November 2026. Seluruh langkah ini disebut perseroan sebagai tahap awal sebelum rencana rights issue pada 2027."
+  ],
+  "fotoAdegan": "An insurance claims adjuster inspecting a dented car bumper after a minor collision on a Jakarta street, daylight",
+  "takeaway": "Laporan ini condong negatif bagi ASBI, karena inti ceritanya bukan pertumbuhan 9,73 persen melainkan dugaan tindak pidana yang membuat hasil bersih perseroan sampai November 2026 masih rugi dan memaksa laporan keuangan disajikan ulang atas arahan OJK. Pos yang tersentuh adalah laba bersih dan ekuitas: penyajian ulang bisa mengubah angka untung rugi yang selama ini dilaporkan publik, sementara rencana rights issue pada 2027 akan menambah jumlah saham beredar sehingga laba per saham berpotensi terdilusi kalau laba tidak ikut naik. Pembiayaan sementara lewat pinjaman pemegang saham dan pelepasan anak usaha Bintang Graha Loka ke perusahaan satu grup dengan pengendalinya juga perlu dicermati, karena transaksi dengan pihak berelasi seperti ini rawan benturan kepentingan meski nilainya tercatat jelas di dokumen ini. Yang perlu dipantau selanjutnya adalah hasil final audit investigatif atas dugaan tindak pidana tersebut dan laporan keuangan 2026 teraudit yang baru terbit pada 2027, karena di situlah besaran dampak sebenarnya baru akan terlihat, sekaligus pelaksanaan rights issue yang juga dijadwalkan pada tahun yang sama.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers PT Asuransi Bintang Tbk"
+ },
+ {
+  "slug": "dewi-negosiasi-pengambilalihan-oleh-solid-capital-target-q1-2027",
+  "category": "Aksi Korporasi",
+  "title": "DEWI: [Negosiasi] Pengambilalihan oleh Solid Capital, Target Q1 2027",
+  "deck": "PT Solid Capital Indonesia menegosiasikan pengambilalihan saham DEWI dari Aditiya Fajar Junus, Henry Saputra, dan Ferry Saputra, ditargetkan rampung kuartal I 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T16:15:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_DEWI_E019_118d3dd5-3f8d-47c5-8fcb-9bbbe53ae551-20261228161525.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DEWI",
+  "tags": [
+   "DEWI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "body": [
+   "PT Solid Capital Indonesia, perusahaan holding yang berkedudukan di Jalan Wijaya I No. 77, Petogogan, Kebayoran Baru, Jakarta Selatan, memulai negosiasi untuk mengambil alih saham PT Dewi Shri Farmindo Tbk (DEWI) dari tiga pemegang saham, yaitu Aditiya Fajar Junus, Henry Saputra, dan Ferry Saputra, serta pemegang saham DEWI lainnya sejauh relevan. Kesepakatan awal berupa Pokok-Pokok Perjanjian atau Heads of Agreement (HoA) telah diteken pada 23 Desember 2026, memuat prinsip, struktur, syarat, tahapan, dan kesepakatan komersial yang akan dirinci lebih lanjut dalam dokumen transaksi definitif. Sampai pengumuman ini terbit, Solid Capital belum memiliki satu pun saham DEWI, baik langsung maupun tidak langsung.",
+   "Materi yang masih dinegosiasikan antara lain jumlah saham yang akan diambil alih, harga serta mekanisme pembayarannya, pelaksanaan uji tuntas, dan rencana restrukturisasi DEWI setelah transaksi rampung. Perseroan menyebut tujuan pengambilalihan ini adalah mendukung strategi pengembangan usaha dan investasi Solid Capital, termasuk lewat rencana restrukturisasi dan pengembangan kegiatan usaha DEWI yang bergerak di budi daya ayam ras pedaging dan perdagangan eceran hewan ternak. Penyelesaian transaksi masih bergantung pada hasil uji tuntas yang bisa diterima pembeli, kelayakan transaksi, penandatanganan perjanjian jual beli saham bersyarat, serta pemenuhan sejumlah syarat pendahuluan termasuk persetujuan regulator. Kedua pihak menargetkan transaksi ini selesai pada akhir kuartal pertama 2027.",
+   "Jika pengambilalihan rampung, Solid Capital Indonesia akan menjadi pengendali baru DEWI dan wajib melaksanakan penawaran tender wajib kepada pemegang saham publik lainnya, sesuai Peraturan OJK No. 9/POJK.04/2018 tentang Pengambilalihan Perusahaan Terbuka. Perseroan menegaskan penandatanganan HoA ini belum mengalihkan kepemilikan maupun pengendalian atas DEWI, dan rencana ini dilakukan sendiri oleh Solid Capital, bukan oleh kelompok yang terorganisasi."
+  ],
+  "fotoAdegan": "Workers in blue uniforms tending rows of broiler chickens inside a large industrial poultry farm shed, morning light",
+  "takeaway": "Laporan ini netral bagi DEWI, karena baru sebatas negosiasi awal dan belum ada angka pasti soal jumlah saham maupun harga yang disepakati, sehingga belum bisa dinilai menguntungkan atau merugikan pemegang saham. Yang tersentuh di sini adalah pengendalian perusahaan, bukan pos di laporan keuangan seperti ekuitas atau laba per saham, sebab belum ada transaksi yang benar-benar terjadi. Nantinya, kalau pengambilalihan rampung, pemegang saham publik DEWI berhak ditawari penawaran tender wajib, yaitu kewajiban pengendali baru untuk membeli saham dari pemegang saham publik yang ingin keluar dengan harga yang ditentukan kemudian, sehingga mereka punya pilihan bertahan atau melepas kepemilikannya. Yang perlu dipantau adalah hasil uji tuntas, penandatanganan perjanjian jual beli saham bersyarat beserta dokumen transaksi definitif, pemenuhan syarat pendahuluan termasuk persetujuan regulator, dan target penyelesaian pada akhir kuartal pertama 2027, karena di titik itu baru akan terlihat harga dan jumlah saham yang sebenarnya diambil alih.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Negosiasi Rencana Pengambilalihan PT Dewi Shri Farmindo Tbk.",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Penandatanganan Heads of Agreement pengambilalihan DEWI"
+   }
+  ]
+ },
+ {
+  "slug": "pemulihan-suspensi-adcp-pinjaman-rp173-m-dari-adhi-karya",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi ADCP: [Pinjaman] Rp173 M dari Adhi Karya",
+  "deck": "ADCP lapor progres pemulihan penyebab suspensi ke BEI: pinjaman pemegang saham Rp173 miliar dari Adhi Karya rampung, tapi permohonan keringanan janji keuangan ke kreditur dan pemegang obligasi masih dibahas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:54:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ADCP_E019_a1049100-d7a6-4c65-8170-628002b6ad9f-20261228155419.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADCP",
+  "tags": [
+   "ADCP",
+   "suspensi saham",
+   "Adhi Karya",
+   "obligasi"
+  ],
+  "body": [
+   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan laporan perkembangan realisasi rencana pemulihan penyebab suspensi sahamnya kepada Bursa Efek Indonesia melalui surat nomor 679/ADCP-XII/2026 tertanggal 28 Desember 2026, yang ditandatangani Direktur Operasi Farid Budiyanto. Laporan ini merupakan kewajiban berkala sesuai Peraturan BEI Nomor I-N tentang Delisting dan Relisting, dan merinci tujuh agenda pemulihan beserta statusnya per Desember 2026.",
+   "Dua agenda besar sudah dinyatakan selesai. Pertama, RUPSLB pada 13 November 2026 menyetujui perubahan pengurus perseroan. Kedua, per 10 Desember 2026 ADCP merampungkan fasilitas pinjaman dari pemegang saham pengendalinya, PT Adhi Karya (Persero) Tbk, dengan total limit Rp173 miliar dan tenor 12 bulan sejak penandatanganan perjanjian. Dana itu disiapkan untuk tiga keperluan: mengembalikan uang (refund) kepada konsumen, membiayai penyelesaian proyek yang masih berjalan (cost to complete), dan membayar biaya-biaya terkait Fasilitas PPS LRT City. Selain itu, ADCP juga telah menggelar Public Expose Tahunan pada 22 Desember 2026, memaparkan profil bisnis, kinerja, dan strategi keuangan perusahaan.",
+   "Sementara itu, empat agenda terkait keringanan kewajiban keuangan masih berjalan dan belum tuntas. Sejak 4 Desember 2026, ADCP telah mengirim surat permohonan pengesampingan (waiver) pemenuhan rasio keuangan atas laporan keuangan September 2026 kepada Agen Pemantau dan Agen Jaminan Sukuk Ijarah, Wali Amanat Obligasi III, serta kreditur perbankannya yaitu Bank BTN dan IIF, dengan alasan adanya dukungan pendanaan dari Adhi Karya selaku induk usaha. ADCP juga mengajukan permohonan dukungan kepada CGIF yang mencakup rencana pendanaan dari induk usaha, permohonan waiver covenant, dukungan pembayaran bunga dan pokok obligasi (guaranteed amount), serta perkembangan sumber pendanaan jangka panjang. Keempat surat tersebut berstatus terkirim namun progresnya masih dalam pembahasan lebih lanjut dengan masing-masing pihak."
+  ],
+  "fotoAdegan": "Construction crew finishing scaffolding on a mid-rise residential tower near a commuter rail line, late afternoon",
+  "takeaway": "Laporan ini condong negatif, sebab inti masalah yang memicu suspensi, yaitu ADCP belum memenuhi sejumlah janji rasio keuangan (financial covenant) kepada pemegang obligasi, sukuk, dan bank, masih belum tuntas meski surat permohonan keringanan sudah dikirim sejak awal Desember. Covenant ini penting bagi pelaku pasar karena jadi syarat yang mengikat perusahaan ke kreditornya; kalau gagal dipenuhi dan tidak mendapat keringanan, kreditor berhak mempercepat penagihan utang, yang bisa menekan arus kas ADCP. Di sisi lain, pinjaman Rp173 miliar dari Adhi Karya yang sudah rampung menunjukkan induk usaha turun tangan menambal kebutuhan dana jangka pendek, termasuk refund konsumen, meski ini juga berarti beban utang ADCP ke induknya bertambah. Yang perlu dipantau selanjutnya adalah hasil pembahasan permohonan waiver dengan Agen Pemantau dan Agen Jaminan Sukuk Ijarah, Wali Amanat Obligasi III, Bank BTN, IIF, dan CGIF, karena tuntasnya proses ini akan menentukan kapan penyebab suspensi ADCP benar-benar dinyatakan pulih oleh bursa.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perkembangan Realisasi Rencana Pemulihan Kondisi atau Penyebab Suspensi PT Adhi Commuter Properti Tbk"
+ },
+ {
   "slug": "kppu-kaltim-proses-kemitraan-grab-dan-maxim-dengan-pengemudi",
   "category": "Bisnis",
   "title": "KPPU Kaltim Proses Kemitraan [Grab] dan Maxim dengan Pengemudi",
@@ -8740,8 +8902,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-jati-revenue-2026f-rp1-1-triliun-naik-79",
   "category": "Aksi Korporasi",
-  "title": "Public Expose JATI: [Revenue] 2026F Rp1,1 Triliun, Naik 79%",
-  "deck": "Materi public expose JATI yang disampaikan ke BEI memproyeksikan pendapatan 2026 Rp1,1 triliun, naik 79% dari 2025, didorong lonjakan trafik SMS dan WhatsApp.",
+  "title": "Public Expose JATI 23 Des: [Hasil] Trafik Messaging 2 Miliar, +64,2%",
+  "deck": "JATI mengonfirmasi volume messaging Oktober 2026 tembus 2 miliar pesan, naik 64,2% secara tahunan, dan menjawab pertanyaan investor soal OPEX dan margin dalam laporan hasil Public Expose 23 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "18 Desember 2026",
   "isoDate": "2026-12-18T16:00:50",
@@ -8750,26 +8912,37 @@ var ARTICLES = [
   "emiten": "JATI",
   "tags": [
    "JATI",
-   "public expose",
+   "Public Expose",
    "Jatis AI",
-   "proyeksi keuangan"
+   "Messaging"
   ],
   "body": [
-   "PT Informasi Teknologi Indonesia Tbk (JATI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia melalui surat bernomor 727/ITI/AVP-DZ/XII/2026 yang ditandatangani Corporate Secretary Dicky Zulkarnaen. Acara dijadwalkan berlangsung Rabu, 23 Desember 2026, pukul 14.00-16.00 WIB secara daring lewat Zoom Webinar, dan akan dihadiri oleh dua direktur perseroan, Adrianus Yose Hartono dan Yuliana.",
-   "Dalam materi presentasi yang dilampirkan, manajemen memproyeksikan pendapatan 2026 sebesar Rp1.137,0 miliar, naik 79 persen dari realisasi 2025 yang sebesar Rp634,9 miliar. Lonjakan ini didorong oleh trafik SMS yang naik 88 persen dan WhatsApp API 57 persen secara tahunan hingga Oktober. Laba kotor diproyeksikan naik 42 persen menjadi Rp147,5 miliar, EBITDA naik 73 persen menjadi Rp64,2 miliar, sedangkan laba bersih tumbuh lebih moderat sebesar 29 persen menjadi Rp26,9 miliar karena kenaikan beban depresiasi, amortisasi, dan beban lain-lain. Perseroan juga mencatat komposisi pendapatan bergeser ke SMS, yang porsinya naik dari 52 persen menjadi 62 persen dari total pendapatan year-to-date Oktober, sementara kontribusi WhatsApp turun dari 45 persen menjadi 37 persen.",
-   "Materi tersebut juga memaparkan rebranding lini bisnis menjadi Jatis AI sebagai pendorong pertumbuhan 2027, dengan produk Notulen AI, AI Pajak, Legal AI, dan HR AI yang ditargetkan ke klien pemerintah, BUMN, dan perusahaan besar lewat cross-sell dari basis 500 lebih klien messaging. Perseroan meluncurkan program AI Olimpiade yang dimulai dari UICI dan UIGM sebelum diperluas ke 20 universitas teratas di Indonesia, serta mencatat pertumbuhan laba kotor tim SMB (usaha kecil-menengah) sebesar 10,6 kali lipat lewat produk BerandaToko untuk pembayaran PPOB dan gas LPG, jaringan merchant LPG, serta PLN Local Server."
+   "PT Informasi Teknologi Indonesia Tbk (JATI) melaporkan kepada Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah dilaksanakan pada Rabu, 23 Desember 2026, pukul 14.00 hingga 14.27 WIB secara daring lewat Zoom Webinar. Acara yang berlangsung 27 menit itu dihadiri 125 peserta unik, terdiri dari 108 pihak eksternal dan 17 karyawan perseroan, dari total 147 pendaftar. Dalam paparan tersebut, manajemen membandingkan laporan keuangan auditan 2025 dengan target 2026, memaparkan perkembangan bisnis hingga Oktober 2026, serta strategi usaha 2027, sebelum ditutup dengan sesi tanya jawab berisi sembilan pertanyaan peserta.",
+   "Satu data baru yang muncul dalam laporan ini adalah volume pesan messaging yang dikirim lewat layanan JATI hingga Oktober 2026 mencapai 2,00 miliar pesan, tumbuh 64,2 persen dibanding periode yang sama tahun sebelumnya. Angka ini jadi indikator operasional di balik target pendapatan 2026 sebesar Rp1.137,0 miliar yang sebelumnya disampaikan perseroan, karena pendapatan JATI sebagian besar berasal dari jumlah pesan SMS dan WhatsApp API yang terkirim.",
+   "Dalam sesi tanya jawab, manajemen menjelaskan bahwa kenaikan biaya operasional (OPEX) sebesar 25 persen dalam anggaran 2026 masih dianggap terkendali karena lebih rendah dari target pertumbuhan pendapatan 79 persen dan pertumbuhan EBITDA 73 persen. Manajemen juga mengonfirmasi bahwa laba bersih yang diproyeksikan tumbuh lebih lambat, 29 persen, dibanding EBITDA yang naik 73 persen, karena kenaikan beban depresiasi dan amortisasi seiring investasi infrastruktur AI, ditambah beban lain-lain. Adapun penurunan persentase margin kotor dijelaskan sebagai akibat pergeseran komposisi pendapatan ke SMS, yang porsinya naik dari 52 persen menjadi 62 persen dari total pendapatan year-to-date Oktober, sementara SMS memiliki margin yang lebih tipis dibanding WhatsApp.",
+   "Soal strategi 2027, manajemen memaparkan tiga pilar Jatis AI, yaitu AI Education untuk pelajar lewat kemitraan white-label yang dimulai dari UICI dan UIGM sebelum diperluas ke 20 dan kemudian 30 universitas terkemuka, AI Enterprise Solution berupa Notulen AI, AI Pajak, Legal AI, dan HR AI berbasis platform Sejati.ai, serta SMB AI berupa chatbot AI terintegrasi sistem kasir yang didistribusikan lewat bank Himbara, bank swasta, dan institusi berjaringan UMKM. Daya saing perseroan untuk mempertahankan pertumbuhan messaging, menurut manajemen, ditopang oleh posisi kuat di pasar reseller SMS Indonesia dan status Meta Premier Partner untuk WhatsApp Business API, dengan rencana perluasan ke sektor consumer goods, kesehatan, pemerintah, dan BUMN.",
+   "Target keuangan 2026 yang dipaparkan dalam Public Expose ini masih sama dengan materi yang disampaikan sebelum acara: pendapatan Rp1.137,0 miliar atau naik 79 persen dari realisasi 2025 sebesar Rp634,9 miliar, laba kotor Rp147,5 miliar naik 42 persen, EBITDA Rp64,2 miliar naik 73 persen, dan laba bersih Rp26,9 miliar naik 29 persen. Perseroan juga kembali menyinggung pertumbuhan laba kotor tim usaha kecil-menengah sebesar 10,6 kali lipat lewat produk BerandaToko untuk pembayaran PPOB dan gas LPG serta PLN Local Server, bagian dari cross-sell ke lebih dari 500 klien messaging perseroan."
   ],
   "fotoAdegan": "Technicians inspecting blinking server racks in a dim Jakarta data center at night, cables routed overhead",
-  "takeaway": "Materi ini condong positif bagi JATI karena proyeksi internal perusahaan menunjukkan pendapatan, laba kotor, EBITDA, dan laba bersih 2026 sama-sama tumbuh dua digit dibanding 2025, meski perlu diingat ini angka proyeksi perusahaan sendiri yang belum tentu sama dengan hasil audit akhir tahun. Yang tersentuh di sini adalah margin kotor, yakni persentase yang tersisa setelah dikurangi biaya layanan langsung, dan EBITDA, yakni laba inti sebelum bunga, pajak, dan penyusutan dihitung, yang biasa dipakai investor menilai kesehatan operasional murni tanpa terganggu beban akuntansi seperti depresiasi. Laba bersih yang tumbuh lebih lambat dari EBITDA jadi sinyal bahwa sebagian keuntungan operasional tergerus beban non-operasional, sementara pergeseran bauran pendapatan ke SMS yang marginnya lebih tipis juga jadi alasan margin persentase tertekan meski nominalnya naik. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose itu sendiri pada 23 Desember 2026, saat investor bisa menguji langsung asumsi di balik proyeksi ini ke manajemen, serta laporan keuangan audited penuh tahun 2026 untuk melihat apakah target pertumbuhan tersebut benar terealisasi.",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi JATI, karena manajemen menjawab kekhawatiran investor soal kenaikan biaya operasional dan penurunan margin dengan penjelasan yang masuk akal, sembari mengonfirmasi data operasional baru yakni volume pesan yang tumbuh 64,2 persen, tanpa mengubah proyeksi pertumbuhan yang sudah dipaparkan sebelumnya. Pos yang tersentuh di sini adalah biaya operasional, margin kotor, dan beban depresiasi-amortisasi: OPEX naik 25 persen dianggap wajar karena masih di bawah laju pertumbuhan pendapatan dan EBITDA, margin kotor tertekan karena pendapatan bergeser ke SMS yang marginnya lebih tipis, sementara depresiasi dan amortisasi dari investasi infrastruktur AI menjelaskan kenapa laba bersih tumbuh jauh lebih lambat daripada EBITDA. Pelaku pasar memperhatikan pos-pos ini karena menunjukkan apakah pertumbuhan pendapatan benar-benar diterjemahkan jadi laba, atau justru tergerus biaya di sepanjang jalan. Yang perlu dipantau berikutnya adalah laporan keuangan auditan penuh JATI untuk tahun buku 2026, untuk melihat apakah target pendapatan Rp1.137,0 miliar, EBITDA Rp64,2 miliar, dan laba bersih Rp26,9 miliar yang dipaparkan dalam Public Expose ini benar terealisasi, karena manajemen sendiri menegaskan angka-angka tersebut masih target internal, bukan hasil audit.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-23",
-    "acara": "Pelaksanaan Public Expose Tahunan JATI via Zoom Webinar"
+    "acara": "Public Expose Tahunan JATI dilaksanakan via Zoom, 125 peserta hadir"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T15:38:34",
+    "ringkas": "Laporan hasil Public Expose JATI 23 Desember: 125 peserta hadir, volume pesan tumbuh 64,2% jadi 2 miliar, OPEX naik 25% dinilai terkendali.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_JATI_E003_8cee5302-87ce-4f1b-98ba-4ab73c6b0fee-20261228153836.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-28T15:38:34"
  },
  {
   "slug": "widi-jawab-bursa-rugi-naik-20-9-piutang-macet-rp3-1-m",
@@ -10143,8 +10316,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-dpns-22-desember-investor-strategis-dijajaki",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DPNS 22 Desember: [Investor Strategis] Dijajaki",
-  "deck": "DPNS akan gelar public expose 22 Desember 2026 membahas suspensi saham sejak Oktober 2025, negosiasi investor strategis, serta rencana usaha pergudangan dan batu bara.",
+  "title": "Public Expose DPNS: [Investor Strategis] Hong Kong Bidik 20-25% Saham",
+  "deck": "Public expose DPNS ungkap calon investor strategis asal Hong Kong berminat 20-25% saham tahap awal dan bisa naik di atas 50%, sementara produksi batu bara asosiasi sudah dimulai.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 Desember 2026",
   "isoDate": "2026-12-17T21:20:42",
@@ -10154,18 +10327,18 @@ var ARTICLES = [
   "tags": [
    "DPNS",
    "Public Expose",
-   "suspensi saham",
-   "going concern"
+   "Investor Strategis",
+   "Suspensi Saham"
   ],
   "body": [
-   "PT Duta Pertiwi Nusantara Tbk (DPNS) menyampaikan materi public expose tahunan 2026 yang akan digelar Selasa, 22 Desember 2026 pukul 14.00 WIB melalui aplikasi Zoom, dengan tema transparansi kondisi perseroan, strategi pemulihan, dan rencana pengembangan usaha. Materi yang diunggah memuat delapan agenda, mulai dari profil dan kondisi terkini perseroan, kinerja keuangan, status suspensi saham, strategi pemulihan bersama investor strategis, optimalisasi perusahaan asosiasi PT Intitirta Primasakti (ITPS), hingga rencana diversifikasi usaha jasa pergudangan dan sesi tanya jawab.",
-   "Dokumen menyebutkan kegiatan usaha inti DPNS sudah berhenti beroperasi sejak Februari 2025, dan sahamnya disuspensi Bursa Efek Indonesia sejak 31 Oktober 2025 dengan alasan keraguan atas kelangsungan usaha (going concern). Pemegang saham pengendali perseroan adalah PT Dutapermana Makmur dengan kepemilikan 51,18 persen. Berdasarkan data keuangan kuartal I 2026, DPNS membukukan pendapatan Rp10,09 miliar, laba usaha Rp1,41 miliar, EBITDA Rp1,91 miliar, dan laba bersih Rp782,9 juta. Total asetnya tercatat Rp339,25 miliar dengan total liabilitas Rp5,67 miliar, sehingga ekuitas perseroan sekitar Rp333,58 miliar.",
-   "Untuk memulihkan bisnis, DPNS masih dalam tahap negosiasi dengan calon investor strategis, termasuk proses due diligence aspek legal dan keuangan. Perseroan berencana bersurat ke Bursa Efek Indonesia dan Otoritas Jasa Keuangan untuk membuka suspensi di pasar negosiasi, agar transaksi crossing saham bisa dilakukan begitu investor strategis menyepakati transaksi. Di sisi lain, DPNS juga berupaya mengoptimalkan ITPS, perusahaan asosiasi pemilik cadangan batu bara 259 juta ton di Kabupaten Sarolangun, Jambi, dengan kualitas batu bara CV Gar 3400, kadar air 44,2 persen, abu 4,3 persen, dan sulfur 0,18 persen. Perseroan berencana meningkatkan jalan tambang untuk menaikkan produksi, dengan target pasar domestik serta ekspor ke China dan India.",
-   "Rencana lain yang diungkap adalah diversifikasi ke usaha jasa penyewaan gudang di lahan eks pabrik DPNS di Jalan Adisucipto KM 10, Kubu Raya, Pontianak. Kelayakan proyek ini sedang dikaji oleh Kantor Jasa Penilai Publik Sugianto Prasodjo dan Rekan, dengan kebutuhan investasi (capex) sekitar Rp25 miliar yang akan didanai dari kas internal. Proyeksi tarif sewa dipatok Rp30.000 hingga Rp50.000 per meter persegi dengan tingkat okupansi 65 persen sampai 90 persen, serta estimasi pendapatan Rp5 miliar hingga Rp10 miliar per tahun dan biaya Rp2 miliar hingga Rp4 miliar per tahun. Tahap selanjutnya adalah persiapan RUPSLB untuk menambah kegiatan usaha dan mengurus perizinan terkait."
+   "PT Duta Pertiwi Nusantara Tbk (DPNS) melaporkan hasil public expose tahunan yang digelar 22 Desember 2026 melalui Zoom, dengan tiga peserta eksternal yang hadir di luar jajaran manajemen dan karyawan perseroan. Dalam sesi tanya jawab, manajemen mengungkapkan bahwa calon investor strategis yang sedang dijajaki berasal dari Hong Kong dan bergerak di bidang usaha perdagangan serta memiliki investasi di sektor lain. Skema yang paling memungkinkan saat ini adalah investor tersebut masuk lebih dulu ke DPNS, dengan porsi kepemilikan tahap awal diperkirakan 20 persen sampai 25 persen, dan berpotensi bertambah hingga lebih dari 50 persen jika negosiasi berjalan lancar di tahap berikutnya.",
+   "Manajemen menegaskan bahwa besaran kepemilikan, tahapan investasi, dan kemungkinan pergantian pengendali belum menjadi keputusan final, dan masih bergantung pada hasil negosiasi, persetujuan yang diperlukan, serta aturan pasar modal yang berlaku. Investor juga berpotensi menempatkan perwakilan di jajaran manajemen DPNS apabila transaksi terwujud. Di sisi usaha pertambangan, manajemen menyebut PT Intitirta Primasakti (ITPS), perusahaan asosiasi pemilik cadangan batu bara di Sarolangun, Jambi, sudah mulai berproduksi meski volumenya masih kecil, sekitar 50.000 ton, dan akan dikembangkan bertahap sesuai kesiapan operasional.",
+   "Soal rencana usaha pergudangan, DPNS ternyata sudah memiliki fasilitas gudang seluas sekitar 6.500 meter persegi yang selama ini dipakai menyimpan bahan baku, dan perseroan kini sedang bernegosiasi dengan pihak yang berminat menyewa seluruh fasilitas tersebut dengan tarif Rp30.000 hingga Rp50.000 per meter persegi per bulan. Rencana pembangunan gudang baru senilai Rp25 miliar yang sebelumnya diumumkan masih dalam tahap kajian kelayakan dan akan dipertimbangkan belakangan, karena tahap awal perseroan memilih mengoptimalkan fasilitas yang sudah ada. Dokumen ini juga mencatat adanya pertanyaan pemegang saham soal selisih angka ekuitas, yaitu Rp339,5 miliar menurut laporan keuangan 2025 berbanding Rp333,5 miliar yang tercantum di materi public expose, dan manajemen berjanji memeriksa serta mengirim klarifikasinya langsung kepada pemegang saham yang bertanya.",
+   "Latar belakang yang masih berlaku: kegiatan usaha inti DPNS sudah berhenti beroperasi sejak Februari 2025 dan sahamnya disuspensi Bursa Efek Indonesia sejak 31 Oktober 2025 karena keraguan atas kelangsungan usaha, dengan PT Dutapermana Makmur tetap sebagai pengendali lewat kepemilikan 51,18 persen. Manajemen menyampaikan rencana mempercepat publikasi laporan keuangan kuartal I 2026 pada Desember ini, menyusul laporan kuartal II setelah proses audit kuartal I selesai pada Januari, serta laporan kuartal III yang disusun secara internal akan segera menyusul."
   ],
   "fotoAdegan": "An idle factory yard with closed metal gates and an empty loading dock, tropical afternoon light, Kalimantan industrial zone.",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham karena menegaskan bisnis inti DPNS sudah berhenti beroperasi sejak Februari 2025 dan sahamnya masih disuspensi bursa sejak 31 Oktober 2025 tanpa kepastian kapan dibuka kembali. Pos yang perlu dicermati adalah ekuitas, yaitu selisih antara total aset dan total utang yang mencerminkan kekayaan bersih milik pemegang saham: angkanya masih besar, sekitar Rp333,58 miliar, tapi nilai itu lebih banyak berasal dari aset lama karena pendapatan operasional nyaris tidak ada selama perusahaan vakum. Pelaku pasar biasanya memantau pos ini untuk melihat apakah modal perusahaan sudah tergerus kerugian atau belum, dan dalam laporan ini belum terlihat tanda tergerus parah meski bisnis mandek. Yang perlu dipantau berikutnya adalah hasil public expose pada 22 Desember 2026, terutama kabar soal kelanjutan negosiasi dengan investor strategis dan permohonan DPNS ke BEI serta OJK untuk membuka suspensi di pasar negosiasi, karena itu yang akan menentukan apakah saham DPNS bisa kembali diperdagangkan.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil public expose ini condong netral karena memberi rincian lebih konkret dibanding sebelumnya, seperti asal investor dan kisaran porsi saham, tetapi semuanya masih tahap penjajakan dan belum ada kesepakatan mengikat, sementara suspensi saham masih berlangsung tanpa kepastian. Pos yang tersentuh adalah jumlah saham beredar dan hak suara, karena rencana investor masuk dengan porsi hingga di atas 50 persen berarti kepemilikan pemegang saham lama bisa terdilusi dan pengendalian perseroan bisa berpindah tangan; pelaku pasar memperhatikan pos ini karena menyangkut siapa yang mengambil keputusan strategis ke depan. Ekuitas juga perlu dicermati karena muncul selisih angka yang belum tuntas dijelaskan, yakni Rp339,5 miliar di laporan keuangan 2025 berbanding Rp333,5 miliar di materi public expose, yang idealnya segera diklarifikasi perseroan secara terbuka, bukan hanya lewat surel ke satu pemegang saham. Yang perlu dipantau berikutnya adalah kelanjutan negosiasi dengan calon investor Hong Kong menuju kesepakatan mengikat, klarifikasi resmi soal selisih ekuitas, serta jadwal publikasi laporan keuangan kuartal I yang dijanjikan rampung bulan ini.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -10173,7 +10346,16 @@ var ARTICLES = [
     "tanggal": "2026-12-22",
     "acara": "Public Expose tahunan DPNS via Zoom pukul 14.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T16:02:06",
+    "ringkas": "Public expose DPNS ungkap calon investor strategis dari Hong Kong incar 20-25% saham, produksi batu bara asosiasi sudah mulai 50.000 ton.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_DPNS_E003_047716af-5570-4faf-b3fd-273dc46261b3-20261228160207.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-28T16:02:06"
  },
  {
   "slug": "penjelasan-bursa-mhki-laba-bersih-anjlok-74-6-ke-rp6-88-miliar",
@@ -12106,8 +12288,8 @@ var ARTICLES = [
  {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
-  "title": "DFAM Kuartal II 2026: Ekuitas [Anjlok] ke Rp1,17 Miliar",
-  "deck": "Ekuitas DFAM anjlok ke Rp1,17 miliar dan rugi melebar jadi Rp6,81 miliar pada paruh pertama 2026, sementara utang bank jatuh tempo setahun melonjak ke Rp71,65 miliar dari Rp28,63 miliar.",
+  "title": "DFAM Kuartal III 2026: [Wanprestasi] Maybank, Rugi Rp44,65 Miliar",
+  "deck": "Maybank menyatakan DFAM wanprestasi dan mempercepat seluruh pinjamannya, rugi sembilan bulan 2026 melonjak jadi Rp44,65 miliar, defisit akumulasi membengkak ke Rp127,67 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T20:24:32",
@@ -12116,18 +12298,18 @@ var ARTICLES = [
   "emiten": "DFAM",
   "tags": [
    "DFAM",
-   "laporan keuangan interim",
-   "ekuitas negatif",
-   "utang jatuh tempo"
+   "Laporan Keuangan",
+   "Going Concern",
+   "Maybank"
   ],
   "body": [
-   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian interim yang tidak diaudit untuk periode enam bulan yang berakhir 30 Juni 2026. Ekuitas perusahaan anjlok lagi dari Rp7,99 miliar pada akhir 2025 menjadi hanya Rp1,17 miliar pada akhir Juni 2026, jauh lebih dalam dibanding posisi Rp4,81 miliar yang sempat dilaporkan untuk kuartal pertama. Rugi bersih periode enam bulan ini tercatat Rp6,81 miliar, melebar dibanding rugi Rp1,86 miliar pada periode yang sama tahun 2025, berbalik dari tren menyempit yang sempat terlihat pada laporan kuartal pertama.",
-   "Utang bank yang jatuh tempo dalam setahun ke depan melonjak menjadi Rp71,65 miliar, dari Rp28,63 miliar pada akhir 2025 dan Rp38,10 miliar pada kuartal pertama, karena sebagian besar pinjaman jangka panjang DFAM kini sudah masuk kategori jatuh tempo dekat. Akibatnya, kesenjangan antara liabilitas jangka pendek dan aset lancar melebar menjadi Rp104,12 miliar, dari Rp57,76 miliar pada akhir 2025 dan Rp69,64 miliar pada kuartal pertama. Defisit modal atau akumulasi rugi DFAM juga terus membengkak menjadi Rp90,18 miliar, dari Rp83,41 miliar pada akhir 2025. Rugi bersih per saham dasar melebar menjadi Rp3,543 untuk enam bulan ini, dari Rp0,952 pada periode yang sama tahun lalu.",
-   "Kas dan setara kas DFAM tercatat Rp3,79 miliar pada akhir Juni 2026, sedikit membaik dibanding Rp3,64 miliar pada akhir kuartal pertama, tetapi masih di bawah Rp5,12 miliar pada akhir 2025. Arus kas dari aktivitas operasi masih negatif Rp329,28 juta untuk enam bulan ini, membaik dibanding posisi kuartal pertama saja yang sudah minus Rp991,7 juta, namun jauh berbeda dari arus kas operasi tahun lalu yang positif Rp28,32 miliar karena ada penerimaan lain-lain dalam jumlah besar pada periode itu.",
-   "Laporan ini menyusul laporan tahunan auditan 2025 yang menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha DFAM, setelah anak usahanya, PT Dafam Maju Bersama, diperkirakan menanggung kerugian dari dugaan kecurangan dalam kerja sama operasi dengan mitranya, PT Tiga Putra Rahma Perkasa, serta laporan kuartal pertama 2026 yang sebelumnya melaporkan defisit modal Rp86,55 miliar. Dua anak usaha utama DFAM tetap sama seperti laporan sebelumnya, yaitu PT Dafam Mambo International di bisnis perhotelan Semarang dengan total aset Rp94,42 miliar dan kepemilikan DFAM 99,5 persen, serta PT Dafam Maju Bersama di bidang real estat Semarang dengan total aset Rp42,62 miliar dan kepemilikan DFAM 99 persen. Dokumen interim ini tidak menyebut perkembangan penyelesaian sengketa tersebut."
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian interim auditan untuk periode sembilan bulan yang berakhir 30 September 2026. Auditor independen, KAP Sarastanto & Rekan, mencatat bahwa PT Bank Maybank Indonesia Tbk menyatakan DFAM wanprestasi karena tidak memenuhi persyaratan tertentu dalam perjanjian kreditnya tanpa mendapat persetujuan pengabaian, sehingga seluruh pinjaman bank DFAM ke Maybank kini jatuh tempo dan bisa ditagih sewaktu-waktu. Rugi periode berjalan Grup melonjak menjadi Rp44,65 miliar untuk sembilan bulan 2026, jauh lebih besar dibanding rugi Rp6,81 miliar yang dilaporkan untuk enam bulan pertama tahun yang sama. Defisit akumulasi atau akumulasi rugi DFAM turut membengkak menjadi Rp127,67 miliar, dari Rp90,18 miliar pada akhir Juni 2026, sementara liabilitas jangka pendeknya kini melebihi aset lancarnya sebesar Rp128,94 miliar.",
+   "Selain soal Maybank, auditor juga mencatat bahwa anak usaha DFAM menunggak pembayaran pokok, bunga, dan denda atas fasilitas kredit dari PT Bank Negara Indonesia (Persero) Tbk, serta tidak memenuhi persyaratan rasio keuangan dalam perjanjian itu. Dalam laporan ini, manajemen untuk pertama kalinya menyebut angka pasti potensi kerugian dari sengketa kerja sama operasi (KSO) Dafam Tiga Putra: PT Dafam Maju Bersama (DMB), anak usaha DFAM, diperkirakan harus menanggung kerugian sekurang-kurangnya Rp32,00 miliar akibat penyimpangan pelaksanaan KSO bersama mitranya, PT Tiga Putra Rahma Perkasa, selama periode 2018 hingga September 2024, termasuk hasil penjualan yang tidak dilaporkan dan sertifikat persediaan KSO yang dijaminkan ke pihak lain tanpa sepengetahuan DMB.",
+   "Auditor memberi opini wajar tanpa modifikasian atas laporan interim ini, tetap disertai paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha DFAM, sejalan dengan opini atas laporan tahunan 2025. Auditor juga mengungkapkan bahwa laporan keuangan DFAM untuk tahun yang berakhir 31 Desember 2025 telah diubah dan disajikan kembali, sehingga laporan auditor independen sebelumnya tertanggal 30 Maret 2026 digantikan laporan baru tertanggal 15 Desember 2026.",
+   "Total aset DFAM turun menjadi Rp185,34 miliar pada akhir September 2026, dari Rp226,98 miliar pada akhir 2025. Kas dan setara kas justru membaik menjadi Rp6,56 miliar, dari Rp5,12 miliar pada akhir 2025 dan Rp3,79 miliar pada akhir Juni 2026. Pos liabilitas jangka panjang yang jatuh tempo dalam satu tahun atas utang bank tercatat Rp88,74 miliar pada 30 September 2026, melanjutkan kenaikan dari Rp71,65 miliar pada akhir Juni 2026 dan Rp28,63 miliar pada akhir 2025. Dua anak usaha utama DFAM tetap PT Dafam Mambo International di bisnis perhotelan Semarang dengan aset Rp94,42 miliar dan kepemilikan DFAM 99,5 persen, serta PT Dafam Maju Bersama di real estat Semarang dengan aset Rp42,62 miliar dan kepemilikan DFAM 99 persen."
   ],
   "fotoAdegan": "Rows of unfinished housing units at a residential real estate project site in Central Java, overcast afternoon light, stacked construction materials nearby",
-  "takeaway": "Laporan ini condong negatif bagi DFAM, karena dalam enam bulan ekuitas perusahaan nyaris habis dan rugi bersihnya justru melebar, berbeda dari tren membaik yang sempat terlihat pada kuartal pertama. Yang tersentuh adalah modal pemegang saham atau ekuitas, yang anjlok dari Rp7,99 miliar akhir 2025 menjadi Rp1,17 miliar pada akhir Juni 2026, serta utang bank yang jatuh tempo dalam setahun ke depan, yang melonjak jadi Rp71,65 miliar dari Rp28,63 miliar karena sebagian besar pinjaman jangka panjangnya kini sudah masuk kategori jatuh tempo dekat. Arus kas dari kegiatan operasional memang masih negatif Rp329,28 juta untuk enam bulan ini, tapi itu membaik dibanding kuartal pertama saja yang sudah minus Rp991,7 juta. Rugi bersih per saham dasar juga melebar menjadi Rp3,543 untuk enam bulan ini dari Rp0,952 pada periode yang sama tahun lalu, tanda beban kerugian yang makin besar dibagi ke tiap lembar saham. Yang perlu dipantau berikutnya adalah kemampuan DFAM membayar atau memperpanjang Rp71,65 miliar utang bank yang kini jatuh tempo dalam setahun, serta apakah penyelesaian sengketa kerja sama operasi anak usahanya, PT Dafam Maju Bersama, sudah menunjukkan kemajuan, karena dokumen interim ini pun tidak menyebut perkembangannya.",
+  "takeaway": "Laporan audit interim ini condong negatif bagi DFAM, karena bank pemberi pinjamannya, Maybank, sudah menyatakan Perusahaan wanprestasi dan mempercepat seluruh tagihannya, sementara rugi sembilan bulan melonjak jauh dibanding laporan sebelumnya. Yang tersentuh adalah defisit akumulasi atau akumulasi rugi, yang membengkak dari Rp90,18 miliar pada akhir Juni 2026 menjadi Rp127,67 miliar pada akhir September 2026, tanda modal pemegang saham terus tergerus oleh rugi yang menumpuk, serta liabilitas jangka pendek yang kini melebihi aset lancarnya sebesar Rp128,94 miliar, yang berarti kewajiban yang harus dibayar dalam setahun jauh lebih besar dari kas dan aset yang bisa dicairkan cepat. Untuk pertama kalinya manajemen juga memastikan angka kerugian dari sengketa kerja sama operasi anak usahanya, PT Dafam Maju Bersama, yakni sekurang-kurangnya Rp32,00 miliar, dibanding sebelumnya yang hanya disebut berpotensi rugi tanpa angka pasti. Yang perlu dipantau berikutnya adalah apakah DFAM bisa bernegosiasi dengan Maybank yang telah mempercepat jatuh tempo seluruh pinjamannya, bagaimana kelanjutan tunggakan anak usahanya kepada Bank Negara Indonesia, serta perkembangan penyelesaian sengketa KSO Dafam Tiga Putra yang kini sudah bernilai puluhan miliar rupiah.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan",
@@ -12143,9 +12325,15 @@ var ARTICLES = [
     "ringkas": "Ekuitas DFAM anjlok ke Rp1,17 miliar dan rugi melebar jadi Rp6,81 miliar pada H1 2026, utang bank jatuh tempo setahun melonjak ke Rp71,65 miliar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-7e531a17-6163-4cb5-89b3-80906510df1b-1/FinancialStatement-2026-II-DFAM.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   },
+   {
+    "tanggal": "2026-12-28T15:55:22",
+    "ringkas": "Maybank menyatakan DFAM wanprestasi, rugi sembilan bulan 2026 melonjak jadi Rp44,65 miliar, defisit akumulasi ke Rp127,67 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-e6e6cd73-402a-42c0-b885-640f98690350-1/FinancialStatement-2026-III-DFAM.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
    }
   ],
-  "diperbarui": "2026-12-18T15:05:57"
+  "diperbarui": "2026-12-28T15:55:22"
  },
  {
   "slug": "bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar",
@@ -12982,8 +13170,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-koka-pendapatan-9m2026-naik-278-rugi-menyempit",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KOKA: Pendapatan 9M2026 [Naik 278%], Rugi Menyempit",
-  "deck": "Paparan publik tahunan KOKA 21 Desember 2026: pendapatan 9M2026 naik 278% jadi Rp102,33 miliar, rugi bersih menyempit jadi Rp9,37 miliar.",
+  "title": "Public Expose KOKA 21 Desember: [Sudan] Kantor Cabang Belum Beroperasi",
+  "deck": "Laporan hasil Public Expose KOKA 21 Desember 2026 mengungkap kantor cabang baru di Sudan yang belum beroperasi komersial, selain proyek berjalan di Kalimantan, Jakarta, dan Maluku Utara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T16:37:25",
@@ -12993,25 +13181,35 @@ var ARTICLES = [
   "tags": [
    "KOKA",
    "Public Expose",
-   "Konstruksi",
-   "Kinerja Keuangan"
+   "Ekspansi Sudan",
+   "Konstruksi"
   ],
   "body": [
-   "PT Koka Indonesia Tbk (KOKA) akan menggelar Public Expose Tahunan 2026 pada 21 Desember 2026 di Jakarta. Dalam materi yang disampaikan ke Bursa Efek Indonesia, perusahaan jasa konstruksi dan engineering ini melaporkan pendapatan sembilan bulan pertama 2026 (9M2026) sebesar Rp102,33 miliar, melonjak 278,2 persen dibanding periode yang sama tahun lalu sebesar Rp27,06 miliar. Laba kotor berbalik positif menjadi Rp9,09 miliar, dari sebelumnya rugi Rp7,81 miliar, sehingga margin kotor naik dari minus 28,9 persen menjadi 8,9 persen. Rugi bersih menyempit 52,6 persen menjadi Rp9,37 miliar, dari Rp19,77 miliar pada 9M2025. Khusus kuartal III 2026, pendapatan tercatat Rp56,40 miliar, melampaui total pendapatan semester I 2026 yang sebesar Rp45,93 miliar, sementara rugi usaha kuartalan menyempit menjadi Rp0,94 miliar.",
-   "Per 30 September 2026, total aset Koka tercatat Rp246,08 miliar, dengan total liabilitas Rp101,01 miliar dan total ekuitas Rp145,07 miliar. Dari sisi operasional, perusahaan memiliki sembilan proyek yang sudah ditandatangani dan berjalan, ditambah tujuh proyek lain yang masih dalam negosiasi, tersebar di Maluku Utara, Kalimantan, dan Jakarta. Sepanjang 2026, Koka juga mendirikan dua entitas anak baru, yaitu PT Koka Trading International dengan kepemilikan 99 persen pada Mei 2026 untuk perdagangan bahan bangunan, dan PT Pacific Construction Group dengan kepemilikan 51 persen pada Juni 2026 untuk proyek konstruksi dan interior di Jakarta. Pada Juli 2026, PT Liqun Investments Indonesia mengambil alih 24,25 persen saham Koka, sementara RUPS Luar Biasa Desember 2026 menyetujui pergantian direksi dengan Chen Qin menggantikan Pei Yaxing.",
-   "Manajemen menetapkan target mencetak laba usaha paling lambat 31 Desember 2027, dengan strategi memprioritaskan proyek yang pembayarannya lebih terjamin, memperkuat posisi di kawasan industri yang sudah digarap, serta membidik segmen baru seperti pergudangan dan logistik, pusat data, dan properti residensial. Perusahaan juga berencana merambah pasar internasional, pekerjaan sipil dan infrastruktur penunjang tambang, serta memperluas lini usaha ke produksi pintu, jendela, dan curtain wall. Risiko yang disebutkan dalam materi meliputi persaingan tender yang semakin ketat, kenaikan harga material, dan masih adanya ketidakpastian penagihan aset kontrak dari proyek-proyek lama."
+   "PT Koka Indonesia Tbk (KOKA) melaporkan hasil pelaksanaan Public Expose Tahunan 2026 kepada Bursa Efek Indonesia. Acara yang digelar Senin, 21 Desember 2026 pukul 14.00-15.00 WIB secara daring melalui Zoom itu dihadiri Direktur Chen Qin dan Sekretaris Perusahaan Ameera Najma Salsabila, dengan 5 peserta eksternal yang hadir. Dalam sesi tanya jawab, manajemen mengungkap bahwa Koka tengah mempersiapkan kantor cabang di Sudan untuk mendukung ekspansi bisnis di kawasan tersebut, namun hingga laporan ini disampaikan kantor itu belum beroperasi secara komersial dan perusahaan belum membuka rincian anggaran pembangunannya.",
+   "Soal proyek, manajemen menegaskan proyek yang sedang berjalan berlokasi di Kalimantan, Jakarta, dan Maluku Utara, namun belum bisa membuka detail maupun nilai proyek yang masih dalam tahap negosiasi karena prosesnya belum rampung. Manajemen juga menyebut para pemegang saham turut memberi dukungan dalam kegiatan usaha perusahaan, dan rencana bisnis 2027 akan melanjutkan langkah yang sudah dipaparkan dalam materi Public Expose, termasuk memperbesar perolehan proyek dan memperbaiki kondisi keuangan, selain terus menjajaki pasar internasional.",
+   "Dalam paparan publik yang sama pada 21 Desember 2026, Koka sebelumnya melaporkan pendapatan sembilan bulan pertama 2026 melonjak 278,2 persen menjadi Rp102,33 miliar dibanding Rp27,06 miliar pada periode yang sama tahun lalu, sementara rugi bersih menyempit 52,6 persen menjadi Rp9,37 miliar. Laba kotor berbalik positif menjadi Rp9,09 miliar dari sebelumnya rugi Rp7,81 miliar. Per 30 September 2026, total ekuitas perusahaan tercatat Rp145,07 miliar.",
+   "Sepanjang 2026, Koka juga mendirikan dua entitas anak baru, yaitu PT Koka Trading International dan PT Pacific Construction Group, sementara PT Liqun Investments Indonesia mengambil alih 24,25 persen saham Koka pada Juli 2026 dan RUPS Luar Biasa Desember 2026 menyetujui pergantian direksi dengan Chen Qin menggantikan Pei Yaxing. Manajemen menargetkan bisa mencetak laba usaha paling lambat 31 Desember 2027."
   ],
   "fotoAdegan": "Construction workers welding steel beams on tall scaffolding at an industrial building site in Indonesia, daylight",
-  "takeaway": "Laporan ini condong positif karena tren operasionalnya membaik jelas: pendapatan sembilan bulan pertama 2026 melonjak hampir empat kali lipat dan rugi bersihnya menyusut lebih dari separuh dibanding periode yang sama tahun lalu. Yang tersentuh adalah laba kotor, yaitu selisih antara pendapatan proyek dan biaya langsung mengerjakannya, yang kini positif Rp9,09 miliar setelah tahun lalu minus Rp7,81 miliar, tanda proyek-proyek baru Koka dihargai lebih wajar dan biayanya lebih terkendali, sementara ekuitas atau modal sendiri perusahaan per akhir September tercatat Rp145,07 miliar sebagai penyangga operasional meski belum untung. Yang perlu dipantau berikutnya adalah hasil kuartal IV dan laporan tahunan penuh 2026, sebab manajemen sendiri baru menargetkan bisa mencetak laba usaha paling lambat 31 Desember 2027, artinya perusahaan masih berpotensi mencatat rugi sepanjang tahun depan sebelum target itu tercapai.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil Public Expose ini condong netral karena sebagian besar isinya konfirmasi prosedural dan jawaban tanya jawab, bukan angka keuangan baru, sementara rencana kantor cabang di Sudan diumumkan tanpa kepastian anggaran maupun tanggal mulai beroperasi. Yang tersentuh adalah beban usaha ke depan, sebab membuka kantor di luar negeri biasanya menimbulkan biaya operasional sebelum mendatangkan pendapatan, dan arus kas perusahaan juga masih bergantung pada proyek yang menurut manajemen masih dalam tahap negosiasi sehingga belum pasti cair. Secara rangkaian sampai dokumen ini, cerita besar Koka tetap positif karena pendapatan sembilan bulan pertama 2026 melonjak hampir empat kali lipat dan rugi bersihnya menyusut lebih dari separuh, tetapi perusahaan sendiri baru menargetkan mencetak laba usaha paling lambat 31 Desember 2027. Yang perlu dipantau berikutnya adalah kapan kantor cabang Sudan mulai beroperasi secara komersial, realisasi proyek yang masih dalam negosiasi, serta laporan keuangan kuartal IV dan tahunan penuh 2026 untuk melihat apakah tren membaik ini berlanjut.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-21",
-    "acara": "Public Expose Tahunan KOKA di Jakarta"
+    "acara": "Public Expose Tahunan KOKA secara daring via Zoom"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T16:40:36",
+    "ringkas": "Laporan hasil Public Expose KOKA mengungkap rencana kantor cabang baru di Sudan yang belum beroperasi secara komersial.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KOKA_E003_60d20e40-7112-4a32-aa2e-0b49836a478c-20261228164037.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-28T16:40:36"
  },
  {
   "slug": "dividen-interim-gdst-rp5-2-per-saham-cair-15-januari-2027",

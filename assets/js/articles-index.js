@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi ARTI: [8/9] Syarat Pemulihan Rampung, Denda Tersisa",
+  "deck": "ARTI melaporkan delapan dari sembilan syarat pemulihan kondisi penyebab suspensi saham sudah 100 persen rampung, hanya pelunasan denda keterlambatan yang masih diupayakan hingga akhir Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARTI",
+   "suspensi saham",
+   "Ratu Prabu Energi",
+   "pemulihan kondisi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ARTI_E019_58f30507-56fb-4e26-bc02-fe3adf28f8a7-20261228163126.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-palm-seri-a-jatuh-tempo-26-desember-pelunasan-rp100-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi PALM Seri A Jatuh Tempo 26 Desember: [Pelunasan] Rp100 Miliar",
+  "deck": "Obligasi Berkelanjutan III Provident Investasi Bersama Tahap I 2025 Seri A senilai Rp100 miliar jatuh tempo dan dilunasi penuh 26 Desember 2026; BEI hentikan pencatatan mulai 28 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PALM",
+   "obligasi",
+   "jatuh tempo",
+   "Provident Investasi Bersama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PALM_B012_567be658-e176-4d84-a898-1d12d936d4ae-20261228162716.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "asbi-rugi-imbas-dugaan-pidana-siapkan-rights-issue-2027",
+  "category": "Aksi Korporasi",
+  "title": "ASBI Rugi Imbas Dugaan Pidana, Siapkan [Rights Issue] 2027",
+  "deck": "Hasil bersih ASBI sampai November 2026 masih negatif akibat dugaan tindak pidana yang tengah diaudit investigatif, perseroan siapkan rights issue pada 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASBI",
+   "Asuransi Bintang",
+   "rights issue",
+   "restatement laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ASBI_E019_5a5c30e6-bef0-44ba-9611-b48c2e300571-20261228162417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dewi-negosiasi-pengambilalihan-oleh-solid-capital-target-q1-2027",
+  "category": "Aksi Korporasi",
+  "title": "DEWI: [Negosiasi] Pengambilalihan oleh Solid Capital, Target Q1 2027",
+  "deck": "PT Solid Capital Indonesia menegosiasikan pengambilalihan saham DEWI dari Aditiya Fajar Junus, Henry Saputra, dan Ferry Saputra, ditargetkan rampung kuartal I 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DEWI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_DEWI_E019_118d3dd5-3f8d-47c5-8fcb-9bbbe53ae551-20261228161525.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemulihan-suspensi-adcp-pinjaman-rp173-m-dari-adhi-karya",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi ADCP: [Pinjaman] Rp173 M dari Adhi Karya",
+  "deck": "ADCP lapor progres pemulihan penyebab suspensi ke BEI: pinjaman pemegang saham Rp173 miliar dari Adhi Karya rampung, tapi permohonan keringanan janji keuangan ke kreditur dan pemegang obligasi masih dibahas.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADCP",
+   "suspensi saham",
+   "Adhi Karya",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ADCP_E019_a1049100-d7a6-4c65-8170-628002b6ad9f-20261228155419.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-kaltim-proses-kemitraan-grab-dan-maxim-dengan-pengemudi",
   "category": "Bisnis",
   "title": "KPPU Kaltim Proses Kemitraan [Grab] dan Maxim dengan Pengemudi",
@@ -4509,15 +4589,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-jati-revenue-2026f-rp1-1-triliun-naik-79",
   "category": "Aksi Korporasi",
-  "title": "Public Expose JATI: [Revenue] 2026F Rp1,1 Triliun, Naik 79%",
-  "deck": "Materi public expose JATI yang disampaikan ke BEI memproyeksikan pendapatan 2026 Rp1,1 triliun, naik 79% dari 2025, didorong lonjakan trafik SMS dan WhatsApp.",
+  "title": "Public Expose JATI 23 Des: [Hasil] Trafik Messaging 2 Miliar, +64,2%",
+  "deck": "JATI mengonfirmasi volume messaging Oktober 2026 tembus 2 miliar pesan, naik 64,2% secara tahunan, dan menjawab pertanyaan investor soal OPEX dan margin dalam laporan hasil Public Expose 23 Desember.",
   "date": "18 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "JATI",
-   "public expose",
+   "Public Expose",
    "Jatis AI",
-   "proyeksi keuangan"
+   "Messaging"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_JATI_E003_b69b2c5f-87b6-4d9c-a5d3-6dc81a3de764-20261218160052.pdf",
   "sourceLabel": "IDX"
@@ -5160,15 +5240,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-dpns-22-desember-investor-strategis-dijajaki",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DPNS 22 Desember: [Investor Strategis] Dijajaki",
-  "deck": "DPNS akan gelar public expose 22 Desember 2026 membahas suspensi saham sejak Oktober 2025, negosiasi investor strategis, serta rencana usaha pergudangan dan batu bara.",
+  "title": "Public Expose DPNS: [Investor Strategis] Hong Kong Bidik 20-25% Saham",
+  "deck": "Public expose DPNS ungkap calon investor strategis asal Hong Kong berminat 20-25% saham tahap awal dan bisa naik di atas 50%, sementara produksi batu bara asosiasi sudah dimulai.",
   "date": "17 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DPNS",
    "Public Expose",
-   "suspensi saham",
-   "going concern"
+   "Investor Strategis",
+   "Suspensi Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DPNS_E003_a9109c05-a157-4983-bea1-37581039fd5f-20261217212044.pdf",
   "sourceLabel": "IDX"
@@ -6219,15 +6299,15 @@ var ARTICLES = [
  {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
-  "title": "DFAM Kuartal II 2026: Ekuitas [Anjlok] ke Rp1,17 Miliar",
-  "deck": "Ekuitas DFAM anjlok ke Rp1,17 miliar dan rugi melebar jadi Rp6,81 miliar pada paruh pertama 2026, sementara utang bank jatuh tempo setahun melonjak ke Rp71,65 miliar dari Rp28,63 miliar.",
+  "title": "DFAM Kuartal III 2026: [Wanprestasi] Maybank, Rugi Rp44,65 Miliar",
+  "deck": "Maybank menyatakan DFAM wanprestasi dan mempercepat seluruh pinjamannya, rugi sembilan bulan 2026 melonjak jadi Rp44,65 miliar, defisit akumulasi membengkak ke Rp127,67 miliar.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DFAM",
-   "laporan keuangan interim",
-   "ekuitas negatif",
-   "utang jatuh tempo"
+   "Laporan Keuangan",
+   "Going Concern",
+   "Maybank"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
   "sourceLabel": "IDX"
@@ -6458,86 +6538,6 @@ var ARTICLES = [
    "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_AMAR_E007_84be3e93-7c31-43ea-a02e-1f08115d905a-20261216174221.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-inet-14-januari-2027-penggantian-wali-amanat-obligasi",
-  "category": "Aksi Korporasi",
-  "title": "RUPO INET 14 Januari 2027: [Penggantian] Wali Amanat Obligasi",
-  "deck": "Wali Amanat Obligasi I INET, PT Bank KB Indonesia Tbk, menggelar RUPO 14 Januari 2027 di Jakarta dengan agenda penggantian Wali Amanat, atas permintaan INET.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INET",
-   "RUPO",
-   "Obligasi",
-   "Wali Amanat"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_INET_E019_9abb0f06-ccba-4031-a1b9-097be8613db3-20261216173517.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hbat-jawab-bursa-penjualan-turun-12-49-arus-kas-minus-rp3-33-m",
-  "category": "Aksi Korporasi",
-  "title": "HBAT Jawab Bursa: [Penjualan] Turun 12,49%, Arus Kas Minus Rp3,33 M",
-  "deck": "Menjawab permintaan penjelasan BEI atas laporan keuangan semester I 2026, HBAT mengonfirmasi penjualan turun 12,49% dan arus kas operasi negatif Rp3,33 miliar.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HBAT",
-   "properti",
-   "laporan keuangan",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HBAT_E023A_a924e87b-ee07-422a-b758-31e4d90d9efd-20261216173147.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PNGO 21 Des: [Target] CPO 2027 Naik 13,47%",
-  "deck": "Dalam sesi tanya jawab Public Expose 21 Desember, manajemen PNGO menargetkan produksi CPO 2027 naik 13,47% menjadi 111.250 ton dan margin laba bersih 13,65%, sementara capex 9M2026 turun 7,3%.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNGO",
-   "Public Expose",
-   "Target 2027",
-   "Karet"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PNGO_E003_94ad2f8b-66d6-4552-ba67-1abdc7d38de7-20261216172616.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-untr-rp8-84-triliun-tambah-modal-ke-dtn",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi UNTR Rp8,84 Triliun: [Tambah] Modal ke DTN",
-  "deck": "UNTR dan anak usahanya PAMA menyuntik modal Rp8,84 triliun ke PT Danusa Tambang Nusantara, menambah saham tanpa mengubah rasio kendali 60:40.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNTR",
-   "transaksi afiliasi",
-   "DTN",
-   "PAMA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_UNTR_E025A_49643179-7907-4c01-80ab-d43109bf54e8-20261216171456.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bbkp-transaksi-afiliasi-rp23-24-miliar-kontrak-ke-kbdsi",
-  "category": "Aksi Korporasi",
-  "title": "BBKP Transaksi Afiliasi Rp23,24 Miliar: [Kontrak] ke KBDSI",
-  "deck": "BBKP menandatangani kontrak transaksi afiliasi senilai Rp23,24 miliar dengan PT KB Data Systems Indonesia untuk layanan digital dan keamanan TI 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBKP",
-   "transaksi afiliasi",
-   "KB Data Systems Indonesia",
-   "KB Financial Group"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BBKP_E025A_537e8502-d534-414e-a636-6a5afeefb48a-20261216171136.pdf",
   "sourceLabel": "IDX"
  }
 ];

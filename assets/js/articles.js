@@ -939,7 +939,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang dipakai di sini, pertumbuhan 7,97 persen dan realisasi investasi Rp59,7 triliun, adalah data triwulan III yang berakhir September 2026, padahal rilis ini baru disampaikan akhir Desember. Artinya hasil investasi penuh sepanjang tahun, termasuk apakah sisa target sekitar Rp10,3 triliun dari total Rp70 triliun berhasil dikejar, belum diketahui dan baru akan terlihat dari data realisasi tahunan yang biasanya diumumkan pemerintah pada awal tahun berikutnya. Yang menarik justru langkah di luar angka: penempatan deputi baru yang khusus mengurus lahan, pesisir, dan reklamasi, dibarengi permintaan agar Badan Pengusahaan Batam mengantisipasi gesekan di lapangan, menunjukkan pemerintah menyadari bahwa percepatan investasi berisiko bersinggungan dengan urusan lahan dan pesisir warga setempat. Pembaca yang ingin tahu apakah antisipasi ini berhasil bisa memperhatikan laporan sengketa lahan atau reklamasi di Batam pada bulan-bulan mendatang, serta angka realisasi investasi akhir tahun begitu dirilis.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "rupslb-meja-3-feb-2027-dps-11-jan-agenda-right-issue-tambang",

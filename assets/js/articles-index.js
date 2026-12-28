@@ -38,6 +38,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "rupslb-meja-3-feb-2027-right-issue-rp1-34-t-untuk-akuisisi-tambang",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Rp1,34 T untuk Akuisisi Tambang",
+  "deck": "MEJA berencana right issue sebanyak-banyaknya 4,7 miliar saham senilai Rp1,34 triliun untuk mengambil alih 45% PT Trimata Coal Perkasa senilai Rp1,2 triliun, RUPSLB digelar 3 Februari 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEJA",
+   "right issue",
+   "RUPSLB",
+   "akuisisi tambang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E0X1_62fb7ba8-6015-45a3-b852-20cad782edf9-20261228233834.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "konsumsi-avtur-naik-3-3-selama-libur-nataru",
   "category": "Energi",
   "title": "Konsumsi [Avtur] Naik 3,3% Selama Libur Nataru",
@@ -536,6 +552,134 @@ var ARTICLES = [
    "obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ADCP_E019_a1049100-d7a6-4c65-8170-628002b6ad9f-20261228155419.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jawaban-bursa-baik-emas-rp2-38-m-margin-gerai-tertekan",
+  "category": "Aksi Korporasi",
+  "title": "Jawaban Bursa BAIK: [Emas] Rp2,38 M, Margin Gerai Tertekan",
+  "deck": "BAIK menjawab permintaan penjelasan BEI soal turunnya persediaan dan segmen gerai, kenaikan beban gaji 25%, serta pembelian emas batangan Rp2,38 miliar untuk manajemen kas.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BAIK",
+   "Permintaan Penjelasan Bursa",
+   "Laporan Keuangan",
+   "Geprek Kak Rose"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BAIK_E023A_410f8fda-0fe9-4cda-8abf-e4995f2c4a54-20261228152723.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-bssb-22-desember-plt-dirut-baru-direktur-dicopot",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BSSB 22 Desember: [Plt. Dirut] Baru, Direktur Dicopot",
+  "deck": "RUPSLB BSSB menunjuk Iswadi Ayub sebagai Plt Direktur Utama efektif 29 Desember 2026, menggantikan H. Yulis Suandi, sekaligus mencopot Dirhamsyah Kadir dari kursi direktur.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSSB",
+   "Bank Sulselbar",
+   "RUPSLB",
+   "Pergantian Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BSSB_E036_88f69313-ac5e-4b84-8e31-073bbfbb7886-20261228151824.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-tira-jadwal-rapat-digelar-3-februari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TIRA: [Jadwal] Rapat Digelar 3 Februari 2027",
+  "deck": "Tira Austenite menjadwalkan RUPSLB pada 3 Februari 2027, dengan tanggal pencatatan pemegang saham 11 Januari dan pemanggilan resmi 12 Januari 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TIRA",
+   "RUPSLB",
+   "Tira Austenite",
+   "jadwal RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TIRA_E001_2a5d86a4-eb2b-4ce6-8cbe-5740bf592a21-20261228151216.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mglv-direktur-ma-da-mundur-rupslb-persetujuan-16-feb",
+  "category": "Aksi Korporasi",
+  "title": "MGLV: Direktur Ma Da Mundur, RUPSLB [Persetujuan] 16 Feb",
+  "deck": "Direktur Ma Da mengundurkan diri sejak 28 Desember 2026 karena alasan pribadi; RUPSLB untuk menyetujui pengunduran ini dijadwalkan 16 Februari 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MGLV",
+   "Direksi",
+   "RUPSLB",
+   "Pengunduran Diri"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MGLV_E019_88d6c808-3e6e-49f1-8771-3ab363d92e1f-20261228151134.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tapg-dirikan-anak-usaha-nja-masuk-bisnis-kelapa-lewat-aan",
+  "category": "Aksi Korporasi",
+  "title": "TAPG Dirikan Anak Usaha NJA, Masuk [Bisnis Kelapa] Lewat AAN",
+  "deck": "TAPG mendirikan badan hukum PT Nucifera Jaya Abadi lewat anak usahanya, PT Amerta Agro Nusantara, untuk masuk ke bisnis perkebunan kelapa dan perdagangan besar.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAPG",
+   "anak usaha",
+   "ekspansi bisnis",
+   "perkebunan kelapa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TAPG_E019_440b5917-d5b7-4590-bd90-8c1bdc406c8f-20261228150931.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "koin-ungkap-rencana-pemulihan-suspensi-efek-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "KOIN Ungkap [Rencana Pemulihan] Suspensi Efek, Ekuitas Negatif",
+  "deck": "Kokoh Inti Arebama (KOIN) memaparkan rencana pemulihan tiga tahap 2026-2028 untuk mengatasi ekuitas negatif yang membuat sahamnya disuspensi sejak 1 Juli 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KOIN",
+   "Suspensi Efek",
+   "Ekuitas Negatif",
+   "Papan Pemantauan Khusus"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KOIN_E019_a985c405-8a16-4cf2-a695-b1ee5b88cb47-20261228150459.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-kias-free-float-5-97-opsi-pemulihan-dipilih-2027",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi KIAS: [Free Float] 5,97%, Opsi Pemulihan Dipilih 2027",
+  "deck": "Free float KIAS stagnan di 5,97%, di bawah syarat 7,5%, sejak akhir November 2026. Opsi pemulihan ditargetkan terpilih semester II 2026, dilaksanakan semester I 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KIAS",
+   "suspensi saham",
+   "free float",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KIAS_E019_147dfab1-c1ec-4b24-88a3-7fe945e719e8-20261228144739.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-keuangan-jmas-kuartal-iii-2026-laba-turun-86-persen",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan JMAS Kuartal III 2026: Laba [Turun] 86 Persen",
+  "deck": "Laba bersih JMAS turun 86 persen jadi Rp763,55 juta pada sembilan bulan 2026, dari Rp5,39 miliar setahun sebelumnya, seiring pendapatan yang juga susut.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JMAS",
+   "laporan keuangan",
+   "asuransi syariah",
+   "laba bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_JMAS_E019_1ec4743a-c19f-44f3-806a-bba72363d39c-20261228144614.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6380,153 +6524,5 @@ var ARTICLES = [
   "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
   "sourceUrl": "https://www.gaikindo.or.id/kementerian-perindustrian-produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen/",
   "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "parlemen-eropa-sahkan-perjanjian-dagang-ri-ue-berlaku-2027",
-  "category": "Global",
-  "title": "Parlemen Eropa [Sahkan] Perjanjian Dagang RI-UE, Berlaku 2027",
-  "deck": "Parlemen Eropa meloloskan IEU-CEPA dan IPA dengan dukungan mayoritas, membuka jalan perjanjian dagang dan investasi RI-UE berlaku mulai 1 Januari 2027.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "investasi",
-   "perdagangan"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7310/tonggak-sejarah-satu-dekade-diplomasi-ekonomi-parlemen-eropa-resmi-sahkan-ieu-cepa-dan-ipa-berlaku-efektif-mulai-1-januari-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid",
-  "category": "Energi",
-  "title": "Investasi Proyek Gas Masela Rp368 T [Dipercepat] ke FID",
-  "deck": "Menteri ESDM Bahlil Lahadalia menemui manajemen INPEX Masela di Tokyo untuk mendorong percepatan keputusan investasi akhir proyek gas Masela senilai US$20 miliar.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid.jpg",
-  "imageV": "mxqwugpg",
-  "tags": [
-   "Blok Masela",
-   "LNG",
-   "ESDM",
-   "Maluku"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp3681-triliun-siap-buka-12000-lapangan-kerja",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "harga-emas-antam-turun-rp25-000-jadi-rp2-458-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Turun] Rp25.000 Jadi Rp2.458.000/Gram",
-  "deck": "Harga emas batangan Antam turun Rp25.000 menjadi Rp2.458.000 per gram pada 17 Desember 2026, sementara harga buyback ikut turun ke Rp2.186.000 per gram.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/harga-emas-antam-turun-rp25-000-jadi-rp2-458-000-gram.jpg",
-  "imageV": "mxqwugvf",
-  "tags": [
-   "emas antam",
-   "harga emas antam",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484152-saatnya-borong-harga-emas-antam-hari-ini-17-desember-2026-anjlok-jadi-rp2458000-per-gram"
- },
- {
-  "slug": "dnet-teken-kredit-rp1-triliun-ke-bank-danamon-bunga-7-15",
-  "category": "Aksi Korporasi",
-  "title": "DNET Teken [Kredit] Rp1 Triliun ke Bank Danamon, Bunga 7,15%",
-  "deck": "Indoritel Makmur (DNET) menandatangani perjanjian kredit berjangka Rp1 triliun dengan Bank Danamon, tanpa agunan, tenor 12 bulan untuk kebutuhan korporasi umum.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DNET",
-   "Indoritel Makmur",
-   "Bank Danamon",
-   "Perjanjian Kredit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DNET_E019_e6e10ea7-461a-44ae-b60c-2393fa24627c-20261217083939.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "boss-kuartal-iii-2026-defisit-modal-melebar-rp269-miliar",
-  "category": "Aksi Korporasi",
-  "title": "BOSS Kuartal III 2026: [Defisit Modal] Melebar Rp269 Miliar",
-  "deck": "Laporan keuangan interim Kuartal III 2026 menunjukkan defisiensi modal BOSS melebar menjadi Rp269,07 miliar dari Rp260,16 miliar akhir 2025, sementara penjualan tetap nihil.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOSS",
-   "laporan keuangan interim",
-   "defisiensi modal",
-   "batu bara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-76174028-8646-41e8-b0f0-60d8cae04fed-1/FinancialStatement-2026-III-BOSS.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "arci-catatkan-obligasi-sukuk-rp668-5-miliar-di-bei-17-desember",
-  "category": "Aksi Korporasi",
-  "title": "ARCI [Catatkan] Obligasi-Sukuk Rp668,5 Miliar di BEI 17 Desember",
-  "deck": "ARCI mencatatkan obligasi dan sukuk tahap I senilai Rp668,5 miliar di BEI mulai 17 Desember 2026, dengan rating idA+ dari Pefindo.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARCI",
-   "Obligasi Korporasi",
-   "Sukuk",
-   "Archi Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ARCI_B011_korporasi_85ad2c27-a420-4f72-92ce-2fc78ab77338-20261217005425.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-prtl-jatuh-tempo-17-desember-pelunasan-rp755-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi PRTL Jatuh Tempo 17 Desember: [Pelunasan] Rp755 Miliar",
-  "deck": "Obligasi Protelindo (PRTL) seri C senilai pokok Rp744 miliar jatuh tempo 17 Desember 2026, dan perusahaan menyatakan dana pelunasan Rp755,3 miliar sudah siap.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PRTL",
-   "obligasi",
-   "jatuh tempo",
-   "Protelindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PRTL_B012_f15714e5-6e8a-481a-a0b8-f51605d4e2d2-20261217005336.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut",
-  "category": "BUMN",
-  "title": "Pertamina [Sulap] Perpustakaan SD di Bali Jadi Ruang Baca Laut",
-  "deck": "Pertamina Trans Kontinental menyulap perpustakaan SDN 4 Manggis, Bali, jadi ruang baca bertema laut lewat program Ocean LiteraSEA, bagian dari target revitalisasi 58 sekolah.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut.jpg",
-  "imageV": "mxqg7yh7",
-  "tags": [
-   "pertamina",
-   "perpustakaan",
-   "csr",
-   "literasi laut"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484097-sulap-perpustakaan-pertamina-trans-kontinental-dorong-literasi-di-sdn-4-manggis"
- },
- {
-  "slug": "bmas-teken-transaksi-afiliasi-jasa-ti-senilai-thb10-01-juta",
-  "category": "Aksi Korporasi",
-  "title": "BMAS Teken Transaksi Afiliasi [Jasa TI] Senilai THB10,01 Juta",
-  "deck": "BMAS teken transaksi afiliasi jasa konsultasi TI senilai THB10,01 juta dengan KSoft, KInfra, dan KBTGSec untuk periode 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMAS",
-   "transaksi afiliasi",
-   "Kasikorn",
-   "teknologi informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BMAS_E025A_28241b5c-5b83-4187-9562-8256c9e3bad7-20261216225924.pdf",
-  "sourceLabel": "IDX"
  }
 ];

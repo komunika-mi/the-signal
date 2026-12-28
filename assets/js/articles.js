@@ -65,6 +65,53 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "rupslb-meja-3-feb-2027-right-issue-rp1-34-t-untuk-akuisisi-tambang",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Rp1,34 T untuk Akuisisi Tambang",
+  "deck": "MEJA berencana right issue sebanyak-banyaknya 4,7 miliar saham senilai Rp1,34 triliun untuk mengambil alih 45% PT Trimata Coal Perkasa senilai Rp1,2 triliun, RUPSLB digelar 3 Februari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T23:38:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E0X1_62fb7ba8-6015-45a3-b852-20cad782edf9-20261228233834.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEJA",
+  "tags": [
+   "MEJA",
+   "right issue",
+   "RUPSLB",
+   "akuisisi tambang"
+  ],
+  "body": [
+   "PT Harta Djaya Karya Tbk (MEJA) mengumumkan rencana penambahan modal dengan hak memesan efek terlebih dahulu (HMETD), atau rights issue, dengan menerbitkan saham baru sebanyak-banyaknya 4,7 miliar lembar. Harga pelaksanaannya Rp286 per saham, sehingga total dana yang bisa terkumpul mencapai Rp1,34 triliun. Sebanyak 4,2 miliar lembar atau 89,36 persen dari dana itu dipakai untuk mengambil alih 5.400.000 lembar saham, setara 45 persen kepemilikan, di PT Trimata Coal Perkasa (TCP), perusahaan tambang batu bara milik Subagio Wirjoatmodjo (SW). Sisanya, 500 juta lembar atau 10,64 persen, dipakai sebagai modal kerja.",
+   "Pembayaran atas akuisisi TCP tidak memakai uang tunai, melainkan skema inbreng, yaitu SW menyetorkan sahamnya di TCP sebagai ganti saham baru MEJA yang ia terima. KJPP Dedy, Arifin, Nazir, dan Rekan menjadi penilai independen yang menaksir nilai wajar 45 persen saham TCP tersebut, dengan penilai utama Pardomuan, S.TP., M.M., dan hasil pendapat kewajarannya menyatakan transaksi ini wajar. Setiap 10 saham baru hasil rights issue ini akan disertai 1 waran gratis yang bisa ditukar jadi saham dengan harga Rp500 per saham dan berlaku dua tahun sejak pencatatan di bursa, sehingga total waran yang diterbitkan bisa mencapai 470 juta lembar.",
+   "Berdasarkan laporan keuangan per 31 Oktober 2026, ekuitas MEJA hanya Rp92,8 miliar, jauh lebih kecil dari nilai akuisisi TCP yang mencapai Rp1,2 triliun. Karena nilai transaksi melebihi 50 persen ekuitas, rencana ini masuk kategori transaksi material yang wajib mendapat persetujuan RUPS. Perseroan juga akan menambah kegiatan usaha baru berupa Aktivitas Perusahaan Induk ke anggaran dasarnya, langkah yang biasa diambil saat sebuah perusahaan mulai mengonsolidasikan laporan keuangan anak usaha, dalam hal ini TCP, ke laporan keuangannya sendiri. Pemegang saham pengendali MEJA, PT Triple Berkah Bersama, dipastikan tetap menjadi pengendali setelah transaksi, sementara SW akan memegang sisa 55 persen saham TCP secara langsung.",
+   "Rencana ini masih bergantung pada beberapa syarat, yakni persetujuan pemegang saham dalam RUPSLB yang dijadwalkan 3 Februari 2027, pernyataan efektif dari OJK atas pendaftaran rights issue, serta persetujuan atau pelaporan perubahan pemegang saham TCP ke otoritas pertambangan mineral dan batu bara. Jika semua syarat terpenuhi, periode pelaksanaan HMETD diperkirakan berlangsung pada 22 hingga 28 April 2027."
+  ],
+  "fotoAdegan": "Yellow excavators loading coal onto heavy dump trucks at an open-pit mine, dust haze under overcast tropical sky",
+  "takeaway": "Rencana ini condong negatif bagi pemegang saham lama MEJA, karena ekuitas perusahaan yang cuma Rp92,8 miliar dipakai sebagai basis untuk menyerap aset tambang senilai Rp1,2 triliun, lebih dari 12 kali lipatnya, lewat penerbitan saham baru sebanyak 4,7 miliar lembar yang akan membanjiri jumlah saham beredar. Yang tersentuh adalah jumlah saham beredar dan laba per saham, yaitu keuntungan perusahaan yang dibagi rata ke setiap lembar saham, karena begitu banyak saham baru masuk, porsi kepemilikan dan jatah laba pemegang saham lama otomatis mengecil meski mereka tidak menjual apa pun. Ekuitas, yaitu selisih aset dan utang yang jadi bantalan modal pemegang saham, juga akan berubah drastis begitu TCP dikonsolidasikan, sehingga kinerja keuangan MEJA ke depan jadi sangat bergantung pada bisnis tambang batu bara yang sebelumnya tidak berkaitan dengan bisnis konstruksi dan desain interiornya. Yang perlu dipantau berikutnya adalah keputusan RUPSLB pada 3 Februari 2027, pernyataan efektif OJK atas pendaftaran rights issue, dan periode pelaksanaan HMETD pada 22 hingga 28 April 2027 yang menentukan seberapa besar pemegang saham lama ikut menyuntik dana agar porsi kepemilikannya tidak makin tergerus.",
+  "sentimen": "negatif",
+  "peristiwa": "right-issue",
+  "judulIdx": "Aksi Korporasi - Rencana Penambahan Modal dengan HMETD",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pengumuman RUPSLB dan keterbukaan informasi"
+   },
+   {
+    "tanggal": "2027-02-03",
+    "acara": "RUPSLB memutuskan right issue dan akuisisi tambang"
+   },
+   {
+    "tanggal": "2027-04-22",
+    "acara": "Mulai periode pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-04-28",
+    "acara": "Berakhir periode pelaksanaan HMETD"
+   }
+  ]
+ },
+ {
   "slug": "konsumsi-avtur-naik-3-3-selama-libur-nataru",
   "category": "Energi",
   "title": "Konsumsi [Avtur] Naik 3,3% Selama Libur Nataru",
@@ -1178,6 +1225,272 @@ var ARTICLES = [
   "sentimen": "negatif",
   "peristiwa": "suspensi",
   "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perkembangan Realisasi Rencana Pemulihan Kondisi atau Penyebab Suspensi PT Adhi Commuter Properti Tbk"
+ },
+ {
+  "slug": "jawaban-bursa-baik-emas-rp2-38-m-margin-gerai-tertekan",
+  "category": "Aksi Korporasi",
+  "title": "Jawaban Bursa BAIK: [Emas] Rp2,38 M, Margin Gerai Tertekan",
+  "deck": "BAIK menjawab permintaan penjelasan BEI soal turunnya persediaan dan segmen gerai, kenaikan beban gaji 25%, serta pembelian emas batangan Rp2,38 miliar untuk manajemen kas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:27:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BAIK_E023A_410f8fda-0fe9-4cda-8abf-e4995f2c4a54-20261228152723.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BAIK",
+  "tags": [
+   "BAIK",
+   "Permintaan Penjelasan Bursa",
+   "Laporan Keuangan",
+   "Geprek Kak Rose"
+  ],
+  "body": [
+   "PT Bersama Mencapai Puncak Tbk (BAIK) menyampaikan jawaban atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15967/BEI.PP3/12-2026 tertanggal 18 Desember 2026. Jawaban dikirim melalui surat bernomor 0152/SB/BMP/12/2026 tertanggal 28 Desember 2026 yang ditandatangani Corporate Secretary Afanin Nur Raudhah, menanggapi sejumlah pertanyaan atas laporan keuangan per 30 September 2026 dibandingkan 31 Desember 2025.",
+   "Perseroan menjelaskan persediaan turun Rp6,53 miliar atau 8,66 persen, dari Rp75,50 miliar menjadi Rp68,96 miliar, karena menggunakan metode pencatatan periodik dan menilai belum perlu mencatat cadangan penurunan nilai sebab harga jual selalu di atas nilai tercatat. Aset tetap naik Rp571,20 juta atau 1,58 persen menjadi Rp36,69 miliar, sementara nilai pertanggungan asuransi ke PT Asuransi Tri Pakarta sebesar Rp10,05 miliar disebut hanya mencakup bangunan dan kendaraan berisiko tinggi, bukan tanah. Utang pajak turun Rp746,79 juta atau 53,41 persen menjadi Rp651,46 juta akibat perbedaan periode pencatatan Pajak Pembangunan 1, dan beban imbalan pasca kerja nihil selama sembilan bulan karena perhitungan aktuaria baru dilakukan setiap akhir tahun.",
+   "Perseroan juga mengoreksi kesalahan pencatatan kepemilikan anak usaha PT Anak Baik Sejahtera, dari yang tertulis 2.777.812.500 lembar atau 98,77 persen di satu catatan menjadi yang benar 888.900.000 lembar atau 79,01 persen. Kepentingan non-pengendali turun Rp192,95 juta atau 27,85 persen menjadi Rp499,99 juta akibat kerugian anak usaha PT Bersama Menggapai Cita yang mengoperasikan gerai Geprek Kak Rose, dengan langkah perbaikan berupa efisiensi beban operasional, menu baru bermargin lebih kompetitif, dan penguatan pemasaran digital. Perseroan juga membentuk cadangan umum Rp4 miliar dari saldo laba, mengikuti ketentuan UU Perseroan Terbatas yang mewajibkan cadangan minimal 20 persen dari modal disetor menyusul tambahan setoran dari distribusi waran.",
+   "Penjualan sembilan bulan tercatat Rp163,24 miliar, naik tipis 1,57 persen dari Rp160,71 miliar, namun segmen gerai yang bermargin kotor 34,57 persen justru turun 15,33 persen, sedangkan segmen bahan baku yang marginnya hanya 12,81 persen tumbuh. Perseroan merespons dengan rebranding gerai menjadi konsep 'AGN Legend'. Beban gaji, upah, dan tunjangan naik 25,11 persen menjadi Rp11,66 miliar akibat penyesuaian UMR dan penguatan struktur organisasi. Di luar kegiatan usaha inti, Perseroan membeli emas batangan 1 kilogram senilai Rp2,38 miliar pada 14 November 2026 sebagai strategi manajemen kas, serta menyatakan tidak ada rencana aksi korporasi material dalam 12 bulan ke depan maupun informasi material lain yang belum diungkapkan."
+  ],
+  "fotoAdegan": "Restaurant kitchen staff plating fried chicken orders behind a counter in a modern casual dining space, warm lighting",
+  "takeaway": "Laporan ini condong negatif bagi BAIK, karena di balik penjualan yang nyaris stagnan, segmen gerai yang margin kotornya dua kali lipat dibanding segmen bahan baku justru turun 15,33 persen, sementara beban gaji melonjak 25,11 persen dan anak usaha Geprek Kak Rose merugi. Yang tersentuh adalah margin kotor, yaitu persentase penjualan yang tersisa setelah dikurangi harga pokok barang, dan kepentingan non-pengendali, yaitu porsi laba atau rugi anak usaha yang bukan milik pemegang saham pengendali BAIK, yang ikut tergerus oleh kerugian gerai tersebut. Perseroan juga mengakui salah tulis persentase kepemilikan anak usaha PT Anak Baik Sejahtera dalam catatan laporan keuangannya, dari 98,77 persen menjadi yang benar 79,01 persen, koreksi administratif yang sebaiknya tidak terulang. Yang perlu dipantau berikutnya adalah apakah rebranding gerai menjadi 'AGN Legend' dan langkah efisiensi biaya benar-benar mengerek kembali penjualan segmen gerai pada laporan kuartal mendatang, serta hasil penelaahan nilai aset tetap yang menurut manajemen baru akan tercatat pada laporan tahunan 2026 bila memang ditemukan indikasi penurunan nilai.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-bssb-22-desember-plt-dirut-baru-direktur-dicopot",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BSSB 22 Desember: [Plt. Dirut] Baru, Direktur Dicopot",
+  "deck": "RUPSLB BSSB menunjuk Iswadi Ayub sebagai Plt Direktur Utama efektif 29 Desember 2026, menggantikan H. Yulis Suandi, sekaligus mencopot Dirhamsyah Kadir dari kursi direktur.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:18:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BSSB_E036_88f69313-ac5e-4b84-8e31-073bbfbb7886-20261228151824.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BSSB",
+  "tags": [
+   "BSSB",
+   "Bank Sulselbar",
+   "RUPSLB",
+   "Pergantian Direksi"
+  ],
+  "body": [
+   "PT BPD Sulawesi Selatan dan Sulawesi Barat (BSSB) menggelar Rapat Umum Pemegang Saham Luar Biasa pada 22 Desember 2026 berdasarkan akta notaris Rakhmawati Laica Marzuki Nomor 03. Dalam rapat itu, Iswadi Ayub ditetapkan sebagai pelaksana tugas (Plt) Direktur Utama menggantikan H. Yulis Suandi, dengan masa jabatan tercatat efektif mulai 29 Desember 2026. Sebelumnya, Iswadi Ayub menjabat sebagai salah satu direktur sejak 16 Juni 2023.",
+   "RUPSLB yang sama juga mencopot Dirhamsyah Kadir dari jabatan direktur. Kursi tersebut kini berstatus kosong, dengan periode jabatan yang tercatat di dokumen berjalan dari 22 Desember 2026 sampai 22 Desember 2027, tanpa nama pengganti yang disebutkan. Tiga direktur lain tidak berubah posisinya dalam rapat ini, yaitu Rakhmat Nur Kadir, dan Dwi Zulkarnain. Surat yang ditandatangani H. Yulis Suandi selaku Direktur Utama ke Otoritas Jasa Keuangan menyebutkan susunan sementara direksi sebagai Plt. Direktur Utama Iswadi Ayub, Plt. Direktur Pemasaran dan Syariah Dwi Zulkarnain, Direktur Kepatuhan Rakhmat Nur Kadir, serta penyebutan tambahan untuk Direktur Kredit dan UMKM serta Direktur Operasional dan TI yang menurut hasil pindaian dokumen juga dikaitkan dengan nama Dwi Zulkarnain dan Iswadi Ayub, meski bagian ini berasal dari hasil OCR sehingga perlu dibaca dengan hati-hati.",
+   "Di jajaran Dewan Komisaris, Jufri Rahman tetap menjabat Komisaris Utama, Andi Fadly Ferdiansyah dan Huswan Husein tetap sebagai Komisaris Independen. Ada tambahan satu komisaris baru, Herman Callo, yang diangkat sebagai Komisaris non-independen untuk periode 19 November 2026 sampai 19 November 2030. Dokumen juga menyebut Iqbal Gunawan sebagai Anggota Dewan Pengawas Syariah, meski nama ini hanya muncul di bagian hasil pindaian surat."
+  ],
+  "fotoAdegan": "Modern bank office building facade in Makassar, cloudy tropical sky, a few pedestrians walking past at midday.",
+  "takeaway": "Laporan ini netral bagi BSSB: pergantian direksi dan komisaris tidak mengubah satu pun angka keuangan bank, tapi status Direktur Utama yang baru masih berupa pelaksana tugas (Plt), bukan jabatan definitif, menandakan proses kepemimpinan belum tuntas. Perubahan pengurus seperti ini tidak menyentuh pos ekuitas, arus kas, atau laba per saham secara langsung, namun pelaku pasar tetap memperhatikannya karena stabilitas manajemen memengaruhi kesinambungan strategi bisnis bank daerah ini, termasuk proses uji kepatutan dan kelayakan (fit and proper test) di OJK yang biasanya harus dilalui sebelum jabatan Direktur Utama definitif. Yang perlu dipantau berikutnya adalah efektifnya status Plt Direktur Utama pada 29 Desember 2026 dan bagaimana kursi direktur yang kini kosong, bekas milik Dirhamsyah Kadir, akan diisi sebelum periode kekosongan yang tercatat berakhir 22 Desember 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "RUPSLB menetapkan perubahan susunan direksi dan komisaris"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Iswadi Ayub efektif menjabat Plt Direktur Utama"
+   },
+   {
+    "tanggal": "2027-12-22",
+    "acara": "Akhir periode tercatat untuk kursi direktur yang kosong"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-tira-jadwal-rapat-digelar-3-februari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TIRA: [Jadwal] Rapat Digelar 3 Februari 2027",
+  "deck": "Tira Austenite menjadwalkan RUPSLB pada 3 Februari 2027, dengan tanggal pencatatan pemegang saham 11 Januari dan pemanggilan resmi 12 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:12:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TIRA_E001_2a5d86a4-eb2b-4ce6-8cbe-5740bf592a21-20261228151216.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TIRA",
+  "tags": [
+   "TIRA",
+   "RUPSLB",
+   "Tira Austenite",
+   "jadwal RUPS"
+  ],
+  "body": [
+   "Tira Austenite Tbk (TIRA) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 3 Februari 2027 pukul 10.00 WIB, bertempat di Ruang Seminar Perseroan, Jl. Pulo Ayang Kav. R-1, Kawasan Industri Pulogadung, Jakarta. Pengumuman ini ditandatangani oleh Soeseno Adi selaku Corporate Secretary dan merujuk pada surat pemberitahuan rencana RUPSLB tertanggal 17 Desember 2026.",
+   "Pemegang saham yang berhak hadir atau diwakilkan dengan surat kuasa dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Senin, 11 Januari 2027 hingga pukul 16.00 WIB. Pemanggilan resmi RUPSLB, yang akan memuat mata acara rapat, dijadwalkan diumumkan melalui situs Bursa Efek Indonesia, situs Perseroan, dan eASY.KSEI pada Selasa, 12 Januari 2027. Agenda rapat itu sendiri belum diungkapkan dalam dokumen ini.",
+   "Perseroan membuka ruang bagi pemegang saham untuk mengusulkan mata acara, dengan syarat diajukan oleh dewan komisaris dan/atau pemegang saham yang mewakili sekurang-kurangnya 1/10 bagian dari total saham berhak suara, disertai itikad baik dan alasan yang jelas, dan diterima Direksi paling lambat tujuh hari sebelum tanggal pemanggilan. Perseroan juga menghimbau pemegang saham memberi kuasa elektronik (e-Proxy) lewat fasilitas eASY-KSEI, paling lambat satu hari kerja sebelum rapat atau hingga Selasa, 2 Februari 2027."
+  ],
+  "fotoAdegan": "Rows of empty chairs facing a lectern in a corporate seminar room, staff arranging documents, soft morning light",
+  "takeaway": "Pengumuman ini netral bagi pemegang saham: isinya murni jadwal prosedural RUPSLB sesuai aturan OJK, dan belum memuat satu pun agenda atau keputusan yang akan diambil, sehingga belum ada dampak yang bisa dinilai terhadap kinerja perusahaan. Belum ada pos keuangan yang tersentuh, seperti ekuitas atau jumlah saham beredar, karena yang baru dipastikan hanyalah siapa yang berhak memberi suara, yaitu pemegang saham yang namanya tercatat di daftar pemegang saham pada 11 Januari 2027. Yang perlu dipantau adalah pemanggilan resmi pada 12 Januari 2027, karena di situlah agenda sebenarnya baru akan diumumkan, lalu tenggat pemberian kuasa elektronik pada 2 Februari 2027 dan pelaksanaan rapat pada 3 Februari 2027 yang akan menentukan apakah ada keputusan yang berdampak ke pemegang saham.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-02-02",
+    "acara": "Batas akhir pemberian kuasa elektronik e-Proxy via eASY-KSEI"
+   },
+   {
+    "tanggal": "2027-02-03",
+    "acara": "Pelaksanaan RUPSLB Tira Austenite"
+   }
+  ]
+ },
+ {
+  "slug": "mglv-direktur-ma-da-mundur-rupslb-persetujuan-16-feb",
+  "category": "Aksi Korporasi",
+  "title": "MGLV: Direktur Ma Da Mundur, RUPSLB [Persetujuan] 16 Feb",
+  "deck": "Direktur Ma Da mengundurkan diri sejak 28 Desember 2026 karena alasan pribadi; RUPSLB untuk menyetujui pengunduran ini dijadwalkan 16 Februari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:11:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MGLV_E019_88d6c808-3e6e-49f1-8771-3ab363d92e1f-20261228151134.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MGLV",
+  "tags": [
+   "MGLV",
+   "Direksi",
+   "RUPSLB",
+   "Pengunduran Diri"
+  ],
+  "body": [
+   "PT NexAI Digital Infrastruktur Tbk (MGLV) mengumumkan bahwa pada 28 Desember 2026 perseroan menerima surat permohonan pengunduran diri dari Ma Da dari jabatannya sebagai Direktur. Dalam keterbukaan informasi yang ditandatangani Corporate Secretary Putra Harianto Bate'e, perusahaan menyebut alasan pengunduran diri tersebut murni alasan pribadi tanpa rincian lebih lanjut.",
+   "Sesuai POJK 33/2014 tentang Direksi dan Dewan Komisaris serta POJK 15/2020 tentang Rapat Umum Pemegang Saham Perusahaan Terbuka, pengunduran diri anggota direksi emiten publik harus mendapat persetujuan pemegang saham melalui RUPS. Perseroan menyatakan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dengan agenda tunggal meminta persetujuan atas pengunduran diri Ma Da, yang dijadwalkan berlangsung pada 16 Februari 2027.",
+   "Dalam dokumen yang sama, manajemen NexAI Digital Infrastruktur menegaskan bahwa kejadian ini tidak berdampak merugikan terhadap kegiatan operasional, kondisi hukum, keuangan, maupun kelangsungan usaha perseroan. Dokumen tidak menyebut nama calon pengganti maupun rincian pembagian tugas direksi pasca pengunduran diri ini."
+  ],
+  "fotoAdegan": "Rows of data center server racks with blue indicator lights, a technician checking cables in a modern Jakarta office tower",
+  "takeaway": "Laporan ini netral bagi NexAI Digital Infrastruktur: satu direktur mundur karena alasan pribadi adalah hal yang biasa terjadi di perusahaan terbuka, dan dokumen ini sama sekali tidak menyinggung angka keuangan apa pun, jadi belum ada alasan kuat untuk membacanya sebagai sinyal baik atau buruk. Yang tersentuh di sini murni soal susunan direksi, bukan pos keuangan seperti modal pemegang saham, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, tapi pelaku pasar tetap memperhatikan pergantian direksi karena itu menyangkut siapa yang memegang kendali strategi perusahaan ke depan. Yang perlu dipantau adalah hasil RUPSLB pada 16 Februari 2027, apakah pemegang saham menyetujui pengunduran diri tersebut, dan apakah perseroan mengumumkan nama pengganti Ma Da sesudahnya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi sehubungan dengan Pengunduran Diri Anggota Direksi PT NexAI Digital Infrastruktur Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2027-02-16",
+    "acara": "RUPSLB agenda persetujuan pengunduran diri Direktur"
+   }
+  ]
+ },
+ {
+  "slug": "tapg-dirikan-anak-usaha-nja-masuk-bisnis-kelapa-lewat-aan",
+  "category": "Aksi Korporasi",
+  "title": "TAPG Dirikan Anak Usaha NJA, Masuk [Bisnis Kelapa] Lewat AAN",
+  "deck": "TAPG mendirikan badan hukum PT Nucifera Jaya Abadi lewat anak usahanya, PT Amerta Agro Nusantara, untuk masuk ke bisnis perkebunan kelapa dan perdagangan besar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:09:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TAPG_E019_440b5917-d5b7-4590-bd90-8c1bdc406c8f-20261228150931.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAPG",
+  "tags": [
+   "TAPG",
+   "anak usaha",
+   "ekspansi bisnis",
+   "perkebunan kelapa"
+  ],
+  "body": [
+   "PT Triputra Agro Persada Tbk (TAPG) mendirikan badan hukum baru bernama PT Nucifera Jaya Abadi (NJA) pada 23 Desember 2026. NJA didirikan sebagai anak usaha yang dimiliki melalui PT Amerta Agro Nusantara (AAN), bukan dimiliki langsung oleh TAPG. Bidang usaha NJA adalah perkebunan dan industri kelapa serta perdagangan besar, berbeda dari lini bisnis utama TAPG selama ini yang berfokus pada perkebunan kelapa sawit dan pengolahannya.",
+   "Dari sisi kepemilikan, AAN menguasai 99,9% saham NJA, sementara TAPG sendiri menguasai 99,9% saham AAN. Dengan rantai kepemilikan ini, TAPG secara tidak langsung tetap menjadi pengendali utama NJA meski tidak memegang sahamnya secara langsung. Laporan ini merupakan kelanjutan dari pendirian AAN yang juga dilaporkan TAPG pada tanggal yang sama, sehingga AAN tampak disiapkan sebagai kendaraan untuk ekspansi ke komoditas kelapa.",
+   "Laporan disampaikan ke Otoritas Jasa Keuangan oleh Corporate Secretary TAPG, Joni Tjeng, sesuai kewajiban keterbukaan informasi berdasarkan POJK Nomor 31/POJK.04/2015. Dalam laporan tersebut, TAPG menegaskan bahwa pendirian NJA tidak berdampak material terhadap kegiatan operasional, kondisi keuangan, maupun kelangsungan usaha perseroan. Tidak ada nilai setoran modal, nilai transaksi, atau rencana investasi yang diungkapkan dalam dokumen ini."
+  ],
+  "fotoAdegan": "Workers harvesting coconuts in a tropical plantation, stacking them near a dirt road under bright midday sun.",
+  "takeaway": "Laporan ini netral bagi TAPG, karena sejauh ini baru soal pendirian badan hukum tanpa ada angka setoran modal atau nilai investasi yang diungkap, meski arah strateginya menarik karena menandakan rintisan bisnis kelapa di luar sawit yang selama ini jadi andalan perusahaan. Karena tidak ada dana yang disetor atau nilai transaksi yang disebut, pos-pos seperti ekuitas dan arus kas TAPG belum tersentuh oleh langkah ini, yang berubah baru status hukum dan struktur anak usaha di dalam grup. Yang perlu dipantau berikutnya adalah apakah TAPG benar menyuntikkan modal dan mulai menjalankan operasional perkebunan atau perdagangan kelapa lewat NJA, sebab laporan kali ini baru soal pendirian entitas, bukan soal dana atau kontrak bisnis yang sudah berjalan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian Badan Hukum Perseroan Terbatas PT Nucifera Jaya Abadi (NJA) yang merupakan anak usaha PT Triputra Agro Persada Tbk melalui PT Amerta Agro Nusantara (AAN"
+ },
+ {
+  "slug": "koin-ungkap-rencana-pemulihan-suspensi-efek-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "KOIN Ungkap [Rencana Pemulihan] Suspensi Efek, Ekuitas Negatif",
+  "deck": "Kokoh Inti Arebama (KOIN) memaparkan rencana pemulihan tiga tahap 2026-2028 untuk mengatasi ekuitas negatif yang membuat sahamnya disuspensi sejak 1 Juli 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T15:04:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KOIN_E019_a985c405-8a16-4cf2-a695-b1ee5b88cb47-20261228150459.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KOIN",
+  "tags": [
+   "KOIN",
+   "Suspensi Efek",
+   "Ekuitas Negatif",
+   "Papan Pemantauan Khusus"
+  ],
+  "body": [
+   "Kokoh Inti Arebama Tbk (KOIN) menyampaikan keterbukaan informasi soal rencana pemulihan kondisi yang menyebabkan suspensi sahamnya, menyusul Keputusan Direksi Bursa Efek Indonesia No. S-07586/BEI.PP1/07-2026 yang menghentikan sementara perdagangan saham KOIN di seluruh pasar sejak 1 Juli 2026. Latar belakangnya, saham KOIN sudah tercatat di Papan Pemantauan Khusus sejak 21 Juni 2024 karena ekuitas negatif dalam laporan keuangan konsolidasiannya. Karena status itu bertahan lebih dari satu tahun dan kriterianya masih terpenuhi, Bursa akhirnya menyuspensi perdagangan sahamnya. Keterbukaan ini wajib disampaikan berdasarkan Peraturan Bursa I-N pasal III.5.2, yang mengharuskan emiten yang disuspensi tiga bulan berturut-turut melaporkan rencana pemulihan dan realisasinya setiap akhir Juni dan akhir Desember.",
+   "Perseroan menyebut, berdasarkan laporan keuangan konsolidasian per 30 September 2026, kondisi dan kinerja keuangannya membaik dibanding akhir 2025, sejalan dengan upaya memperkuat arus kas serta mengelola kewajiban dan likuiditas, meski tidak disertai angka spesifik. Rencana pemulihannya dibagi tiga tahap: pada 2026, fokus pada penguatan fondasi bisnis dan pengurangan kerugian lewat penyesuaian portofolio usaha dan produk, perbaikan pengelolaan risiko penjualan, serta efisiensi operasional. Memasuki 2027, Perseroan akan memacu pertumbuhan penjualan yang menguntungkan lewat pengembangan portofolio produk sesuai kebutuhan pelanggan di tiap wilayah, optimalisasi kanal penjualan, dan pengendalian biaya. Pada 2028, fokusnya bergeser ke penguatan dan keberlanjutan kinerja lewat perluasan jaringan penjualan, penambahan portofolio produk, dan penguatan merek.",
+   "Perseroan menegaskan langkah-langkah tersebut masih dalam tahap kajian internal dan evaluasi bersama pemegang saham, dengan mempertimbangkan kondisi keuangan, kebutuhan pendanaan, kelayakan implementasi, kondisi pasar, dan aturan yang berlaku. Rencana ini masih bisa berubah seiring pembahasan dengan penasihat eksternal, dan Perseroan tidak menutup kemungkinan memakai alternatif lain untuk memperbaiki ekuitas negatifnya. Surat ini ditandatangani oleh Direktur Utama KOIN, Thichet Srisuriyon, yang menyatakan perusahaan berkomitmen memperbaiki kondisi ekuitas sesuai jangka waktu yang diatur regulasi serta akan menyampaikan keterbukaan lanjutan begitu ada keputusan atau perkembangan material."
+  ],
+  "fotoAdegan": "Workers stacking ceramic floor tiles on wooden pallets inside a tile factory warehouse, soft daylight through high windows",
+  "takeaway": "Laporan ini condong negatif karena mengonfirmasi bahwa ekuitas Kokoh Inti Arebama masih negatif dan sahamnya tetap disuspensi sejak 1 Juli 2026, sementara rencana pemulihan yang diajukan masih berupa kajian internal tanpa angka dana atau komitmen konkret. Ekuitas adalah selisih antara aset dan utang perusahaan, dan kalau angkanya minus berarti utangnya lebih besar dari asetnya, itulah yang membuat Bursa menaruh saham KOIN di Papan Pemantauan Khusus sejak Juni 2024 lalu menyuspensinya. Perusahaan memang menyebut arus kas, yaitu uang tunai yang masuk dan keluar dari kegiatan operasional, membaik dibanding akhir 2025, tapi klaim itu tidak disertai angka sehingga sulit diukur seberapa besar perbaikannya. Yang perlu dipantau selanjutnya adalah keputusan final soal alternatif pemulihan yang akan dipilih bersama pemegang saham, serta laporan realisasi berikutnya yang menurut aturan Bursa wajib disampaikan setiap akhir Juni dan akhir Desember.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Rencana Pemulihan Kondisi yang Menyebabkan Suspensi Efek PT Kokoh Inti Arebama Tbk (&#34;Perseroan&#34;)"
+ },
+ {
+  "slug": "suspensi-kias-free-float-5-97-opsi-pemulihan-dipilih-2027",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi KIAS: [Free Float] 5,97%, Opsi Pemulihan Dipilih 2027",
+  "deck": "Free float KIAS stagnan di 5,97%, di bawah syarat 7,5%, sejak akhir November 2026. Opsi pemulihan ditargetkan terpilih semester II 2026, dilaksanakan semester I 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T14:47:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KIAS_E019_147dfab1-c1ec-4b24-88a3-7fe945e719e8-20261228144739.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KIAS",
+  "tags": [
+   "KIAS",
+   "suspensi saham",
+   "free float",
+   "BEI"
+  ],
+  "body": [
+   "Saham PT Keramika Indonesia Assosiasi Tbk (KIAS) masih tersuspensi di pasar reguler dan tunai Bursa Efek Indonesia (BEI) karena jumlah saham yang beredar bebas di publik (free float) belum memenuhi syarat. Dalam laporan perkembangan per akhir November 2026 yang disampaikan perseroan pada 28 Desember 2026, free float KIAS tercatat 891.054.667 saham atau 5,97% dari total saham tercatat, dimiliki oleh 3.981 pemegang saham ber-Single Investor Identification (SID). Angka ini tidak berubah sejak laporan bulan sebelumnya, padahal aturan BEI mewajibkan free float minimal 7,5% dari total saham dan minimal 300 pemegang saham.",
+   "BEI menyuspensi saham KIAS sejak 31 Juli 2025 lewat Surat Pengumuman No. Peng-S-00016/BEI.PLP/07-2025, karena saat itu KIAS belum memenuhi free float minimal 50 juta saham atau 7,5% dari total saham tercatat sesuai Peraturan BEI No. I-A 2021. Aturan terbaru, Peraturan BEI No. I-A 2026, menaikkan syarat itu menjadi 15% secara bertahap: perseroan dengan kapitalisasi pasar di bawah Rp5 triliun seperti KIAS wajib mencapai 7,5% lebih dulu, baru kemudian 15% paling lambat 31 Maret 2029. Untuk memenuhi syarat itu, manajemen KIAS bersama konsultan tengah mengkaji tiga opsi, yaitu penjualan atau divestasi saham oleh pemegang saham pengendali, program kepemilikan saham karyawan, dan penambahan modal dengan atau tanpa hak memesan efek terlebih dahulu (HMETD atau rights issue).",
+   "Perseroan mengakui langkah pemulihan itu terhambat oleh klaim piutang negara dari Satuan Tugas Penanganan Hak Tagih Negara Dana BLBI (Satgas BLBI) serta pemblokiran akses ke Sistem Administrasi Badan Hukum (SABH) oleh Kementerian Hukum. Blokir SABH untuk KIAS sendiri sudah dicabut sejak 17 September 2026, tetapi akses SABH anak-anak usaha perseroan masih terblokir, yang menurut perseroan membatasi kemampuannya menjalankan aksi korporasi yang dibutuhkan. Sesuai jadwal yang disampaikan perseroan, pemilihan opsi terbaik ditargetkan rampung pada semester II 2026, dengan progres saat ini 75% untuk penyusunan opsi bersama konsultan dan calon investor serta 50% untuk penentuan opsi terbaik. Pelaksanaan opsi yang dipilih dijadwalkan pada semester I 2027 dan progresnya masih 0%."
+  ],
+  "fotoAdegan": "Workers stacking ceramic floor tiles on pallets inside a tile factory warehouse, industrial shelving in the background",
+  "takeaway": "Laporan ini condong negatif karena memperlihatkan pemulihan yang nyaris berhenti: porsi saham publik (free float) KIAS tetap di 5,97% sejak akhir November, jauh di bawah syarat minimal 7,5%, dan opsi pemulihan belum diputuskan meski sudah berjalan dua semester. Yang tersentuh adalah jumlah saham beredar, karena di antara tiga opsi yang dipertimbangkan, hanya penambahan modal lewat right issue yang akan menambah jumlah saham beredar sehingga laba per saham berpotensi terdilusi, sementara opsi divestasi pengendali atau program saham karyawan tidak menambah jumlah saham. Pemblokiran akses anak usaha KIAS ke sistem administrasi badan hukum, imbas klaim Satgas BLBI, masih menghambat langkah korporasi yang dibutuhkan meski blokir untuk induk usaha sudah dicabut sejak September 2026. Yang perlu dipantau adalah keputusan opsi final yang ditargetkan rampung semester II 2026 ini, pelaksanaannya pada semester I 2027, dan tenggat keras pemenuhan free float 15% pada 31 Maret 2029.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Rencana Pemulihan Kondisi yang Menyebabkan Suspensi Efek PT Keramika Indonesia Assosiasi Tbk (&#34;Perseroan&#34;)",
+  "jadwal": [
+   {
+    "tanggal": "2029-03-31",
+    "acara": "Batas akhir pemenuhan free float 15 persen"
+   }
+  ]
+ },
+ {
+  "slug": "laporan-keuangan-jmas-kuartal-iii-2026-laba-turun-86-persen",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan JMAS Kuartal III 2026: Laba [Turun] 86 Persen",
+  "deck": "Laba bersih JMAS turun 86 persen jadi Rp763,55 juta pada sembilan bulan 2026, dari Rp5,39 miliar setahun sebelumnya, seiring pendapatan yang juga susut.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T14:46:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_JMAS_E019_1ec4743a-c19f-44f3-806a-bba72363d39c-20261228144614.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JMAS",
+  "tags": [
+   "JMAS",
+   "laporan keuangan",
+   "asuransi syariah",
+   "laba bersih"
+  ],
+  "body": [
+   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) melaporkan laba bersih Rp763,55 juta untuk periode sembilan bulan yang berakhir 30 September 2026, turun 86 persen dibandingkan Rp5,39 miliar pada periode yang sama tahun lalu. Pendapatan usaha perusahaan juga turun, dari Rp60,83 miliar menjadi Rp57,56 miliar, selisih minus Rp3,27 miliar. Laba per saham dasar ikut susut, dari Rp5,39 menjadi Rp0,76.",
+   "Penurunan laba ini terutama disebabkan oleh naiknya beban usaha dari Rp55,50 miliar menjadi Rp56,82 miliar, sehingga laba usaha anjlok dari Rp5,33 miliar menjadi Rp734,11 juta. Surplus underwriting dana tabarru', yaitu selisih antara kontribusi peserta asuransi syariah dengan klaim dan beban setelah dikurangi bagian reasuransi, juga turun dari Rp5,36 miliar menjadi Rp3,04 miliar, seiring kontribusi bruto yang diterima merosot dari Rp253,66 miliar menjadi Rp211,70 miliar. Kas bersih yang dihasilkan dari aktivitas operasi menyusut tajam, dari Rp70,87 miliar menjadi Rp17,98 miliar.",
+   "Di sisi neraca, jumlah aset JMAS naik dari Rp371,56 miliar menjadi Rp393,59 miliar, sementara jumlah ekuitas nyaris stagnan di Rp123,39 miliar dari Rp123,42 miliar pada akhir 2025. Jumlah laba komprehensif malah berbalik menjadi rugi Rp27,35 juta, dari untung Rp5,74 miliar setahun sebelumnya, karena ada kerugian belum terealisasi atas penurunan nilai wajar aset keuangan sebesar Rp790,90 juta. Laporan ini belum diaudit, dengan opini wajar tanpa pengecualian yang tercantum dalam dokumen yang disampaikan ke Bursa Efek Indonesia pada 28 Desember 2026."
+  ],
+  "fotoAdegan": "An insurance agent reviewing a thin folder with an elderly couple at a modest office desk, documents blurred, soft indoor lighting",
+  "takeaway": "Laporan ini condong negatif bagi JMAS, karena laba bersihnya anjlok 86 persen sementara ekuitasnya nyaris tidak bertambah. Yang paling kena imbasnya adalah laba per saham, ukuran keuntungan untuk tiap lembar saham yang beredar, yang turun dari Rp5,39 menjadi Rp0,76, serta arus kas dari kegiatan operasional, yaitu uang tunai yang benar-benar masuk dari bisnis asuransi sehari-hari, yang menyusut dari Rp70,87 miliar menjadi Rp17,98 miliar. Ekuitas, kekayaan bersih yang menjadi hak pemegang saham, nyaris stagnan karena laba yang kecil nyaris habis oleh kerugian belum terealisasi dari investasi. Yang perlu dipantau berikutnya adalah apakah tren penurunan laba dan kontribusi bruto ini berlanjut pada laporan kuartal IV dan laporan tahunan auditan JMAS, yang akan memberi gambaran utuh kinerja 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan"
  },
  {
   "slug": "kppu-kaltim-proses-kemitraan-grab-dan-maxim-dengan-pengemudi",

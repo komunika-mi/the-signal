@@ -3,6 +3,89 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "cdia-gandeng-denera-garap-psel-serang-raya-1-161-ton-hari",
+  "category": "Aksi Korporasi",
+  "title": "CDIA Gandeng Denera [Garap] PSEL Serang Raya 1.161 Ton/Hari",
+  "deck": "Chandra Waste Energy, anak usaha CDIA, bermitra dengan Denera dan konsorsium BGE membangun fasilitas pengolahan sampah jadi listrik di Serang Raya berkapasitas 1.161 ton per hari, mulai 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T09:22:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CDIA_E019_57c8708e-449f-40d7-8549-1acdce49ad67-20261228092222.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CDIA",
+  "tags": [
+   "CDIA",
+   "PSEL",
+   "Chandra Asri Group",
+   "Danantara"
+  ],
+  "body": [
+   "PT Chandra Waste Energy (CWE), anak usaha PT Chandra Daya Investasi Tbk (CDIA), menandatangani Perjanjian Usaha Patungan dengan PT Daya Energi Bersih Nusantara (Denera), anak usaha Danantara Indonesia, untuk mengembangkan fasilitas Pengolahan Sampah menjadi Energi Listrik (PSEL) Serang Raya. Pada kesempatan yang sama, CWE juga meneken Perjanjian Sponsor dengan PT Danantara Investment Management selaku pemilik proyek. Fasilitas ini direncanakan mengolah hingga 1.161 ton sampah per hari yang berasal dari Kota Cilegon, Kabupaten Serang, dan Kota Serang, dengan pengembangan ditargetkan dimulai awal 2027 dan rampung pada 2029.",
+   "Melalui kemitraan ini, CWE bergabung dalam Konsorsium Masa Depan Energi Indonesia bersama Beijing GeoEnviron Engineering & Technology (BGE), yang ditunjuk sebagai mitra pengembang proyek PSEL Serang Raya. Konsorsium ini akan terlibat mulai dari tahap pembangunan hingga operasional fasilitas. Direktur Legal, Hubungan Eksternal, dan Ekonomi Sirkular Chandra Asri Group, Edi Rivai, menyatakan proyek ini melengkapi inisiatif ekonomi sirkular perusahaan yang sudah berjalan sejak 2017, termasuk program edukasi pemilahan sampah dan pengolahan sampah plastik kresek menjadi bahan baku aspal plastik yang sudah diterapkan di lebih dari 135 kilometer jalan, serta minyak pirolisis dari sampah plastik bermerek PLUSRI.",
+   "Dokumen keterbukaan ini tidak mencantumkan nilai investasi, skema pembiayaan proyek, maupun proyeksi kontribusi pendapatan PSEL Serang Raya terhadap CDI. Kolom dampak kejadian terhadap operasional, hukum, dan kondisi keuangan perusahaan pada laporan ini dikosongkan oleh manajemen."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting a large waste sorting conveyor inside an industrial waste-to-energy processing plant",
+  "takeaway": "Kerja sama ini condong positif karena menambah portofolio proyek infrastruktur CDI ke sektor pengolahan sampah menjadi energi, sejalan dengan langkah Chandra Asri Group memperluas bisnis di luar petrokimia inti. Namun belum ada angka nilai investasi, skema pendanaan, atau target pendapatan dari proyek ini di dokumen, sehingga belum ada dasar untuk mengukur dampaknya ke arus kas atau laba CDI dalam waktu dekat. Pos yang tersentuh untuk sekarang baru sebatas potensi ekspansi lini usaha, bukan pos keuangan yang sudah terukur seperti arus kas atau laba per saham, karena proyek masih berupa perjanjian kerja sama dan belum mencapai financial close. Yang perlu dipantau berikutnya adalah pengumuman nilai investasi serta skema pendanaan proyek PSEL Serang Raya, dan apakah pembangunan benar dimulai sesuai target awal 2027 serta rampung pada 2029.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers: Dorong Pengembangan Infrastruktur Pengolahan Sampah Terintegrasi, Chandra Waste Energy dan Denera Jalin Kemitraan Pengembangan PSEL Serang Raya"
+ },
+ {
+  "slug": "fmii-rp34-miliar-transaksi-afiliasi-setor-modal-ke-anak-usaha-iswp",
+  "category": "Aksi Korporasi",
+  "title": "FMII Rp34 Miliar [Transaksi Afiliasi]: Setor Modal ke Anak Usaha ISWP",
+  "deck": "Fortune Mate Indonesia (FMII) menambah penyertaan modal Rp34 miliar ke anak usahanya, PT Indosuryo Wahyupahala, lewat konversi obligasi wajib konversi menjadi 34.000 saham baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T09:10:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_FMII_E025A_abfd939c-84fd-4aff-a129-8b4cb726bf27-20261228091009.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FMII",
+  "tags": [
+   "FMII",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "ISWP"
+  ],
+  "body": [
+   "Fortune Mate Indonesia Tbk (FMII) menambah penyertaan modal ke entitas anaknya, PT Indosuryo Wahyupahala (ISWP), sebesar Rp34 miliar pada transaksi tanggal 23 Desember 2026. Dana tambahan modal itu berasal dari konversi obligasi wajib konversi yang diterbitkan ISWP kepada FMI sejak 30 Desember 2022, sehingga secara substansi transaksi ini mengubah utang ISWP kepada induknya menjadi 34.000 lembar saham baru dengan nilai nominal Rp1 juta per saham.",
+   "Sebelum transaksi, susunan pemegang saham ISWP adalah Tjandra Mindharta Gozali dengan 1 saham (0,01 persen) dan FMI dengan 9.999 saham (99,99 persen), dari total 10.000 saham senilai Rp10 miliar. Setelah transaksi, kepemilikan FMI naik menjadi 43.999 saham atau 99,9977 persen, sementara Tjandra tetap memegang 1 saham yang porsinya menyusut menjadi 0,0023 persen, dari total 44.000 saham senilai Rp44 miliar. Modal dasar ISWP turut dinaikkan dari Rp40 miliar menjadi Rp44 miliar. Keputusan ini disahkan dalam Rapat Umum Pemegang Saham Luar Biasa ISWP pada 23 Desember 2026 di hadapan notaris Hari Santoso, yang dipimpin Direktur ISWP Meikewati Tandali dan dihadiri Komisaris Harijanto serta Tjandra Mindharta Gozali selaku Presiden Direktur FMI yang mewakili kepemilikan FMI di ISWP.",
+   "Nilai transaksi setara 4,9 persen dari ekuitas FMI yang tercatat Rp692,87 miliar per 30 September 2026. Karena ISWP adalah entitas anak yang dikendalikan langsung oleh FMI dengan kepemilikan 99,99 persen, transaksi ini tergolong transaksi afiliasi yang dikecualikan menurut POJK No. 42/POJK.04/2020 pasal 6 ayat 1.b, sehingga tidak memerlukan penilai independen dan cukup dilaporkan ke OJK paling lambat akhir hari kerja kedua setelah tanggal transaksi. Perseroan menyebut transaksi ini memberi modal kerja yang cukup bagi ISWP serta memperbaiki rasio utang terhadap modal entitas anak itu ke tingkat yang lebih sehat, tanpa dampak terhadap kelangsungan usaha."
+  ],
+  "fotoAdegan": "A row of unfinished townhouses under construction, workers carrying building materials, overcast afternoon light",
+  "takeaway": "Transaksi ini condong positif bagi FMII karena memperkuat permodalan anak usahanya tanpa menambah jumlah saham FMII yang beredar di pasar, sehingga pemegang saham publik FMII tidak mengalami dilusi. Yang tersentuh adalah ekuitas dan rasio utang terhadap modal, yaitu perbandingan antara utang dan modal sendiri sebuah perusahaan, di level ISWP: karena dana tambahan ini berasal dari konversi utang obligasi menjadi saham, beban utang ISWP berkurang dan porsi modal sendirinya membesar, yang biasanya membuat anak usaha lebih tahan terhadap tekanan keuangan. Karena nilainya hanya 4,9 persen dari ekuitas FMI dan transaksinya murni internal antara induk dan anak usaha yang sudah dikuasai 99,99 persen, dampaknya ke laporan keuangan konsolidasi FMI relatif terbatas. Yang perlu dipantau berikutnya adalah realisasi penggunaan modal tambahan ini untuk pengembangan proyek ISWP, serta laporan keuangan FMI pada periode mendatang untuk melihat apakah perbaikan rasio utang terhadap modal di level anak usaha ini benar-benar tercermin pada neraca konsolidasi.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "smbr-rahmat-hidayat-nonaktif-dirut-rangkap-plt-direktur-keuangan",
+  "category": "Aksi Korporasi",
+  "title": "SMBR: Rahmat Hidayat Nonaktif, Dirut Rangkap [Plt] Direktur Keuangan",
+  "deck": "Rahmat Hidayat nonaktif sebagai Direktur Keuangan dan SDM SMBR sejak 22 Desember 2026, pindah ke anak usaha SIG. Dirut Suherman Yahya merangkap jadi Plt sampai ada pejabat definitif.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T08:56:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMBR_E019_878cc68f-57a7-4d23-aedf-cd747a8c5e98-20261228085632.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMBR",
+  "tags": [
+   "SMBR",
+   "Semen Baturaja",
+   "Direktur Keuangan",
+   "Plt"
+  ],
+  "body": [
+   "Rahmat Hidayat, Direktur Keuangan dan SDM PT Semen Baturaja (Persero) Tbk (SMBR), dinyatakan tidak aktif dalam jabatannya terhitung sejak 22 Desember 2026. Pemberitahuan ini disampaikan melalui surat pemegang saham Seri B mayoritas, PT Semen Indonesia (Persero) Tbk (SIG), bernomor 006823/SM/SUP/50067341/200/12.2026 tertanggal 23 Desember 2026. Dalam surat itu, SIG menyebut Rahmat selanjutnya ditugaskan sebagai Direktur Keuangan di PT Semen Indonesia Distributor (SID), yang merupakan anak usaha SIG.",
+   "Untuk mengisi kekosongan tersebut, Dewan Komisaris SMBR pada 23 Desember 2026 menunjuk Suherman Yahya, yang saat ini menjabat Direktur Utama, untuk merangkap sebagai Pelaksana Tugas (Plt) Direktur Keuangan dan SDM. Penunjukan ini mengacu pada Pasal 11 ayat (15) huruf a Anggaran Dasar Perseroan dan surat Dewan Komisaris nomor S-34/DK-SB/XII/2026. Suherman diberi kewenangan penuh setara direktur definitif, termasuk kewenangan mengambil keputusan dan menandatangani dokumen perusahaan, berlaku sejak surat penunjukan terbit sampai ada pejabat definitif yang ditetapkan.",
+   "Perseroan menyatakan tidak ada dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha akibat perubahan ini. SMBR juga menyebut akan mengikuti ketentuan Anggaran Dasar, termasuk penyelenggaraan Rapat Umum Pemegang Saham untuk menetapkan direktur definitif, namun waktu pelaksanaan RUPS tersebut belum diumumkan dalam laporan ini."
+  ],
+  "fotoAdegan": "Industrial cement plant with tall silos and conveyor belts under early morning haze, no legible signage visible",
+  "takeaway": "Perubahan ini netral bagi SMBR karena sifatnya administratif dan masih berlangsung di dalam grup Semen Indonesia, tanpa dampak langsung ke kas atau operasional perusahaan seperti yang ditegaskan sendiri oleh manajemen. Yang tersentuh adalah posisi Direktur Keuangan dan SDM, jabatan yang mengatur arus kas dan keputusan pendanaan perusahaan, sehingga kekosongan pejabat definitif untuk sementara ditutup dengan rangkap jabatan Direktur Utama Suherman Yahya yang diberi kewenangan tanda tangan dan pengambilan keputusan penuh. Pelaku pasar perlu memantau Rapat Umum Pemegang Saham yang akan menetapkan direktur keuangan dan SDM definitif, karena jadwalnya belum diumumkan oleh perusahaan dalam laporan ini.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penugasan dan Penunjukan Pelaksana Tugas (Plt) Direktur Keuangan dan SDM Perseroan"
+ },
+ {
   "slug": "cass-suntik-casc-rp68-6-m-konversi-utang-jadi-saham",
   "category": "Aksi Korporasi",
   "title": "CASS Suntik CASC Rp68,6 M, [Konversi Utang] Jadi Saham",
@@ -33062,8 +33145,8 @@ var ARTICLES = [
  {
   "slug": "sofn-direksi-christopher-presiden-direktur-nobuta-komisaris",
   "category": "Aksi Korporasi",
-  "title": "SOFN [Direksi]: Christopher Presiden Direktur, Nobuta Komisaris",
-  "deck": "SOFN resmi mengangkat Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris, efektif 3 Desember 2026 setelah lolos uji kepatutan OJK.",
+  "title": "SOFN: Iwamoto Mundur, Hafid Hadeli Jadi [Presiden Komisaris]",
+  "deck": "Keishi Iwamoto mundur dari Presiden Komisaris SOFN, digantikan Hafid Hadeli yang merangkap Komisaris Independen efektif 23 Desember 2026, melanjutkan pergantian direksi awal bulan ini.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T16:53:07",
@@ -33072,19 +33155,35 @@ var ARTICLES = [
   "emiten": "SOFN",
   "tags": [
    "SOFN",
-   "Summit Oto Finance",
    "Direksi",
-   "Komisaris"
+   "Komisaris",
+   "Perubahan Pengurus"
   ],
   "body": [
-   "PT Summit Oto Finance (SOFN) mengumumkan efektifnya pengangkatan Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris Perseroan, berlaku per 3 Desember 2026. Dasar pengangkatan ini adalah Akta Pernyataan Keputusan Pemegang Saham tertanggal sama, hasil uji kelayakan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan, serta surat keputusan internal perusahaan. Keputusan OJK untuk Christopher tercatat dengan nomor KEP-66/D.06/2026, sementara untuk Yuki Nobuta bernomor KEP-65/D.06/2026, keduanya tertanggal 26 November 2026.",
-   "Dalam susunan pengurus terbaru yang dilampirkan, sejumlah anggota direksi dan komisaris lain masih berstatus menunggu persetujuan OJK, yaitu calon Komisaris Michellina Laksmi Triwardhany dan calon Direktur Gede Bayu Kurniawan. Perseroan menegaskan bahwa perubahan susunan pengurus ini tidak berdampak pada kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha SOFN, yang bergerak di bidang pembiayaan kendaraan."
+   "PT Summit Oto Finance (SOFN) melaporkan pengunduran diri Keishi Iwamoto sebagai Presiden Komisaris Perseroan, bersamaan dengan efektifnya pengangkatan Hafid Hadeli sebagai Presiden Komisaris sekaligus Komisaris Independen. Perubahan ini berlaku berdasarkan Akta Pernyataan Keputusan Pemegang Saham tertanggal 23 Desember 2026, hasil uji kelayakan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan (OJK) serta surat keputusan internal perseroan.",
+   "Sebelumnya pada 3 Desember 2026, SOFN juga mengumumkan efektifnya pengangkatan Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris, menyusul keputusan OJK bernomor KEP-66/D.06/2026 untuk Christopher dan KEP-65/D.06/2026 untuk Nobuta, keduanya tertanggal 26 November 2026.",
+   "Dalam susunan pengurus terbaru yang dilampirkan perseroan, Michellina Laksmi Triwardhany sebagai calon Komisaris dan Gede Bayu Kurniawan sebagai calon Direktur masih berstatus menunggu persetujuan OJK agar bisa resmi menjabat. Perseroan menegaskan perubahan susunan direksi dan komisaris ini tidak berdampak terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha SOFN yang bergerak di bidang pembiayaan kendaraan."
   ],
   "fotoAdegan": "Motorcycles and cars lined up on a vehicle dealership showroom floor, staff chatting with customers, soft afternoon light",
-  "takeaway": "Perubahan direksi dan komisaris ini netral bagi fundamental SOFN karena merupakan proses tata kelola rutin pasca persetujuan regulator, bukan sinyal soal kondisi keuangan perusahaan, dan perseroan sendiri menegaskan tidak ada dampak terhadap operasionalnya. Yang tersentuh bukan pos keuangan seperti ekuitas atau arus kas, melainkan arah kebijakan di level manajemen, karena sebagai Presiden Direktur, Christopher kini menjadi pengambil keputusan utama untuk strategi penyaluran pembiayaan kendaraan yang menjadi bisnis inti SOFN. Yang perlu dipantau berikutnya adalah kelanjutan proses persetujuan OJK bagi anggota pengurus lain yang masih tercatat menunggu izin dalam susunan terbaru, yakni calon Komisaris Michellina Laksmi Triwardhany dan calon Direktur Gede Bayu Kurniawan, sebab mereka baru bisa resmi menjabat setelah mendapat restu regulator.",
+  "takeaway": "Rangkaian pergantian direksi dan komisaris SOFN ini tetap netral bagi fundamental perusahaan, karena merupakan proses tata kelola korporasi yang lazim pasca uji kepatutan OJK, bukan sinyal soal kesehatan keuangan, dan perseroan sendiri menegaskan tidak ada dampak operasional maupun finansial. Yang tersentuh hanya pos kepemimpinan dan arah kebijakan, bukan pos keuangan seperti ekuitas atau arus kas, karena Hafid Hadeli sebagai Presiden Komisaris baru akan mengawasi strategi penyaluran pembiayaan kendaraan yang dijalankan direksi di bawah Christopher. Yang perlu dipantau berikutnya adalah proses persetujuan OJK bagi Michellina Laksmi Triwardhany sebagai calon Komisaris dan Gede Bayu Kurniawan sebagai calon Direktur, serta status rangkap jabatan Hafid Hadeli sebagai Komisaris Independen yang menurut dokumen ini juga masih menunggu persetujuan OJK.",
   "sentimen": "netral",
   "peristiwa": "pengurus",
-  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T08:35:57",
+    "ringkas": "Keishi Iwamoto mundur dari Presiden Komisaris SOFN, digantikan Hafid Hadeli efektif 23 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SOFN_E019_cb3a15fe-9541-4bb0-a2a6-6b2686fb3217-20261228083559.pdf",
+    "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+   }
+  ],
+  "diperbarui": "2026-12-28T08:35:57",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Efektif pengunduran diri Iwamoto dan pengangkatan Hafid Hadeli sebagai Presiden Komisaris"
+   }
+  ]
  },
  {
   "slug": "staa-pemegang-saham-warkat-wajib-dematerialisasi-hingga-2030",

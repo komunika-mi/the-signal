@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cdia-gandeng-denera-garap-psel-serang-raya-1-161-ton-hari",
+  "category": "Aksi Korporasi",
+  "title": "CDIA Gandeng Denera [Garap] PSEL Serang Raya 1.161 Ton/Hari",
+  "deck": "Chandra Waste Energy, anak usaha CDIA, bermitra dengan Denera dan konsorsium BGE membangun fasilitas pengolahan sampah jadi listrik di Serang Raya berkapasitas 1.161 ton per hari, mulai 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CDIA",
+   "PSEL",
+   "Chandra Asri Group",
+   "Danantara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CDIA_E019_57c8708e-449f-40d7-8549-1acdce49ad67-20261228092222.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "fmii-rp34-miliar-transaksi-afiliasi-setor-modal-ke-anak-usaha-iswp",
+  "category": "Aksi Korporasi",
+  "title": "FMII Rp34 Miliar [Transaksi Afiliasi]: Setor Modal ke Anak Usaha ISWP",
+  "deck": "Fortune Mate Indonesia (FMII) menambah penyertaan modal Rp34 miliar ke anak usahanya, PT Indosuryo Wahyupahala, lewat konversi obligasi wajib konversi menjadi 34.000 saham baru.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FMII",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "ISWP"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_FMII_E025A_abfd939c-84fd-4aff-a129-8b4cb726bf27-20261228091009.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smbr-rahmat-hidayat-nonaktif-dirut-rangkap-plt-direktur-keuangan",
+  "category": "Aksi Korporasi",
+  "title": "SMBR: Rahmat Hidayat Nonaktif, Dirut Rangkap [Plt] Direktur Keuangan",
+  "deck": "Rahmat Hidayat nonaktif sebagai Direktur Keuangan dan SDM SMBR sejak 22 Desember 2026, pindah ke anak usaha SIG. Dirut Suherman Yahya merangkap jadi Plt sampai ada pejabat definitif.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMBR",
+   "Semen Baturaja",
+   "Direktur Keuangan",
+   "Plt"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMBR_E019_878cc68f-57a7-4d23-aedf-cd747a8c5e98-20261228085632.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "cass-suntik-casc-rp68-6-m-konversi-utang-jadi-saham",
   "category": "Aksi Korporasi",
   "title": "CASS Suntik CASC Rp68,6 M, [Konversi Utang] Jadi Saham",
@@ -6489,53 +6537,6 @@ var ARTICLES = [
    "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KOKA_E003_5b6413c1-2e1c-4f1e-9de3-5fbd98ad870b-20261216163726.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-gdst-rp5-2-per-saham-cair-15-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim GDST Rp5,2 per Saham, [Cair] 15 Januari 2027",
-  "deck": "GDST akan membagikan dividen interim tunai Rp5,2 per saham, total Rp48,06 miliar, dibayarkan 15 Januari 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GDST",
-   "dividen interim",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GDST_E007_1162117d-d96e-4c61-90d5-4f3eb9529f7d-20261216162303.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-lpin-rp68-per-saham-cair-13-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim LPIN Rp68 per Saham, [Cair] 13 Januari 2027",
-  "deck": "Multi Prima Sejahtera mengoreksi jadwal dividen interim 2026: Rp68 per saham, total Rp28,9 miliar, dibayar 13 Januari 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LPIN",
-   "dividen interim",
-   "Multi Prima Sejahtera",
-   "corporate action"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E007_986c33b8-ed0b-4b66-82fb-b0c45549c962-20261216161830.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fast-volume-transaksi-melonjak-5-kali-tanpa-fakta-material",
-  "category": "Aksi Korporasi",
-  "title": "FAST: Volume Transaksi Melonjak 5 Kali, [Tanpa] Fakta Material",
-  "deck": "BEI minta penjelasan FAST soal volume transaksi melonjak ke 83,4 juta saham meski harga tertutup tetap Rp312; Perseroan membantah ada aksi korporasi atau rencana pelepasan saham pengendali.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FAST",
-   "Bursa Efek Indonesia",
-   "volatilitas transaksi",
-   "Fast Food Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_FAST_E023A_e92893ec-eefa-4c08-a8c6-96f9e81f399f-20261216160538.pdf",
   "sourceLabel": "IDX"
  }
 ];

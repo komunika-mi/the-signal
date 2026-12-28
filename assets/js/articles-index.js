@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-jawab-kritik-ekonomi-klaim-tumbuh-5-47-persen",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Jawab Kritik Ekonomi, Klaim Tumbuh [5,47] Persen",
+  "deck": "Kemenko Perekonomian merilis data pertumbuhan, inflasi, ketenagakerjaan, dan kemiskinan untuk merespons kritik publik soal kondisi ekonomi sepanjang 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "Pertumbuhan Ekonomi",
+   "Ketenagakerjaan",
+   "Kemiskinan",
+   "Investasi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7321/optimisme-dan-kolaborasi-sebagai-bangsa-menuju-pertumbuhan-bersama-dan-pemerataan-kesejahteraan-indonesia",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "cdia-gandeng-denera-garap-psel-serang-raya-1-161-ton-hari",
   "category": "Aksi Korporasi",
   "title": "CDIA Gandeng Denera [Garap] PSEL Serang Raya 1.161 Ton/Hari",
@@ -1438,7 +1454,7 @@ var ARTICLES = [
   "title": "Pemerintah Luncurkan Aksi Antikorupsi [SDA] dan Logistik 2027-2028",
   "deck": "Kemenko Perekonomian mengemban empat aksi pencegahan korupsi 2027-2028, dari tata kelola dagang-logistik hingga integrasi data penerimaan negara sektor sumber daya alam.",
   "date": "23 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "antikorupsi",
    "tata kelola SDA",
@@ -1778,7 +1794,7 @@ var ARTICLES = [
   "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
   "deck": "Kemenko Perekonomian melaporkan proses aksesi RI ke OECD sudah 80 persen pada tahap pengumpulan informasi, sembari sejumlah perjanjian dagang internasional mulai berlaku akhir tahun ini.",
   "date": "22 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "OECD",
    "Perdagangan Internasional",
@@ -6521,22 +6537,6 @@ var ARTICLES = [
    "volatilitas saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CBRE_E023A_d56e5f5c-d46e-479f-aca6-e67ad751f7ba-20261216164421.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-koka-pendapatan-9m2026-naik-278-rugi-menyempit",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose KOKA: Pendapatan 9M2026 [Naik 278%], Rugi Menyempit",
-  "deck": "Paparan publik tahunan KOKA 21 Desember 2026: pendapatan 9M2026 naik 278% jadi Rp102,33 miliar, rugi bersih menyempit jadi Rp9,37 miliar.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KOKA",
-   "Public Expose",
-   "Konstruksi",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KOKA_E003_5b6413c1-2e1c-4f1e-9de3-5fbd98ad870b-20261216163726.pdf",
   "sourceLabel": "IDX"
  }
 ];

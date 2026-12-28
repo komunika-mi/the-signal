@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "indy-pecah-pinjaman-icpl-us-300-juta-jadi-us-248-juta-us-52-juta",
+  "category": "Aksi Korporasi",
+  "title": "INDY Pecah Pinjaman ICPL US$300 Juta Jadi [US$248 Juta] & US$52 Juta",
+  "deck": "Indika Energy memecah fasilitas pinjaman ke anak usaha ICPL senilai US$300 juta jadi dua perjanjian terpisah: US$248 juta untuk operasional dan US$52 juta untuk proyek tambang emas Awak Mas.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INDY",
+   "transaksi afiliasi",
+   "Indika Energy",
+   "Awak Mas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_INDY_E019_3c4ff197-7f5d-4fea-b2ed-fef68b325eb8-20261228215118.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-wika-22-desember-restrukturisasi-sukuk-i-disetujui-82-3",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 22 Desember: [Restrukturisasi] Sukuk I Disetujui 82,3%",
+  "deck": "Pemegang Sukuk Mudharabah I WIKA Tahap I menyetujui restrukturisasi atas gagal bayar bagi hasil dua periode, dengan jatuh tempo mundur ke 2036 dan bagi hasil dipangkas jadi 5 persen.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "sukuk",
+   "restrukturisasi utang",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WIKA_E019_4bc133f3-5bfb-4827-b429-a14054c557d0-20261228212545.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-wika-22-desember-restrukturisasi-obligasi-ii-disetujui-93-5",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 22 Desember: [Restrukturisasi] Obligasi II Disetujui 93,5%",
+  "deck": "Pemegang Obligasi Berkelanjutan II WIKA Tahap I 2021 setujui restrukturisasi Seri B dan C, jatuh tempo mundur ke 30 Desember 2036.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPO",
+   "Obligasi",
+   "Restrukturisasi Utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WIKA_E019_60527965-6cdc-4c9f-9884-21bc176139df-20261228212520.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-wika-22-desember-bunga-obligasi-ii-turun-ke-5",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 22 Desember: [Bunga] Obligasi II Turun ke 5%",
+  "deck": "RUPO Obligasi II WIKA Tahap II 2022 menyetujui bunga Seri A, B, C dipangkas jadi 5% dan jatuh tempo mundur ke 30 Desember 2036, menyusul gagal bayar bunga ke-18 dan ke-19.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "restrukturisasi utang",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WIKA_E019_14682919-3129-4748-a57f-4f6ce1075d9a-20261228212425.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-krya-30-desember-rugi-rp85-95-miliar-di-2025",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KRYA 30 Desember: [Rugi] Rp85,95 Miliar di 2025",
+  "deck": "KRYA menggelar Public Expose Tahunan pada 30 Desember 2026, memaparkan pendapatan 2025 yang anjlok 58 persen dan rugi bersih Rp85,95 miliar.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KRYA",
+   "Public Expose",
+   "Rugi Bersih",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KRYA_E003_6d6548d0-6649-46d5-9592-9cc09aa3b690-20261228211211.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kkp-serahkan-40-kapal-ke-nelayan-aceh-korban-bencana",
   "category": "UMKM",
   "title": "KKP Serahkan [40] Kapal ke Nelayan Aceh Korban Bencana",
@@ -21,6 +101,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Kelautan dan Perikanan",
   "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-uji-coba-40-kapal-untuk-pulihkan-aktivitas-nelayan-terdampak-bencana-di-aceh-O8YB.html",
   "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "obligasi-kaii-tahap-i-2026-terbit-rp691-5-miliar-4-seri",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi KAII Tahap I 2026 [Terbit] Rp691,5 Miliar 4 Seri",
+  "deck": "Penerbitan Rp691,5 miliar obligasi KAII dalam 4 seri dengan bunga tetap 7,40-8,10 persen per tahun, bunga pertama dibayar 30 Maret 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KAII",
+   "obligasi",
+   "KAI",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KAII_E019_79991f53-59a9-4465-b771-e298031320b4-20261228201704.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "transaksi-afiliasi-toba-konversi-utang-kbt-rp97-m-jadi-saham-ekb",
@@ -71,6 +167,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "delisting-mang-w-12-jan-2027-pelaksanaan-waran-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "Delisting MANG-W 12 Jan 2027: [Pelaksanaan] Waran Berakhir",
+  "deck": "BEI mengingatkan Waran Seri I MANG-W berhenti diperdagangkan mulai 12 Januari 2027, konversi ke saham MANG masih bisa dilakukan sampai tanggal yang sama.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MANG",
+   "MANG-W",
+   "delisting",
+   "waran"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-Batas Akhir Perdagangan MANG-W270111-No. Peng-00248BEI.POP12-2026.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "transaksi-afiliasi-bbtn-rp10-3-m-kontrak-renovasi-4-kcp-digital",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi BBTN Rp10,3 M: [Kontrak] Renovasi 4 KCP Digital",
@@ -116,6 +228,38 @@ var ARTICLES = [
    "Permintaan Penjelasan Bursa"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PSAT_E023A_7064221c-0946-4d5e-9a9e-e95435a170a7-20261228181106.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mapi-pui-restrukturisasi-internal-hak-suara-jadi-51",
+  "category": "Aksi Korporasi",
+  "title": "MAPI: PUI [Restrukturisasi] Internal, Hak Suara Jadi 51%",
+  "deck": "Pemegang saham pengendali MAPI, Pacific Universal Investments (PUI), melaporkan hak suaranya di MAPI turun dari 57,24% menjadi 51% usai restrukturisasi internal kelompok usahanya pada 23 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MAPI",
+   "Mitra Adiperkasa",
+   "pemegang saham pengendali",
+   "Pacific Universal Investments"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MAPI_E019_13490bd8-e622-4436-a503-ba51c1f10da1-20261228180325.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smmt-ke-bursa-piutang-berelasi-melonjak-660-jadi-us-22-25-juta",
+  "category": "Aksi Korporasi",
+  "title": "SMMT ke Bursa: [Piutang] Berelasi Melonjak 660% Jadi US$22,25 Juta",
+  "deck": "SMMT menjelaskan ke Bursa bahwa piutang usaha ke pihak berelasi melonjak 660% jadi US$22,25 juta, sementara US$21 juta dari kenaikan kas ternyata terkunci di rekening bank.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMMT",
+   "piutang usaha",
+   "Bursa Efek Indonesia",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMMT_E023A_d18ddb8b-0997-4dfc-9a6f-485e7ecd044d-20261228175343.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6391,154 +6535,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484074-raih-predikat-terbaik-bumd-awards-2026-bank-bjb-nilai-capaian-sebagai-motivasi"
- },
- {
-  "slug": "magma-indonesia-tambah-fitur-deteksi-lokasi-rawan-bencana",
-  "category": "Teknologi",
-  "title": "MAGMA Indonesia Tambah Fitur [Deteksi] Lokasi Rawan Bencana",
-  "deck": "Badan Geologi memperbarui aplikasi MAGMA Indonesia dengan fitur yang mengirim notifikasi otomatis saat pengguna mendekati kawasan rawan gunung api, gempa, dan longsor.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/magma-indonesia-tambah-fitur-deteksi-lokasi-rawan-bencana.jpg",
-  "imageV": "mxqb2few",
-  "tags": [
-   "MAGMA Indonesia",
-   "Kementerian ESDM",
-   "bencana geologi",
-   "gunung api"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484069-magma-indonesia-bisa-deteksi-lokasi-rawan-bencana-hingga-pantau-gunung-api"
- },
- {
-  "slug": "endeecomm-luncurkan-teori-a-pie-untuk-strategi-pemasaran",
-  "category": "Bisnis",
-  "title": "Endeecomm Luncurkan Teori [A-PIE] untuk Strategi Pemasaran",
-  "deck": "Endeecomm Group memperkenalkan kerangka Theory of A-PIE, empat pilar komunikasi pemasaran untuk menata strategi brand di tengah fragmentasi media digital.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/endeecomm-luncurkan-teori-a-pie-untuk-strategi-pemasaran.jpg",
-  "imageV": "mxqb2frl",
-  "tags": [
-   "Endeecomm",
-   "A-PIE",
-   "komunikasi pemasaran",
-   "branding"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484067-endeecomm-perkenalkan-a-pie-empat-pilar-komunikasi-pemasaran"
- },
- {
-  "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
-  "category": "Aksi Korporasi",
-  "title": "DFAM Kuartal III 2026: [Wanprestasi] Maybank, Rugi Rp44,65 Miliar",
-  "deck": "Maybank menyatakan DFAM wanprestasi dan mempercepat seluruh pinjamannya, rugi sembilan bulan 2026 melonjak jadi Rp44,65 miliar, defisit akumulasi membengkak ke Rp127,67 miliar.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DFAM",
-   "Laporan Keuangan",
-   "Going Concern",
-   "Maybank"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar",
-  "category": "Perbankan",
-  "title": "bank bjb Raih Predikat Badan Publik [Informatif] dari KI Jabar",
-  "deck": "bank bjb meraih predikat Badan Publik Informatif 2026 dari Komisi Informasi Jawa Barat atas penilaian keterbukaan informasi publik.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar.jpg",
-  "imageV": "mxqb2gd9",
-  "tags": [
-   "bank bjb",
-   "keterbukaan informasi",
-   "BUMD",
-   "Jawa Barat"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484060-bank-bjb-raih-predikat-badan-publik-informatif-2026-dari-komisi-informasi-jabar"
- },
- {
-  "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
-  "category": "Energi",
-  "title": "Bahlil Dorong Percepatan [FID] Proyek Gas Masela Rp364 Triliun",
-  "deck": "Menteri ESDM Bahlil Lahadalia mendorong percepatan keputusan investasi akhir proyek gas Blok Masela senilai Rp364 triliun saat bertemu INPEX Masela di Tokyo, dengan tender konstruksi utama dijadwalkan April 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun.jpg",
-  "imageV": "mxq5fxdo",
-  "tags": [
-   "Blok Masela",
-   "LNG",
-   "FID",
-   "ESDM"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "guna-jawab-surat-bursa-16-desember-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "GUNA Jawab Surat Bursa 16 Desember: [Tak Ada] Info Material",
-  "deck": "BEI minta penjelasan atas volatilitas saham GUNA, perseroan memastikan tak ada info material tersembunyi dan tak ada rencana aksi korporasi tiga bulan ke depan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GUNA",
-   "keterbukaan informasi",
-   "volatilitas saham",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GUNA_E023A_bc63abb6-b292-4389-a30b-2839082b29c6-20261216195135.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "BYAN Jawab Permintaan Bursa soal Volatilitas: [Tak Ada] Info Material",
-  "deck": "BEI minta klarifikasi atas volatilitas transaksi saham BYAN; manajemen bantah ada info material yang belum diungkap atau rencana aksi korporasi tiga bulan ke depan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BYAN",
-   "Bayan Resources",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BYAN_E023A_62031ff4-b849-4863-83cf-6288656d8428-20261216191217.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-data-21-des-laba-bersih-q3-naik-42",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose DATA 21 Des: [Laba Bersih] Q3 Naik 42%",
-  "deck": "Remala Abadi (DATA) menggelar Public Expose Tahunan pada 21 Desember 2026, memaparkan laba bersih kuartal III 2026 naik 42 persen menjadi Rp92,5 miliar.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DATA",
-   "Public Expose",
-   "Remala Abadi",
-   "kinerja keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DATA_E003_194b5885-a730-4d41-9c5d-8c04afaff156-20261216190827.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "medc-teken-fasilitas-kredit-mizuho-us-100-juta-tenor-5-tahun",
-  "category": "Aksi Korporasi",
-  "title": "MEDC Teken [Fasilitas Kredit] Mizuho US$100 Juta, Tenor 5 Tahun",
-  "deck": "Medco Energi menandatangani fasilitas kredit baru maksimum US$100 juta dengan Bank Mizuho Indonesia, bertenor lima tahun, untuk membiayai ulang utang lama dan belanja modal.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDC",
-   "fasilitas kredit",
-   "Bank Mizuho Indonesia",
-   "utang korporasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MEDC_E019_d7ba2069-b7ce-4b4e-ba00-650f992753c1-20261216190447.pdf",
-  "sourceLabel": "IDX"
  }
 ];

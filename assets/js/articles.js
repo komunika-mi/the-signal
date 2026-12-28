@@ -3,6 +3,200 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "indy-pecah-pinjaman-icpl-us-300-juta-jadi-us-248-juta-us-52-juta",
+  "category": "Aksi Korporasi",
+  "title": "INDY Pecah Pinjaman ICPL US$300 Juta Jadi [US$248 Juta] & US$52 Juta",
+  "deck": "Indika Energy memecah fasilitas pinjaman ke anak usaha ICPL senilai US$300 juta jadi dua perjanjian terpisah: US$248 juta untuk operasional dan US$52 juta untuk proyek tambang emas Awak Mas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T21:51:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_INDY_E019_3c4ff197-7f5d-4fea-b2ed-fef68b325eb8-20261228215118.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INDY",
+  "tags": [
+   "INDY",
+   "transaksi afiliasi",
+   "Indika Energy",
+   "Awak Mas"
+  ],
+  "body": [
+   "Indika Energy Tbk (INDY) dan anak usahanya di Singapura, Indika Capital Pte. Ltd. (ICPL), menandatangani Perjanjian Perubahan dan Pernyataan Kembali pada 23 Desember 2026 yang mengubah skema fasilitas pinjaman antar perusahaan senilai US$300 juta. ICPL adalah perusahaan terkendali tidak langsung INDY, dimiliki lewat PT Indika Inti Corpindo yang sahamnya 99,997% dikuasai INDY. Fasilitas pinjaman revolving ini semula diatur dalam satu perjanjian sejak 9 Oktober 2024 dengan bunga SOFR tahunan ditambah 1,5 persen per tahun, dan sempat diperpanjang otomatis hingga 31 Desember 2026.",
+   "Lewat perjanjian baru ini, fasilitas US$300 juta tersebut dipecah menjadi dua perjanjian terpisah sesuai tujuan penggunaannya. Perjanjian pertama senilai US$248 juta dipakai untuk kegiatan operasional, perdagangan, dan keperluan korporasi umum ICPL. Perjanjian kedua senilai US$52 juta dikhususkan untuk pengembangan, konstruksi, dan kebutuhan modal kerja proyek tambang emas Awak Mas di Kabupaten Luwu, Sulawesi Selatan, yang dikembangkan oleh PT Masmindo Dwi Area, perusahaan terkendali tidak langsung INDY lainnya. Pada tanggal efektif perjanjian, pokok pinjaman yang sudah terpakai tercatat US$92,1 juta, terdiri dari US$42,1 juta dari fasilitas US$248 juta dan US$50 juta dari fasilitas US$52 juta. Perseroan menegaskan transaksi ini tidak menambah total plafon fasilitas dan tidak memerlukan pencairan dana baru dari kas INDY.",
+   "Kedua pinjaman baru tetap berbunga SOFR tahunan ditambah 1,5 persen per tahun, dibayar setiap 31 Desember, dengan jatuh tempo 31 Desember 2027 dan dapat diperpanjang otomatis satu tahun hingga 31 Desember 2028 kecuali disepakati lain. Pelunasan pokok dilakukan sekaligus pada tanggal jatuh tempo. Karena nilai transaksi US$300 juta setara 22,30 persen dari ekuitas INDY sebesar US$1,345 miliar per akhir 2025, transaksi ini tergolong Transaksi Material menurut POJK 17 sekaligus Transaksi Afiliasi menurut POJK 42, namun karena masih di bawah ambang 50 persen ekuitas, INDY tidak wajib memakai penilai independen atau meminta persetujuan RUPS."
+  ],
+  "fotoAdegan": "Wide shot of an open-pit gold mine access road winding through green hills in South Sulawesi, heavy equipment parked at a distance",
+  "takeaway": "Laporan ini netral bagi INDY karena murni transaksi internal antar entitas dalam grup yang dieliminasi saat konsolidasi, tidak ada dana baru keluar dari kas induk, dan tidak mengubah total plafon pinjaman. Pos yang tersentuh hanya struktur dan tujuan pinjaman antar entitas, bukan ekuitas, arus kas, atau laba konsolidasian INDY, karena piutang dan utang antar anak-induk saling meniadakan saat laporan keuangan grup disusun. Yang perlu dicermati justru arah dananya: alokasi US$52 juta khusus untuk konstruksi dan modal kerja proyek tambang emas Awak Mas memberi sinyal soal tahap pengembangan proyek itu, sementara investor bisa memantau tenggat jatuh tempo pinjaman pada 31 Desember 2027 sebagai titik berikutnya yang menentukan apakah fasilitas ini diperpanjang lagi atau dilunasi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Transaksi Afiliasi yang Merupakan Transaksi Material",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Perjanjian Perubahan dan Pernyataan Kembali efektif"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Jatuh tempo pinjaman US$248 juta dan US$52 juta ke ICPL"
+   },
+   {
+    "tanggal": "2028-12-31",
+    "acara": "Batas akhir perpanjangan otomatis pinjaman jika tidak disepakati lain"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-wika-22-desember-restrukturisasi-sukuk-i-disetujui-82-3",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 22 Desember: [Restrukturisasi] Sukuk I Disetujui 82,3%",
+  "deck": "Pemegang Sukuk Mudharabah I WIKA Tahap I menyetujui restrukturisasi atas gagal bayar bagi hasil dua periode, dengan jatuh tempo mundur ke 2036 dan bagi hasil dipangkas jadi 5 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T21:25:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WIKA_E019_4bc133f3-5bfb-4827-b429-a14054c557d0-20261228212545.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "sukuk",
+   "restrukturisasi utang",
+   "gagal bayar"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Sukuk (RUPSU) atas Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap I Tahun 2020 digelar Selasa, 22 Desember 2026, di WIKA Tower 2, Jakarta Timur. Pemegang sukuk yang hadir mewakili Rp242,35 miliar suara, atau 76,693 persen dari total sukuk seri ini yang masih terutang sebesar Rp316 miliar, sehingga kuorum terpenuhi. Hasil pemungutan suara tertulis menunjukkan 199,35 miliar suara atau 82,257 persen setuju atas penjelasan dan usulan PT Wijaya Karya (Persero) Tbk, sementara 43 miliar suara atau 17,743 persen menolak, tanpa ada suara abstain.",
+   "Rapat ini membahas gagal bayar WIKA atas dua periode bagi hasil sukuk seri B dan C, yaitu kewajiban yang jatuh tempo 18 September 2026 dan 18 Desember 2026. Pemegang sukuk menerima penjelasan WIKA dan menyetujui usulan restrukturisasi: jatuh tempo sukuk mundur dari semula 18 Desember 2027 menjadi 30 Desember 2036, atau molor sekitar sembilan tahun. Tanggal pembayaran bagi hasil berkala juga digeser dari tanggal 18 menjadi tanggal 30 setiap Maret, Juni, September, dan Desember. Sebagai bagian dari skema baru ini, tingkat bagi hasil indikatif justru dipangkas, seri B dari 9,25 persen menjadi 5,0 persen per tahun mulai pembayaran ke-22, dan seri C dari 9,85 persen menjadi 5,0 persen mulai pembayaran ke-23, sehingga beban tahunan WIKA ke depan lebih ringan meski utangnya molor lebih lama.",
+   "Pembayaran bagi hasil yang tertunda, yakni bagi hasil ke-22 seri B dan ke-23 seri C yang jatuh tempo 18 September 2026, serta bagi hasil ke-23 seri B dan ke-24 seri C yang jatuh tempo 18 Desember 2026, dijadwalkan dibayar 25 Januari 2027. WIKA juga wajib membayar kompensasi keterlambatan sebesar Rp16,78 juta untuk keterlambatan 94 hari pada periode pertama dan Rp710.000 untuk keterlambatan empat hari pada periode kedua, keduanya cair pada tanggal yang sama. Rapat turut mengubah sejumlah kovenan keuangan, antara lain mewajibkan rasio aset lancar terhadap liabilitas lancar minimal 100 persen mulai tahun buku 2030, menjaga ekuitas tetap positif, dan membatasi rasio utang berbunga terhadap ekuitas di bawah 6,5 kali. Perseroan diwakili Direktur Keuangan Mulyadi dan Senior Vice President Finance Division Farid Nur Aidy, dalam rapat yang turut dihadiri wali amanat PT Bank Mega Tbk."
+  ],
+  "fotoAdegan": "Construction workers in hard hats inspecting steel rebar at an elevated highway project site, overcast afternoon light",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena ini adalah salah satu dari rangkaian sukuk yang terbukti gagal bayar dan harus direstrukturisasi dalam rentang sepekan terakhir, menegaskan tekanan arus kas perseroan yang meluas ke hampir seluruh lini surat utangnya. Yang tersentuh adalah beban bunga dan arus kas, karena bagi hasil sukuk ini pada dasarnya setara bunga yang dibayarkan kepada pemegang utang syariah, dan mundurnya jatuh tempo sembilan tahun berarti WIKA menunda pelunasan pokok Rp316 miliar ke tahun 2036 karena belum mampu membayarnya sekarang. Pemangkasan bagi hasil ke 5 persen memang meringankan beban tahunan WIKA ke depan, tetapi itu juga berarti pemegang sukuk menerima imbal hasil lebih kecil sebagai harga dari penundaan ini. Yang perlu dipantau berikutnya adalah realisasi pembayaran bagi hasil tertunda dan kompensasi keterlambatan pada 25 Januari 2027, serta kemampuan WIKA memenuhi kovenan rasio keuangan barunya mulai tahun buku 2030.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPSU atas Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap I Tahun 2020",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bagi hasil tertunda dan kompensasi keterlambatan sukuk"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku kovenan rasio keuangan baru (current ratio minimal 100%)"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru Sukuk Mudharabah I WIKA Seri B dan C"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-wika-22-desember-restrukturisasi-obligasi-ii-disetujui-93-5",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 22 Desember: [Restrukturisasi] Obligasi II Disetujui 93,5%",
+  "deck": "Pemegang Obligasi Berkelanjutan II WIKA Tahap I 2021 setujui restrukturisasi Seri B dan C, jatuh tempo mundur ke 30 Desember 2036.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T21:25:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WIKA_E019_60527965-6cdc-4c9f-9884-21bc176139df-20261228212520.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPO",
+   "Obligasi",
+   "Restrukturisasi Utang"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk menggelar Rapat Umum Pemegang Obligasi (RUPO) atas Obligasi Berkelanjutan II WIKA Tahap I Tahun 2021 pada 22 Desember 2026 di WIKA Tower 2, Jakarta Timur. Rapat ini membahas kegagalan WIKA memenuhi tiga kewajiban sekaligus: pembayaran bunga ke-20 Seri B dan Seri C yang jatuh tempo 8 September 2026, bunga ke-21 Seri C yang jatuh tempo 8 Desember 2026, dan pelunasan pokok Seri B yang juga jatuh tempo 8 September 2026. WIKA diwakili oleh Direktur Keuangan Mulyadi, Senior Vice President Finance Division Farid Nur Aidy, dan konsultan dari PT Perusahaan Pengelola Aset (Persero), Sadono Iswahyudi, sementara PT Bank Mega Tbk bertindak sebagai Wali Amanat.",
+   "Rapat dihadiri pemegang obligasi yang mewakili Rp1.122,5 miliar suara atau 96,435% dari total obligasi beredar senilai Rp1.164 miliar, sehingga kuorum terpenuhi. Hasil pemungutan suara tertulis menunjukkan 93,452% atau Rp1.049 miliar menyetujui usulan WIKA, sementara 6,548% atau Rp73,5 miliar menolak, tanpa suara abstain. Dengan persetujuan itu, jatuh tempo pokok Seri B yang semula 8 September 2026 dan Seri C yang semula 8 September 2028 sama-sama diundur menjadi 30 Desember 2036. Jadwal pembayaran bunga juga bergeser dari tanggal 8 menjadi tanggal 30 setiap Maret, Juni, September, dan Desember.",
+   "Tingkat bunga Seri B diturunkan dari 8,55% menjadi 5% per tahun dan Seri C dari 9,25% menjadi 5% per tahun, berlaku sejak bunga ke-20. Pembayaran bunga ke-20 dan ke-21 yang tertunda, ditambah denda keterlambatan sebesar Rp31,11 juta, Rp3,53 juta, dan Rp227,64 juta untuk pokok Seri B, akan dibayarkan sekaligus pada 25 Januari 2027. Perjanjian perwaliamanatan juga diperbarui dengan syarat keuangan baru, antara lain rasio lancar minimal 100% mulai tahun buku 2030, ekuitas wajib tetap positif, dan rasio utang berbunga terhadap ekuitas (gearing ratio) wajib di bawah 6,5 kali."
+  ],
+  "fotoAdegan": "Idle construction cranes and stacked rebar at a quiet building project site under an overcast sky",
+  "takeaway": "Laporan ini negatif bagi WIKA karena resmi mengonfirmasi gagal bayar atas bunga dua periode dan pokok Seri B senilai total Rp1,164 triliun, sekaligus memaksa perpanjangan jatuh tempo utang hampir satu dekade menjadi 2036, menambah daftar restrukturisasi WIKA dalam sepekan terakhir setelah sukuk I, II, dan III. Pos yang tersentuh adalah beban bunga dan arus kas: penurunan kupon dari 8,55-9,25% menjadi 5% per tahun meringankan biaya bunga tahunan WIKA ke depan, tapi penundaan pembayaran pokok dan bunga menegaskan perusahaan belum punya kas cukup untuk melunasi sesuai jadwal semula. Rasio keuangan baru seperti batas utang berbunga terhadap ekuitas di bawah 6,5 kali juga jadi pengingat bahwa beban utang WIKA masih dipantau ketat oleh wali amanat. Yang perlu dipantau berikutnya adalah pembayaran bunga tertunda plus denda sekitar Rp262 juta pada 25 Januari 2027, serta kemampuan WIKA menjaga ekuitas tetap positif dan rasio lancar minimal 100% yang mulai berlaku dari laporan keuangan tahun buku 2030.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPO atas Obligasi Berkelanjutan II Wijaya Karya Tahap I Tahun 2021",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bunga tertunda ke-20, ke-21, dan denda keterlambatan"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru pokok Obligasi II Seri B dan Seri C"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-wika-22-desember-bunga-obligasi-ii-turun-ke-5",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 22 Desember: [Bunga] Obligasi II Turun ke 5%",
+  "deck": "RUPO Obligasi II WIKA Tahap II 2022 menyetujui bunga Seri A, B, C dipangkas jadi 5% dan jatuh tempo mundur ke 30 Desember 2036, menyusul gagal bayar bunga ke-18 dan ke-19.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T21:24:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WIKA_E019_14682919-3129-4748-a57f-4f6ce1075d9a-20261228212425.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "restrukturisasi utang",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk menggelar Rapat Umum Pemegang Obligasi (RUPO) atas Obligasi Berkelanjutan II Wijaya Karya Tahap II Tahun 2022 pada Selasa, 22 Desember 2026, pukul 16.15 hingga 17.41 WIB di WIKA Tower 2, Jakarta Timur. Rapat dihadiri pemegang obligasi yang mewakili Rp1,38 triliun suara atau 92,071 persen dari total obligasi yang masih beredar, sehingga kuorum terpenuhi. WIKA diwakili Direktur Keuangan Mulyadi, Senior Vice President Finance Division Farid Nur Aidy, dan Sadono Iswahyudi dari PT Perusahaan Pengelola Aset (Persero) selaku konsultan, sementara PT Bank Mega Tbk bertindak sebagai wali amanat. Hasil pemungutan suara tertulis menunjukkan 1.261.497.142.857 suara atau 91,352 persen menyetujui penjelasan dan usulan WIKA, sementara 119.417.142.858 suara atau 8,648 persen menolak, tanpa suara abstain.",
+   "Rapat ini resmi mengakui WIKA gagal membayar bunga ke-18 Obligasi Seri A, B, dan C yang jatuh tempo 18 Agustus 2026, serta bunga ke-19 yang jatuh tempo 18 November 2026. Sebagai gantinya, pemegang obligasi menyetujui perubahan jatuh tempo pokok: Seri A dan Seri B yang semula jatuh tempo 18 Februari 2027 serta Seri C yang semula jatuh tempo 18 Februari 2029, kini sama-sama mundur menjadi 30 Desember 2036. Jadwal pembayaran bunga juga diubah dari semula setiap 18 Februari, Mei, Agustus, dan November menjadi setiap 30 Maret, Juni, September, dan Desember, mulai berlaku untuk pembayaran bunga ke-20. Bunga yang harus dibayar WIKA pun dipangkas menjadi 5 persen per tahun untuk ketiga seri, turun dari sebelumnya 6,50 persen untuk Seri A, 7,75 persen untuk Seri B, dan 8,30 persen untuk Seri C.",
+   "Bunga ke-18 dan ke-19 yang tertunda itu akan dibayarkan pada 25 Januari 2027, bersamaan dengan denda keterlambatan sebesar Rp44,76 juta untuk keterlambatan bunga ke-18 selama 124 hari kalender, dan Rp12,27 juta untuk keterlambatan bunga ke-19 selama 34 hari kalender. Pemegang obligasi juga menyetujui penambahan sejumlah syarat keuangan baru bagi WIKA, yaitu menjaga rasio aset lancar terhadap liabilitas lancar minimal 100 persen mulai tahun buku 2030, menjaga modal sendiri perusahaan tetap positif, serta membatasi utang berbunga tidak lebih dari 6,5 kali modal sendiri. WIKA juga diwajibkan melaporkan secara berkala setiap rencana pelepasan kepemilikan saham di anak usaha atau perusahaan asosiasi kepada wali amanat."
+  ],
+  "fotoAdegan": "Workers in hard hats walking past idle construction cranes at a large infrastructure site, overcast afternoon light",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena resmi mengonfirmasi perusahaan gagal membayar dua kali kewajiban bunga obligasi dan terpaksa menegosiasikan ulang seluruh syarat utangnya, termasuk menunda pelunasan pokok hingga lebih dari sepuluh tahun. Yang tersentuh adalah beban bunga dan posisi utang perusahaan: bunga yang harus dibayar memang turun dari kisaran 6,5-8,3 persen menjadi 5 persen per tahun sehingga meringankan kas jangka pendek, tetapi aturan baru mewajibkan WIKA menjaga utang berbunga tidak lebih dari 6,5 kali modal sendirinya dan tetap menjaga modal sendiri itu positif, tanda bahwa kreditur kini mengawasi lebih ketat kesehatan keuangan perseroan. Yang perlu dipantau berikutnya adalah pembayaran bunga yang tertunda beserta dendanya pada 25 Januari 2027, karena itu jadi ujian pertama apakah skema restrukturisasi baru ini benar-benar berjalan.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPO atas Obligasi Berkelanjutan II Wijaya Karya Tahap II Tahun 2022",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bunga tertunda ke-18 dan ke-19 beserta denda"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru pokok Obligasi Berkelanjutan II Tahap II Seri A, B, C"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-krya-30-desember-rugi-rp85-95-miliar-di-2025",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KRYA 30 Desember: [Rugi] Rp85,95 Miliar di 2025",
+  "deck": "KRYA menggelar Public Expose Tahunan pada 30 Desember 2026, memaparkan pendapatan 2025 yang anjlok 58 persen dan rugi bersih Rp85,95 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T21:12:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KRYA_E003_6d6548d0-6649-46d5-9592-9cc09aa3b690-20261228211211.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KRYA",
+  "tags": [
+   "KRYA",
+   "Public Expose",
+   "Rugi Bersih",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Bangun Karya Perkasa Jaya Tbk (KRYA) mengirim surat koreksi atas penyampaian materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia. Acara ini akan berlangsung Rabu, 30 Desember 2026, pukul 13.00 WIB secara daring lewat Zoom, membahas kinerja keuangan dan operasional sepanjang 2025, capaian bisnis, serta rencana kerja 2026. Materi yang dilampirkan berupa ringkasan laporan tahunan 2025 dalam bahasa Indonesia dan Inggris.",
+   "Dari materi itu, pendapatan bersih KRYA turun 58 persen dari Rp216,25 miliar pada 2024 menjadi Rp90,77 miliar pada 2025. Bisnis konstruksi jadi penyebab utama: pendapatan proyek konstruksi anjlok dari Rp216,25 miliar menjadi Rp85,29 miliar, sementara beban pokoknya mencapai Rp146,29 miliar sehingga biaya konstruksi melampaui pendapatannya sendiri sebesar Rp61 miliar. Akibatnya, KRYA yang pada 2024 masih mencetak laba Rp2,16 miliar berbalik rugi bersih Rp85,95 miliar pada 2025. Ekuitas Perseroan ikut tergerus 80,8 persen, dari Rp106,22 miliar menjadi Rp20,39 miliar, dan liabilitas jangka pendeknya sudah melebihi aset lancar sebesar Rp5,52 miliar pada akhir tahun. Kas dan setara kas menyusut dari Rp10,94 miliar menjadi Rp3,86 miliar meski arus kas dari kegiatan operasi masih positif Rp22,23 miliar, karena KRYA membayar pinjaman bank jangka pendek Rp50,54 miliar sementara pinjaman baru yang diterima hanya Rp40,75 miliar.",
+   "Di tengah tekanan bisnis konstruksi, KRYA mengubah arah usaha dengan mengakuisisi 50,99 persen saham PT Green City Traffic (ECGO) pada Agustus 2025 dan mulai mengonsolidasikan bisnis motor listrik serta sewa baterai tersebut sejak 26 Agustus. Nilai tercatat baterai yang disewakan mencapai Rp36,06 miliar per akhir 2025. Perseroan juga melepas seluruh kepemilikannya di PT Karya Artha Sinergi pada 26 November 2025, dengan proses penawaran tender wajib rampung Desember 2025. Materi itu turut mencatat bahwa manajemen lama belum menyerahkan seluruh dokumen akuntansi historis dan bukti pembukuan asli kepada manajemen baru saat laporan tahunan ini terbit."
+  ],
+  "fotoAdegan": "Workers assembling small electric motorcycles and inspecting battery packs on an Indonesian factory floor, industrial lighting",
+  "takeaway": "Laporan ini condong NEGATIF bagi KRYA, karena pendapatan ambruk 58 persen dan Perseroan berbalik rugi bersih Rp85,95 miliar setelah tahun sebelumnya masih untung, sementara utang jangka pendeknya sudah melampaui aset lancarnya. Pos yang paling tersentuh adalah ekuitas, yaitu selisih antara aset dan utang yang menjadi modal pemegang saham, yang susut 80,8 persen menjadi Rp20,39 miliar akibat rugi besar ini; pelaku pasar mencermati ekuitas karena angka itu jadi bantalan Perseroan menghadapi kewajiban, dan penyusutan setajam ini mempersempit ruang gerak keuangannya. Arus kas dari kegiatan usaha sehari-hari memang masih positif Rp22,23 miliar, tapi kas di tangan tetap menyusut karena dipakai membayar utang bank, sehingga ketahanan kas jangka pendek Perseroan makin tipis. Yang perlu dipantau berikutnya adalah paparan lengkap dalam Public Expose Tahunan pada 30 Desember 2026, termasuk penjelasan manajemen soal penyelesaian serah terima dokumen akuntansi dari manajemen lama dan langkah konkret menjaga arus kas yang disebut dalam materi tersebut.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public Expose Tahunan 2026 via Zoom"
+   }
+  ]
+ },
+ {
   "slug": "kkp-serahkan-40-kapal-ke-nelayan-aceh-korban-bencana",
   "category": "UMKM",
   "title": "KKP Serahkan [40] Kapal ke Nelayan Aceh Korban Bencana",
@@ -29,6 +223,60 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Kelautan dan Perikanan",
   "takeaway": "Bantuan yang diserahkan tergolong kecil, yaitu 40 kapal di bawah 5 GT (ukuran kapal ikan skala kecil) dan 400 unit alat tangkap untuk 40 nelayan di satu desa, sementara bencana akhir 2025 kemungkinan berdampak ke lebih banyak nelayan di Aceh. Yang langsung terkena dampak dan terbantu adalah nelayan kecil di Desa Peuribu, Aceh Barat, yang sebelumnya kehilangan sarana melaut. Data penyerahan ini dimasukkan ke Aplikasi Geopas milik Satgas PRR, yang menandakan 40 kapal ini kemungkinan baru satu tahap dari rencana pemulihan yang lebih besar untuk Sumatera, bukan penyelesaian akhir. Untuk memastikan apakah pemulihan ini benar berjalan bertahap ke seluruh nelayan terdampak atau berhenti di titik ini, perlu dicek apakah Rencana Induk Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Sumatera itu memuat target total kapal dan jumlah nelayan yang akan dibantu beserta jadwalnya.",
   "imageV": "my7brvl8"
+ },
+ {
+  "slug": "obligasi-kaii-tahap-i-2026-terbit-rp691-5-miliar-4-seri",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi KAII Tahap I 2026 [Terbit] Rp691,5 Miliar 4 Seri",
+  "deck": "Penerbitan Rp691,5 miliar obligasi KAII dalam 4 seri dengan bunga tetap 7,40-8,10 persen per tahun, bunga pertama dibayar 30 Maret 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T20:17:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_KAII_E019_79991f53-59a9-4465-b771-e298031320b4-20261228201704.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KAII",
+  "tags": [
+   "KAII",
+   "obligasi",
+   "KAI",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Kereta Api Indonesia (Persero) menerbitkan Obligasi Berkelanjutan III Tahap I Tahun 2026 senilai total Rp691,5 miliar, setelah masa penawaran umum kepada pemodal profesional berakhir pada 23 Desember 2026. Obligasi ini terbagi dalam empat seri dengan bunga tetap yang berbeda-beda dan tenor mulai dari 370 hari kalender sampai lima tahun.",
+   "Seri A bernilai Rp196,5 miliar dengan bunga tetap 7,40 persen per tahun untuk jangka waktu 370 hari kalender. Seri B senilai Rp81 miliar berbunga 7,60 persen untuk tenor dua tahun. Seri C senilai Rp141 miliar berbunga 7,90 persen untuk tenor tiga tahun. Seri D, yang porsinya paling besar yaitu Rp273 miliar, berbunga 8,10 persen untuk tenor lima tahun. Bunga dibayarkan setiap tiga bulan sekali, dengan pembayaran pertama pada 30 Maret 2027. Masing-masing seri jatuh tempo pada tanggal berbeda: Seri A pada 10 Januari 2028, Seri B pada 30 Desember 2028, Seri C pada 30 Desember 2029, dan Seri D pada 30 Desember 2031.",
+   "Penjaminan emisi obligasi ini dipegang oleh lima perusahaan sekuritas. BCA Sekuritas dan BNI Sekuritas masing-masing menjamin porsi terbesar, yaitu 31,09 persen atau setara Rp215 miliar. Mandiri Sekuritas menjamin 22,27 persen atau Rp154 miliar, Bahana Sekuritas menjamin 10,27 persen atau Rp71 miliar, dan BRI Danareksa Sekuritas menjamin 5,28 persen atau Rp36,5 miliar. PT Bank Mega Tbk bertindak sebagai wali amanat yang mewakili kepentingan para pemegang obligasi ini."
+  ],
+  "fotoAdegan": "A maintenance crew inspecting railway tracks beside a parked passenger train at a station platform, early morning",
+  "takeaway": "Laporan ini netral bagi KAI, karena ini murni pendanaan utang rutin yang memang sudah direncanakan sejak awal sebagai bagian dari program penawaran berkelanjutan, dan dokumen bahkan mengosongkan kolom dampak terhadap operasional atau keuangan perusahaan. Yang tersentuh adalah beban bunga dan arus kas KAI ke depan, sebab utang baru Rp691,5 miliar ini mewajibkan perusahaan menyisihkan dana setiap tiga bulan untuk membayar bunga, ditambah kewajiban melunasi pokoknya saat jatuh tempo nanti. Dana segar yang masuk bisa jadi sisi positif kalau dipakai untuk kebutuhan produktif seperti modal kerja atau investasi, tapi dokumen ini tidak menyebutkan peruntukan dananya sehingga belum bisa dinilai. Yang perlu dipantau berikutnya adalah pembayaran bunga pertama pada 30 Maret 2027 sebagai indikator awal kelancaran kewajiban KAI, lalu jatuh tempo Seri A pada 10 Januari 2028 sebagai tenggat pelunasan pertama dari rangkaian obligasi ini.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perubahan dan/ atau Informasi Tambahan atas Keterbukaan Informasi dalam rangka Penawaran Umum Berkelanjutan Kepada Pemodal Profesional Obligasi Berkel",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Masa penawaran umum obligasi berakhir"
+   },
+   {
+    "tanggal": "2027-03-30",
+    "acara": "Pembayaran bunga obligasi pertama"
+   },
+   {
+    "tanggal": "2028-01-10",
+    "acara": "Jatuh tempo Obligasi Seri A"
+   },
+   {
+    "tanggal": "2028-12-30",
+    "acara": "Jatuh tempo Obligasi Seri B"
+   },
+   {
+    "tanggal": "2029-12-30",
+    "acara": "Jatuh tempo Obligasi Seri C"
+   },
+   {
+    "tanggal": "2031-12-30",
+    "acara": "Jatuh tempo Obligasi Seri D"
+   }
+  ]
  },
  {
   "slug": "transaksi-afiliasi-toba-konversi-utang-kbt-rp97-m-jadi-saham-ekb",
@@ -135,6 +383,48 @@ var ARTICLES = [
    {
     "tanggal": "2029-12-16",
     "acara": "Jatuh tempo opsi investasi BPI atas saham Sherwin"
+   }
+  ]
+ },
+ {
+  "slug": "delisting-mang-w-12-jan-2027-pelaksanaan-waran-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "Delisting MANG-W 12 Jan 2027: [Pelaksanaan] Waran Berakhir",
+  "deck": "BEI mengingatkan Waran Seri I MANG-W berhenti diperdagangkan mulai 12 Januari 2027, konversi ke saham MANG masih bisa dilakukan sampai tanggal yang sama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T18:35:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-Batas Akhir Perdagangan MANG-W270111-No. Peng-00248BEI.POP12-2026.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MANG-W",
+  "tags": [
+   "MANG",
+   "MANG-W",
+   "delisting",
+   "waran"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) menerbitkan pengumuman bernomor Peng-00248/BEI.POP/12-2026 tertanggal 28 Desember 2026 yang mengingatkan jadwal penghapusan pencatatan atau delisting Waran Seri I Manggung Polahraya Tbk (MANG-W). Pengumuman ini merujuk pada jadwal yang sebelumnya sudah ditetapkan BEI sejak 10 Januari 2024.",
+   "Berdasarkan jadwal itu, perdagangan MANG-W di Pasar Reguler dan Pasar Negosiasi akan berakhir pada 7 Januari 2027, sedangkan di Pasar Tunai berakhir empat hari setelahnya, yaitu 11 Januari 2027. Pemegang waran masih punya kesempatan untuk melaksanakan haknya menukar MANG-W menjadi saham PT Manggung Polahraya Tbk (MANG) sampai dengan 12 Januari 2027.",
+   "Mulai 12 Januari 2027, MANG-W resmi tidak lagi diperdagangkan dan dikeluarkan dari Daftar Efek yang tercatat di BEI. Pengumuman ditandatangani secara elektronik oleh Kepala Divisi Penilaian Perusahaan 1 Yayuk Sri Wahyuni dan P.H. Kepala Divisi Pengaturan dan Operasional Perdagangan Teuku Fahmi Ariandar."
+  ],
+  "fotoAdegan": "Wide exterior view of a stock exchange building facade in Jakarta with pedestrians crossing, bright midday light, signage blurred",
+  "takeaway": "Pengumuman ini netral bagi investor MANG karena sifatnya cuma mengingatkan jadwal yang sudah ditetapkan sejak Januari 2024, bukan keputusan atau perubahan baru dari emitennya. Yang perlu diperhatikan adalah jumlah saham beredar: kalau pemegang waran menukarkan haknya menjadi saham sebelum tenggat, jumlah saham MANG yang beredar bisa bertambah dan laba per saham bagi pemegang saham lama berpotensi terdilusi, artinya porsi laba yang dibagi per lembar saham jadi lebih kecil karena jumlah lembarnya bertambah. Setelah 12 Januari 2027, waran yang belum dilaksanakan akan hangus dan kehilangan nilai sepenuhnya, sehingga pemegang MANG-W perlu memutuskan sebelum tenggat itu. Yang dipantau berikutnya adalah tenggat pelaksanaan sekaligus penghapusan pencatatan waran pada 12 Januari 2027, serta berapa banyak waran yang akhirnya benar-benar dikonversi menjadi saham baru.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Mengingatkan Jadwal Penghapusan (Delisting) Efek Waran Seri I Manggung Polahraya Tbk. (MANG-W)",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Akhir perdagangan MANG-W di Pasar Reguler dan Negosiasi"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Akhir perdagangan MANG-W di Pasar Tunai"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Batas akhir pelaksanaan waran dan penghapusan pencatatan MANG-W"
    }
   ]
  },
@@ -248,6 +538,67 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong negatif bagi PSAT: pendapatan turun dua digit, kontrak dengan Kideco Jaya Agung yang sudah menyusut malah berakhir total, dan salah satu pelanggan kini masuk proses pailit sehingga piutangnya dihapuskan penuh. Pos yang tersentuh adalah laba kotor dan arus kas operasi, yakni uang yang benar-benar masuk dan keluar dari kegiatan usaha sehari-hari: margin kotor memang naik dari 18,34 persen menjadi 20,14 persen berkat efisiensi biaya sewa kapal, tetapi kenaikan itu terjadi di atas basis pendapatan yang mengecil, sementara kas tertahan karena persediaan bahan bakar dan suku cadang melonjak Rp77,16 miliar serta piutang jatuh tempo lama ikut membengkak. Ketergantungan pada satu pelanggan besar juga meningkat, karena Vale Indonesia kini menyumbang 22,2 persen pendapatan, sehingga nasib kontrak itu makin menentukan kinerja perseroan ke depan. Kerugian penurunan nilai piutang yang naik dua kali lipat jadi sinyal tambahan bahwa kualitas pelanggan perseroan mulai memburuk. Yang perlu dipantau berikutnya adalah hasil tender lanjutan PT Vale Indonesia untuk memastikan kontrak itu berlanjut, serta perkembangan proses PKPU PT Gunbuster Nickel Industry yang bisa menambah kerugian di luar yang sudah dicadangkan.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "mapi-pui-restrukturisasi-internal-hak-suara-jadi-51",
+  "category": "Aksi Korporasi",
+  "title": "MAPI: PUI [Restrukturisasi] Internal, Hak Suara Jadi 51%",
+  "deck": "Pemegang saham pengendali MAPI, Pacific Universal Investments (PUI), melaporkan hak suaranya di MAPI turun dari 57,24% menjadi 51% usai restrukturisasi internal kelompok usahanya pada 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T18:03:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MAPI_E019_13490bd8-e622-4436-a503-ba51c1f10da1-20261228180325.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MAPI",
+  "tags": [
+   "MAPI",
+   "Mitra Adiperkasa",
+   "pemegang saham pengendali",
+   "Pacific Universal Investments"
+  ],
+  "body": [
+   "PT Mitra Adiperkasa Tbk (MAPI) melaporkan ke OJK bahwa pemegang saham pengendalinya, Pacific Universal Investments Pte Ltd (PUI), mengalami perubahan jumlah dan persentase hak suara di MAPI. Berdasarkan laporan bertanggal 28 Desember 2026, kepemilikan PUI turun dari 9.501.151.902 saham dengan hak suara 57,24 persen menjadi 8.466.000.000 saham dengan hak suara 51 persen. Meski turun, PUI tetap berstatus pengendali MAPI karena hak suaranya masih di atas 50 persen.",
+   "Perubahan ini berasal dari transaksi pada 23 Desember 2026 di tingkat perusahaan induk. Ocean Continuum Pte Ltd (OCPL), entitas yang secara langsung memegang saham MAPI, sebelumnya dimiliki oleh Pacific Samudra Investment Pte Ltd, anak usaha yang sepenuhnya dikuasai PUI, sebanyak 51 saham atau 51 persen, dan oleh Samudra Capital Management Pte Ltd (SCMPL) sebanyak 49 saham atau 49 persen. Pada tanggal tersebut, Pacific Samudra mengalihkan seluruh 51 sahamnya di OCPL kepada SCMPL dengan harga US$51, sehingga SCMPL kini menguasai seluruh saham OCPL. MAPI menyebut tujuan transaksi ini adalah konsolidasi kepemilikan OCPL di bawah SCMPL. Akibatnya, status kepemilikan PUI atas MAPI yang sebelumnya campuran langsung dan tidak langsung kini menjadi sepenuhnya langsung, karena bagian kepemilikan tidak langsung melalui OCPL sudah lepas bersama pengalihan saham Pacific Samudra tadi.",
+   "Laporan turut mengungkap rangkaian pemilik di atas PUI. Pacific Samudra dimiliki 100 persen oleh PUI, PUI sendiri dimiliki 100 persen oleh Pacific Universal Holdings Limited (PUHL), dan PUHL dimiliki oleh Unity Global Holdings Limited sebesar 60 persen serta Prime Global Holdings Limited dan Aura Global Holdings Limited masing-masing 20 persen. Unity Global Holdings Limited sepenuhnya dimiliki oleh Michelle Liem Mei Fung. Laporan ditandatangani oleh Direktur PUI, Zoee Ho Ziwei, dan MAPI menyatakan kejadian ini tidak berdampak negatif terhadap operasional maupun kondisi keuangan perusahaan."
+  ],
+  "fotoAdegan": "Shoppers browsing clothing racks in a brightly lit department store, mannequins nearby, modern mall interior",
+  "takeaway": "Laporan ini netral bagi MAPI karena yang terjadi adalah pembenahan struktur kepemilikan di dalam kelompok usaha PUI sendiri, bukan pelepasan saham ke pihak luar, dan pemilik akhirnya tetap sama yaitu Michelle Liem Mei Fung lewat rantai PUHL dan UGHL. Yang tersentuh di sini bukan laba atau arus kas MAPI, melainkan konsentrasi hak suara pengendali, yaitu seberapa besar kendali satu pihak atas keputusan strategis perusahaan seperti pemilihan direksi atau persetujuan aksi korporasi tanpa perlu dukungan pemegang saham lain. Harga transaksi di level induk, US$51 untuk pengalihan 51 saham OCPL, menunjukkan ini transaksi administratif antar-entitas segrup, bukan transaksi pasar yang mencerminkan nilai wajar saham MAPI. Hak suara PUI di MAPI turun 6,24 poin persentase, dari 57,24 persen ke 51 persen, tapi masih nyaman di atas ambang 50 persen yang menentukan status pengendali. Dokumen ini tidak menyebut agenda RUPS atau tenggat lanjutan, sehingga yang perlu dipantau selanjutnya adalah apakah hak suara PUI tetap bertahan di atas 50 persen pada laporan-laporan berikutnya atau justru terus menyusut.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "Informasi atau Fakta Material lainnya LAPORAN PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "smmt-ke-bursa-piutang-berelasi-melonjak-660-jadi-us-22-25-juta",
+  "category": "Aksi Korporasi",
+  "title": "SMMT ke Bursa: [Piutang] Berelasi Melonjak 660% Jadi US$22,25 Juta",
+  "deck": "SMMT menjelaskan ke Bursa bahwa piutang usaha ke pihak berelasi melonjak 660% jadi US$22,25 juta, sementara US$21 juta dari kenaikan kas ternyata terkunci di rekening bank.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T17:53:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMMT_E023A_d18ddb8b-0997-4dfc-9a6f-485e7ecd044d-20261228175343.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMMT",
+  "tags": [
+   "SMMT",
+   "piutang usaha",
+   "Bursa Efek Indonesia",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Golden Eagle Energy Tbk (SMMT) menjawab surat permintaan penjelasan Bursa Efek Indonesia tertanggal 22 Desember 2026 soal laporan keuangan interim per 30 September 2026. Selama sembilan bulan 2026, perusahaan mencatat pendapatan konsolidasian US$147,44 juta dan laba bersih US$14,11 juta, dengan total aset US$184,38 juta. Kegiatan operasional terutama dijalankan oleh anak usaha PT Triaryani (TRA), sementara entitas anak lain berfungsi sebagai perusahaan induk tanpa operasi tambang langsung.",
+   "Poin yang disorot Bursa adalah lonjakan piutang usaha sebesar US$19,32 juta atau 660,1%, dari US$2,93 juta menjadi US$22,25 juta, jauh di atas pertumbuhan penjualan yang hanya 63%. Kenaikan ini terutama berasal dari piutang kepada dua pihak berelasi, yaitu Geo Coal International Pte Ltd sebesar US$12,58 juta dan PT Marga Bara Jaya Terminal sebesar US$8,08 juta. Perusahaan mengakui ada piutang yang telah lewat jatuh tempo lebih dari 120 hari sebesar US$54.783 namun tidak membentuk cadangan kerugian kredit, dengan alasan piutang tersebut sudah dilunasi pada November 2026.",
+   "Soal kas, saldo kas dan bank naik US$8,97 juta atau 211,3% dari US$4,25 juta menjadi US$13,21 juta, didorong penerimaan kas dari pelanggan US$146,52 juta dan arus kas operasi US$23,16 juta. Namun dari jumlah itu, US$21 juta ditempatkan di rekening bank yang dibatasi penggunaannya, terkait fasilitas devisa hasil ekspor TRA dari Bank Mandiri dengan plafon maksimum Rp900 miliar yang berlaku sampai 13 April 2028, dan tidak bisa dicairkan sebelum pinjaman lunas. Perusahaan juga melaporkan investasi di entitas asosiasi PT Internasional Prima Coal turun US$1,19 juta menjadi US$24,21 juta setelah pendapatan asosiasi itu anjlok dari US$32,70 juta menjadi US$3,46 juta akibat izin RKAB 2026 baru terbit Oktober lalu, membuatnya sempat berubah dari laba menjadi rugi."
+  ],
+  "fotoAdegan": "Wide excavators loading coal onto haul trucks at an open-pit mine, dust haze under tropical daylight",
+  "takeaway": "Penjelasan ini condong negatif bagi pemegang saham, karena dipicu oleh pertanyaan Bursa atas piutang usaha ke pihak berelasi yang melonjak 660 persen, jauh melampaui pertumbuhan penjualan yang cuma 63 persen, tanpa pencadangan kerugian kredit meski sebagian sudah telat bayar lebih dari 120 hari. Pos yang tersentuh adalah piutang usaha, yaitu uang penjualan yang sudah dicatat sebagai pendapatan tapi belum benar-benar diterima tunai; kalau piutang ini menumpuk ke perusahaan yang berafiliasi dengan pemilik yang sama, risiko macetnya lebih sulit dipantau pemegang saham dari luar. Arus kas juga ikut tersentuh, sebab dari kenaikan kas US$8,97 juta, sebesar US$21 juta ternyata terkunci di rekening bank sampai pinjaman ekspor ke Bank Mandiri lunas, sehingga dana yang benar-benar bebas dipakai perusahaan lebih kecil dari yang terlihat di neraca. Investasi di entitas asosiasi IPC juga sempat berubah jadi rugi gara-gara izin produksi yang terlambat terbit, meski manajemen bilang sudah bisa jalan lagi sejak Oktober 2026. Yang perlu dipantau berikutnya adalah laporan keuangan kuartal mendatang untuk melihat apakah piutang ke dua pihak berelasi itu terus menumpuk, serta kondisi fasilitas pinjaman ekspor ke Bank Mandiri yang berlaku sampai 13 April 2028.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2028-04-13",
+    "acara": "Jatuh tempo fasilitas devisa hasil ekspor TRA dari Bank Mandiri"
+   }
+  ]
  },
  {
   "slug": "ekonomi-batam-tumbuh-7-97-kalahkan-rata-rata-nasional",
@@ -19061,8 +19412,8 @@ var ARTICLES = [
  {
   "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",
   "category": "Aksi Korporasi",
-  "title": "BTEL: Auditor Ragukan [Kelangsungan Usaha], Defisiensi Rp5,97 T",
-  "deck": "Auditor Heliantono & Rekan memberi opini wajar dengan pengecualian dan meragukan kelangsungan usaha BTEL, dengan defisiensi modal Rp5,97 triliun per akhir 2025.",
+  "title": "BTEL Q1 2026: [Defisiensi Modal] Tetap Rp5,97 Triliun",
+  "deck": "Laporan interim per Maret 2026: BTEL catat laba tipis Rp4,47 miliar, tapi defisiensi modal masih Rp5,97 triliun dan liabilitas jangka pendek jauh melampaui aset lancarnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Desember 2026",
   "isoDate": "2026-12-12T20:08:39",
@@ -19071,20 +19422,30 @@ var ARTICLES = [
   "emiten": "BTEL",
   "tags": [
    "BTEL",
-   "Bakrie Telecom",
-   "opini audit",
+   "defisiensi modal",
+   "laporan keuangan interim",
    "kelangsungan usaha"
   ],
   "body": [
-   "Auditor independen Heliantono & Rekan memberikan opini wajar dengan pengecualian atas laporan keuangan konsolidasian Bakrie Telecom Tbk (BTEL) untuk tahun buku 2025, dengan partner penandatangan Jansen yang sudah menjabat tiga tahun. Pengecualian itu muncul karena BTEL dinilai belum mengakui secara memadai liabilitas Pajak Penghasilan Pasal 26 atas bunga utang dana hasil wesel senior kepada Bakrie Telecom Pte. Ltd. (BTPL), menyusul kesepakatan bahwa bunga atas porsi tunai utang tersebut baru dibayarkan bersamaan dengan jatuh tempo akhir pembayaran pokoknya. Auditor menyebut kondisi ini membuat liabilitas dan beban pajak perusahaan berpotensi tercatat lebih rendah dari seharusnya.",
-   "Laporan auditor juga mencantumkan paragraf ketidakpastian material terkait kelangsungan usaha. Per 31 Desember 2025, BTEL dan entitas anak mencatat total aset hanya Rp63,88 miliar, sementara total liabilitas mencapai Rp6,04 triliun, membuat perusahaan mengalami defisiensi modal Rp5,97 triliun. Dari total liabilitas itu, Rp5,16 triliun merupakan utang yang diselesaikan melalui skema Penundaan Kewajiban Pembayaran Utang (PKPU), termasuk utang penerbitan wesel senior sebesar Rp1,38 triliun yang pelunasannya mengacu pada perjanjian perdamaian PKPU yang dihomologasi pada 9 Desember 2014 dan diakui oleh pengadilan kepailitan New York. Sisanya, Rp822,19 miliar, adalah liabilitas jangka pendek yang melampaui aset lancar perusahaan sebesar Rp777,64 miliar, dan Catatan 35 laporan ini juga mengungkap adanya sanksi dari OJK dan Bursa Efek Indonesia atas keterlambatan penyampaian laporan keuangan BTEL.",
-   "Auditor juga menyoroti dua hal audit utama. Pertama, pendapatan dari jasa layanan dan pemakaian alat pemancar multipleksing (MUX) sebesar Rp87,57 miliar, yang menyumbang 79,29 persen dari total pendapatan usaha konsolidasian BTEL, sebagian besar berasal dari transaksi dengan pihak berelasi dalam Kelompok Usaha Bakrie. Kedua, piutang usaha neto BTEL sebesar Rp41,62 miliar, atau 65,15 persen dari total aset perusahaan, setelah dikurangi penyisihan kerugian kredit ekspektasian Rp82,15 miliar, dengan mayoritas piutang pihak berelasi juga berasal dari entitas Kelompok Usaha Bakrie. Dari dua anak usaha BTEL, PT Bakrie Connectivity sudah tidak beroperasi dengan aset tersisa Rp37 juta, sementara PT Anugerah Andalan Investama, yang 99,8 persen sahamnya dimiliki BTEL, masih tercatat aktif dengan aset Rp17,39 miliar."
+   "Bakrie Telecom Tbk (BTEL) menyampaikan laporan keuangan interim yang tidak diaudit untuk periode tiga bulan yang berakhir 31 Maret 2026. Perusahaan mencatat laba bersih Rp4,47 miliar pada kuartal pertama tahun ini, berbalik dari kondisi rugi bersih yang diatribusikan ke pemilik entitas induk pada periode sama tahun lalu. Dengan tambahan laba itu, defisiensi modal atau ekuitas negatif BTEL menyempit tipis menjadi Rp5,967 triliun per akhir Maret 2026, dari Rp5,972 triliun per akhir Desember 2025.",
+   "Meski ekuitas sedikit membaik, posisi likuiditas BTEL tetap tertekan. Kas dan setara kas perusahaan hanya Rp2,15 miliar, sementara liabilitas jangka pendek mencapai Rp824,69 miliar, jauh di atas total aset lancar yang cuma Rp53,88 miliar. Total aset BTEL secara keseluruhan tercatat Rp72,73 miliar, sedangkan total liabilitas mencapai Rp6,04 triliun, hampir seluruhnya berasal dari liabilitas jangka panjang Rp5,16 triliun yang penyelesaiannya mengacu pada skema Penundaan Kewajiban Pembayaran Utang (PKPU) yang dihomologasi pada 2014.",
+   "Angka-angka ini melanjutkan gambaran yang sudah diungkap auditor independen Heliantono & Rekan atas laporan keuangan tahunan 2025 BTEL, yang memberi opini wajar dengan pengecualian sekaligus meragukan kelangsungan usaha perusahaan. Pengecualian auditor saat itu muncul karena BTEL dinilai belum mengakui secara memadai liabilitas Pajak Penghasilan Pasal 26 atas bunga utang wesel senior kepada Bakrie Telecom Pte. Ltd., sehingga liabilitas dan beban pajak berpotensi tercatat lebih rendah dari semestinya. Laporan interim kuartal pertama ini sendiri tidak diaudit, sehingga tidak memuat opini auditor atau pembaruan atas status keraguan kelangsungan usaha tersebut.",
+   "Dari sisi anak usaha, struktur BTEL tidak berubah. PT Bakrie Connectivity, yang sudah tidak beroperasi, masih mencatat aset tersisa Rp37 juta, sementara PT Anugerah Andalan Investama, yang 99,8 persen sahamnya dimiliki BTEL, tetap aktif dengan aset Rp17,39 miliar."
   ],
   "fotoAdegan": "A telecommunications tower with cables and antennas standing in an empty lot under a cloudy afternoon sky in Jakarta.",
-  "takeaway": "Laporan ini negatif bagi pemegang saham BTEL, karena auditor menyatakan keraguan material atas kelangsungan usaha perusahaan sekaligus memberi opini wajar dengan pengecualian atas potensi utang pajak yang belum tercatat penuh. Pos yang paling tersentuh adalah ekuitas, yang sudah negatif Rp5,97 triliun, artinya total utang BTEL jauh melampaui total asetnya, kondisi yang disebut defisiensi modal. Likuiditas perusahaan juga tertekan karena liabilitas yang wajib dibayar dalam setahun jauh lebih besar dari aset lancarnya, sehingga arus kas jangka pendeknya rawan seret. Opini wajar dengan pengecualian sendiri berarti auditor menilai laporan keuangan secara umum bisa dipercaya, kecuali untuk satu masalah spesifik, yaitu potensi utang pajak bunga wesel senior ke Bakrie Telecom Pte. Ltd. yang belum diakui penuh. Yang perlu dipantau selanjutnya adalah realisasi rencana aksi manajemen yang disebut dalam catatan 35 laporan keuangan untuk menjaga kelangsungan usaha, serta kelanjutan sanksi OJK dan Bursa Efek Indonesia atas keterlambatan penyampaian laporan ini, meski dokumen tidak menyebutkan tenggat waktu pastinya.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan ini netral bagi pemegang saham BTEL: laba Rp4,47 miliar pada kuartal pertama 2026 memang nyata, tapi besarnya hanya sepersekian persen dari defisiensi modal Rp5,97 triliun, sehingga terlalu kecil untuk disebut perbaikan fundamental. Pos yang paling relevan dipantau adalah ekuitas, yang menunjukkan seberapa jauh total utang BTEL melampaui total asetnya, dan likuiditas jangka pendek, yang mengukur apakah perusahaan punya cukup uang tunai dan aset cair untuk membayar kewajiban yang jatuh tempo dalam setahun. Di laporan ini liabilitas jangka pendek Rp824,69 miliar masih jauh melampaui aset lancar Rp53,88 miliar, dengan kas di tangan cuma Rp2,15 miliar, sehingga kemampuan bayar jangka pendek BTEL tetap rawan seret. Yang perlu dipantau berikutnya adalah apakah tren laba kuartalan ini berlanjut pada laporan interim selanjutnya, serta apakah auditor independen kembali mempertahankan opini wajar dengan pengecualian dan keraguan atas kelangsungan usaha BTEL saat laporan keuangan tahunan 2026 diterbitkan nanti.",
+  "sentimen": "netral",
   "peristiwa": "lapkeu",
-  "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan"
+  "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T20:58:40",
+    "ringkas": "Defisiensi modal BTEL menyempit tipis ke Rp5,97 triliun pada Maret 2026 setelah laba Rp4,47 miliar, likuiditas jangka pendek tetap tertekan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-bfe6a188-1368-435d-a9c3-5ee1277b846f-1/FinancialStatement-2026-I-BTEL.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   }
+  ],
+  "diperbarui": "2026-12-28T20:58:40"
  },
  {
   "slug": "winr-didenda-ojk-rp650-juta-transaksi-afiliasi-tak-dilaporkan",
@@ -63558,8 +63919,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-womf-batal-digelar-agenda-perubahan-direksi-tertunda",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB WOMF 22 Desember: [Agenda] Ganti Direksi, Ubah Anggaran Dasar",
-  "deck": "Pemanggilan resmi RUPSLB WOMF terbit 30 November, mengungkap agenda yang sebelumnya dirahasiakan: pergantian direksi-komisaris dan perubahan Anggaran Dasar soal klasifikasi usaha. Rapat tetap 22 Desember 2026.",
+  "title": "RUPSLB WOMF 22 Desember: [Direksi] Paulus Jadi Presiden Direktur",
+  "deck": "RUPSLB WOM Finance (WOMF) pada 22 Desember 2026 menyetujui promosi Paulus Cholot Janala menjadi Presiden Direktur dan mengangkat Johan Halim sebagai direktur baru, menunggu persetujuan OJK.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T14:53:46",
@@ -63569,17 +63930,17 @@ var ARTICLES = [
   "tags": [
    "WOMF",
    "RUPSLB",
-   "tata kelola",
-   "pergantian direksi"
+   "Direksi",
+   "Tata Kelola"
   ],
   "body": [
-   "PT Wahana Ottomitra Multiartha Tbk (WOMF) resmi menerbitkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 30 November 2026, lewat surat bernomor 1329/XI/DIR-WOM/2026. Pemanggilan ini sekaligus mengungkap agenda resmi yang sebelumnya belum diketahui publik, yaitu perubahan susunan direksi dan komisaris perseroan, serta persetujuan perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha, untuk menyesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025.",
-   "Rencana RUPSLB ini sempat tertunda dari rencana awal 19 Juni 2026, lalu dibatalkan total lewat surat bernomor 681/X/ICS/2026. Perseroan kemudian menjadwalkan ulang RUPSLB pada 22 Desember 2026 lewat surat 13 November 2026, tetapi saat itu agenda resminya belum diumumkan, sehingga belum jelas apakah rencana pergantian direksi akan diajukan kembali. Pemanggilan terbaru ini menjawab ketidakjelasan tersebut.",
-   "RUPSLB akan digelar Selasa, 22 Desember 2026, pukul 10.00 WIB, di Function Room, Sentral Senayan III, Jakarta. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham pada 27 November 2026, pukul 16.00 WIB. Perseroan tidak mengirim undangan terpisah dan menganggap pemanggilan ini sebagai undangan resmi.",
-   "Perseroan merekomendasikan pemegang saham memberi kuasa elektronik lewat sistem eASY.KSEI, yang bisa dilakukan sejak tanggal pemanggilan ini hingga selambat-lambatnya satu hari kerja sebelum rapat, pukul 12.00 WIB. Riwayat hidup calon anggota direksi belum diumumkan dalam dokumen ini, perseroan hanya menyebut dokumen tersebut tersedia di situs resmi www.wom.co.id."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Wahana Ottomitra Multiartha Tbk (WOMF) yang digelar Selasa, 22 Desember 2026, resmi menyetujui perubahan susunan direksi. Ir. Paulus Cholot Janala, yang sebelumnya menjabat Direktur, dipromosikan menjadi Presiden Direktur perseroan. Perseroan juga mengangkat Johan Halim, S.E. sebagai direktur baru. Kedua keputusan ini disetujui bulat oleh pemegang saham yang hadir: 3.241.263.392 saham atau 99,99 persen menyatakan setuju secara tegas, 212.314 saham atau 0,01 persen abstain, dan tidak ada yang menolak. Karena Anggaran Dasar WOMF menghitung suara abstain searah dengan suara mayoritas, total suara setuju menjadi 3.241.475.706 saham, atau 100 persen dari seluruh saham yang hadir dalam rapat.",
+   "Promosi Paulus Cholot Janala tidak langsung berlaku penuh. Jabatannya sebagai Presiden Direktur baru efektif setelah mendapat persetujuan Otoritas Jasa Keuangan (OJK), lembaga yang mengawasi sektor jasa keuangan termasuk perusahaan pembiayaan seperti WOM Finance. Selama persetujuan itu belum turun, ia tetap menjabat sebagai Direktur biasa. Jika OJK menolak pengangkatannya sebagai Presiden Direktur, ia tetap menjabat Direktur hingga RUPS Tahunan 2029. Johan Halim, sebaliknya, langsung menjabat sebagai Direktur sejak rapat ditutup, juga hingga RUPS Tahunan 2029. Dengan keputusan ini, susunan direksi WOM Finance menjadi: Paulus Cholot Janala (Presiden Direktur), Cincin Lisa Hadi (Direktur), Hendrik Progo (Direktur), dan Johan Halim (Direktur).",
+   "Agenda kedua rapat, yaitu perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha, juga disetujui dengan tingkat persetujuan yang sama persis seperti agenda pertama. Perubahan ini menyesuaikan kegiatan usaha WOM Finance dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, yang menjadi syarat administratif untuk mengurus perizinan lewat sistem perizinan berusaha daring pemerintah. Perubahan ini tidak mengubah lini bisnis inti perseroan sebagai perusahaan pembiayaan.",
+   "RUPSLB ini dihadiri pemegang saham yang mewakili 3.241.475.706 saham, atau 93,11 persen dari total 3.481.481.480 saham perseroan yang beredar, sehingga kuorum terpenuhi. Susunan Dewan Komisaris WOM Finance, yaitu Steffano Ridwan sebagai Presiden Komisaris, serta Sarastri Baskoro, Thilagavathy Nadason, Rallyati Arianto Wibowo, dan Taufik Aulia sebagai komisaris, tidak berubah lewat rapat ini. Rencana RUPSLB ini sempat tertunda dari jadwal awal Juni 2026 dan sempat dibatalkan total, sebelum akhirnya dijadwalkan ulang dan dipanggil secara resmi pada 30 November 2026 dengan agenda pergantian direksi dan perubahan Anggaran Dasar yang akhirnya disahkan dalam rapat ini."
   ],
   "fotoAdegan": "Empty modern corporate boardroom with rows of vacant chairs around a long table, soft morning light through glass windows",
-  "takeaway": "Pengumuman ini netral karena baru mengungkap agenda rapat, bukan keputusan akhir, dan tidak memuat angka keuangan apa pun. Pos yang tersentuh adalah tata kelola perusahaan, bukan laporan keuangan seperti ekuitas atau laba per saham: pergantian direksi dan komisaris penting bagi investor karena merekalah yang menentukan arah strategi perusahaan ke depan, sementara perubahan Pasal 3 Anggaran Dasar soal klasifikasi usaha sifatnya administratif untuk menyesuaikan kode baku lapangan usaha terbaru, tanpa mengubah bisnis inti WOM Finance. Perseroan belum mengungkap siapa calon direksi atau komisaris baru, hanya menyebut riwayat hidupnya tersedia di situs resmi perusahaan. Yang perlu dipantau adalah hasil pemungutan suara pada pelaksanaan RUPSLB 22 Desember 2026, serta batas pemberian kuasa elektronik lewat eASY.KSEI yang berakhir satu hari kerja sebelum rapat tersebut.",
+  "takeaway": "Hasil RUPSLB ini netral bagi WOM Finance, karena yang terjadi adalah promosi internal pejabat lama ke kursi Presiden Direktur dan penambahan satu direktur baru, bukan rombakan manajemen yang mengubah arah strategi secara mendadak, dan tidak ada angka keuangan yang berubah lewat keputusan ini. Yang tersentuh murni pos tata kelola perusahaan, bukan laporan keuangan seperti ekuitas, arus kas, atau laba per saham, karena pergantian direksi memengaruhi siapa yang mengambil keputusan bisnis, bukan posisi kas atau utang perseroan. Satu syarat penting yang perlu dicatat: promosi Paulus Cholot Janala sebagai Presiden Direktur baru berlaku efektif setelah mendapat persetujuan Otoritas Jasa Keuangan (OJK), lembaga pengawas sektor keuangan, sementara sebelum itu ia tetap menjabat sebagai Direktur biasa. Perubahan Pasal 3 Anggaran Dasar soal klasifikasi usaha juga disetujui, tetapi sifatnya administratif mengikuti kode baku usaha terbaru dan tidak mengubah lini bisnis WOM Finance. Yang perlu dipantau selanjutnya adalah terbitnya persetujuan OJK atas pengangkatan Presiden Direktur baru, karena dokumen ini belum menyebut tanggal pasti kapan persetujuan itu akan keluar.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pembatalan Rapat Umum Pemegang Saham Luar Biasa",
@@ -63595,9 +63956,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB WOMF mengungkap agenda pergantian direksi-komisaris dan perubahan Anggaran Dasar soal klasifikasi usaha, untuk rapat 22 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WOMF_E002_17b4a4da-f36f-4905-858e-1e575bc8e11f-20261130191040.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-28T17:51:02",
+    "ringkas": "RUPSLB WOMF menyetujui promosi Paulus Cholot Janala jadi Presiden Direktur dan mengangkat Johan Halim sebagai direktur baru, menunggu persetujuan OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WOMF_E013_063d3e6b-8d04-4a50-b71d-2755a5da73b7-20261228175104.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-30T19:10:39",
+  "diperbarui": "2026-12-28T17:51:02",
   "jadwal": [
    {
     "tanggal": "2026-11-27",
@@ -63613,7 +63980,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-22",
-    "acara": "Pelaksanaan RUPSLB WOMF"
+    "acara": "RUPSLB terlaksana, direksi baru disahkan"
    }
   ]
  },

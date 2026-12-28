@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "laba-timah-melonjak-584-antam-tertinggi-rp9-66-t",
+  "category": "BUMN",
+  "title": "Laba Timah [Melonjak] 584%, Antam Tertinggi Rp9,66 T",
+  "deck": "Kinerja emiten tambang BUMN seperti Antam dan Timah menguat sepanjang sembilan bulan pertama 2026, ditopang kenaikan harga komoditas dan aktivitas produksi.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/laba-timah-melonjak-584-antam-tertinggi-rp9-66-t.jpg",
+  "imageV": "my7mhjpy",
+  "tags": [
+   "pertambangan",
+   "antam",
+   "timah",
+   "bumn"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485958-kinerja-keuangan-emiten-tambang-nasional-menguat-profitabilitas-melonjak"
+ },
+ {
   "slug": "rupslb-meja-3-feb-2027-rights-issue-danai-akuisisi-tambang-rp1-2-t",
   "category": "Aksi Korporasi",
   "title": "RUPSLB MEJA 3 Feb 2027: [Rights Issue] Danai Akuisisi Tambang Rp1,2 T",
@@ -19,6 +36,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E019_aa118389-9d44-4074-93fe-08c644b894dd-20261228233902.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "konsumsi-avtur-naik-3-3-selama-libur-nataru",
+  "category": "Energi",
+  "title": "Konsumsi [Avtur] Naik 3,3% Selama Libur Nataru",
+  "deck": "Pertamina Patra Niaga catat kenaikan konsumsi bensin dan avtur selama libur Natal, sementara konsumsi solar justru turun akibat pembatasan truk.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/konsumsi-avtur-naik-3-3-selama-libur-nataru.jpg",
+  "imageV": "my7mhk4x",
+  "tags": [
+   "pertamina",
+   "bbm",
+   "avtur",
+   "nataru"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485955-pola-konsumsi-bbm-berubah-saat-nataru-pertamina-patra-niaga-pastikan-stok-aman"
  },
  {
   "slug": "csmi-jawab-bursa-going-concern-diakui-ekuitas-rp2-92-m",
@@ -6494,40 +6528,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BMAS_E025A_28241b5c-5b83-4187-9562-8256c9e3bad7-20261216225924.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia",
-  "category": "Energi",
-  "title": "Tambang Batu Bara Kecil Incar Pasar [Ekspor] ke Asia",
-  "deck": "Program swasta menargetkan serapan awal 60 juta ton batu bara dari tambang kecil-menengah senilai Rp110 triliun per tahun, di tengah menyusutnya jumlah izin tambang aktif.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia.jpg",
-  "imageV": "mxqg7yx9",
-  "tags": [
-   "batu bara",
-   "tambang kecil",
-   "ekspor",
-   "izin tambang"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484094-upaya-perluas-jangkauan-pasar-internasional-batu-bara-bagi-pertambangan-kecil"
- },
- {
-  "slug": "kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data",
-  "category": "Bisnis",
-  "title": "Kemendag-Ditjen Bea Cukai Teken Kerja Sama [Integrasi] Data",
-  "deck": "Kementerian Perdagangan dan Ditjen Bea Cukai menandatangani kerja sama lima tahun untuk mempertukarkan data ekspor, impor, dan asal barang lewat sistem INSW.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data.jpg",
-  "imageV": "mxqb2csu",
-  "tags": [
-   "Kemendag",
-   "Bea Cukai",
-   "ekspor impor",
-   "INSW"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/integrasi-data-ditjen-daglu-ditjen-bea-dan-cukai-optimalkan-perdagangan-luar-negeri",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

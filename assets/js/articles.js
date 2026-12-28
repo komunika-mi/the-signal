@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "laba-timah-melonjak-584-antam-tertinggi-rp9-66-t",
+  "category": "BUMN",
+  "title": "Laba Timah [Melonjak] 584%, Antam Tertinggi Rp9,66 T",
+  "deck": "Kinerja emiten tambang BUMN seperti Antam dan Timah menguat sepanjang sembilan bulan pertama 2026, ditopang kenaikan harga komoditas dan aktivitas produksi.",
+  "image": "assets/img/laba-timah-melonjak-584-antam-tertinggi-rp9-66-t.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T23:44:26+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485958-kinerja-keuangan-emiten-tambang-nasional-menguat-profitabilitas-melonjak",
+  "tags": [
+   "pertambangan",
+   "antam",
+   "timah",
+   "bumn"
+  ],
+  "body": [
+   "Sejumlah emiten pertambangan milik negara di bawah holding MIND ID membukukan kinerja keuangan yang menguat sepanjang sembilan bulan pertama 2026. Perbaikan ini penting dicermati karena mencerminkan kondisi riil industri tambang nasional, bukan sekadar sentimen pasar, dan menyangkut perusahaan yang sahamnya banyak dipegang publik serta menyerap tenaga kerja di daerah tambang.",
+   "Dari sisi nilai laba, PT Aneka Tambang Tbk (ANTAM) mencatatkan perolehan terbesar di antara emiten MIND ID, yakni Rp9,66 triliun. Sementara PT Timah Tbk (TINS) justru mencatatkan laju pertumbuhan laba paling tinggi, melonjak 584 persen dibanding periode yang sama tahun lalu. Pendapatan usaha Timah ikut melesat 144 persen secara tahunan, dari Rp6,61 triliun pada sembilan bulan pertama 2025 menjadi Rp16,15 triliun pada periode yang sama di 2026.",
+   "Senior Researcher Manager CORE Indonesia, Muhammad Ishak Razak, menilai perbaikan kinerja ini ditopang oleh pengelolaan biaya operasional yang lebih ketat, optimalisasi produksi, dan integrasi bisnis yang membaik, yang kemudian mendapat momentum tambahan dari kenaikan harga komoditas di pasar global. Ia menyoroti pencapaian Timah sebagai yang paling menonjol karena produksi bijih timah perusahaan dalam sembilan bulan terakhir sudah melampaui total produksi sepanjang tahun 2025.",
+   "Menurut Ishak, hal itu menunjukkan pertumbuhan Timah lebih banyak digerakkan oleh ekspansi aktivitas operasional yang nyata, bukan semata terbantu kenaikan harga. Ia menyebut kinerja Timah sebagai gambaran yang paling mendekati pertumbuhan ekonomi riil dibanding emiten MIND ID lainnya, karena ditopang oleh penambahan volume produksi yang benar-benar terjadi di lapangan."
+  ],
+  "fotoAdegan": "A tin ore dredging boat working on a muddy river in Bangka Belitung, workers operating machinery, overcast tropical sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/28/6b3290cf82283-ilustrasi-pertambangan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan cuma laba yang naik, tapi dari mana laba itu berasal. Laba bersih Timah melonjak 584 persen dengan pendapatan naik 144 persen menjadi Rp16,15 triliun, dan menurut periset CORE Indonesia, produksi bijih timah dalam sembilan bulan ini sudah melampaui total produksi sepanjang 2025. Artinya sebagian besar kenaikan laba Timah datang dari volume produksi yang benar-benar bertambah di lapangan, bukan semata dari harga komoditas yang sedang membaik di pasar global. Yang terdampak langsung adalah pemegang saham Antam dan Timah selaku perusahaan negara, pekerja di kedua perusahaan, serta daerah penghasil timah yang denyut ekonominya mengikuti ritme produksi tambang. Kombinasi kenaikan produksi riil dan harga yang masih baik ini mengarah ke pemulihan kinerja tambang BUMN yang fondasinya lebih dari sekadar faktor harga sesaat, dan itu akan lebih terkonfirmasi lewat laporan kinerja penuh tahun 2026 yang biasanya terbit sekitar Maret 2027.",
+  "imageV": "my7mhjpy"
+ },
+ {
   "slug": "rupslb-meja-3-feb-2027-rights-issue-danai-akuisisi-tambang-rp1-2-t",
   "category": "Aksi Korporasi",
   "title": "RUPSLB MEJA 3 Feb 2027: [Rights Issue] Danai Akuisisi Tambang Rp1,2 T",
@@ -36,6 +63,33 @@ var ARTICLES = [
     "acara": "RUPSLB persetujuan rights issue dan akuisisi 45% saham TCP"
    }
   ]
+ },
+ {
+  "slug": "konsumsi-avtur-naik-3-3-selama-libur-nataru",
+  "category": "Energi",
+  "title": "Konsumsi [Avtur] Naik 3,3% Selama Libur Nataru",
+  "deck": "Pertamina Patra Niaga catat kenaikan konsumsi bensin dan avtur selama libur Natal, sementara konsumsi solar justru turun akibat pembatasan truk.",
+  "image": "assets/img/konsumsi-avtur-naik-3-3-selama-libur-nataru.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T23:30:27+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485955-pola-konsumsi-bbm-berubah-saat-nataru-pertamina-patra-niaga-pastikan-stok-aman",
+  "tags": [
+   "pertamina",
+   "bbm",
+   "avtur",
+   "nataru"
+  ],
+  "body": [
+   "PT Pertamina Patra Niaga mencatat perubahan pola konsumsi bahan bakar selama libur Natal 2026, seiring tingginya mobilitas masyarakat di jalur darat maupun udara. Perusahaan menyatakan distribusi bahan bakar minyak dan avtur tetap terjaga untuk melayani kebutuhan masyarakat selama periode libur akhir tahun ini.",
+   "Berdasarkan data operasional 23 sampai 27 Desember 2026, konsumsi harian bensin naik 0,8 persen menjadi 105.029 kiloliter per hari dibandingkan hari biasa. Kenaikan lebih besar terjadi pada avtur, bahan bakar pesawat, yang naik 3,3 persen menjadi 13.195 kiloliter per hari. Sebaliknya, konsumsi solar turun 12,7 persen menjadi 51.718 kiloliter per hari, karena aktivitas logistik berkurang dan ada pembatasan operasional truk angkutan barang berat selama libur.",
+   "VP Corporate Communication Pertamina Patra Niaga, Kitty Andhora, mengatakan perusahaan terus memantau perubahan kebutuhan energi di lapangan untuk merespons pergeseran pola mobilitas masyarakat. Ia menyebut pemantauan ini juga untuk mengantisipasi lonjakan mobilitas menjelang libur Tahun Baru.",
+   "Untuk menjaga keterjangkauan bahan bakar, Pertamina menyiagakan layanan tambahan di titik strategis seperti rest area, jalur wisata, dan jalur mudik. Layanan itu meliputi SPBU Modular, Kios BBM kemasan, layanan antar Motorist atau Pertamina Delivery Service, SPBU Kantong, serta Serambi MyPertamina sebagai tempat istirahat pengendara."
+  ],
+  "fotoAdegan": "Fuel truck refueling a modular gas station kiosk at a highway rest area at night, travelers' cars queuing nearby",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/28/6b328de4a30d5-ilustrasi-libur-nataru-pertamina-patra-niaga-catat-lonjakan-konsumsi-bbm-dan-avtur-pastikan-distribusi-tetap-lancar_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah adalah arah konsumsi energi, bukan jumlah pemakaian secara umum. Bensin dan avtur naik karena orang bepergian untuk liburan, sementara solar turun karena truk barang besar dibatasi beroperasi selama libur Natal. Pihak yang terdampak langsung adalah pengendara pribadi dan penumpang pesawat yang memakai lebih banyak bahan bakar, serta pelaku usaha logistik dan angkutan barang yang harus menyesuaikan jadwal kirim akibat pembatasan truk. Pola ini biasa terjadi tiap musim libur panjang, jadi belum tentu jadi tren baru. Yang akan menentukan apakah lonjakan ini berlanjut atau mereda adalah data konsumsi periode libur Tahun Baru, yang menurut perusahaan sedang disiapkan mengingat puncak arus balik biasanya jatuh di awal Januari.",
+  "imageV": "my7mhk4x"
  },
  {
   "slug": "csmi-jawab-bursa-going-concern-diakui-ekuitas-rp2-92-m",
@@ -838,7 +892,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang dipakai di sini, pertumbuhan 7,97 persen dan realisasi investasi Rp59,7 triliun, adalah data triwulan III yang berakhir September 2026, padahal rilis ini baru disampaikan akhir Desember. Artinya hasil investasi penuh sepanjang tahun, termasuk apakah sisa target sekitar Rp10,3 triliun dari total Rp70 triliun berhasil dikejar, belum diketahui dan baru akan terlihat dari data realisasi tahunan yang biasanya diumumkan pemerintah pada awal tahun berikutnya. Yang menarik justru langkah di luar angka: penempatan deputi baru yang khusus mengurus lahan, pesisir, dan reklamasi, dibarengi permintaan agar Badan Pengusahaan Batam mengantisipasi gesekan di lapangan, menunjukkan pemerintah menyadari bahwa percepatan investasi berisiko bersinggungan dengan urusan lahan dan pesisir warga setempat. Pembaca yang ingin tahu apakah antisipasi ini berhasil bisa memperhatikan laporan sengketa lahan atau reklamasi di Batam pada bulan-bulan mendatang, serta angka realisasi investasi akhir tahun begitu dirilis.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "rupslb-meja-3-feb-2027-dps-11-jan-agenda-right-issue-tambang",

@@ -3,6 +3,95 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-tron-31-des-pendapatan-rp68-m-vs-target-rp287-9-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose TRON 31 Des: [Pendapatan] Rp68 M vs Target Rp287,9 M",
+  "deck": "Materi public expose TRON menyebut pendapatan Januari-September 2026 baru Rp68,0 miliar dari target setahun Rp287,9 miliar, sambil menjajaki kemitraan swap baterai dengan Aulton dan VKTR.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T14:24:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TRON_E003_d23bb38c-65c1-4a63-b831-46e95630baa4-20261228142415.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRON",
+  "tags": [
+   "TRON",
+   "public expose",
+   "swap baterai",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Teknologi Karya Digital Nusa Tbk (TRON) menyampaikan materi paparan publik tahunan untuk acara yang dijadwalkan 31 Desember 2026. Dalam materi itu, perusahaan mengakui pendapatan kumulatif Januari-September 2026 baru mencapai Rp68,0 miliar, jauh dari proyeksi pendapatan setahun penuh 2026 sebesar Rp287,9 miliar. Perseroan menyebut langkah mitigasinya adalah memprioritaskan penyelesaian proyek dan penagihan sesuai tahapan kontrak serta mengendalikan biaya dan arus kas.",
+   "Dari sisi laba, TRON mencatat perbaikan dibanding tahun lalu. Laba bersih Januari-September 2026 sebesar Rp542 juta, berbalik dari rugi Rp31,59 miliar pada periode sama 2025. Laba kotor periode berjalan juga melonjak 201,9 persen menjadi Rp13,1 miliar, dan EBITDA berbalik positif Rp12,77 miliar dari minus Rp14,52 miliar setahun sebelumnya. Meski begitu, sepanjang tahun 2025 perusahaan masih mencatat rugi bersih Rp36,81 miliar, sehingga ekuitas turun dari Rp219,74 miliar pada akhir 2024 menjadi Rp183,20 miliar pada akhir 2025, dengan ROE minus 20,09 persen.",
+   "Perseroan juga memaparkan transformasi bisnis dari basis proyek pemerintah (B2G) menjadi fokus korporasi (B2B), dengan jaringan klien dan mitra yang tumbuh dari 200-an menjadi lebih dari 300. Di lini energi terbarukan, TRON menjalin kerja sama dengan Aulton, mitra internasional berpengalaman lebih dari 20 tahun di teknologi pertukaran baterai (battery swap), yang sudah pada tahap nota kesepahaman (MoU) dengan rencana kepemilikan 80 persen. Perseroan juga menjalin kerja sama joint venture dengan VKTR untuk kendaraan komersial listrik dan integrasi telematika. Materi turut menyebut rencana pembentukan badan usaha baru dengan porsi kepemilikan 79,5 persen di PT Dewata Orbit Raya.",
+   "Soal struktur pemegang saham, materi menyebut PT Teknologi Karya Digital Nusa dikuasai Danai Karya Nusa Investama (DKNI) sebesar 59,03 persen, disusul publik 40,82 persen, serta Direktur Utama David Santoso dan Rudy Budiman Setiawan masing-masing memegang 0,11 persen dan 0,04 persen."
+  ],
+  "fotoAdegan": "Electric commercial vans parked at a battery swap station, workers checking battery packs, overcast urban Indonesian street",
+  "takeaway": "Laporan ini netral: ada perbaikan nyata di sisi laba, tapi pendapatan yang baru separuh dari target tahunan tetap jadi catatan merah yang diakui sendiri oleh perusahaan. Yang tersentuh adalah laba bersih dan ekuitas, dua pos yang menunjukkan kesehatan keuntungan perusahaan; laba sempat rugi besar sepanjang 2025 sehingga modal pemegang saham (ekuitas) ikut tergerus, dan baru di sembilan bulan pertama 2026 angkanya kembali positif meski masih tipis. Pelaku pasar biasanya menimbang apakah pemulihan tipis ini bisa dipertahankan atau justru rapuh kalau proyek dan penagihan molor. Yang perlu dipantau berikutnya adalah realisasi pendapatan kuartal keempat 2026 untuk mengejar target Rp287,9 miliar, serta kelanjutan kerja sama swap baterai dengan Aulton menuju kepemilikan 80 persen dan progres joint venture dengan VKTR. Acara Public Expose sendiri berlangsung 31 Desember 2026, saat manajemen biasanya menjawab pertanyaan investor soal kedua hal ini secara langsung.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-ades-16-desember-stock-split-1-10-dan-komisaris-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ADES 16 Desember: [Stock Split] 1:10 dan Komisaris Baru",
+  "deck": "RUPSLB ADES menyetujui stock split rasio 1:10 dan pergantian Presiden Komisaris menjadi Julianto, efektif 16 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T14:18:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ADES_E036_5d5f3fa2-a062-4aeb-b289-d1bd4473dce6-20261228141820.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADES",
+  "tags": [
+   "ADES",
+   "stock split",
+   "RUPSLB",
+   "komisaris"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Akasha Wira International Tbk (ADES) yang digelar Rabu, 16 Desember 2026 menyetujui dua agenda: perubahan susunan Dewan Komisaris dan pemecahan nilai nominal saham (stock split) dengan rasio 1:10. Hanjaya Limanto mengundurkan diri dari jabatan Presiden Komisaris dan diberikan pembebasan tanggung jawab penuh atas tindakan pengawasannya selama menjabat. Posisinya digantikan oleh Julianto yang kini menjabat Presiden Komisaris merangkap Komisaris Independen. Rudy Hidayat tetap menjabat sebagai Komisaris, sementara Alef Theria diangkat sebagai Komisaris baru. Susunan ini berlaku sejak penutupan RUPSLB hingga penutupan RUPS Tahunan 2029. Di jajaran Direksi, Fany Soegiarto tetap menjabat Presiden Direktur dan Hagi Yufantra tetap menjabat Direktur, tanpa perubahan.",
+   "Pada agenda kedua, RUPSLB menyetujui stock split dengan rasio 1:10, setiap satu saham bernilai nominal Rp1.000 akan dipecah menjadi 10 saham bernilai nominal Rp100. Modal dasar Perseroan tetap sebesar Rp2,36 triliun, namun jumlah sahamnya berubah dari 2.359.587.200 menjadi 23.595.872.000 saham. Modal yang telah ditempatkan dan disetor penuh ikut terpecah dari 589.896.800 saham menjadi 5.898.968.000 saham, dengan nilai total tetap Rp589,9 miliar. Direksi diberi wewenang menentukan jadwal dan tata cara pelaksanaan stock split sesuai aturan OJK dan Bursa Efek Indonesia, termasuk menyesuaikan rasio bila diperlukan.",
+   "RUPSLB dihadiri pemegang saham dan kuasanya sebanyak 543.798.913 saham atau 92,1854% dari total 589.896.800 saham berhak suara, berdasarkan daftar pemegang saham per 23 November 2026. Kedua agenda disetujui bulat, 100% suara yang hadir menyetujui tanpa ada suara menolak maupun abstain. Rapat dipimpin oleh Rudy Hidayat selaku Komisaris Perseroan."
+  ],
+  "fotoAdegan": "Workers inspecting rows of bottled mineral water moving along a conveyor belt inside a beverage factory, bright industrial lighting",
+  "takeaway": "Laporan ini netral bagi ADES, karena stock split hanya mengubah jumlah dan harga per saham tanpa menambah modal atau mengubah kinerja perusahaan, sementara pergantian Presiden Komisaris berjalan mulus lewat persetujuan bulat seluruh pemegang saham yang hadir. Yang tersentuh adalah jumlah saham beredar, yang melonjak sepuluh kali lipat dari 589.896.800 menjadi 5.898.968.000 saham, sehingga laba per saham ikut terbagi sepuluh kali lebih kecil meski nilai total kepemilikan tiap investor tidak berubah. Pelaku pasar memperhatikan stock split karena harga saham di layar perdagangan otomatis turun sepersepuluh sehingga terlihat lebih terjangkau dan berpotensi lebih ramai ditransaksikan, meski nilai perusahaan secara keseluruhan tetap sama. Yang perlu dipantau berikutnya adalah jadwal pelaksanaan stock split yang belum ditentukan, karena Direksi baru diberi wewenang menetapkannya sesuai aturan OJK dan Bursa Efek Indonesia.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
+  "slug": "pjbl-pgeo-45-mw-pln-pge-teken-kontrak-cod-desember-2028",
+  "category": "Aksi Korporasi",
+  "title": "[PJBL] PGEO 45 MW: PLN-PGE Teken Kontrak, COD Desember 2028",
+  "deck": "PGE dan PLN menandatangani perjanjian jual beli listrik untuk tambahan 45 MW panas bumi dari Ulubelu dan Lahendong, beroperasi komersial ditargetkan Desember 2028.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T13:54:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PGEO_E019_71a88981-3c6d-4ad7-9e95-f8cc5994a15c-20261228135431.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PGEO",
+  "tags": [
+   "PGEO",
+   "PJBL",
+   "PLN",
+   "panas bumi"
+  ],
+  "body": [
+   "PT Pertamina Geothermal Energy Tbk (PGEO) dan PT PLN (Persero) menandatangani Perjanjian Jual Beli Tenaga Listrik (PJBL) pada Rabu, 23 Desember 2026, untuk tambahan 45 megawatt listrik panas bumi. Perjanjian ini melibatkan dua perusahaan patungan PGE bersama PT PLN Indonesia Geothermal (PLN IGEO), yaitu PT Geothermal Power Indonesia Ulubelu (GEPI Ulubelu) dan PT Geothermal Power Indonesia Lahendong (GEPI Lahendong). Direktur Utama PLN Suroso Isnandar menandatangani PJBL untuk PLTP Ulubelu Bottoming Unit berkapasitas 30 MW bersama Direktur Utama GEPI Ulubelu Edy Sudarmadi, dan untuk PLTP Lahendong Bottoming Unit berkapasitas 15 MW bersama Direktur Utama GEPI Lahendong Budi Wigiarto. Penandatanganan turut disaksikan Direktur Utama Pertamina Simon Aloysius Mantiri, Direktur Transformasi dan Keberlanjutan Bisnis Pertamina Agung Wicaksono, dan Direktur Strategi, Portofolio dan Pengembangan Usaha Pertamina Emma Sri Martini.",
+   "Melalui PJBL ini, PLN akan membeli seluruh listrik yang dihasilkan kedua pembangkit. PLTP Ulubelu Bottoming Unit akan dibangun di Wilayah Kerja Panas Bumi Gunung Way Panas, Kabupaten Tanggamus, Lampung, sedangkan PLTP Lahendong Bottoming Unit di wilayah Lahendong, Kabupaten Minahasa dan Kota Tomohon, Sulawesi Utara. Kedua proyek menggunakan teknologi binary dengan skema co-generation, yakni memanfaatkan air panas (brine) sisa produksi pembangkit panas bumi yang sudah beroperasi untuk menguapkan fluida kerja dan memutar turbin tambahan, tanpa perlu mengebor sumur baru. Kedua pembangkit ditargetkan mencapai operasi komersial pada Desember 2028.",
+   "Kerja sama ini berawal dari Perjanjian Konsorsium PGE dan PT PLN Indonesia Power pada 18 September 2024, yang kemudian ditetapkan PLN sebagai pengembang proyek co-generation pada 19 Agustus 2026. Proyek ini juga menjadi bagian dari Nota Kesepahaman Pertamina dan PLN pada Agustus 2025 yang difasilitasi Danantara Indonesia, mencakup percepatan 19 proyek eksisting dengan total potensi 530 MW. Secara keseluruhan, kerja sama panas bumi Pertamina dan PLN membuka potensi pengembangan hingga 1.130 MW dengan estimasi investasi sampai US$5,4 miliar. Bagi PGE, kedua proyek ini mendukung target kapasitas terpasang 1 gigawatt pada 2028 dan 1,8 gigawatt pada 2034, setelah saat ini perseroan mengoperasikan 727 MW secara mandiri."
+  ],
+  "fotoAdegan": "Steam rising from geothermal pipelines winding through forested hills, with a power plant cooling tower visible at dawn.",
+  "takeaway": "Laporan ini condong positif bagi PGEO karena menambah 45 MW kapasitas dan kepastian pendapatan baru melalui kontrak jual beli listrik dengan PLN, tanpa perlu investasi pengeboran sumur baru sebab listriknya berasal dari panas sisa produksi yang sudah ada. Yang tersentuh di sini adalah kapasitas terpasang dan prospek pendapatan jangka panjang perseroan, bukan laba atau arus kas saat ini, sebab proyek baru menghasilkan listrik setelah beroperasi komersial. PJBL sendiri adalah kontrak jangka panjang di mana PLN berjanji membeli seluruh listrik yang dihasilkan, sehingga memberi kepastian pembeli sebelum pembangkit dibangun. Yang perlu dipantau selanjutnya adalah progres pembangunan kedua pembangkit menuju target operasi komersial pada Desember 2028, serta apakah proyek-proyek serupa dalam kerja sama Pertamina-PLN yang disebut berpotensi hingga 1.130 MW turut terealisasi sesuai jadwal.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya PGE–PLN Teken PJBL 45 MW, Perkuat Kolaborasi Panas Bumi di Ulubelu dan Lahendong"
+ },
+ {
   "slug": "tbms-tanggapi-permintaan-bursa-tak-ada-info-material",
   "category": "Aksi Korporasi",
   "title": "TBMS Tanggapi Permintaan Bursa: [Tak Ada Info Material]",
@@ -54001,8 +54090,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mari-29-desember-dps-pemegang-saham-dicatat-4-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MARI 29 Desember: [Transaksi Material] Jadi Agenda Utama",
-  "deck": "PT Mahaka Radio Integra Tbk (MARI) menerbitkan pemanggilan RUPSLB 29 Desember 2026, mengungkap agenda persetujuan transaksi material dan perubahan anggaran dasar untuk penyesuaian KBLI 2025.",
+  "title": "RUPSLB MARI Ditunda: OJK Minta Klarifikasi [Transaksi Material]",
+  "deck": "PT Mahaka Radio Integra Tbk (MARI) menunda RUPSLB yang sedianya digelar 29 Desember 2026, menyusul permintaan tambahan informasi dari OJK atas rencana transaksi material yang akan dibahas.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T10:09:16",
@@ -54012,17 +54101,17 @@ var ARTICLES = [
   "tags": [
    "MARI",
    "RUPSLB",
-   "Transaksi Material",
-   "Mahaka Radio Integra"
+   "transaksi material",
+   "OJK"
   ],
   "body": [
-   "PT Mahaka Radio Integra Tbk. (MARI) menerbitkan surat pemanggilan resmi untuk Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 7 Desember 2026, yang akhirnya mengungkap dua agenda yang akan dibahas pada 29 Desember 2026. Agenda pertama adalah persetujuan rencana transaksi material, yang menurut penjelasan resmi Perseroan tergolong transaksi dengan nilai lebih dari 10 persen dari total aset perusahaan terbuka yang memiliki ekuitas negatif, mengacu pada Peraturan OJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Agenda kedua adalah perubahan Pasal 3 Anggaran Dasar Perseroan untuk menyesuaikan klasifikasi usaha dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, yang menurut Perseroan bersifat administratif dan bukan perubahan kegiatan usaha. Surat pemanggilan belum merinci nilai transaksi, pihak lawan, maupun objek transaksi material tersebut.",
-   "RUPSLB tetap dijadwalkan pada Selasa, 29 Desember 2026 pukul 10.30 WIB, digelar secara elektronik melalui sistem Electronic General Meeting System KSEI (eASY.KSEI), dengan koordinasi penyelenggara di kantor Perseroan, Menara Imperium Lantai P7, dan tempat pelaksanaan rapat di Menara Imperium Lantai 31, Jakarta. Pemegang saham atau kuasanya wajib menyampaikan deklarasi kehadiran, surat kuasa, dan pilihan suara melalui aplikasi eASY.KSEI paling lambat Senin, 28 Desember 2026 pukul 12.00 WIB, sehari sebelum rapat berlangsung. Perseroan tidak mengirimkan undangan tersendiri kepada pemegang saham, sehingga iklan pemanggilan ini berlaku sebagai undangan resmi, dan materi lengkap RUPSLB dapat diunduh pemegang saham melalui situs web Perseroan.",
-   "Rencana penyelenggaraan RUPSLB ini pertama kali diumumkan Perseroan pada 20 November 2026. Pemegang saham yang berhak hadir atau diwakili dalam rapat ini adalah mereka yang tercatat dalam Daftar Pemegang Saham (DPS) Perseroan pada Jumat, 4 Desember 2026 pukul 16.00 WIB. Saat pengumuman awal itu, agenda RUPSLB belum diketahui publik dan baru terungkap melalui surat pemanggilan resmi ini."
+   "PT Mahaka Radio Integra Tbk. (MARI) menunda pelaksanaan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang sedianya digelar Selasa, 29 Desember 2026 pukul 10.30 WIB secara elektronik melalui eASY.KSEI. Dalam pengumuman resmi tertanggal 28 Desember 2026, Direksi Perseroan menyatakan penundaan ini terjadi karena Otoritas Jasa Keuangan (OJK) masih meminta tambahan informasi dan klarifikasi atas keterbukaan informasi yang disampaikan Perseroan terkait rencana transaksi material. Perseroan belum menetapkan jadwal baru dan baru akan mengumumkannya setelah seluruh informasi yang diminta OJK disampaikan dan dinilai memadai.",
+   "Dua agenda RUPSLB tetap sama seperti yang tercantum dalam surat pemanggilan 7 Desember 2026, yakni persetujuan rencana transaksi material di atas 50 persen dan perubahan Pasal 3 Anggaran Dasar untuk penyesuaian dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025. Perseroan sebelumnya menjelaskan bahwa transaksi material ini tergolong transaksi dengan nilai lebih dari 10 persen dari total aset perusahaan terbuka yang memiliki ekuitas negatif, mengacu pada POJK No. 17/POJK.04/2020, namun nilai transaksi, pihak lawan, dan objek transaksi masih belum diungkap ke publik hingga penundaan ini terbit.",
+   "Rencana penyelenggaraan RUPSLB ini pertama kali diumumkan Perseroan pada 20 November 2026, kemudian ditindaklanjuti dengan surat pemanggilan resmi pada 7 Desember 2026 yang mengungkap kedua agenda tersebut. Dengan penundaan ini, seluruh tahapan yang sebelumnya dijadwalkan, termasuk batas pencatatan pemegang saham berhak hadir dan batas akhir deklarasi kehadiran serta suara elektronik, menjadi tidak berlaku dan akan ditetapkan ulang bersamaan dengan jadwal baru RUPSLB."
   ],
   "fotoAdegan": "Empty radio broadcasting studio with microphones and a mixing console under soft morning light in Jakarta.",
-  "takeaway": "Pemanggilan ini netral bagi investor MARI, sebab baru mengungkap agenda RUPSLB tanpa memberi nilai transaksi, pihak lawan, atau dampak keuangan konkret yang bisa langsung dinilai. Pos yang tersentuh adalah ekuitas, karena penjelasan resmi menyebut transaksi ini masuk kategori transaksi material untuk perusahaan dengan ekuitas negatif, artinya nilai utang dan kewajiban perusahaan melebihi nilai asetnya, sehingga pelaku pasar perlu mencermati apakah transaksi ini memperbaiki atau justru menambah beban struktur modal Perseroan begitu rinciannya terbuka. Yang perlu dipantau berikutnya adalah batas akhir pengajuan kehadiran, kuasa, dan suara elektronik pada 28 Desember 2026 pukul 12.00 WIB, serta keputusan resmi dalam RUPSLB pada 29 Desember 2026 saat pemegang saham menentukan nasib transaksi material dan perubahan anggaran dasar tersebut.",
-  "sentimen": "netral",
+  "takeaway": "Penundaan ini condong negatif bagi pemegang saham MARI, karena rapat yang seharusnya mengesahkan transaksi material justru molor tanpa batas waktu setelah OJK menilai keterbukaan informasi Perseroan belum lengkap. Pos yang tersentuh adalah ekuitas, sebab transaksi ini sejak awal dikategorikan sebagai transaksi material untuk perusahaan dengan ekuitas negatif, artinya kewajiban Perseroan melebihi asetnya, sehingga penundaan ini memperpanjang ketidakpastian soal apakah transaksi tersebut akan memperbaiki atau justru menambah beban struktur modal. Yang perlu dipantau berikutnya adalah terbitnya keterbukaan informasi tambahan yang diminta OJK dan pengumuman jadwal baru RUPSLB, yang menurut Perseroan akan disampaikan sesegera mungkin melalui situs BEI, situs Perseroan, dan aplikasi eASY.KSEI begitu OJK menilai informasi tersebut sudah memadai.",
+  "sentimen": "negatif",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
@@ -54045,9 +54134,15 @@ var ARTICLES = [
     "ringkas": "Agenda RUPSLB MARI 29 Desember terungkap: persetujuan transaksi material dan perubahan anggaran dasar untuk KBLI 2025.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MARI_E002_3781cd3a-f198-4619-a6c1-29f0c5b0721a-20261207092315.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-28T11:06:55",
+    "ringkas": "RUPSLB MARI 29 Desember ditunda tanpa batas waktu karena OJK masih meminta klarifikasi tambahan atas transaksi material.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MARI_E002_553e92c4-d592-43e9-a43d-6930c533d5ac-20261228110657.pdf",
+    "judulIdx": "Pemberitahuan Penundaan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-12-07T09:23:14"
+  "diperbarui": "2026-12-28T11:06:55"
  },
  {
   "slug": "public-expose-bfin-26-november-laba-bersih-9m26-naik-12-5",

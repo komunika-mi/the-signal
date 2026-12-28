@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-tron-31-des-pendapatan-rp68-m-vs-target-rp287-9-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose TRON 31 Des: [Pendapatan] Rp68 M vs Target Rp287,9 M",
+  "deck": "Materi public expose TRON menyebut pendapatan Januari-September 2026 baru Rp68,0 miliar dari target setahun Rp287,9 miliar, sambil menjajaki kemitraan swap baterai dengan Aulton dan VKTR.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRON",
+   "public expose",
+   "swap baterai",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TRON_E003_d23bb38c-65c1-4a63-b831-46e95630baa4-20261228142415.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-ades-16-desember-stock-split-1-10-dan-komisaris-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ADES 16 Desember: [Stock Split] 1:10 dan Komisaris Baru",
+  "deck": "RUPSLB ADES menyetujui stock split rasio 1:10 dan pergantian Presiden Komisaris menjadi Julianto, efektif 16 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADES",
+   "stock split",
+   "RUPSLB",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ADES_E036_5d5f3fa2-a062-4aeb-b289-d1bd4473dce6-20261228141820.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pjbl-pgeo-45-mw-pln-pge-teken-kontrak-cod-desember-2028",
+  "category": "Aksi Korporasi",
+  "title": "[PJBL] PGEO 45 MW: PLN-PGE Teken Kontrak, COD Desember 2028",
+  "deck": "PGE dan PLN menandatangani perjanjian jual beli listrik untuk tambahan 45 MW panas bumi dari Ulubelu dan Lahendong, beroperasi komersial ditargetkan Desember 2028.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PGEO",
+   "PJBL",
+   "PLN",
+   "panas bumi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PGEO_E019_71a88981-3c6d-4ad7-9e95-f8cc5994a15c-20261228135431.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "tbms-tanggapi-permintaan-bursa-tak-ada-info-material",
   "category": "Aksi Korporasi",
   "title": "TBMS Tanggapi Permintaan Bursa: [Tak Ada Info Material]",
@@ -6490,53 +6538,6 @@ var ARTICLES = [
    "Dilusi Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HELI_E023A_5f9b381c-c695-4047-88dc-46a1f9379058-20261216171002.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smcb-vub-teken-transaksi-afiliasi-rp705-miliar-maklon-beton",
-  "category": "Aksi Korporasi",
-  "title": "SMCB-VUB Teken Transaksi Afiliasi Rp705 Miliar: [Maklon] Beton",
-  "deck": "SMCB menjalin perjanjian maklon produksi beton senilai sekitar Rp705,45 miliar per tahun dengan VUB, afiliasinya sesama anak usaha Semen Indonesia.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMCB",
-   "Transaksi Afiliasi",
-   "Varia Usaha Beton",
-   "Semen Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SMCB_E025A_4a038f00-5415-4a48-8aa1-c5f6fcb054fc-20261216165702.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose KIOS 21 Desember: [Hasil] Dihadiri 10 Investor",
-  "deck": "Kioson merampungkan Public Expose Tahunan 2026 pada 21 Desember, dihadiri 10 investor non-manajemen, sementara penjualan 9M 2026 masih tercatat anjlok 55 persen dari tahun sebelumnya.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KIOS",
-   "Public Expose",
-   "Kioson",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KIOS_E003_dfe6a71b-f732-420e-8213-9be094124e76-20261216165559.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-kras-22-januari-2027-jadwal-diumumkan-dps-30-des",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB KRAS 22 Januari 2027: [Jadwal] Diumumkan, DPS 30 Des",
-  "deck": "Krakatau Steel menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan DPS 30 Desember 2026 dan pemanggilan resmi 31 Desember 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KRAS",
-   "RUPSLB",
-   "Krakatau Steel"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KRAS_E001_ba7705a3-18a4-49ca-8f59-8bf589606874-20261216164908.pdf",
   "sourceLabel": "IDX"
  }
 ];

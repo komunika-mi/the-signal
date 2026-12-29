@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "IbRv5xUfcUY",
+  "title": "Tarif TransJakarta Bakal Naik per 2 Januari 2027",
+  "category": "Bisnis",
+  "program": "Apa Kabar Indonesia Pagi",
+  "summary": "Rencana kenaikan tarif TransJakarta dari Rp3.500 menjadi Rp5.000 mulai Januari 2027 menuai keberatan sejumlah pengguna karena dinilai menambah beban pengeluaran harian.",
+  "takeaway": "Kenaikan tarif transportasi publik ini berdampak langsung pada biaya hidup dan daya beli warga kota, sehingga relevan bagi pembaca ekonomi.",
+  "terbit": "2026-12-29T02:13:47+00:00"
+ },
+ {
   "id": "dp73lEehKDE",
   "title": "Wapres Amran Pimpin Rakor Percepatan Investasi",
   "category": "Makroekonomi",

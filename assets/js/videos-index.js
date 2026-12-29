@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "IbRv5xUfcUY",
+  "title": "Tarif TransJakarta Bakal Naik per 2 Januari 2027",
+  "category": "Bisnis",
+  "program": "Apa Kabar Indonesia Pagi",
+  "summary": "Rencana kenaikan tarif TransJakarta dari Rp3.500 menjadi Rp5.000 mulai Januari 2027 menuai keberatan sejumlah pengguna karena dinilai menambah beban pengeluaran harian.",
+  "takeaway": "Kenaikan tarif transportasi publik ini berdampak langsung pada biaya hidup dan daya beli warga kota, sehingga relevan bagi pembaca ekonomi."
+ },
+ {
   "id": "dp73lEehKDE",
   "title": "Wapres Amran Pimpin Rakor Percepatan Investasi",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "One On One",
   "summary": "Pemerintah tengah menyiapkan sejumlah program untuk menjaga daya beli dan mendukung kelompok kelas menengah, di tengah pertumbuhan ekonomi yang mencapai 5,45 persen.",
   "takeaway": "Kebijakan untuk kelas menengah relevan karena kelompok ini menjadi penggerak utama konsumsi domestik."
- },
- {
-  "id": "CEt3zGn5mLY",
-  "title": "Wamenko Perekonomian: Pelaku Usaha Kecilkan Badan karena Takut Pajak",
-  "category": "UMKM",
-  "program": "One On One",
-  "summary": "Wakil Menteri Koordinator Perekonomian mengungkap fenomena pelaku usaha yang sengaja memperkecil skala bisnisnya karena enggan berurusan dengan kewajiban pajak.",
-  "takeaway": "Fenomena ini menunjukkan perlunya evaluasi kebijakan pajak agar tidak menghambat pertumbuhan UMKM."
  }
 ];

@@ -211,6 +211,32 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "harga-emas-antam-turun-jadi-rp2-424-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Turun] Jadi Rp2.424.000 per Gram",
+  "deck": "Harga emas Antam turun Rp18.000 menjadi Rp2.424.000 per gram pada 29 Desember 2026, sementara harga beli kembali turun lebih dalam ke Rp2.148.000 per gram.",
+  "image": "assets/img/harga-emas-antam-turun-jadi-rp2-424-000-per-gram.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T08:13:31+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485986-harga-emas-antam-hari-ini-29-desember-2026-rp2424000-per-gram-turun-jelang-akhir-tahun",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "harga emas hari ini",
+   "akhir tahun"
+  ],
+  "body": [
+   "Harga emas batangan Antam turun menjadi Rp2.424.000 per gram pada 29 Desember 2026, berkurang Rp18.000 dari hari sebelumnya yang tercatat Rp2.442.000 per gram. Penurunan ini terjadi tepat menjelang pergantian tahun, saat sebagian masyarakat biasa mengevaluasi simpanan emas mereka sebelum memasuki tahun baru. Pergerakan harga emas Antam penting diikuti karena logam ini jadi salah satu instrumen simpanan yang paling banyak dipakai masyarakat Indonesia, baik untuk tabungan jangka panjang maupun kebutuhan dana mendadak.",
+   "Selain harga jual, harga beli kembali atau buyback Antam turun lebih dalam, yakni Rp24.000 menjadi Rp2.148.000 per gram. Dengan begitu, selisih antara harga jual dan harga beli kembali kini sekitar Rp276.000 per gram, angka yang mencerminkan biaya yang harus ditanggung pemegang emas batangan kalau mencairkannya kembali ke Antam hari ini. Laman resmi Logam Mulia menyebutkan harga ini masih bisa berubah sewaktu-waktu mengikuti kondisi pasar.",
+   "Bagi masyarakat yang berencana menjual emas untuk kebutuhan dana tunai menjelang akhir tahun, penurunan harga beli kembali ini berarti uang yang diterima sedikit lebih kecil dibanding hari-hari sebelumnya. Sebaliknya, bagi yang berniat menambah simpanan, harga jual yang lebih rendah membuat biaya per gram menjadi lebih murah dibanding posisi sebelumnya."
+  ],
+  "fotoAdegan": "Rows of small gold bars displayed under glass at a precious metals counter, soft indoor lighting, blurred background, Indonesia",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini adalah harga jual emas Antam turun Rp18.000, sementara harga beli kembali turun lebih dalam yaitu Rp24.000, sehingga selisih antara keduanya melebar jadi sekitar Rp276.000 per gram. Yang kena dampak langsung adalah masyarakat yang berencana menjual emas Antam mendekati akhir tahun untuk kebutuhan tunai, karena uang yang mereka terima jadi sedikit lebih kecil dibanding hari sebelumnya. Dari data satu hari ini belum bisa dipastikan apakah penurunan ini sekadar koreksi sesaat atau awal tren turun, sebab harga emas Antam biasanya mengikuti harga emas dunia dalam dolar dan kurs rupiah, dan dua angka itu tidak tersedia di sini. Yang perlu dicermati adalah pergerakan harga dalam beberapa hari ke depan, terutama begitu pasar global kembali aktif bertransaksi setelah libur pergantian tahun.",
+  "imageV": "my85rh21"
+ },
+ {
   "slug": "coin-akhiri-perjanjian-saham-dengan-mig-batal-investasi-baru",
   "category": "Aksi Korporasi",
   "title": "COIN Akhiri Perjanjian Saham dengan MIG: [Batal] Investasi Baru",

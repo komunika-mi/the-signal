@@ -100,6 +100,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "harga-emas-antam-turun-jadi-rp2-424-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Turun] Jadi Rp2.424.000 per Gram",
+  "deck": "Harga emas Antam turun Rp18.000 menjadi Rp2.424.000 per gram pada 29 Desember 2026, sementara harga beli kembali turun lebih dalam ke Rp2.148.000 per gram.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-jadi-rp2-424-000-per-gram.jpg",
+  "imageV": "my85rh21",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "harga emas hari ini",
+   "akhir tahun"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485986-harga-emas-antam-hari-ini-29-desember-2026-rp2424000-per-gram-turun-jelang-akhir-tahun"
+ },
+ {
   "slug": "coin-akhiri-perjanjian-saham-dengan-mig-batal-investasi-baru",
   "category": "Aksi Korporasi",
   "title": "COIN Akhiri Perjanjian Saham dengan MIG: [Batal] Investasi Baru",
@@ -6497,22 +6514,6 @@ var ARTICLES = [
    "tender offer"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_WIDI_E019_e83c7968-1dc0-4224-b43a-a0badf9e3ce8-20261217141134.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "plan-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
-  "category": "Aksi Korporasi",
-  "title": "PLAN [Tak Ada Info Material] soal Volatilitas Saham ke Bursa",
-  "deck": "Merespons surat permintaan penjelasan Bursa Efek Indonesia soal lonjakan volatilitas transaksi sahamnya, PLAN menyatakan tidak ada informasi material yang belum diungkap dan tidak berencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PLAN",
-   "Bursa Efek Indonesia",
-   "Volatilitas Saham",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PLAN_E023A_a827b21c-9d56-4a6d-8f48-393231b7ce88-20261217135304.pdf",
   "sourceLabel": "IDX"
  }
 ];

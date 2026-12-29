@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "5S_HRsPrRJk",
+  "title": "Posko Nataru BRI Hadirkan Kemudahan Layanan Perbankan",
+  "category": "Perbankan",
+  "program": "Kabar Petang",
+  "summary": "BRI membuka Posko Nataru BRImo 2026-2027 di rest area KM 260B Banjaratma, Brebes, pada 24-31 Desember 2026 dan 1-3 Januari 2027, dilengkapi fasilitas istirahat seperti foot massage bagi pemudik.",
+  "takeaway": "Layak disimak karena memperlihatkan langkah bank pelat merah menjaga kelancaran layanan transaksi digital nasabah di tengah lonjakan mobilitas selama libur Nataru."
+ },
+ {
   "id": "Cx0WEzhXsYU",
   "title": "Konser BTS Beri Dampak Perputaran Ekonomi di Indonesia",
   "category": "Bisnis",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "One On One",
   "summary": "Wakil Menteri Koordinator Perekonomian merespons tudingan bahwa Presiden Prabowo antibisnis, sembari memaparkan pertumbuhan ekonomi yang mencapai 5,45 persen pada Januari-September 2026.",
   "takeaway": "Pernyataan resmi pejabat ekonomi ini penting untuk menjernihkan persepsi pelaku usaha terhadap arah kebijakan pemerintah."
- },
- {
-  "id": "JBo8dV9ObGA",
-  "title": "Angka Pengangguran Turun, Ini Penjelasan Wamenko Perekonomian",
-  "category": "Ketenagakerjaan",
-  "program": "One On One",
-  "summary": "Wakil Menteri Koordinator Perekonomian menjelaskan faktor di balik penurunan angka pengangguran, seiring pertumbuhan ekonomi yang ditopang sektor manufaktur dan realisasi investasi.",
-  "takeaway": "Data ketenagakerjaan menjadi indikator penting untuk menilai kualitas pertumbuhan ekonomi, bukan sekadar angka di atas kertas."
  }
 ];

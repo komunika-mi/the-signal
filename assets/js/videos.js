@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "5S_HRsPrRJk",
+  "title": "Posko Nataru BRI Hadirkan Kemudahan Layanan Perbankan",
+  "category": "Perbankan",
+  "program": "Kabar Petang",
+  "summary": "BRI membuka Posko Nataru BRImo 2026-2027 di rest area KM 260B Banjaratma, Brebes, pada 24-31 Desember 2026 dan 1-3 Januari 2027, dilengkapi fasilitas istirahat seperti foot massage bagi pemudik.",
+  "takeaway": "Layak disimak karena memperlihatkan langkah bank pelat merah menjaga kelancaran layanan transaksi digital nasabah di tengah lonjakan mobilitas selama libur Nataru.",
+  "terbit": "2026-12-29T11:09:44+00:00"
+ },
+ {
   "id": "Cx0WEzhXsYU",
   "title": "Konser BTS Beri Dampak Perputaran Ekonomi di Indonesia",
   "category": "Bisnis",

@@ -3,6 +3,241 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "waran-terstruktur-bq-atas-brpt-ammn-isat-listing-14-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur BQ atas BRPT/AMMN/ISAT, [Listing] 14 Jan 2027",
+  "deck": "BQ menerbitkan tiga seri waran terstruktur (call warrant) atas BRPT, AMMN, dan ISAT senilai 640 juta unit, tercatat di bursa mulai 14 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T09:58:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_BQ_E021_a2dcb826-3cbb-412f-872e-07c8486bff0c-20261229095808.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BQ",
+  "tags": [
+   "BQ",
+   "Waran Terstruktur",
+   "BRPT, AMMN, ISAT"
+  ],
+  "body": [
+   "PT Korea Investment and Sekuritas Indonesia (BQ) menyampaikan prospektus dan term sheet untuk Penawaran Umum Penerbitan Seri Ke-1 waran terstruktur, setelah mendapat persetujuan efektif dari Otoritas Jasa Keuangan pada 21 Desember 2026. Surat keterbukaan bernomor SWS/KI/475/KISI-BEI/XII/2026 ini ditandatangani oleh Eric Gunawan dan memuat tiga seri call warrant bertipe Eropa dengan penyelesaian tunai, masing-masing menggunakan saham PT Barito Pacific Tbk (BRPT), PT Amman Mineral Indonesia Tbk (AMMN), dan PT Indosat Tbk (ISAT) sebagai aset dasar.",
+   "Seri dengan kode BRPTBQCH7A diterbitkan sebanyak 150 juta unit, dengan rentang harga penawaran IDR35 hingga IDR163 per unit dan harga pelaksanaan IDR745 hingga IDR4.100 per unit. Rasio konversinya 12 waran berbanding 1 lembar saham BRPT, dan BQ berencana menerbitkan tambahan 150 juta unit lagi untuk kebutuhan liquidity provider. Seri kedua, AMMNBQCH7A, berjumlah 130 juta unit dengan harga penawaran IDR39 sampai IDR203 per unit, harga pelaksanaan IDR1.680 sampai IDR9.280 per unit, rasio 20 berbanding 1, ditambah rencana penerbitan 130 juta unit tambahan. Seri ketiga, ISATBQCH7A, paling besar dengan 360 juta unit, harga penawaran IDR14 sampai IDR89 per unit, harga pelaksanaan IDR980 sampai IDR5.430 per unit, rasio 20 berbanding 1, dan tambahan 360 juta unit untuk liquidity provider. Ketiganya berjangka waktu dua bulan, mulai diperdagangkan 14 Januari 2027 sampai 24 Maret 2027, dengan tanggal pelaksanaan pada 31 Maret 2027.",
+   "Jadwal penawaran mencatat batas akhir masa penawaran pada 11 Januari 2027, penjatahan dan penetapan harga pada 12 Januari 2027, pengembalian uang pemesanan jika ada pada 13 Januari 2027, dan pencatatan di Bursa Efek Indonesia pada 14 Januari 2027. Karena berjenis Eropa dengan penyelesaian tunai otomatis saat in the money, nilai penyelesaian waran dihitung dari rata-rata harga penutupan saham acuan selama lima hari bursa sebelum tanggal pelaksanaan, dan dananya didistribusikan KSEI paling lambat tiga hari bursa setelah tanggal pelaksanaan. BQ bertindak merangkap sebagai penerbit sekaligus liquidity provider untuk ketiga seri waran ini."
+  ],
+  "fotoAdegan": "A brokerage trading floor with rows of desks and several blurred monitors, soft morning light through tall windows",
+  "takeaway": "Laporan ini netral bagi fundamental BQ maupun bagi BRPT, AMMN, dan ISAT sebagai saham acuan, karena penerbitan waran terstruktur adalah produk derivatif pihak ketiga yang diperdagangkan terpisah dari saham acuannya, sehingga tidak mengubah jumlah saham beredar, ekuitas, atau arus kas emiten acuan itu sendiri. Yang tersentuh justru sisi risiko dan pendapatan jasa BQ sebagai penerbit sekaligus liquidity provider, karena BQ menanggung risiko pergerakan harga BRPT, AMMN, dan ISAT sampai tanggal pelaksanaan, sementara potensi pendapatannya berasal dari selisih harga penawaran dan nilai wajar waran, bukan dari laba operasional emiten acuan. Yang perlu dipantau adalah penjatahan dan penetapan harga pada 12 Januari 2027, pencatatan di bursa pada 14 Januari 2027, serta tanggal pelaksanaan pada 31 Maret 2027 saat nilai penyelesaian tunai dihitung dari rata-rata harga penutupan lima hari bursa terakhir.",
+  "sentimen": "netral",
+  "judulIdx": "Penyampaian Prospektus dan / atau Term SheetPenawaran Umum Penerbitan Seri Ke-1 (Perdana)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pernyataan pendaftaran waran terstruktur efektif dari OJK"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Batas akhir masa penawaran waran terstruktur"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Penjatahan dan penetapan harga waran terstruktur"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pengembalian uang pemesanan, jika ada"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Pencatatan waran terstruktur di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-24",
+    "acara": "Akhir periode perdagangan waran terstruktur"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Tanggal pelaksanaan (exercise) waran terstruktur"
+   }
+  ]
+ },
+ {
+  "slug": "apia-akuisisi-saham-wika-di-bib-kepemilikan-jadi-65",
+  "category": "Aksi Korporasi",
+  "title": "APIA [Akuisisi] Saham WIKA di BIB, Kepemilikan Jadi 65%",
+  "deck": "AP Indonesia (APIA) resmi mengambil alih 8,91% saham WIKA di PT Bandara Internasional Batam, menambah kepemilikannya menjadi 65% sejak 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T09:29:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_APIA_E019_0d1c0d4e-f394-49a4-8779-5752f6d651c8-20261229092910.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "APIA",
+  "tags": [
+   "APIA",
+   "WIKA",
+   "akuisisi saham",
+   "Bandara Internasional Batam"
+  ],
+  "body": [
+   "PT Angkasa Pura Indonesia (Persero), emiten dengan kode saham APIA, menyelesaikan pengambilalihan seluruh saham PT Wijaya Karya (Persero) Tbk (WIKA) di PT Bandara Internasional Batam (BIB) pada 21 Desember 2026. Penutupan transaksi ditandai dengan penandatanganan dua akta pemindahan hak atas saham di hadapan Notaris I Ketut Rantau Herawan, S.H., M.Kn. Saham WIKA di BIB yang totalnya 13,91 persen dari seluruh saham yang disetor dan ditempatkan, dibagi dalam dua transaksi: 8,91 persen dialihkan ke APIA dan 5 persen dialihkan ke Incheon International Airport Corporation (IIAC), operator bandara asal Korea Selatan yang juga menjadi pemegang saham BIB.",
+   "Dengan transaksi ini, kepemilikan APIA di BIB naik dari 56,09 persen menjadi 65 persen, sementara kepemilikan IIAC naik dari 30 persen menjadi 35 persen. WIKA, yang sebelumnya memegang 13,91 persen saham BIB, sejak tanggal penutupan transaksi tidak lagi tercatat sebagai pemegang saham di perusahaan pengelola Bandara Internasional Batam itu. APIA menyatakan tidak ada perubahan pada mekanisme pengendalian bersama BIB yang berlaku sejak perusahaan itu didirikan, dan tidak ada benturan kepentingan dalam proses pengalihan saham ini.",
+   "Penandatanganan akta dilakukan di kantor pusat APIA di Tangerang Selatan, Banten. Laporan keterbukaan informasi ini disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia oleh Corporate Secretary Group Head APIA, Arie Ahsanurrohim, pada 23 Desember 2026."
+  ],
+  "fotoAdegan": "Wide view of an airport apron with parked commercial aircraft and ground service vehicles under morning light",
+  "takeaway": "Laporan ini condong positif bagi APIA karena perusahaan menambah kepemilikannya di aset strategis, Bandara Internasional Batam, tanpa kehilangan kendali atas aset tersebut, sementara WIKA keluar sepenuhnya dari pengelolaan bandara itu. Yang tersentuh di sini adalah porsi kepemilikan saham APIA di anak usahanya, yang naik dari 56,09 persen menjadi 65 persen; semakin besar porsi ini, semakin besar pula bagian laba BIB yang nantinya ikut masuk ke laporan keuangan APIA lewat konsolidasi. Dokumen ini tidak menyebutkan nilai transaksi dalam rupiah, jadi belum bisa dipastikan seberapa besar dana yang keluar dari kas APIA untuk mengambil alih saham tersebut. Yang perlu dipantau berikutnya adalah apakah APIA akan mengungkap nilai transaksi ini secara terpisah, serta bagaimana kontribusi BIB tercermin di laporan keuangan APIA pada periode mendatang.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material"
+ },
+ {
+  "slug": "ksix-transaksi-afiliasi-modal-pspu-naik-jadi-rp487-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KSIX [Transaksi Afiliasi]: Modal PSPU Naik Jadi Rp487,6 Miliar",
+  "deck": "PT Pancasatria Putraunggul, entitas asosiasi KSIX, menambah modal dasar dan disetor dari Rp452,6 miliar menjadi Rp487,6 miliar untuk pembebasan lahan di Bekasi; porsi kepemilikan KSIX tetap 40%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T09:27:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_KSIX_E019_f0e4e6af-9246-43a0-870d-495d6abf21bf-20261229092738.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KSIX",
+  "tags": [
+   "KSIX",
+   "Transaksi Afiliasi",
+   "PT Pancasatria Putraunggul",
+   "Penambahan Modal"
+  ],
+  "body": [
+   "PT Kentanix Supra International Tbk (KSIX) melaporkan penambahan modal dasar serta modal ditempatkan dan disetor pada PT Pancasatria Putraunggul (PSPU), entitas asosiasi yang 40 persen sahamnya dimiliki KSIX. Berdasarkan akta notaris Christina Dwi Utami nomor 325 tanggal 28 Desember 2026, modal dasar dan modal ditempatkan PSPU naik dari 452.600 lembar saham senilai Rp452,6 miliar menjadi 487.600 lembar saham senilai Rp487,6 miliar, bertambah 35.000 lembar atau Rp35 miliar. Perubahan ini telah mendapat persetujuan Kementerian Hukum dan Hak Asasi Manusia serta tercatat di Sistem Administrasi Badan Hukum, keduanya per 28 Desember 2026.",
+   "Penambahan modal dibagi proporsional sesuai komposisi pemegang saham PSPU sebelumnya. PT Panca Muara Jaya menambah kepemilikannya dari 271.560 lembar menjadi 292.560 lembar, setara Rp21 miliar, sementara KSIX menambah kepemilikannya dari 181.040 lembar menjadi 195.040 lembar, setara Rp14 miliar. Persentase kepemilikan tidak berubah, yaitu 60 persen untuk PT Panca Muara Jaya dan 40 persen untuk KSIX. Perseroan menyebutkan dana tambahan ini dipakai PSPU untuk tahap pengembangan usaha, khususnya pembebasan lahan di Desa Kedung Pengawas dan Desa Muara Bakti, Kabupaten Bekasi.",
+   "Karena PSPU adalah pihak terafiliasi KSIX, transaksi ini diklasifikasikan sebagai Transaksi Afiliasi sesuai Pasal 6 ayat (1) huruf f POJK 42/2020. Direktur Utama KSIX Ferdinand Aryanto dan Komisaris Utama Jozef Darmawan Angkasa masing-masing menyatakan transaksi ini tidak mengandung benturan kepentingan, baik bagi direksi maupun dewan komisaris. Manajemen menegaskan penambahan modal ini tidak berdampak material terhadap operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha KSIX."
+  ],
+  "fotoAdegan": "Aerial view of cleared reddish soil on undeveloped land bordering rice paddies near a satellite town, excavator parked nearby, late afternoon light",
+  "takeaway": "Laporan ini netral bagi KSIX: penambahan modal di PSPU bersifat proporsional, tidak mengubah porsi kepemilikan 40 persen maupun kendali KSIX atas asosiasinya, dan nilainya, Rp14 miliar dari KSIX, tergolong kecil untuk disebut sinyal kuat terhadap arah bisnis Perseroan. Yang tersentuh adalah pos investasi pada entitas asosiasi dan arus kas KSIX, sebab Perseroan harus menyetor dana segar untuk mempertahankan porsinya, sementara jumlah saham beredar dan laba per saham KSIX sendiri tidak berubah oleh transaksi ini. Yang perlu dipantau selanjutnya adalah realisasi pembebasan lahan di Desa Kedung Pengawas dan Desa Muara Bakti, Bekasi, yang menjadi tujuan dana ini, dan apakah lahan tersebut nantinya menambah land bank yang bisa dikembangkan KSIX ke depan.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penambahan modal dasar, Modal ditempatkan dan disetor PT Pancasatria Putraunggul (“PT PSPU”)"
+ },
+ {
+  "slug": "ksix-transaksi-afiliasi-modal-ibm-naik-jadi-rp410-9-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KSIX [Transaksi Afiliasi]: Modal IBM Naik Jadi Rp410,9 Miliar",
+  "deck": "Modal ditempatkan dan disetor PT Intan Buana Mandiri, asosiasi KSIX, naik dari Rp380,9 miliar menjadi Rp410,9 miliar untuk mendanai proyek Harvest City.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T09:27:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_KSIX_E019_c0893fe6-3072-4500-9e85-51b6be4372ef-20261229092720.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KSIX",
+  "tags": [
+   "KSIX",
+   "transaksi afiliasi",
+   "penambahan modal",
+   "PT Intan Buana Mandiri"
+  ],
+  "body": [
+   "PT Kentanix Supra International Tbk (KSIX) melaporkan penambahan modal ditempatkan dan disetor di PT Intan Buana Mandiri (IBM), entitas asosiasi yang sahamnya dimiliki KSIX sebesar 36,02 persen. Berdasarkan akta Pernyataan Keputusan Para Pemegang Saham PT IBM Nomor 324 tanggal 28 Desember 2026 yang dibuat di hadapan notaris Christina Dwi Utami dan telah disetujui Kementerian Hukum dan HAM, modal dasar IBM naik dari Rp400 miliar menjadi Rp410,935 miliar, sementara modal ditempatkan dan disetor naik dari Rp380,935 miliar menjadi Rp410,935 miliar, setara penambahan 30.000 lembar saham senilai Rp30 miliar.",
+   "Penambahan modal ini dilakukan secara proporsional sehingga komposisi kepemilikan di PT IBM tidak berubah. KSIX tetap memegang 36,02 persen atau 148.023 lembar saham, naik dari 137.217 lembar. PT Bina Arta Charisma tetap 27,99 persen atau 115.024 lembar dari sebelumnya 106.627 lembar, PT Kalindoland tetap 23,99 persen atau 98.591 lembar dari 91.394 lembar, dan PT Agio Hasil Prima tetap 12 persen atau 49.297 lembar dari 45.697 lembar. Karena IBM adalah entitas terafiliasi, transaksi ini tunduk pada Pasal 6 ayat 1 huruf f POJK 42/2020 tentang Transaksi Afiliasi, dan baik direksi maupun dewan komisaris KSIX menyatakan tidak ada benturan kepentingan dalam transaksi tersebut.",
+   "Dana tambahan modal ini akan mengalir sebagai investasi lanjutan secara tidak langsung ke PT Dwigunatama Rintisprima (DRP), perusahaan yang 25 persen sahamnya atau 379.809 lembar dipegang oleh IBM. Dana tersebut digunakan sebagai modal kerja untuk proyek Harvest City dan proses perluasan lahan. KSIX menyatakan penambahan modal ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Excavators leveling red soil on a sprawling suburban housing development site, workers in hard hats nearby, late afternoon light.",
+  "takeaway": "Laporan ini netral bagi KSIX karena penambahan modal di PT IBM bersifat proporsional, porsi kepemilikan KSIX tetap 36,02 persen dan hak suaranya di entitas asosiasi itu tidak berubah sama sekali. Yang tersentuh adalah pos investasi pada entitas asosiasi di laporan keuangan KSIX, yang dicatat dengan metode ekuitas, artinya nilai investasi KSIX di IBM akan ikut naik sebesar porsi penyertaan tambahan tanpa menambah jumlah saham KSIX sendiri maupun memengaruhi laba per saham KSIX. Yang perlu dipantau berikutnya adalah realisasi penggunaan dana ini di PT Dwigunatama Rintisprima untuk proyek Harvest City dan perluasan lahan, serta apakah pola ini berlanjut mengingat KSIX juga melaporkan penambahan modal serupa di entitas asosiasi lain, PSPU, pada hari yang sama.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penambahan modal ditempatkan dan disetor PT Intan Buana Mandiri (“PT IBM”)"
+ },
+ {
+  "slug": "rupslb-arma-28-desember-dividen-interim-rp67-13-miliar-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARMA 28 Desember: Dividen Interim Rp67,13 Miliar [Disetujui]",
+  "deck": "Para pemegang saham ARMA menyetujui dividen interim tahun buku 2026 senilai Rp67,13 miliar lewat keputusan sirkuler pengganti RUPSLB pada 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T08:44:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ARMA_E019_28210b40-49b4-4584-a6ef-222e60af86b2-20261229084412.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARMA",
+  "tags": [
+   "ARMA",
+   "dividen interim",
+   "RUPSLB",
+   "Berau Coal Energy"
+  ],
+  "body": [
+   "Para pemegang saham PT Armadian Tritunggal (ARMA) menyetujui pembagian dividen interim untuk tahun buku 2026 senilai USD3.640.457, setara Rp67,13 miliar. Keputusan ini diambil lewat Keputusan Sirkuler Para Pemegang Saham yang berlaku sebagai pengganti Rapat Umum Pemegang Saham Luar Biasa (RUPSLB), ditandatangani oleh seluruh pemegang saham pada 28 Desember 2026.",
+   "Dividen dibagikan proporsional sesuai komposisi kepemilikan saham. PT Berau Coal Energy Tbk, selaku pemegang 99,99 persen saham ARMA, mendapat porsi USD3.640.451 atau setara Rp67.129.918.535. Sisanya, PT Banua Karsa Mitra yang memegang 0,01 persen saham, mendapat USD6 atau setara Rp108.545. Pemegang saham juga memberi wewenang kepada direksi ARMA untuk menentukan tata cara dan waktu pembagian dividen tersebut, serta memberi kuasa kepada Direktur Utama Monika Dhyana Zakaria bersama direksi lain untuk mengurus dokumen pendukung ke notaris dan instansi pemerintah terkait.",
+   "Dalam laporan keterbukaan informasi ke Otoritas Jasa Keuangan, manajemen ARMA menyatakan pembagian dividen interim ini tidak memberikan dampak material terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Coal stockpiles and loading conveyors at a river port terminal in Kalimantan under overcast skies, workers in vests nearby",
+  "takeaway": "Pembagian dividen interim ini netral bagi fundamental ARMA, sebab hampir seluruh dana, 99,99 persen, hanya berpindah dari ARMA ke induknya sendiri, PT Berau Coal Energy, sementara perseroan sendiri menegaskan dampaknya tidak material terhadap kondisi keuangannya. Yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar keluar dari kas perusahaan sebesar Rp67,13 miliar, serta ekuitas karena laba yang semula bisa ditahan untuk modal kerja berkurang sejumlah itu. Pemegang saham minoritas, PT Banua Karsa Mitra, hanya kebagian porsi simbolis sekitar Rp108.545 sesuai kepemilikannya yang cuma 0,01 persen. Yang perlu dipantau selanjutnya adalah kapan dan dengan cara apa dividen ini benar-benar dicairkan, karena dokumen ini baru memberi wewenang kepada direksi untuk menentukan tata cara dan waktunya tanpa menyebut tanggal pasti.",
+  "sentimen": "netral",
+  "peristiwa": "dividen",
+  "judulIdx": "Pembagian dividen interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Keputusan sirkuler pemegang saham pengganti RUPSLB soal dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-adhi-28-desember-direksi-komisaris-berganti-total",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ADHI 28 Desember: [Direksi-Komisaris] Berganti Total",
+  "deck": "RUPSLB ADHI 28 Desember 2026 menyetujui pergantian penuh susunan direksi dan dewan komisaris perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T08:15:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ADHI_E019_3300a3ee-d283-4046-a539-f66f2a2e617e-20261229081534.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "RUPSLB",
+   "direksi",
+   "komisaris"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 28 Desember 2026 dengan salah satu agenda utama perubahan susunan pengurus perseroan. Berdasarkan keputusan rapat tersebut, ADHI mengganti seluruh jajaran dewan komisaris dan direksinya secara bersamaan, sebagaimana dilaporkan perseroan ke Otoritas Jasa Keuangan pada 29 Desember 2026 melalui surat bernomor SD-054/COR/XII/2026 yang ditandatangani Corporate Secretary Siswanto.",
+   "Susunan dewan komisaris yang baru terdiri dari Dody Usodo Hargosuseno sebagai Komisaris Utama, R. Erwin Moeslimin Singajuru dan Elan Suherlan sebagai Komisaris Independen, serta Alexander Rubi Satyoadi, Amelia Tetriana, dan Doni Ismanto sebagai Komisaris. Adapun direksi baru dipimpin oleh Moeharmein Zein Chaniago sebagai Direktur Utama, didampingi Harimawan selaku Direktur Operasi I, Yan Arianto selaku Direktur Operasi II, Ki Syahgolang Permata selaku Direktur Keuangan dan Hukum, Rozi Sparta selaku Direktur Portofolio Bisnis dan Risiko, serta Johan Arifin selaku Direktur Sumber Daya Manusia.",
+   "Dalam laporannya, ADHI menyatakan perubahan susunan pengurus ini tidak berdampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. RUPSLB ini sebelumnya sempat diundur dari jadwal awal, dengan agenda yang semula membahas pelepasan JMJ berubah menjadi pembahasan pergantian direksi dan komisaris."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting steel reinforcement bars at a highway construction site, overcast afternoon light",
+  "takeaway": "Saya menilai laporan ini netral bagi fundamental ADHI, karena dokumen resminya sendiri menyebut tidak ada dampak operasional, hukum, maupun keuangan dari pergantian pengurus ini, dan pergantian nama direksi-komisaris tidak serta merta mengubah angka seperti ekuitas, arus kas, atau laba per saham. Pos kinerja yang relevan di sini bukan angka di laporan ini, melainkan arah kebijakan ke depan, karena arus kas, yaitu uang masuk dan keluar dari kegiatan operasional, dan beban bunga utang menjadi perhatian pelaku pasar mengingat ADHI baru saja gagal membayar bunga obligasi ke-18 akhir November lalu. Perlu dicatat juga bahwa RUPSLB ini awalnya dijadwalkan membahas pelepasan JMJ, namun agenda itu digantikan oleh pergantian pengurus, sehingga nasib rencana pelepasan JMJ tersebut belum jelas. Yang perlu dipantau berikutnya adalah langkah konkret direksi baru di bawah Moeharmein Zein Chaniago dalam menindaklanjuti penyelesaian gagal bayar obligasi, karena laporan ini tidak mencantumkan tenggat baru untuk hal tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "RUPSLB menyetujui pergantian direksi dan komisaris"
+   }
+  ]
+ },
+ {
+  "slug": "coin-akhiri-perjanjian-saham-dengan-mig-batal-investasi-baru",
+  "category": "Aksi Korporasi",
+  "title": "COIN Akhiri Perjanjian Saham dengan MIG: [Batal] Investasi Baru",
+  "deck": "COIN dan MIG menandatangani kesepakatan pengakhiran pada 28 Desember 2026, membatalkan rencana COIN mengambil bagian saham baru yang akan diterbitkan MIG.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T08:11:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_COIN_E019_dd130ef0-e1ea-49f4-8278-a86d7257e348-20261229081144.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COIN",
+  "tags": [
+   "COIN",
+   "MIG",
+   "Aksi Korporasi",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "PT Indokripto Koin Semesta Tbk (COIN) dan PT Mitra Informatika Gemilang (MIG) menandatangani Kesepakatan Pengakhiran atas Perjanjian Pengambilan Bagian Saham Bersyarat pada 28 Desember 2026. Dengan kesepakatan ini, rencana COIN untuk mengambil bagian atas saham baru yang akan diterbitkan MIG resmi dibatalkan, setelah kedua pihak melakukan penelaahan dan evaluasi menyeluruh terhadap rencana transaksi tersebut.",
+   "Perjanjian awal antara COIN dan MIG diteken pada 13 November 2026, lalu diubah dua kali melalui amendemen pertama pada 30 November 2026 dan amendemen kedua pada 11 Desember 2026, sebelum akhirnya dihentikan sepenuhnya pada akhir Desember. Perseroan menyebut keputusan untuk tidak melanjutkan transaksi ini diambil dengan mempertimbangkan kondisi makroekonomi, baik di tingkat global maupun nasional, tanpa merinci nilai transaksi yang batal tersebut.",
+   "Dalam keterbukaan informasi yang ditandatangani Sekretaris Perusahaan Indira Indah Prameshwari, COIN menyatakan pembatalan ini tidak berdampak pada kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Technicians inspecting blinking server racks inside a dim data center in Jakarta, representing digital asset infrastructure operations",
+  "takeaway": "Laporan ini condong netral bagi COIN: pembatalan terjadi pada tahap kesepakatan bersyarat yang belum pernah dieksekusi, sehingga tidak ada dana yang sudah keluar atau saham yang sudah berpindah tangan, tapi rencana ekspansi perseroan ke MIG yang disiapkan sejak November resmi kandas karena kekhawatiran kondisi makroekonomi. Pos yang sebenarnya tersentuh bukan laporan keuangan COIN saat ini, melainkan rencana penambahan aset lewat kepemilikan saham baru di MIG, yang seandainya jadi akan tercatat sebagai investasi di neraca perseroan; karena batal, rencana itu tidak akan muncul di laporan keuangan mendatang. Yang perlu dipantau selanjutnya adalah apakah COIN akan mengumumkan rencana investasi pengganti, serta keterbukaan lanjutan jika ada perkembangan material baru terkait pembatalan ini, seperti yang dijanjikan perseroan dalam suratnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan dan Pengumuman Informasi atau Fakta Material"
+ },
+ {
   "slug": "gems-dirikan-anak-usaha-pelabuhan-kml-modal-rp5-miliar",
   "category": "Aksi Korporasi",
   "title": "GEMS Dirikan Anak Usaha Pelabuhan KML, [Modal] Rp5 Miliar",

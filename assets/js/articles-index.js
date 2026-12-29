@@ -5,6 +5,117 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "waran-terstruktur-bq-atas-brpt-ammn-isat-listing-14-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur BQ atas BRPT/AMMN/ISAT, [Listing] 14 Jan 2027",
+  "deck": "BQ menerbitkan tiga seri waran terstruktur (call warrant) atas BRPT, AMMN, dan ISAT senilai 640 juta unit, tercatat di bursa mulai 14 Januari 2027.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BQ",
+   "Waran Terstruktur",
+   "BRPT, AMMN, ISAT"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_BQ_E021_a2dcb826-3cbb-412f-872e-07c8486bff0c-20261229095808.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "apia-akuisisi-saham-wika-di-bib-kepemilikan-jadi-65",
+  "category": "Aksi Korporasi",
+  "title": "APIA [Akuisisi] Saham WIKA di BIB, Kepemilikan Jadi 65%",
+  "deck": "AP Indonesia (APIA) resmi mengambil alih 8,91% saham WIKA di PT Bandara Internasional Batam, menambah kepemilikannya menjadi 65% sejak 21 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "APIA",
+   "WIKA",
+   "akuisisi saham",
+   "Bandara Internasional Batam"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_APIA_E019_0d1c0d4e-f394-49a4-8779-5752f6d651c8-20261229092910.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ksix-transaksi-afiliasi-modal-pspu-naik-jadi-rp487-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KSIX [Transaksi Afiliasi]: Modal PSPU Naik Jadi Rp487,6 Miliar",
+  "deck": "PT Pancasatria Putraunggul, entitas asosiasi KSIX, menambah modal dasar dan disetor dari Rp452,6 miliar menjadi Rp487,6 miliar untuk pembebasan lahan di Bekasi; porsi kepemilikan KSIX tetap 40%.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KSIX",
+   "Transaksi Afiliasi",
+   "PT Pancasatria Putraunggul",
+   "Penambahan Modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_KSIX_E019_f0e4e6af-9246-43a0-870d-495d6abf21bf-20261229092738.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ksix-transaksi-afiliasi-modal-ibm-naik-jadi-rp410-9-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KSIX [Transaksi Afiliasi]: Modal IBM Naik Jadi Rp410,9 Miliar",
+  "deck": "Modal ditempatkan dan disetor PT Intan Buana Mandiri, asosiasi KSIX, naik dari Rp380,9 miliar menjadi Rp410,9 miliar untuk mendanai proyek Harvest City.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KSIX",
+   "transaksi afiliasi",
+   "penambahan modal",
+   "PT Intan Buana Mandiri"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_KSIX_E019_c0893fe6-3072-4500-9e85-51b6be4372ef-20261229092720.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-arma-28-desember-dividen-interim-rp67-13-miliar-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARMA 28 Desember: Dividen Interim Rp67,13 Miliar [Disetujui]",
+  "deck": "Para pemegang saham ARMA menyetujui dividen interim tahun buku 2026 senilai Rp67,13 miliar lewat keputusan sirkuler pengganti RUPSLB pada 28 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARMA",
+   "dividen interim",
+   "RUPSLB",
+   "Berau Coal Energy"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ARMA_E019_28210b40-49b4-4584-a6ef-222e60af86b2-20261229084412.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-adhi-28-desember-direksi-komisaris-berganti-total",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ADHI 28 Desember: [Direksi-Komisaris] Berganti Total",
+  "deck": "RUPSLB ADHI 28 Desember 2026 menyetujui pergantian penuh susunan direksi dan dewan komisaris perseroan.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "RUPSLB",
+   "direksi",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ADHI_E019_3300a3ee-d283-4046-a539-f66f2a2e617e-20261229081534.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "coin-akhiri-perjanjian-saham-dengan-mig-batal-investasi-baru",
+  "category": "Aksi Korporasi",
+  "title": "COIN Akhiri Perjanjian Saham dengan MIG: [Batal] Investasi Baru",
+  "deck": "COIN dan MIG menandatangani kesepakatan pengakhiran pada 28 Desember 2026, membatalkan rencana COIN mengambil bagian saham baru yang akan diterbitkan MIG.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COIN",
+   "MIG",
+   "Aksi Korporasi",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_COIN_E019_dd130ef0-e1ea-49f4-8278-a86d7257e348-20261229081144.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "gems-dirikan-anak-usaha-pelabuhan-kml-modal-rp5-miliar",
   "category": "Aksi Korporasi",
   "title": "GEMS Dirikan Anak Usaha Pelabuhan KML, [Modal] Rp5 Miliar",
@@ -6403,124 +6514,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PLAN_E023A_a827b21c-9d56-4a6d-8f48-393231b7ce88-20261217135304.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
-  "category": "UMKM",
-  "title": "PNM Pangkas Bunga Kredit Perempuan Prasejahtera ke [8%]",
-  "deck": "PNM menghadirkan pembiayaan KPPS dengan bunga 8 persen flat per tahun bagi perempuan pengusaha ultra mikro, tanpa mengurangi layanan pendampingan usaha.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8.jpg",
-  "imageV": "mxra9cl0",
-  "tags": [
-   "PNM",
-   "KPPS",
-   "UMKM",
-   "Pembiayaan Mikro"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484187-pnm-ringankan-bunga-kpps-layanan-dan-program-pemberdayaan-tetap-berjalan-optima"
- },
- {
-  "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] ke Cimahi Disetujui",
-  "deck": "RUPSLB FLMC pada 18 November 2026 menyetujui penyesuaian KBLI, penambahan KBLI untuk rencana anak usaha, dan perubahan domisili Perseroan menjadi Kota Cimahi, dengan 99,99 persen suara setuju.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FLMC",
-   "RUPSLB",
-   "domisili",
-   "anak usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FLMC_E002_ea669eca-033f-4fde-9755-2b1689fa3f02-20261217121908.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn",
-  "category": "Makroekonomi",
-  "title": "Indeks Anti Pencucian Uang RI [Lampaui] Target RPJMN",
-  "deck": "Skor efektivitas rezim anti pencucian uang Indonesia 2026 mencapai 5,91 dari skala 10, melampaui target RPJMN 5,60, meski kapasitas SDM dan pelaksanaan di lapangan masih lemah.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn.jpg",
-  "imageV": "mxr3uzs2",
-  "tags": [
-   "PPATK",
-   "Pencucian Uang",
-   "FATF",
-   "APUPPT"
-  ],
-  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
-  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1731/lampaui-target-rpjmn-indeks-efektivitas-rezim-apuppt-2026-capai-591.html",
-  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
- },
- {
-  "slug": "kppu-setop-perkara-lpg-tegal-usai-hibarnas-penuhi-pakta",
-  "category": "Energi",
-  "title": "KPPU Setop Perkara LPG Tegal Usai Hibarnas [Penuhi] Pakta",
-  "deck": "KPPU menghentikan pemeriksaan distributor LPG PT Hibarnas Jaya di Tegal usai 63 pangkalannya mengubah kontrak agar tak lagi mewajibkan pembelian LPG nonsubsidi untuk mendapat jatah LPG subsidi 3 kg.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/tabung-lpg.jpg",
-  "tags": [
-   "KPPU",
-   "LPG",
-   "Persaingan Usaha",
-   "Tegal"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-hentikan-pemeriksaan-perkara-lpg-di-tegal-setelah-pt-hibarnas-jaya-penuhi-pakta-integritas",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "ri-kejar-fid-proyek-gas-masela-paling-lambat-januari-2027",
-  "category": "Energi",
-  "title": "RI Kejar FID Proyek Gas Masela Paling Lambat [Januari] 2027",
-  "deck": "Pemerintah mendorong INPEX ambil keputusan investasi akhir Masela paling lambat Januari 2027, sembari menimbang permintaan subkontraktor asing untuk pekerjaan berteknologi tinggi.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/ri-kejar-fid-proyek-gas-masela-paling-lambat-januari-2027.jpg",
-  "imageV": "mxr3v1hp",
-  "tags": [
-   "Masela",
-   "INPEX",
-   "ESDM",
-   "LNG"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dorong-fid-masela-paling-lambat-januari-2027-pemerintah-siap-fasilitasi-inpex-dan-perkuat-industri-jasa-migas-nasional",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "esdm-kebut-fid-lng-masela-rp385-t-di-tokyo",
-  "category": "Energi",
-  "title": "ESDM Kebut [FID] LNG Masela Rp385 T di Tokyo",
-  "deck": "Menteri ESDM Bahlil Lahadalia temui INPEX Masela di Tokyo untuk kebut keputusan investasi final proyek LNG Masela Rp385 triliun yang disebut berpotensi buka 12.000 lapangan kerja.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/esdm-kebut-fid-lng-masela-rp385-t-di-tokyo.jpg",
-  "imageV": "mxra9cts",
-  "tags": [
-   "LNG Masela",
-   "Bahlil Lahadalia",
-   "FID",
-   "ESDM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp385-triliun-siap-buka-12000-lapangan-kerja"
- },
- {
-  "slug": "bahlil-kebut-fid-lng-masela-investasi-rp368-triliun",
-  "category": "Energi",
-  "title": "Bahlil Kebut [FID] LNG Masela, Investasi Rp368 Triliun",
-  "deck": "Menteri ESDM Bahlil Lahadalia mendorong percepatan keputusan investasi akhir proyek LNG Abadi Blok Masela senilai Rp368,1 triliun saat bertemu manajemen INPEX Masela di Tokyo.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/bahlil-kebut-fid-lng-masela-investasi-rp368-triliun.jpg",
-  "imageV": "mxr3v21e",
-  "tags": [
-   "LNG Masela",
-   "Bahlil Lahadalia",
-   "ESDM",
-   "INPEX"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja"
  }
 ];

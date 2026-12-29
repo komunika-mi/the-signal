@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "cadangan-bbm-gorontalo-capai-150-hari-jelang-tahun-baru",
+  "category": "Energi",
+  "title": "Cadangan BBM Gorontalo [Capai] 150 Hari Jelang Tahun Baru",
+  "deck": "Wamen ESDM Yuliot memastikan stok BBM dan LPG di Gorontalo bertahan 150 hari, sementara sistem kelistrikan Sulut-Gorontalo diproyeksikan punya cadangan daya 218 MW saat malam pergantian tahun.",
+  "image": "assets/img/cadangan-bbm-gorontalo-capai-150-hari-jelang-tahun-baru.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:08:54.859Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/tahun-baru-tanpa-cemas-wamen-esdm-pastikan-bbm-lpg-dan-listrik-gorontalo-cukup",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "Energi",
+   "BBM",
+   "Listrik",
+   "Gorontalo"
+  ],
+  "body": [
+   "Pemerintah melalui Kementerian ESDM memastikan pasokan energi bagi warga Gorontalo yang merayakan pergantian tahun tetap aman, dengan stok BBM dan LPG ditambah serta sistem kelistrikan memiliki cadangan daya sekitar 150 megawatt. Kepastian itu disampaikan Wakil Menteri ESDM Yuliot saat meninjau SPBU Hepuhulawa di Kecamatan Limboto, Kabupaten Gorontalo, dan pembangkit PLTU Anggrek, Selasa (29/12).",
+   "Menurut Yuliot, ketahanan stok BBM dan LPG di Gorontalo mencapai sekitar 150 hari, jauh di atas daerah lain yang rata-rata hanya sekitar 80 hari. Untuk kelistrikan, sistem Sulawesi Utara-Gorontalo memiliki daya mampu pasok 660 MW, sementara beban puncak diperkirakan hanya sekitar 500 MW, sehingga ada cadangan sekitar 150 MW.",
+   "Pada 1 Januari 2027, beban puncak sistem itu diproyeksikan naik menjadi 450 MW dengan daya mampu pasok 668 MW, sehingga cadangan dayanya menjadi 218 MW atau sekitar 32,6 persen dari total daya yang bisa dipasok. Secara nasional, PLN memproyeksikan cadangan daya 12.408 MW, hampir 30 persen dari beban puncak nasional.",
+   "Untuk mengamankan pasokan, PLN menyiagakan 1.932 personel di 59 posko di wilayah kerja Unit Induk Distribusi Sulawesi Utara, Sulawesi Tengah, dan Gorontalo, dengan prioritas pengamanan di tempat ibadah, rumah sakit, dan pusat keramaian. Secara nasional, lebih dari 69 ribu personel disiagakan di 3.392 posko. Bagi pengguna kendaraan listrik, tersedia 58 Stasiun Pengisian Kendaraan Listrik Umum di 50 lokasi di wilayah Sulawesi Utara, Sulawesi Tengah, dan Gorontalo, dilengkapi fitur Trip Planner, AntreEV, dan hotline SPKLU 24 jam."
+  ],
+  "fotoAdegan": "Steam rising from coastal power plant cooling stacks at dusk, transmission towers in the foreground, calm sea behind",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-tahun-baru-tanpa-cemas-wamen-esdm-pastikan-bbm-lpg-dan-listrik-gorontalo-cukup-0byr8qx.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Angka yang patut dicatat dari rilis ini soal cadangan, bukan soal kekurangan: stok BBM dan LPG Gorontalo diklaim tahan 150 hari, hampir dua kali lipat rata-rata daerah lain yang 80 hari, dan sistem listrik Sulawesi Utara-Gorontalo diproyeksikan masih punya kelebihan pasokan 218 megawatt, atau sekitar sepertiga dari total daya yang tersedia, saat malam pergantian tahun. Yang terdampak langsung warga Gorontalo yang bepergian atau berkumpul saat libur, serta pelanggan PLN di tiga provinsi Sulawesi Utara, Sulawesi Tengah, dan Gorontalo yang kini dijaga ribuan petugas di puluhan posko siaga. Pengumuman kesiapan energi semacam ini rutin disampaikan ESDM dan PLN setiap menjelang libur Natal dan Tahun Baru, sehingga yang belum bisa dibaca dari rilis ini apakah angka cadangan tahun ini benar-benar lebih longgar dibanding tahun-tahun sebelumnya atau sekadar pengulangan klaim rutin. Itu baru akan terjawab dari laporan realisasi beban puncak PLN setelah 1 Januari 2027 dan ada tidaknya gangguan pasokan yang dilaporkan di lapangan.",
+  "imageV": "my8wmzco"
+ },
+ {
   "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
   "category": "Aksi Korporasi",
   "title": "CBMF: Rugi Rp129,11 Miliar 2023, Pabrik Disita Lelang BCA",
@@ -75,6 +103,32 @@ var ARTICLES = [
    }
   ],
   "diperbarui": "2026-12-29T22:21:57"
+ },
+ {
+  "slug": "bunga-8-kpps-jadi-modal-nasabah-mekaar-hadapi-nataru",
+  "category": "UMKM",
+  "title": "Bunga [8%] KPPS Jadi Modal Nasabah Mekaar Hadapi Nataru",
+  "deck": "Lebih dari 2 juta dari 12 juta nasabah PNM Mekaar sudah menerima pembiayaan bunga tetap 8 persen untuk modal usaha menjelang libur Natal dan Tahun Baru.",
+  "image": "assets/img/bunga-8-kpps-jadi-modal-nasabah-mekaar-hadapi-nataru.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T21:40:36+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486103-momentum-nataru-dan-bunga-8-jadi-peluang-nasabah-pnm-mekaar-kembangkan-usaha",
+  "tags": [
+   "PNM Mekaar",
+   "UMKM",
+   "Nataru",
+   "kredit mikro"
+  ],
+  "body": [
+   "Musim libur Natal dan Tahun Baru yang berlangsung dalam dua periode, yakni 24-27 Desember 2026 dan 1-3 Januari 2027, menjadi kesempatan bagi jutaan pengusaha ultra mikro nasabah PNM Mekaar untuk mendongkrak penjualan. Lonjakan permintaan makanan, minuman, kebutuhan rumah tangga, hingga oleh-oleh selama liburan membuka peluang bagi sekitar 12 juta nasabah PNM Mekaar, yang sebagian besar adalah ibu-ibu pelaku usaha rumahan, untuk menjual lebih banyak produk sekaligus menambah modal usaha ke depan.",
+   "Peluang berjualan ini berbarengan dengan penyaluran Kredit Program Perempuan Prasejahtera (KPPS), pembiayaan berbunga tetap 8 persen per tahun yang dihitung dari pokok pinjaman awal sehingga angsurannya lebih ringan dibanding skema bunga biasa. Sejak mulai disalurkan 10 November 2026 hingga akhir Desember 2026, lebih dari 2 juta nasabah PNM Mekaar sudah menerima pembiayaan ini, dengan plafon Rp3 juta sampai Rp15 juta per akad dan tanpa perlu jaminan tambahan. Bunga yang lebih rendah ini diharapkan memberi nasabah ruang lebih besar untuk membiayai kebutuhan usaha, bukan habis untuk membayar cicilan.",
+   "PNM juga mendampingi nasabah lewat Pertemuan Kelompok Mingguan yang melibatkan sekitar 40 ribu pendamping, untuk membiasakan nasabah memilah uang usaha dari uang pribadi. Pendampingan ini penting karena ramainya pembeli saat liburan tidak otomatis berarti untung, sebab pengusaha tetap perlu menghitung biaya yang dikeluarkan dan keuntungan yang benar-benar didapat. Dengan pencatatan yang rapi, hasil penjualan musim liburan bisa disisihkan sebagian sebagai modal usaha dan tabungan keluarga, bukan habis terpakai untuk kebutuhan sehari-hari."
+  ],
+  "fotoAdegan": "A woman arranging homemade snacks and drinks on a small roadside stall table during the evening holiday rush",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/29/6b33c58bd7783-peluang-nasabah-pnm-mekaar-kembangkan-usaha_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah kecepatan penyaluran Kredit Program Perempuan Prasejahtera: bunga tetap 8 persen per tahun tanpa perlu jaminan tambahan sudah sampai ke lebih dari 2 juta dari total 12 juta nasabah PNM Mekaar, hanya dalam waktu sekitar tujuh minggu sejak diluncurkan 10 November 2026. Yang terdampak adalah nasabah PNM Mekaar sendiri, mayoritas perempuan pelaku usaha rumahan berskala ultra mikro yang selama ini sulit mengakses kredit bank biasa karena tidak punya agunan atau jaminan. Kecepatan itu, sekitar seperenam dari total sasaran tercapai dalam waktu kurang dari dua bulan, mengarah pada upaya memperluas cakupan pembiayaan murah ini secepat mungkin, kemungkinan supaya bisa dimanfaatkan selagi musim belanja Nataru masih berlangsung sampai awal Januari 2027. Yang akan menunjukkan apakah perluasan ini benar-benar menjangkau sisa sekitar 10 juta nasabah lainnya, atau justru melambat begitu musim liburan usai, adalah data penyaluran KPPS pada laporan PNM berikutnya.",
+  "imageV": "my8wmzu7"
  },
  {
   "slug": "smmt-ke-bursa-piutang-gci-mbjt-us-20-65-juta-lunas-november",
@@ -1210,7 +1264,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Perubahan intinya menurunkan syarat masuk program kredit untuk industri padat karya: jumlah pekerja minimal turun dari 50 jadi 25 orang, uang muka beli mesin untuk usaha kecil turun jadi 10 persen, dan sektor yang bisa mengakses bertambah dari 6 ke 11, termasuk kerajinan, kimia, elektronika, industri kreatif digital, serta transportasi. Yang kena dampak langsung adalah pengusaha kecil-menengah di sektor tekstil, alas kaki, dan makanan-minuman, terutama yang berada di luar Jawa, karena penyaluran saat ini masih 92 persen terpusat di Jawa dan nyaris seluruhnya lewat tiga bank milik negara. Realisasi memang melonjak hampir 13 kali lipat dibanding tahun lalu, tapi sampai pertengahan Desember baru sekitar 42 persen dari target tahun ini, jadi longgarnya aturan belum tentu langsung menutup kesenjangan penyaluran di luar Jawa itu. Yang akan menentukan apakah pelonggaran ini benar-benar menjangkau lebih banyak usaha di luar Jawa adalah terbitnya revisi aturan Kementerian Perindustrian yang memperluas daftar kategori usaha penerima manfaat menjadi 245 kategori, aturan itu sudah rampung dibahas pada 17 Desember 2026 tapi belum resmi diberlakukan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "mcol-suntik-rp127-5-miliar-ke-jv-digital-diversifikasi-bisnis",

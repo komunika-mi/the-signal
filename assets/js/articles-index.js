@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cadangan-bbm-gorontalo-capai-150-hari-jelang-tahun-baru",
+  "category": "Energi",
+  "title": "Cadangan BBM Gorontalo [Capai] 150 Hari Jelang Tahun Baru",
+  "deck": "Wamen ESDM Yuliot memastikan stok BBM dan LPG di Gorontalo bertahan 150 hari, sementara sistem kelistrikan Sulut-Gorontalo diproyeksikan punya cadangan daya 218 MW saat malam pergantian tahun.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/cadangan-bbm-gorontalo-capai-150-hari-jelang-tahun-baru.jpg",
+  "imageV": "my8wmzco",
+  "tags": [
+   "Energi",
+   "BBM",
+   "Listrik",
+   "Gorontalo"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/tahun-baru-tanpa-cemas-wamen-esdm-pastikan-bbm-lpg-dan-listrik-gorontalo-cukup",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
   "category": "Aksi Korporasi",
   "title": "CBMF: Rugi Rp129,11 Miliar 2023, Pabrik Disita Lelang BCA",
@@ -19,6 +37,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_6e25071e-7072-4426-81f9-2b6b6ab204be-20261229222622.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bunga-8-kpps-jadi-modal-nasabah-mekaar-hadapi-nataru",
+  "category": "UMKM",
+  "title": "Bunga [8%] KPPS Jadi Modal Nasabah Mekaar Hadapi Nataru",
+  "deck": "Lebih dari 2 juta dari 12 juta nasabah PNM Mekaar sudah menerima pembiayaan bunga tetap 8 persen untuk modal usaha menjelang libur Natal dan Tahun Baru.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/bunga-8-kpps-jadi-modal-nasabah-mekaar-hadapi-nataru.jpg",
+  "imageV": "my8wmzu7",
+  "tags": [
+   "PNM Mekaar",
+   "UMKM",
+   "Nataru",
+   "kredit mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486103-momentum-nataru-dan-bunga-8-jadi-peluang-nasabah-pnm-mekaar-kembangkan-usaha"
  },
  {
   "slug": "smmt-ke-bursa-piutang-gci-mbjt-us-20-65-juta-lunas-november",
@@ -6469,37 +6504,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484326-naik-rp15000-harga-emas-antam-hari-ini-18-desember-2026-jadi-rp2473000-per-gram"
- },
- {
-  "slug": "cspa-gtra-rp249-miliar-suzuyo-jepang-akuisisi-27-4-saham",
-  "category": "Aksi Korporasi",
-  "title": "CSPA GTRA Rp249 Miliar: Suzuyo Jepang [Akuisisi] 27,4% Saham",
-  "deck": "Suzuyo & Co., Ltd. dari Jepang teken perjanjian bersyarat untuk membeli 27,4% saham GTRA senilai Rp249,1 miliar dari dua pemegang saham lama, tanpa mengubah pengendali perusahaan.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTRA",
-   "CSPA",
-   "Suzuyo & Co",
-   "akuisisi saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_81c4913e-778d-42fc-a32a-df76dbe89aa8-20261218082103.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gtra-teken-cssa-pmthmetd-suzuyo-serap-189-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "GTRA Teken [CSSA] PMTHMETD: Suzuyo Serap 189 Juta Saham",
-  "deck": "Suzuyo & Co. dari Jepang akan menyerap 189,4 juta saham baru GTRA senilai Rp90,93 miliar lewat skema PMTHMETD.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTRA",
-   "PMTHMETD",
-   "CSSA",
-   "Suzuyo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_d07c4402-1d93-4dfe-bf98-4ce23cd6f4b5-20261218082050.pdf",
-  "sourceLabel": "IDX"
  }
 ];

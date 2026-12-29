@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cbdk-suntik-rp490-miliar-modal-ke-3-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "CBDK [Suntik] Rp490 Miliar Modal ke 3 Anak Usaha",
+  "deck": "CBDK menyuntikkan modal sebesar Rp490,2 miliar ke tiga anak usahanya, MAS, CGIC, dan CKBD, pada 29 Desember 2026, tanpa mengubah persentase kepemilikan maupun pengendalian.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBDK",
+   "peningkatan modal",
+   "anak usaha",
+   "KBLI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBDK_E019_9f1f4d93-7aeb-4e56-9aa9-f834b85bd248-20261229195909.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-eraa-ear-suntik-ppp-rp100-miliar-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ERAA: EAR Suntik PPP Rp100 Miliar [Modal Kerja]",
+  "deck": "EAR, anak usaha ERAA, menyuntik modal Rp100 miliar ke PPP untuk modal kerja. Kepemilikan EAR di PPP nyaris tak berubah, tetap di atas 99,99 persen.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "transaksi afiliasi",
+   "Erafone Artha Retailindo",
+   "Prima Pesona Prakarsa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAA_E019_d29ec888-1d06-461b-81e8-3f7dd1568ae2-20261229194102.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-eraa-ebn-suntik-eki-rp32-miliar-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ERAA: EBN [Suntik] EKI Rp32 Miliar Modal Kerja",
+  "deck": "EBN, anak usaha ERAA, menambah modal kerja EKI senilai Rp32 miliar lewat penyertaan 640.000 saham baru, menaikkan kepemilikannya di EKI jadi 99,9999%.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "Transaksi Afiliasi",
+   "Erajaya Swasembada",
+   "Era Kuliner Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAA_E019_a3d300fc-fe58-4428-93b2-d923855aa0a1-20261229193929.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-eraa-eraa-suntik-ebn-rp79-96-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ERAA: ERAA [Suntik] EBN Rp79,96 Miliar",
+  "deck": "ERAA menyuntik modal kerja Rp79,96 miliar ke anak usaha EBN lewat 79.960 saham baru, porsi kepemilikan tetap 99,9998%.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "Transaksi Afiliasi",
+   "Erajaya Swasembada",
+   "Era Boga Nusantara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAA_E019_7fe3e18b-c508-4f88-a6a9-325c9ab2fbad-20261229193708.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "admg-gjtl-25-56-saham-dikoreksi-jadi-afiliasi-pengendali",
   "category": "Aksi Korporasi",
   "title": "ADMG: GJTL 25,56% Saham Dikoreksi Jadi [Afiliasi] Pengendali",
@@ -165,6 +229,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "dewa-teken-non-cash-loan-rp237-2-miliar-untuk-proyek-bukit-asam",
+  "category": "Aksi Korporasi",
+  "title": "DEWA Teken [Non-Cash Loan] Rp237,2 Miliar untuk Proyek Bukit Asam",
+  "deck": "Darma Henwa (DEWA) menambah fasilitas jaminan bank senilai Rp237,2 miliar untuk menjamin proyek bersama PT Bukit Asam Tbk, diteken 29 Desember 2026 dengan BCA dan Bank Mandiri.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DEWA",
+   "Darma Henwa",
+   "kredit sindikasi",
+   "Bukit Asam"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_DEWA_E019_e834b274-3ba8-4590-866a-b46e72dc1ea5-20261229172713.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru",
   "category": "Bisnis",
   "title": "KPPU [Pantau] Kenaikan Harga Cabai di Medan Jelang Tahun Baru",
@@ -199,6 +279,54 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pasokan-bapok-jelang-tahun-baru-tercukupi-harga-terkendali",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "mtsm-akui-salah-unggah-calk-revisi-lk-30-juni-2026-berjalan",
+  "category": "Aksi Korporasi",
+  "title": "MTSM Akui Salah Unggah CALK: [Revisi] LK 30 Juni 2026 Berjalan",
+  "deck": "Metro Realty (MTSM) mengakui kesalahan unggah catatan laporan keuangan pada LK 30 Juni 2026 dan minta waktu 30 hari untuk sejumlah koreksi data ke Bursa.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTSM",
+   "Metro Realty",
+   "Laporan Keuangan",
+   "Suspensi Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MTSM_E023A_02f7a0b9-c192-4bec-853c-3138bab6de7a-20261229170332.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cdia-gandeng-pam-jaya-groundbreaking-ipa-condet-semanan-1-200-lps",
+  "category": "Aksi Korporasi",
+  "title": "CDIA Gandeng PAM JAYA [Groundbreaking] IPA Condet-Semanan 1.200 lps",
+  "deck": "Konsorsium CTK-KTI milik CDIA mulai groundbreaking revitalisasi IPA Condet dan pembangunan IPA Semanan bersama PAM JAYA, total kapasitas 1.200 liter per detik.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CDIA",
+   "infrastruktur air",
+   "PAM JAYA",
+   "Jakarta"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CDIA_E019_4e038276-59cd-4213-aaaa-e8c8c9b56d2a-20261229165759.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "yupi-jelaskan-ke-bursa-pinjaman-rp800-m-dipakai-bayar-dividen",
+  "category": "Aksi Korporasi",
+  "title": "YUPI Jelaskan ke Bursa: [Pinjaman] Rp800 M Dipakai Bayar Dividen",
+  "deck": "YUPI akui pinjaman sindikasi Rp800 miliar dipakai bayar dividen, bukan modal kerja seperti janji di prospektus, sembari mengoreksi tiga angka salah di laporan penggunaan dana IPO.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "YUPI",
+   "dividen",
+   "pinjaman sindikasi",
+   "laporan penggunaan dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_YUPI_E023A_feadf1c6-834c-42c0-9557-5bcf62235811-20261229164159.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pengurangan-modal-goto-musnahkan-32-19-miliar-saham-treasuri",
@@ -393,6 +521,38 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "transaksi-afiliasi-toba-pinjaman-internal-sbth-sbti-s-62-5-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TOBA: [Pinjaman] Internal SBTH-SBTI S$62,5 Juta",
+  "deck": "TOBA umumkan pinjaman internal hingga S$62,5 juta dari anak usaha SBTH ke SBTI, keduanya dikendalikan penuh oleh TOBA sehingga tidak perlu persetujuan RUPS.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "transaksi material",
+   "pinjaman intra grup"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TOBA_E019_4cd47213-2ec6-447d-b92a-7e4404aed960-20261229150640.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mktr-konversi-piutang-jadi-saham-mhl-kepemilikan-naik-ke-99-96",
+  "category": "Aksi Korporasi",
+  "title": "MKTR [Konversi] Piutang Jadi Saham MHL, Kepemilikan Naik ke 99,96%",
+  "deck": "MKTR mengonversi piutang Rp16,75 miliar ke anak usaha MHL menjadi 16.750 saham baru, menaikkan kepemilikannya di MHL dari 99,83% menjadi 99,96%.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKTR",
+   "MHL",
+   "konversi piutang",
+   "penyertaan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MKTR_E019_4fb8d58c-fc3d-4f36-a122-e69613c1d6e5-20261229144501.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "syarat-kredit-padat-karya-dilonggarkan-plafon-naik-jadi-rp2-m",
   "category": "Perbankan",
   "title": "Syarat Kredit Padat Karya [Dilonggarkan], Plafon Naik jadi Rp2 M",
@@ -407,6 +567,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7323/sinergi-kebijakan-pemerintah-dan-bank-indonesia-perkuat-pembiayaan-industri-padat-karya-untuk-dorong-penyerapan-tenaga-kerja",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "mcol-suntik-rp127-5-miliar-ke-jv-digital-diversifikasi-bisnis",
+  "category": "Aksi Korporasi",
+  "title": "MCOL Suntik Rp127,5 Miliar ke JV Digital: [Diversifikasi] Bisnis",
+  "deck": "Anak usaha MCOL, MDI, menyuntik modal Rp127,5 miliar mendirikan JV bernama MPD di bisnis pengolahan data dan hosting, setara 60 persen saham MPD.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MCOL",
+   "Prima Andalan Mandiri",
+   "Transaksi Afiliasi",
+   "Diversifikasi Bisnis"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MCOL_E025A_224b732f-8c94-4d17-939c-c51b246312ac-20261229141329.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "ayls-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
@@ -4467,15 +4643,15 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-cnma-28-desember-laba-bersih-9m26-turun-17-4",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik CNMA 28 Desember: [Laba Bersih] 9M26 Turun 17,4%",
-  "deck": "Materi Public Expose Tahunan CNMA mengungkap laba bersih 9M26 turun 17,4% menjadi Rp368 miliar, seiring penonton domestik yang melemah; acara berlangsung 28 Desember 2026.",
+  "title": "Paparan Publik CNMA: [Free Float] Cuma 8%, Syarat 12,5%",
+  "deck": "Hasil Paparan Publik CNMA 28 Desember mengungkap porsi saham publik perseroan baru 8%, di bawah syarat minimum 12,5% yang berlaku Maret 2027, tanpa kejelasan langkah penyelesaian.",
   "date": "21 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "CNMA",
-   "Public Expose",
    "Cinema XXI",
-   "kinerja keuangan"
+   "Free Float",
+   "Paparan Publik"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CNMA_E003_4eec27c9-9f9e-4ba4-b8ed-37aa9372a2fa-20261221165139.pdf",
   "sourceLabel": "IDX"
@@ -6326,189 +6502,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_UNTR_E025A_ad255571-8e5d-4c2f-bf73-49cd47a7ff48-20261218004026.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg",
-  "category": "UMKM",
-  "title": "Wamendes Dorong [BUMDes] Jadi Mitra Distribusi MBG",
-  "deck": "Wakil Menteri Desa Riza Patria mendorong BUMDes dan Koperasi Desa Merah Putih bermitra, bukan bersaing, dalam menyalurkan produksi lokal untuk program Makan Bergizi Gratis.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg.jpg",
-  "imageV": "mxrtrdl1",
-  "tags": [
-   "desa",
-   "mbg",
-   "bumdes",
-   "koperasi desa merah putih"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484296-wamendes-riza-patria-desa-jadi-fondasi-utama-kemajuan-ekonomi-indonesia"
- },
- {
-  "slug": "literasi-keuangan-pelajar-ri-baru-62-72-kalah-dari-nasional",
-  "category": "Perbankan",
-  "title": "Literasi Keuangan Pelajar RI Baru [62,72]%, Kalah dari Nasional",
-  "deck": "Survei OJK-BPS 2026 mencatat literasi keuangan pelajar dan mahasiswa Indonesia hanya 62,72 persen, jauh di bawah inklusi keuangan yang sudah 92,76 persen.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/literasi-keuangan-pelajar-ri-baru-62-72-kalah-dari-nasional.jpg",
-  "imageV": "mxrtre0k",
-  "tags": [
-   "literasi keuangan",
-   "pelajar",
-   "OJK",
-   "inklusi keuangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484290-literasi-keuangan-pelajar-masih-rendah-bagaimana-generasi-muda-belajar-mengelol"
- },
- {
-  "slug": "dpr-minta-ojk-evaluasi-bunga-pinjol",
-  "category": "Perbankan",
-  "title": "DPR Minta OJK [Evaluasi] Bunga Pinjol",
-  "deck": "Anggota Komisi XI DPR mendesak OJK mengevaluasi aturan bunga pinjaman online yang disebut bisa tembus 109,5 persen setahun, jauh melampaui batas bunga kartu kredit.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/dpr-minta-ojk-evaluasi-bunga-pinjol.jpg",
-  "imageV": "mxrtrejd",
-  "tags": [
-   "pinjol",
-   "OJK",
-   "bunga pinjaman online",
-   "DPR"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484288-dpr-minta-ojk-evaluasi-bunga-pinjol"
- },
- {
-  "slug": "transaksi-afiliasi-tlkm-rp394-7-miliar-jual-3-hotel-ke-hin",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi TLKM: Rp394,7 Miliar [Jual] 3 Hotel ke HIN",
-  "deck": "Telkom lewat dua anak usahanya mengalihkan tiga hotel, Mercure Bandung, Mercure Makassar, dan Silk Boutique, ke BUMN Hotel Indonesia Natour senilai Rp394,67 miliar tunai.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TLKM",
-   "Transaksi Afiliasi",
-   "Hotel Indonesia Natour",
-   "Danantara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TLKM_E025A_c3bc7363-54ca-44af-88b0-a0bc14a8b611-20261217224742.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-primajasa-dan-dubbs-bangun-ekosistem-logistik-listrik",
-  "category": "Perbankan",
-  "title": "bank bjb, Primajasa, dan Dubbs Bangun Ekosistem Logistik [Listrik]",
-  "deck": "bank bjb, Primajasa, dan Dubbs Mobility Solution menandatangani MoU membangun ekosistem logistik terintegrasi berbasis kendaraan listrik roda tiga.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/bank-bjb-primajasa-dan-dubbs-bangun-ekosistem-logistik-listrik.jpg",
-  "imageV": "mxrtreyj",
-  "tags": [
-   "bank bjb",
-   "kendaraan listrik",
-   "ekosistem logistik",
-   "Primajasa"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484280-bank-bjb-gandeng-primajasa-dubbs-bangun-ekosistem-logistik-berbasis-kendaraan-l"
- },
- {
-  "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",
-  "category": "Bisnis",
-  "title": "Kemendag: 89,8 Persen Pengaduan Konsumen Soal Transaksi [Daring]",
-  "deck": "Kementerian Perdagangan mencatat 3.207 pengaduan konsumen sepanjang Januari-November 2026, dengan 89,8 persen di antaranya soal transaksi belanja daring, memicu rapat koordinasi lintas lembaga.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring.jpg",
-  "imageV": "mxrpa9qn",
-  "tags": [
-   "Perlindungan Konsumen",
-   "Kemendag",
-   "E-commerce",
-   "Pengaduan Konsumen"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "petani-sawit-minta-wapres-amran-perkuat-hilirisasi-dan-harga-tbs",
-  "category": "Industri",
-  "title": "Petani Sawit Minta Wapres Amran [Perkuat] Hilirisasi dan Harga TBS",
-  "deck": "Serikat Petani Kelapa Sawit meminta Wakil Presiden Amran Sulaiman mempertahankan kebijakan perlindungan harga TBS dan peremajaan sawit rakyat yang ia rintis saat menjadi Menteri Pertanian.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/petani-sawit-minta-wapres-amran-perkuat-hilirisasi-dan-harga-tbs.jpg",
-  "imageV": "mxrpaa68",
-  "tags": [
-   "sawit",
-   "petani",
-   "hilirisasi",
-   "harga TBS"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484271-serikat-petani-sawit-dorong-wapres-amran-sulaiman-perkuat-hilirisasi"
- },
- {
-  "slug": "public-expose-mpix-22-desember-aset-naik-jadi-rp185-6-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MPIX 22 Desember: [Margin] Kotor Menipis ke 1,6%",
-  "deck": "Laporan hasil Public Expose 22 Desember mengungkap margin laba kotor MPIX turun ke 1,6 persen, meski laba usaha naik 17,2 persen berkat efisiensi AI.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPIX",
-   "Public Expose",
-   "Margin Laba Kotor",
-   "Efisiensi AI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MPIX_E003_ea9469d0-a481-494e-9cc2-7dc568ceaf89-20261217213442.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-dpns-22-desember-investor-strategis-dijajaki",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose DPNS: [Investor Strategis] Hong Kong Bidik 20-25% Saham",
-  "deck": "Public expose DPNS ungkap calon investor strategis asal Hong Kong berminat 20-25% saham tahap awal dan bisa naik di atas 50%, sementara produksi batu bara asosiasi sudah dimulai.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DPNS",
-   "Public Expose",
-   "Investor Strategis",
-   "Suspensi Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DPNS_E003_a9109c05-a157-4983-bea1-37581039fd5f-20261217212044.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penjelasan-bursa-mhki-laba-bersih-anjlok-74-6-ke-rp6-88-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Penjelasan Bursa MHKI: [Laba Bersih] Anjlok 74,6% ke Rp6,88 Miliar",
-  "deck": "MHKI menjawab permintaan penjelasan BEI: laba bersih turun 74,6% menjadi Rp6,88 miliar dan arus kas operasi berbalik negatif pada kuartal III 2026.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MHKI",
-   "laporan keuangan",
-   "keterbukaan informasi BEI",
-   "arus kas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MHKI_E023A_acb146dc-af8f-402e-8905-2fb3f26be43b-20261217211736.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028",
-  "category": "Industri",
-  "title": "RI [Lampaui] Target Olah Limbah PCBs Jelang Tenggat 2028",
-  "deck": "KLH menerima 35,76 ton limbah transformator beracun PCBs dari tiga BUMN energi dan pupuk, membuat realisasi pengolahan 2026 melampaui target menjelang tenggat Konvensi Stockholm 2028.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028.jpg",
-  "imageV": "mxrpaakh",
-  "tags": [
-   "limbah PCBs",
-   "Kementerian Lingkungan Hidup",
-   "Bogor",
-   "Konvensi Stockholm"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484265-kementerian-lh-ungkap-indonesia-lampaui-target-pengolahan-limbah-pcbs-2026"
  }
 ];

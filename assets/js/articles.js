@@ -3,6 +3,117 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "cbdk-suntik-rp490-miliar-modal-ke-3-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "CBDK [Suntik] Rp490 Miliar Modal ke 3 Anak Usaha",
+  "deck": "CBDK menyuntikkan modal sebesar Rp490,2 miliar ke tiga anak usahanya, MAS, CGIC, dan CKBD, pada 29 Desember 2026, tanpa mengubah persentase kepemilikan maupun pengendalian.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T19:59:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBDK_E019_9f1f4d93-7aeb-4e56-9aa9-f834b85bd248-20261229195909.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBDK",
+  "tags": [
+   "CBDK",
+   "peningkatan modal",
+   "anak usaha",
+   "KBLI"
+  ],
+  "body": [
+   "PT Bangun Kosambi Sukses Tbk (CBDK) melaporkan peningkatan modal pada tiga entitas anaknya, yaitu PT Mega Andalan Sukses (MAS), PT Cahaya Gemilang Indah Cemerlang (CGIC), dan PT Citra Kirana Bisnis Distrik (CKBD), per 29 Desember 2026. Di MAS, modal dasar perusahaan naik dari Rp565,364 miliar menjadi Rp2.682,98 miliar. MAS juga menerbitkan 696.148 saham baru dengan nilai nominal Rp500.000 per saham, senilai total Rp348,074 miliar, yang seluruhnya diambil bagian oleh CBDK. Modal disetor MAS tercatat naik dari Rp220,741 miliar menjadi Rp670,745 miliar, dengan kepemilikan CBDK naik dari Rp170,741 miliar menjadi Rp518,815 miliar, tetap setara 77,35 persen saham MAS.",
+   "Di CGIC, CBDK mengambil seluruh 109.838 saham baru bernilai nominal Rp500.000 per saham, atau senilai Rp54,919 miliar. Modal disetor CGIC naik dari Rp232,091 miliar menjadi Rp302,09 miliar, dengan kepemilikan CBDK bertambah dari Rp182,091 miliar menjadi Rp237,01 miliar, tetap setara 78,46 persen. Adapun di CKBD, CBDK mengambil seluruh 87.219 saham baru bernilai nominal Rp1 juta per saham, senilai Rp87,219 miliar, sehingga modal disetor CKBD naik dari Rp105,75 miliar menjadi Rp193,85 miliar, dengan kepemilikan CBDK naik dari Rp104,692 miliar menjadi Rp191,911 miliar, tetap di porsi 99 persen.",
+   "Bersamaan dengan penambahan modal ini, ketiga anak usaha juga menyesuaikan klasifikasi lapangan usaha (KBLI) dari acuan 2020 ke acuan 2025 sesuai Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025, antara lain memecah kode lama 68111 untuk real estat menjadi tujuh kode baru yang memerinci aktivitas pengembangan, penyewaan, hingga pengelolaan kawasan dan pusat perbelanjaan. CBDK menyatakan transaksi ini untuk mendukung peningkatan kinerja usaha dan pengembangan bisnis ke depan, tanpa mengubah pengendalian maupun struktur kepemilikan Perseroan."
+  ],
+  "fotoAdegan": "Wide aerial view of a coastal township construction site with cranes, unfinished apartment towers, and newly paved roads under tropical daylight",
+  "takeaway": "Laporan ini netral bagi CBDK karena seluruh penambahan modal dibiayai sendiri oleh induk perusahaan dan tidak mengubah persentase kepemilikan maupun kendali CBDK di MAS, CGIC, maupun CKBD, jadi tidak ada dana segar baru dari luar grup yang masuk. Pos yang tersentuh adalah investasi CBDK pada entitas anak dan kas yang dipakai, sekitar Rp490,2 miliar totalnya dipindahkan menjadi modal disetor ketiga anak usaha, sehingga secara konsolidasi ekuitas CBDK tidak otomatis bertambah karena ini cuma pemindahan dana di dalam grup, bukan modal baru dari investor luar. Yang perlu dicermati adalah apakah dana sebesar itu nantinya benar-benar terpakai mendanai proyek dan ekspansi bisnis ketiga anak usaha seperti diklaim Perseroan, sebab dokumen ini tidak menyebut tenggat atau agenda lanjutan yang bisa dipantau, dan hasilnya baru akan terlihat dari laporan keuangan periode berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material sehubungan dengan Peningkatan Modal pada Entitas Anak, PT Mega Andalan Sukses, PT Cahaya Gemilang Indah Cemerlang dan PT Cit"
+ },
+ {
+  "slug": "transaksi-afiliasi-eraa-ear-suntik-ppp-rp100-miliar-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ERAA: EAR Suntik PPP Rp100 Miliar [Modal Kerja]",
+  "deck": "EAR, anak usaha ERAA, menyuntik modal Rp100 miliar ke PPP untuk modal kerja. Kepemilikan EAR di PPP nyaris tak berubah, tetap di atas 99,99 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T19:40:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAA_E019_d29ec888-1d06-461b-81e8-3f7dd1568ae2-20261229194102.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "transaksi afiliasi",
+   "Erafone Artha Retailindo",
+   "Prima Pesona Prakarsa"
+  ],
+  "body": [
+   "PT Erafone Artha Retailindo (EAR), anak usaha yang 99,82 persen sahamnya dimiliki langsung oleh Erajaya Swasembada Tbk (ERAA), melakukan penyertaan modal tambahan ke PT Prima Pesona Prakarsa (PPP) pada 29 Desember 2026. Penyertaan dilakukan dengan mengambil 100.000 saham baru PPP bernilai nominal Rp1 juta per saham, sehingga total nilai transaksi mencapai Rp100 miliar. Seluruh dana berasal dari kas internal EAR dan digunakan sebagai modal kerja PPP, perusahaan yang sahamnya 99,997 persen dimiliki tidak langsung oleh ERAA melalui EAR.",
+   "Akibat suntikan ini, modal dasar PPP naik dari Rp39 miliar menjadi Rp556 miliar, sementara modal ditempatkan dan disetor naik dari Rp39 miliar menjadi Rp139 miliar. Komposisi pemegang saham PPP setelah transaksi adalah EAR dengan 138.999 lembar saham atau 99,9993 persen, dan Budiarto Halim dengan satu lembar saham atau 0,0007 persen, turun tipis dari porsi sebelumnya sebesar 0,003 persen. Perubahan anggaran dasar PPP ini tercatat dalam Akta Pernyataan Keputusan Para Pemegang Saham PPP No. 15 di hadapan notaris Fandi Aryana dan sudah mendapat persetujuan Kementerian Hukum pada tanggal yang sama.",
+   "ERAA melaporkan transaksi ini ke Otoritas Jasa Keuangan karena EAR dan PPP sama-sama merupakan pihak terafiliasi perseroan, sesuai kewajiban dalam POJK 42/2020 tentang Transaksi Afiliasi dan Benturan Kepentingan. EAR bergerak di ritel dan distribusi perangkat telekomunikasi, elektronik, dan teknologi informasi, sedangkan PPP berbisnis serupa di ritel dan distribusi perangkat telekomunikasi serta elektronik konsumen. Laporan ditandatangani oleh Amelia Allen, Kepala Bidang Hukum dan Sekretaris Perusahaan ERAA."
+  ],
+  "fotoAdegan": "Warehouse staff stacking boxes of mobile phones and accessories onto pallets, forklift nearby, fluorescent lighting",
+  "takeaway": "Transaksi ini netral bagi pemegang saham ERAA karena intinya hanya memindahkan kas dari satu anak usaha ke afiliasi lain yang sama-sama berada di bawah kendali ERAA, dan dibiayai dari kas internal EAR, bukan dari utang baru atau dana publik. Yang tersentuh adalah struktur modal PPP, yang modal dasarnya melonjak dari Rp39 miliar menjadi Rp556 miliar dan modal disetornya naik dari Rp39 miliar menjadi Rp139 miliar, tetapi karena PPP bukan perusahaan terbuka dan transaksi antar perusahaan dalam satu grup ini akan saling meniadakan saat laporan keuangan dikonsolidasikan, dampaknya ke kondisi keuangan ERAA secara keseluruhan nyaris tidak terasa. Kepemilikan EAR di PPP juga nyaris tidak bergeser, dari 99,997 persen menjadi 99,9993 persen, sehingga tidak ada perubahan pengendalian atau hak suara yang berarti. Yang perlu dipantau berikutnya adalah untuk apa modal kerja tambahan ini sebenarnya dipakai, misalnya perluasan gerai atau jaringan distribusi PPP, karena dokumen ini tidak merinci rencana penggunaan dana di luar menyebutnya sebagai modal kerja.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Transaksi Afiliasi PT Erafone Artha Retailindo (“EAR”), Perusahaan Terkendali PT Erajaya Swasembada Tbk (“Perseroan”) dengan PT Prima P"
+ },
+ {
+  "slug": "transaksi-afiliasi-eraa-ebn-suntik-eki-rp32-miliar-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ERAA: EBN [Suntik] EKI Rp32 Miliar Modal Kerja",
+  "deck": "EBN, anak usaha ERAA, menambah modal kerja EKI senilai Rp32 miliar lewat penyertaan 640.000 saham baru, menaikkan kepemilikannya di EKI jadi 99,9999%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T19:39:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAA_E019_a3d300fc-fe58-4428-93b2-d923855aa0a1-20261229193929.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "Transaksi Afiliasi",
+   "Erajaya Swasembada",
+   "Era Kuliner Indonesia"
+  ],
+  "body": [
+   "PT Erajaya Swasembada Tbk (ERAA) melaporkan transaksi afiliasi antara dua entitas yang sama-sama berada dalam grupnya, yaitu PT Era Boga Nusantara (EBN) dan PT Era Kuliner Indonesia (EKI). Pada 29 Desember 2026, EBN menambah modal kerja EKI dengan mengambil 640.000 saham baru yang diterbitkan EKI, senilai Rp32 miliar. Seluruh dana berasal dari kas internal EBN, bukan dari pinjaman atau pihak luar.",
+   "Transaksi ini tertuang dalam Akta Pernyataan Keputusan Para Pemegang Saham EKI No. 16 tanggal 28 Desember 2026 di hadapan notaris Fandi Aryana di Kabupaten Bekasi, dan telah mendapat pengesahan Kementerian Hukum pada 29 Desember 2026. Dengan penyertaan ini, modal dasar EKI naik dari Rp32 miliar menjadi Rp160 miliar, sementara modal ditempatkan dan disetor naik dari Rp8 miliar menjadi Rp40 miliar. Komposisi pemegang saham EKI berubah tipis: porsi EBN naik dari 99,9994 persen menjadi 99,9999 persen, sementara porsi pemegang saham minoritas, Budiarto Halim, turun dari 0,0006 persen menjadi 0,0001 persen.",
+   "EBN adalah perusahaan yang dikendalikan ERAA dengan kepemilikan langsung 99,99 persen, bergerak di bisnis kedai makanan dan minuman serta perdagangan eceran produk makanan, minuman, dan tembakau di minimarket hingga hypermarket. EKI berstatus perusahaan afiliasi ERAA dengan kepemilikan tidak langsung 99,99 persen, bergerak di jasa penyedia makanan dan minuman serta perdagangan besar produk pangan. Direksi EBN dipimpin Sim Chee Ping sebagai direktur utama, sedangkan EKI dipimpin direktur Robertus Rudy Tjandra. ERAA menyebut pelaporan ini wajib dilakukan sesuai Pasal 6 ayat (2) POJK 42/2020 tentang Transaksi Afiliasi dan Benturan Kepentingan, karena EBN dan EKI merupakan pihak terafiliasi perseroan."
+  ],
+  "fotoAdegan": "Staff arranging beverage and snack displays inside a modern Indonesian convenience store, bright afternoon lighting",
+  "takeaway": "Transaksi ini netral bagi pemegang saham ERAA karena hanya memindahkan kas Rp32 miliar antara dua entitas yang sama-sama dikendalikan ERAA, tanpa dana yang keluar dari grup atau perubahan kendali strategis perseroan. Yang bergerak adalah modal ditempatkan dan disetor EKI, yaitu total nilai saham yang resmi tercatat sebagai modal perusahaan, yang naik dari Rp8 miliar menjadi Rp40 miliar, namun karena EKI tetap dikonsolidasikan ke laporan keuangan ERAA, perubahan ini tidak menambah ekuitas gabungan ERAA sebagai perusahaan publik. Pola ini perlu dicermati karena pada hari yang sama ERAA juga melaporkan suntikan modal kerja serupa senilai Rp100 miliar dari EAR ke PPP, sehingga dua suntikan modal ke lini bisnis makanan dan minuman dalam satu hari bisa menandakan unit usaha ini masih butuh dana segar untuk operasional. Yang perlu dipantau berikutnya adalah apakah lini bisnis makanan dan minuman ERAA, termasuk EBN dan EKI, kembali meminta suntikan modal pada laporan keuangan kuartal mendatang, yang akan menunjukkan apakah kebutuhan ini berulang atau cuma sekali jadi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Transaksi Afiliasi PT Era Boga Nusantara (“EBN”), Perusahaan Terkendali PT Erajaya Swasembada Tbk (“Perseroan”) dengan PT Era Kuliner I"
+ },
+ {
+  "slug": "transaksi-afiliasi-eraa-eraa-suntik-ebn-rp79-96-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ERAA: ERAA [Suntik] EBN Rp79,96 Miliar",
+  "deck": "ERAA menyuntik modal kerja Rp79,96 miliar ke anak usaha EBN lewat 79.960 saham baru, porsi kepemilikan tetap 99,9998%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T19:37:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAA_E019_7fe3e18b-c508-4f88-a6a9-325c9ab2fbad-20261229193708.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "Transaksi Afiliasi",
+   "Erajaya Swasembada",
+   "Era Boga Nusantara"
+  ],
+  "body": [
+   "PT Erajaya Swasembada Tbk (ERAA) melaporkan transaksi afiliasi pada 29 Desember 2026 berupa penyetoran tambahan modal ke PT Era Boga Nusantara (EBN), anak usaha yang 99,9998 persen sahamnya dimiliki langsung oleh ERAA. Penyertaan modal ini dilakukan dengan mengambil 79.960 saham baru EBN senilai nominal Rp1 juta per lembar, sehingga nilai transaksinya mencapai Rp79,96 miliar. Seluruh dana berasal dari kas internal perseroan dan diperuntukkan sebagai modal kerja EBN.",
+   "Dengan transaksi ini, modal ditempatkan dan disetor EBN naik dari Rp510,175 miliar menjadi Rp590,135 miliar. Jumlah saham ERAA di EBN bertambah dari 510.174 lembar menjadi 590.134 lembar, sementara pemegang saham minoritas EBN, Budiarto Halim, tetap memegang 1 lembar saham. Porsi kepemilikan ERAA di EBN tidak berubah, tetap 99,9998 persen. Dasar transaksi ini adalah Akta Pernyataan Keputusan Para Pemegang Saham EBN No. 18 tanggal 28 Desember 2026 di hadapan notaris Fandi Aryana, yang telah mendapat persetujuan Menteri Hukum pada 29 Desember 2026. Karena EBN berstatus perusahaan terkendali, transaksi ini wajib dilaporkan ke OJK sesuai Pasal 6 ayat 2 POJK 42/2020. EBN sendiri bergerak di bisnis kedai makanan, minuman, dan ritel di minimarket, supermarket, serta hypermarket, berbeda dari bisnis inti ERAA di distribusi ponsel dan perangkat telekomunikasi.",
+   "Transaksi ini merupakan laporan afiliasi ketiga yang diumumkan ERAA pada hari yang sama, setelah sebelumnya EAR menyuntik PPP Rp100 miliar dan EBN menyuntik EKI Rp32 miliar, keduanya juga untuk modal kerja. Dengan tambahan Rp79,96 miliar ini, total dana yang digeser antarentitas dalam grup ERAA pada 29 Desember 2026 mencapai sekitar Rp212 miliar."
+  ],
+  "fotoAdegan": "Warehouse staff restocking shelves with packaged snacks and beverages inside a minimarket storeroom under fluorescent lighting, early morning shift",
+  "takeaway": "Transaksi ini netral bagi pemegang saham ERAA karena intinya hanya memindahkan kas dari induk ke anak usaha yang hampir seluruhnya dimiliki sendiri, tanpa dana yang keluar dari grup, tanpa utang baru, dan tanpa saham baru ERAA yang diterbitkan ke publik. Pos yang tersentuh adalah kas internal ERAA yang berkurang di level induk tapi tetap berputar di dalam grup secara konsolidasian, serta modal ditempatkan EBN yang bertambah; karena tidak ada saham ERAA baru yang beredar, tidak ada risiko laba per saham terdilusi bagi pemegang saham publik. Yang perlu dipantau adalah bagaimana EBN memakai tambahan modal kerja Rp79,96 miliar ini untuk memperluas bisnis ritel makanan dan minumannya, mengingat ini sudah transaksi afiliasi ketiga dengan pola serupa yang diumumkan ERAA dalam satu hari yang sama.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Transaksi Afiliasi PT Erajaya Swasembada Tbk (“Perseroan”) dengan PT Era Boga Nusantara (“EBN”) yang merupakan Perusahaan Terkendali Pe"
+ },
+ {
   "slug": "admg-gjtl-25-56-saham-dikoreksi-jadi-afiliasi-pengendali",
   "category": "Aksi Korporasi",
   "title": "ADMG: GJTL 25,56% Saham Dikoreksi Jadi [Afiliasi] Pengendali",
@@ -327,6 +438,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "dewa-teken-non-cash-loan-rp237-2-miliar-untuk-proyek-bukit-asam",
+  "category": "Aksi Korporasi",
+  "title": "DEWA Teken [Non-Cash Loan] Rp237,2 Miliar untuk Proyek Bukit Asam",
+  "deck": "Darma Henwa (DEWA) menambah fasilitas jaminan bank senilai Rp237,2 miliar untuk menjamin proyek bersama PT Bukit Asam Tbk, diteken 29 Desember 2026 dengan BCA dan Bank Mandiri.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:27:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_DEWA_E019_e834b274-3ba8-4590-866a-b46e72dc1ea5-20261229172713.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DEWA",
+  "tags": [
+   "DEWA",
+   "Darma Henwa",
+   "kredit sindikasi",
+   "Bukit Asam"
+  ],
+  "body": [
+   "Darma Henwa Tbk (DEWA) menandatangani Perjanjian Perubahan Pertama atas Perjanjian Kredit Sindikasi dengan PT Bank Central Asia Tbk dan PT Bank Mandiri (Persero) Tbk pada 29 Desember 2026. Perubahan ini menambahkan fasilitas Non-Cash Loan (NCL) senilai Rp237,2 miliar, yaitu fasilitas pinjaman non tunai yang dipakai untuk menerbitkan jaminan bank, bukan pinjaman uang tunai langsung ke kas perusahaan.",
+   "Fasilitas ini akan dipakai untuk menerbitkan Bank Garansi Penawaran (Bid Bond) dan Bank Garansi Pelaksanaan (Performance Bond) untuk proyek PT Bukit Asam Tbk. Jangka waktu fasilitas adalah satu tahun sejak tanggal Perjanjian Perubahan ditandatangani, dan dapat diperpanjang dengan persetujuan tertulis dari bank sindikasi.",
+   "Perjanjian kredit sindikasi awal tercatat dalam Akta No. 23 tanggal 30 Desember 2025 yang dibuat di hadapan notaris Putut Mahendra, S.H. di Jakarta. Perseroan menyatakan perubahan ini berdampak positif karena mendukung keberlanjutan dan pengembangan kegiatan usahanya ke depan. Dokumen keterbukaan ini ditandatangani oleh Ricardo Silaen atas nama Darma Henwa Tbk."
+  ],
+  "fotoAdegan": "Large excavators loading coal onto heavy haul trucks at an open pit coal mine under daylight",
+  "takeaway": "Laporan ini condong netral ke positif bagi DEWA, karena fasilitas tambahan ini bukan pinjaman tunai baru yang menambah beban utang, melainkan kewajiban kontinjensi berupa jaminan bank untuk mendukung keikutsertaan perseroan dalam proyek bersama PT Bukit Asam. Yang tersentuh di sini adalah pos kewajiban kontinjensi dan arus kas: bid bond adalah jaminan keseriusan ikut tender, performance bond adalah jaminan bahwa pekerjaan akan diselesaikan sesuai kontrak, dan bank baru akan menagih dana tunai dari DEWA kalau perseroan gagal memenuhi kewajiban itu. Pelaku pasar memperhatikan jenis fasilitas seperti ini karena meski tidak langsung muncul sebagai utang besar di neraca, ia tetap bisa menjadi beban tunai mendadak kalau proyek gagal dijalankan. Yang perlu dipantau berikutnya adalah apakah keikutsertaan dalam proyek Bukit Asam ini berlanjut menjadi kontrak kerja yang menambah pendapatan DEWA, serta apakah fasilitas senilai Rp237,2 miliar yang berjangka satu tahun sejak 29 Desember 2026 ini nantinya diperpanjang atau benar-benar dipakai penuh.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Penandatangananan Perjanjian Perubahan Pertama atas Perjanjian Kredit Sindikasi antara Perseroan dengan PT Bank Central Asia Tbk dan PT Bank"
+ },
+ {
   "slug": "kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru",
   "category": "Bisnis",
   "title": "KPPU [Pantau] Kenaikan Harga Cabai di Medan Jelang Tahun Baru",
@@ -381,6 +519,93 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah konkret di lapangan: harga bawang merah dan bawang putih di pasar induk ini sekarang berada di bawah harga acuan pemerintah, sementara harga cabai rawit dan cabai merah masih tinggi karena cuaca buruk mengganggu panen. Konsumen jelas diuntungkan oleh bawang yang murah, tapi Menko Pangan sendiri menyinggung perlunya keuntungan yang wajar bagi produsen, sebuah isyarat bahwa harga bawang yang terlalu rendah bisa menggerus pendapatan petani, bukan cuma kabar baik satu arah. Pemerintah juga mengklaim pasokan pangan akan tetap aman sampai Ramadan dan Lebaran pada Maret 2027, klaim yang masih terlalu jauh ke depan untuk dipastikan sekarang. Yang perlu dicermati dalam beberapa pekan ke depan adalah apakah harga cabai benar turun begitu musim libur usai dan petani kembali memanen, seperti perkiraan pedagang di pasar, karena itu akan menunjukkan apakah lonjakan harga cabai kali ini murni musiman atau ada masalah pasokan yang lebih dalam.",
   "imageV": "my8jtwxp"
+ },
+ {
+  "slug": "mtsm-akui-salah-unggah-calk-revisi-lk-30-juni-2026-berjalan",
+  "category": "Aksi Korporasi",
+  "title": "MTSM Akui Salah Unggah CALK: [Revisi] LK 30 Juni 2026 Berjalan",
+  "deck": "Metro Realty (MTSM) mengakui kesalahan unggah catatan laporan keuangan pada LK 30 Juni 2026 dan minta waktu 30 hari untuk sejumlah koreksi data ke Bursa.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:03:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MTSM_E023A_02f7a0b9-c192-4bec-853c-3138bab6de7a-20261229170332.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTSM",
+  "tags": [
+   "MTSM",
+   "Metro Realty",
+   "Laporan Keuangan",
+   "Suspensi Saham"
+  ],
+  "body": [
+   "PT Metro Realty Tbk (MTSM) menjawab surat permintaan penjelasan lanjutan kedua dari Bursa Efek Indonesia tertanggal 22 Desember 2026. Dalam surat bernomor 496/MR-DIR/CORSEC/XII/2026 yang diteken Presiden Direktur dan disampaikan lewat Corporate Secretary Yuanita Fajarwati, perseroan mengakui jawaban sebelumnya pada 17 November 2026 masih kurang lengkap karena ada kesalahan unggah berkas catatan atas laporan keuangan (CALK) pada laporan keuangan per 30 Juni 2026. Perseroan menyebut sedang berkoordinasi dengan petugas Bursa untuk merevisi laporan tersebut. Dari data revisi yang dilampirkan, posisi kas dan setara kas akhir 2025 yang benar adalah Rp6,05 miliar, bukan Rp10,99 miliar seperti sempat tertulis di CALK 2025 sebelumnya. Piutang usaha terkoreksi dari Rp2,47 miliar menjadi Rp924,37 juta, dan persediaan dari Rp10,07 miliar menjadi Rp7,1 miliar.",
+   "Perseroan menjelaskan penurunan kas disebabkan berkurangnya pendapatan sewa tenant dan naiknya beban gaji karyawan serta operasional gedung, sementara piutang usaha turun karena lebih sedikit penyewa yang menunggak dibanding 2024. Untuk sejumlah permintaan rinci lain, mulai dari rincian persediaan apartemen, rincian properti investasi, rincian aset tetap, hingga pajak dibayar di muka yang tidak tercatat, Metro Realty berulang kali meminta tambahan waktu 30 hari untuk menyelesaikan pendataan dan koreksi. Perseroan juga mengonfirmasi gedung parkir yang semula tercatat sebagai persediaan kini masuk kategori properti investasi karena belum ada pembeli sehingga disewakan. Ada penambahan aset tetap Rp519,57 juta dari alih fungsi lantai gedung menjadi area sport center di Gedung Metro Sunter dan Melawai, yang bersama pos pendapatan lain menyumbang total Rp1,39 miliar, dengan Rp1,21 miliar di antaranya berasal dari sport center itu sendiri. Piutang pihak berelasi ke PT Perkasa Makmur Amara sebesar Rp440,43 juta berbunga 10 persen per tahun dan belum ada pelunasan sejak akhir 2024.",
+   "Di luar urusan laporan keuangan, perseroan menanggapi sengketa sewa Toko 279 dan 280 di Lantai 1 Gedung Melawai Plaza yang disewa Ibu Meyke Soekoyo (Toko Emas Meyke Jewellery). Metro Realty memutus kontrak sewa karena dianggap wanprestasi dan mengganggu kenyamanan pedagang lain, lalu digugat balik oleh penyewa tersebut sejak Oktober 2025. Gugatan itu kalah di Pengadilan Negeri Jakarta Pusat pada 23 April 2026 dan kalah lagi di tingkat banding Pengadilan Tinggi DKI pada 21 Agustus 2026, sebelum penyewa mengajukan kasasi ke Mahkamah Agung pada 16 Oktober 2026 yang putusannya masih ditunggu. Perseroan menegaskan masa sewa toko tersebut akan berakhir pada 31 Desember 2026, dan mengakui kasus ini membebani biaya jasa hukum serta membuat sejumlah penyewa lain pergi akibat gangguan kenyamanan. Nilai kontrak dan nilai yang sudah dibayarkan penyewa disebut rahasia dan akan disampaikan lewat formulir khusus ke Bursa. Perseroan turut menyinggung kondisinya yang masih disuspensi karena belum memenuhi ketentuan free float, di tengah kebutuhan dana renovasi gedung yang sudah berusia tua."
+  ],
+  "fotoAdegan": "A quiet multi-story building parking deck with few parked cars, overcast afternoon light, Jakarta skyline in the distance",
+  "takeaway": "Laporan ini condong negatif bagi emiten, karena isinya justru mengungkap rentetan masalah: kesalahan berulang dalam pelaporan keuangan ke Bursa, permintaan tambahan waktu 30 hari di banyak pos sekaligus, dan status suspensi saham yang masih belum selesai. Pos yang tersentuh adalah catatan atas laporan keuangan, yaitu penjelasan rinci di balik setiap angka neraca. Revisi di sini berarti angka kas, piutang, dan persediaan yang sebelumnya terbaca di CALK 2025 ternyata salah, sehingga pemegang saham sebaiknya menunggu laporan keuangan 30 Juni 2026 versi revisi sebelum memakai angka lama sebagai acuan. Arus kas operasional juga disebut tertekan karena pendapatan sewa tenant yang menurun sementara biaya gaji dan operasional gedung naik. Yang perlu dipantau selanjutnya adalah terbitnya revisi resmi laporan keuangan 30 Juni 2026 setelah koordinasi dengan Bursa rampung, kelengkapan data yang dijanjikan dalam 30 hari ke depan, berakhirnya masa sewa Toko 279 dan 280 Melawai Plaza pada 31 Desember 2026, serta putusan kasasi Mahkamah Agung atas sengketa sewa tersebut.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Berakhirnya masa sewa Toko 279 & 280 Gedung Melawai Plaza"
+   }
+  ]
+ },
+ {
+  "slug": "cdia-gandeng-pam-jaya-groundbreaking-ipa-condet-semanan-1-200-lps",
+  "category": "Aksi Korporasi",
+  "title": "CDIA Gandeng PAM JAYA [Groundbreaking] IPA Condet-Semanan 1.200 lps",
+  "deck": "Konsorsium CTK-KTI milik CDIA mulai groundbreaking revitalisasi IPA Condet dan pembangunan IPA Semanan bersama PAM JAYA, total kapasitas 1.200 liter per detik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:57:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CDIA_E019_4e038276-59cd-4213-aaaa-e8c8c9b56d2a-20261229165759.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CDIA",
+  "tags": [
+   "CDIA",
+   "infrastruktur air",
+   "PAM JAYA",
+   "Jakarta"
+  ],
+  "body": [
+   "PT Chandra Daya Investasi Tbk (CDIA) melalui konsorsium anak usahanya PT Chandra Tirta Karian (CTK) dan entitas asosiasinya PT Krakatau Tirta Industri (KTI) menggelar groundbreaking proyek revitalisasi Instalasi Pengolahan Air (IPA) Condet sekaligus pembangunan IPA Semanan bersama PT Air Minum Jaya Perseroda (PAM JAYA) pada 29 Desember 2026. Acara ini turut dihadiri Gubernur DKI Jakarta Pramono Anung, sebagai bagian dari dukungan terhadap target Pemerintah Provinsi DKI Jakarta mencapai 100 persen cakupan layanan air minum perpipaan pada 2029.",
+   "IPA Condet direvitalisasi dengan kapasitas 1.000 liter per detik dan direncanakan melayani wilayah Jakarta Selatan dan Jakarta Timur, sementara IPA Semanan dibangun baru dengan kapasitas 200 liter per detik untuk melayani Jakarta Barat. Total tambahan kapasitas pengolahan dari kedua proyek ini mencapai 1.200 liter per detik, dengan target kedua fasilitas mulai beroperasi pada pertengahan 2028. Presiden Direktur CTK, Agus Lukmanul Hakim, menyebut kemitraan ini sebagai langkah memperkuat portofolio bisnis infrastruktur air CTK sekaligus mendukung pemenuhan kebutuhan dasar masyarakat atas akses air minum.",
+   "CTK berdiri sejak 2024 sebagai anak usaha CDI yang fokus pada infrastruktur air bersih terintegrasi, sedangkan KTI berstatus perusahaan asosiasi CDI di bidang pengembangan dan pengelolaan infrastruktur air. Dengan proyek ini, total kapasitas fasilitas pengolahan air yang terkait CDI di seluruh operasinya mencapai 4.874 liter per detik. Dokumen keterbukaan ini tidak mencantumkan nilai investasi maupun skema pendanaan kedua proyek tersebut."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting large steel water pipes at an outdoor treatment plant construction site, overcast sky",
+  "takeaway": "Kerja sama ini condong positif bagi CDI karena menambah portofolio infrastruktur air grup lewat proyek baru bersama operator air milik Pemprov DKI Jakarta, tanpa ada sinyal pembengkakan biaya atau risiko yang disebutkan dalam dokumen. Yang tersentuh adalah pos pendapatan masa depan: CTK berstatus anak usaha sehingga hasil usahanya dikonsolidasikan penuh ke laporan keuangan CDI, sedangkan KTI berstatus entitas asosiasi sehingga kontribusinya ke CDI hanya tercatat sebagai bagian laba sesuai persentase kepemilikan, bukan pendapatan penuh. Dokumen ini tidak menyebut nilai investasi atau nilai kontrak proyek, jadi besar dampaknya terhadap keuangan CDI belum bisa dihitung dari sini. Yang perlu dipantau selanjutnya adalah target mulai beroperasinya kedua fasilitas pada pertengahan 2028, serta kapan CDI mengungkap nilai investasi atau skema pendanaan proyek ini ke publik.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers: Konsorsium CTK-KTI bersama PAM JAYA Dukung Penguatan Infrastruktur Air Jakarta melalui Pengembangan IPA Condet dan IPA Semanan"
+ },
+ {
+  "slug": "yupi-jelaskan-ke-bursa-pinjaman-rp800-m-dipakai-bayar-dividen",
+  "category": "Aksi Korporasi",
+  "title": "YUPI Jelaskan ke Bursa: [Pinjaman] Rp800 M Dipakai Bayar Dividen",
+  "deck": "YUPI akui pinjaman sindikasi Rp800 miliar dipakai bayar dividen, bukan modal kerja seperti janji di prospektus, sembari mengoreksi tiga angka salah di laporan penggunaan dana IPO.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:41:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_YUPI_E023A_feadf1c6-834c-42c0-9557-5bcf62235811-20261229164159.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "YUPI",
+  "tags": [
+   "YUPI",
+   "dividen",
+   "pinjaman sindikasi",
+   "laporan penggunaan dana"
+  ],
+  "body": [
+   "PT Yupi Indo Jelly Gum Tbk (YUPI) menyampaikan tanggapan tertulis kepada Bursa Efek Indonesia pada 29 Desember 2026, menjawab surat BEI Nomor S-12838/BEI.PP1/12-2026 tertanggal 17 Desember 2026. Surat itu ditandatangani Sekretaris Perusahaan Imanuel A.F. Rumondor. Salah satu poin utama, YUPI mengakui ada tiga angka keliru di Laporan Penggunaan Dana (LPD) hasil penawaran umum: persentase sisa dana yang seharusnya 90,73% tertulis 91,83%, saldo giro Bank OCBC Syariah yang seharusnya Rp50 miliar sempat tertulis Rp50 juta di e-form, dan rencana belanja modal yang seharusnya Rp429,6 miliar tertulis Rp42,96 miliar. Perusahaan berjanji menyampaikan LPD yang sudah dikoreksi lewat sistem pelaporan elektronik bursa, SPE-IDXnet.",
+   "Soal dana sisa IPO senilai Rp75 miliar yang berstatus \"hold\" di Bank Panin (Rp25 miliar) dan Bank OCBC Syariah (Rp50 miliar), YUPI menegaskan rekening tersebut tidak digadaikan untuk pinjaman sindikasi. Status hold, menurut perusahaan, hanya skema penempatan untuk mendapat cashback atau bunga lebih tinggi, dan dananya tetap bisa ditarik sewaktu-waktu. Sebagai pembanding, YUPI juga mengungkap nilai kas yang benar-benar digadaikan untuk fasilitas pinjaman bank: Rp106,68 miliar plus US$1,4 juta per 31 Desember 2025, turun menjadi Rp52,53 miliar plus US$1,94 juta per 30 September 2026.",
+   "Poin paling signifikan menyangkut dividen dan pinjaman. Sejak melantai di bursa, YUPI telah membagikan dividen tunai total Rp2,31 triliun, sekitar 2,2 kali laba yang dihasilkan sepanjang 2025 dan sembilan bulan 2026. Dividen tahun buku 2024 saja mencapai Rp1,6 triliun atau 254,3% dari laba tahun itu, melampaui kebijakan prospektus yang membatasi payout hingga 80% dari laba bersih. YUPI mengonfirmasi, pinjaman sindikasi Rp800 miliar yang ditandatangani 23 Juni 2025 dengan PT Confectionery Consumer Products Indonesia (CCPI, pengendali baru sejak 25 Maret 2025) sebagai penjamin, memang dipakai untuk membayar dividen tunai tersebut, bukan semata untuk modal kerja seperti disebut dalam keterbukaan informasi awal. Pembahasan dengan kreditur disebut baru dimulai awal Mei 2025, dan menurut YUPI belum ada rencana pinjaman maupun dividen yang diketahui saat prospektus terbit."
+  ],
+  "fotoAdegan": "Workers inspecting rows of colorful gummy candies moving along a factory production line, bright industrial lighting",
+  "takeaway": "Penjelasan ini condong negatif bagi YUPI, karena isinya justru menonjolkan kesenjangan antara janji di prospektus, yang menyebut dana pinjaman hanya untuk modal kerja dan dividen maksimal 80% dari laba, dengan praktik yang terjadi: pinjaman berbunga Rp800 miliar dipakai membayar dividen, dan dividen tahun buku 2024 mencapai 254% dari laba tahun itu. Yang ikut tersentuh adalah beban bunga, yaitu biaya yang harus dibayar perusahaan atas utangnya: beban bunga sembilan bulan 2026 sudah Rp45,03 miliar, lebih besar dari pendapatan bunga Rp23,85 miliar yang didapat dari menyimpan sisa dana IPO di bank, artinya YUPI membayar bunga pinjaman lebih mahal ketimbang imbal hasil dari uangnya sendiri yang masih menganggur. Dividen jumbo berulang yang melebihi laba berjalan juga menggerus saldo laba, bantalan modal perusahaan ke depan. Yang perlu dipantau selanjutnya adalah laporan penggunaan dana hasil koreksi yang dijanjikan YUPI lewat SPE-IDXnet, serta apakah Bursa akan meminta penjelasan lanjutan menyusul pola pinjam-untuk-bayar-dividen yang baru terungkap ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)"
  },
  {
   "slug": "pengurangan-modal-goto-musnahkan-32-19-miliar-saham-treasuri",
@@ -770,6 +995,60 @@ var ARTICLES = [
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
+  "slug": "transaksi-afiliasi-toba-pinjaman-internal-sbth-sbti-s-62-5-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TOBA: [Pinjaman] Internal SBTH-SBTI S$62,5 Juta",
+  "deck": "TOBA umumkan pinjaman internal hingga S$62,5 juta dari anak usaha SBTH ke SBTI, keduanya dikendalikan penuh oleh TOBA sehingga tidak perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T15:06:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TOBA_E019_4cd47213-2ec6-447d-b92a-7e4404aed960-20261229150640.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOBA",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "transaksi material",
+   "pinjaman intra grup"
+  ],
+  "body": [
+   "PT TBS Energi Utama Tbk (TOBA) melaporkan transaksi afiliasi berupa perjanjian pinjaman yang diteken pada 28 Desember 2026 antara dua anak usahanya di Singapura, yaitu SBTH Asia Holdings Pte. Ltd. sebagai pemberi pinjaman dan SBTI Holdings Pte. Ltd. sebagai penerima pinjaman. Nilai pokok fasilitas pinjaman ini mencapai setinggi-tingginya S$62,5 juta. Kedua perusahaan sama-sama anak usaha yang sahamnya dimiliki secara tidak langsung 100 persen oleh TOBA, sehingga dana tetap berputar di dalam grup.",
+   "Perusahaan menyebut transaksi ini tergolong Transaksi Material menurut Peraturan OJK No.17/2020 sekaligus Transaksi Afiliasi menurut Peraturan OJK No.42/2020. Meski begitu, TOBA tidak wajib menggunakan jasa penilai independen maupun meminta persetujuan RUPS lebih dulu, karena aturan mengecualikan transaksi antar perusahaan terkendali yang sahamnya dimiliki paling sedikit 99 persen oleh induk usaha yang sama. TOBA hanya berkewajiban mengumumkan keterbukaan informasi ini kepada publik, menyerahkan dokumen pendukung ke OJK paling lambat dua hari kerja setelah tanggal transaksi, dan melaporkan hasil pelaksanaannya di laporan tahunan. Perseroan juga menegaskan transaksi ini bukan transaksi benturan kepentingan karena tidak ada perbedaan kepentingan ekonomis antara direksi, komisaris, atau pemegang saham utama dengan kepentingan perusahaan.",
+   "Dalam dokumen keterbukaan ini, TOBA menyebut tujuan pinjaman adalah untuk mendukung pelaksanaan dan pengembangan rencana bisnis perusahaan secara grup, tanpa merinci proyek spesifik yang akan dibiayai dari dana tersebut."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting conveyor belts at a coal loading terminal under a hazy tropical sky",
+  "takeaway": "Laporan ini netral bagi TOBA karena pinjaman S$62,5 juta ini hanya memindahkan dana antara dua anak usaha yang sama-sama dikendalikan penuh secara tidak langsung oleh TOBA, bukan dana yang masuk atau keluar dari grup, dan tidak mengubah kepemilikan saham atau hak suara di tingkat perusahaan induk. Yang tersentuh adalah arus kas internal grup, yakni perpindahan dana tunai antar anak usaha, dan posisi utang di level SBTI sebagai penerima pinjaman, bukan ekuitas atau laba per saham TOBA di laporan konsolidasi karena transaksi antar anak usaha biasanya saling menghapus saat dikonsolidasikan. Hal konkret yang perlu dipantau berikutnya adalah penyerahan dokumen pendukung transaksi ini ke OJK, yang menurut aturan harus dilakukan paling lambat dua hari kerja setelah 28 Desember 2026, serta pelaporan realisasi penggunaan pinjaman ini dalam laporan tahunan TOBA periode mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "mktr-konversi-piutang-jadi-saham-mhl-kepemilikan-naik-ke-99-96",
+  "category": "Aksi Korporasi",
+  "title": "MKTR [Konversi] Piutang Jadi Saham MHL, Kepemilikan Naik ke 99,96%",
+  "deck": "MKTR mengonversi piutang Rp16,75 miliar ke anak usaha MHL menjadi 16.750 saham baru, menaikkan kepemilikannya di MHL dari 99,83% menjadi 99,96%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T14:44:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MKTR_E019_4fb8d58c-fc3d-4f36-a122-e69613c1d6e5-20261229144501.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKTR",
+  "tags": [
+   "MKTR",
+   "MHL",
+   "konversi piutang",
+   "penyertaan modal"
+  ],
+  "body": [
+   "PT Menthobi Karyatama Raya Tbk (MKTR) menyampaikan keterbukaan informasi soal penambahan penyertaan modal pada entitas anaknya, PT Menthobi Hijau Lestari (MHL), melalui konversi piutang menjadi saham. Berdasarkan keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MHL pada 28 Desember 2026, piutang Perseroan kepada MHL sebesar Rp16,75 miliar dikonversi menjadi 16.750 lembar saham baru dengan nilai nominal Rp1 juta per saham. Dengan transaksi ini, kepemilikan saham MKTR di MHL naik dari 99,83% menjadi 99,96%.",
+   "RUPSLB tersebut juga menyetujui peningkatan modal dasar MHL dari Rp20 miliar menjadi Rp25 miliar, serta modal ditempatkan dan disetor dari Rp6 miliar menjadi Rp22,75 miliar. Seluruh tambahan modal ditempatkan dan disetor itu berasal dari konversi piutang Perseroan, bukan setoran tunai baru. MKTR sendiri bergerak di bidang perdagangan minyak kelapa sawit, serta perkebunan dan pabrik kelapa sawit melalui entitas anak, termasuk MHL.",
+   "Dalam suratnya ke Bursa Efek Indonesia, manajemen MKTR menyatakan transaksi ini tidak memiliki dampak material terhadap kegiatan operasional, kondisi keuangan, hukum, maupun kelangsungan usaha Perseroan. Surat keterbukaan ditandatangani oleh Ilhamd Fithriansyah mewakili Direksi Perseroan."
+  ],
+  "fotoAdegan": "Workers checking stacked oil palm fresh fruit bunches at a rural collection point, trucks waiting, overcast tropical sky",
+  "takeaway": "Transaksi ini netral bagi fundamental MKTR karena hanya memindahkan piutang internal menjadi saham, bukan dana segar baru, dan kenaikan kepemilikan dari 99,83% ke 99,96% terlalu kecil untuk mengubah peta pengendalian anak usaha. Yang tersentuh adalah neraca, piutang Perseroan kepada MHL yang sebelumnya tercatat sebagai aset piutang kini berubah wujud menjadi penyertaan saham, sementara ekuitas MHL sebagai anak usaha bertambah besar sehingga permodalannya lebih kuat tanpa menambah utang baru. Dokumen ini tidak menyebut agenda lanjutan atau tenggat baru, sehingga yang perlu dicermati investor adalah laporan keuangan konsolidasi MKTR berikutnya untuk melihat bagaimana perubahan struktur piutang dan ekuitas anak usaha ini tercermin di neraca perusahaan induk.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Penambahan Penyertaan Modal pada Entitas Anak melalui Konversi Piutang menjadi Saham"
+ },
+ {
   "slug": "syarat-kredit-padat-karya-dilonggarkan-plafon-naik-jadi-rp2-m",
   "category": "Perbankan",
   "title": "Syarat Kredit Padat Karya [Dilonggarkan], Plafon Naik jadi Rp2 M",
@@ -798,6 +1077,34 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Perubahan intinya menurunkan syarat masuk program kredit untuk industri padat karya: jumlah pekerja minimal turun dari 50 jadi 25 orang, uang muka beli mesin untuk usaha kecil turun jadi 10 persen, dan sektor yang bisa mengakses bertambah dari 6 ke 11, termasuk kerajinan, kimia, elektronika, industri kreatif digital, serta transportasi. Yang kena dampak langsung adalah pengusaha kecil-menengah di sektor tekstil, alas kaki, dan makanan-minuman, terutama yang berada di luar Jawa, karena penyaluran saat ini masih 92 persen terpusat di Jawa dan nyaris seluruhnya lewat tiga bank milik negara. Realisasi memang melonjak hampir 13 kali lipat dibanding tahun lalu, tapi sampai pertengahan Desember baru sekitar 42 persen dari target tahun ini, jadi longgarnya aturan belum tentu langsung menutup kesenjangan penyaluran di luar Jawa itu. Yang akan menentukan apakah pelonggaran ini benar-benar menjangkau lebih banyak usaha di luar Jawa adalah terbitnya revisi aturan Kementerian Perindustrian yang memperluas daftar kategori usaha penerima manfaat menjadi 245 kategori, aturan itu sudah rampung dibahas pada 17 Desember 2026 tapi belum resmi diberlakukan.",
   "fotoGagal": 3
+ },
+ {
+  "slug": "mcol-suntik-rp127-5-miliar-ke-jv-digital-diversifikasi-bisnis",
+  "category": "Aksi Korporasi",
+  "title": "MCOL Suntik Rp127,5 Miliar ke JV Digital: [Diversifikasi] Bisnis",
+  "deck": "Anak usaha MCOL, MDI, menyuntik modal Rp127,5 miliar mendirikan JV bernama MPD di bisnis pengolahan data dan hosting, setara 60 persen saham MPD.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T14:13:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MCOL_E025A_224b732f-8c94-4d17-939c-c51b246312ac-20261229141329.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MCOL",
+  "tags": [
+   "MCOL",
+   "Prima Andalan Mandiri",
+   "Transaksi Afiliasi",
+   "Diversifikasi Bisnis"
+  ],
+  "body": [
+   "PT Prima Andalan Mandiri Tbk (MCOL) melaporkan ke Otoritas Jasa Keuangan bahwa anak usahanya, PT Mandiri Data Investama (MDI), menandatangani akta pendirian perusahaan patungan baru bernama PT Mandiri Patriot Digital (MPD) pada 23 Desember 2026. MPD akan bergerak di bidang aktivitas pengolahan data serta penyediaan infrastruktur komputasi dan hosting. Nilai transaksi penyertaan modal MDI ke MPD tercatat Rp127,5 miliar, setara dengan 60 persen kepemilikan saham MDI di perusahaan baru tersebut. Kepemilikan MCOL di MDI sendiri tetap 75 persen dan tidak berubah akibat transaksi ini.",
+   "Transaksi ini digolongkan sebagai transaksi afiliasi karena sejumlah kaitan kepengurusan antara MCOL dan MPD. Direktur Utama MCOL merangkap sebagai Komisaris Utama MPD, Komisaris MCOL merangkap Komisaris MPD, dan Direktur Keuangan MCOL merangkap Direktur Keuangan MPD. Secara struktur kepemilikan, MPD merupakan entitas anak dari MDI yang merupakan entitas anak dari MCOL, dan kedua perusahaan disebut memiliki pengendali utama yang sama.",
+   "Perseroan menyatakan transaksi ini wajar, namun dokumen keterbukaan tidak mencantumkan nama kantor jasa penilai publik atau penilai independen yang melakukan penilaian kewajaran tersebut, kolom itu hanya diisi tanda strip. Manajemen menyebut alasan strategis di balik transaksi ini adalah memperluas dan mendiversifikasi usaha ke sektor pengolahan data dan teknologi informasi, sekaligus menciptakan sinergi dengan bisnis inti Perseroan di pertambangan batu bara. Laporan ini ditandatangani Sekretaris Perusahaan MCOL, Jeanny Pratiwi, sebagai pemenuhan kewajiban pelaporan transaksi afiliasi sesuai POJK 42/2020."
+  ],
+  "fotoAdegan": "Rows of server racks in a dim data center aisle, a technician checking cables, blue indicator lights glowing softly",
+  "takeaway": "Laporan ini netral bagi pemegang saham MCOL, karena dananya keluar lewat anak usaha untuk bisnis baru yang belum terbukti, bukan langsung membebani kas induk, tapi hasilnya pun belum tentu menguntungkan dalam waktu dekat. Pos yang tersentuh adalah arus kas, yaitu uang yang keluar dan masuk perusahaan, karena MDI mengeluarkan Rp127,5 miliar untuk modal awal MPD, sementara porsi kepemilikan MCOL di MDI tetap 75 persen sehingga tidak ada pengenceran saham bagi pemegang saham publik MCOL. Yang patut dicatat, penilaian kewajaran transaksi ini disebut wajar oleh Perseroan sendiri tanpa mencantumkan nama kantor jasa penilai publik atau penilai independen, berbeda dari praktik umum pada transaksi afiliasi bernilai besar. Yang perlu dipantau berikutnya adalah bagaimana MPD mulai beroperasi di bisnis pengolahan data dan hosting serta apakah ada suntikan modal lanjutan, karena dokumen ini tidak mencantumkan jadwal operasional atau agenda RUPS lanjutan terkait transaksi ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
  },
  {
   "slug": "ayls-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
@@ -8882,8 +9189,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-cnma-28-desember-laba-bersih-9m26-turun-17-4",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik CNMA 28 Desember: [Laba Bersih] 9M26 Turun 17,4%",
-  "deck": "Materi Public Expose Tahunan CNMA mengungkap laba bersih 9M26 turun 17,4% menjadi Rp368 miliar, seiring penonton domestik yang melemah; acara berlangsung 28 Desember 2026.",
+  "title": "Paparan Publik CNMA: [Free Float] Cuma 8%, Syarat 12,5%",
+  "deck": "Hasil Paparan Publik CNMA 28 Desember mengungkap porsi saham publik perseroan baru 8%, di bawah syarat minimum 12,5% yang berlaku Maret 2027, tanpa kejelasan langkah penyelesaian.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "21 Desember 2026",
   "isoDate": "2026-12-21T16:51:37",
@@ -8892,17 +9199,18 @@ var ARTICLES = [
   "emiten": "CNMA",
   "tags": [
    "CNMA",
-   "Public Expose",
    "Cinema XXI",
-   "kinerja keuangan"
+   "Free Float",
+   "Paparan Publik"
   ],
   "body": [
-   "PT Nusantara Sejahtera Raya Tbk (CNMA), operator jaringan bioskop Cinema XXI, menyampaikan materi Paparan Publik Tahunan 2026 kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 21 Desember 2026, menjelang pelaksanaan acara pada 28 Desember 2026. Dalam materi itu, perseroan melaporkan laba bersih yang menjadi hak pemegang saham induk (PATMI) sepanjang Januari-September 2026 sebesar Rp368 miliar, turun 17,4 persen dibandingkan Rp445 miliar pada periode sama 2025. Penurunan ini sejalan dengan jumlah penonton yang turun 8,7 persen menjadi 57,9 juta orang, dari 63,4 juta pada Januari-September 2025.",
-   "Penurunan penonton terutama berasal dari film domestik yang turun 15,3 persen menjadi 32,5 juta, sementara penonton film internasional justru naik 1,6 persen menjadi 25,3 juta. Akibatnya, total pendapatan sembilan bulan pertama 2026 turun 3,3 persen secara tahunan, dengan pendapatan dari tiket turun 7,9 persen. Namun kinerja kuartal ketiga 2026 membaik: pendapatan naik 7,5 persen dibanding kuartal sama tahun lalu, dan EBITDA tumbuh 14 persen menjadi Rp488 miliar dengan margin EBITDA naik ke 32,1 persen. Harga rata-rata tiket naik tipis 0,9 persen menjadi Rp46.600, dan belanja makanan serta minuman per pelanggan naik 8,4 persen menjadi Rp27.302. Per 18 Desember 2026, CNMA mengoperasikan 274 bioskop dengan 1.410 layar di 56 kota dan 31 kabupaten, bertambah 7 bioskop dan 22 layar baru sejak akhir 2025, termasuk di Cianjur, Semarang, Maros, Sorong, Labuan Bajo, dan Tangerang.",
-   "Materi ini juga mencantumkan bahwa perseroan telah membagikan dividen interim 2026 sebesar Rp4 per saham dengan total Rp333,1 miliar, melanjutkan pola pembayaran dividen tinggi pada tahun-tahun sebelumnya: rasio pembayaran 97 persen dari laba 2023, 141 persen dari laba 2024, dan 103 persen dari laba 2025. Posisi kas perseroan per September 2026 tercatat sekitar Rp1,6 triliun, sementara belanja modal turun tajam 43,4 persen menjadi Rp296 miliar seiring berkurangnya pembukaan gerai baru dibanding tahun sebelumnya."
+   "PT Nusantara Sejahtera Raya Tbk (CNMA), operator jaringan bioskop Cinema XXI, melaporkan hasil pelaksanaan Paparan Publik Tahunan 2026 yang berlangsung 28 Desember 2026 secara daring lewat Zoom, dihadiri 36 peserta di luar manajemen dan karyawan perseroan. Dalam sesi tanya jawab, seorang investor ritel menanyakan kepatuhan perseroan terhadap aturan Otoritas Jasa Keuangan soal porsi saham yang beredar bebas di publik, dikenal sebagai free float, yang ambang minimumnya naik menjadi 12,5 persen mulai Maret 2027 dari sebelumnya 7,5 persen. Manajemen mengakui porsi saham publik CNMA saat ini baru sekitar 8 persen, sehingga belum memenuhi ambang baru itu, dan menyebut masih mendiskusikan berbagai opsi bersama Bursa Efek Indonesia dan bankir investasi, termasuk kemungkinan penerbitan saham baru (rights issue) atau delisting sukarela, tanpa memastikan langkah mana yang akan diambil.",
+   "Soal kinerja ke depan, manajemen memastikan kuartal pertama 2027 akan lebih baik dibandingkan kuartal pertama 2026, karena momentum libur Lebaran yang tahun depan jatuh pada kuartal pertama, sedangkan tahun ini jatuh pada kuartal kedua. Perseroan menegaskan tidak berencana menaikkan harga tiket di tengah pelemahan daya beli masyarakat, dan akan lebih selektif memilih lokasi bioskop baru agar belanja modal tetap menghasilkan pendapatan memadai. Proyeksi laba dan pendapatan penuh tahun 2027 belum bisa disampaikan dan rencananya baru diumumkan resmi pada kuartal pertama 2027.",
+   "Hasil paparan publik ini melengkapi materi yang sudah disampaikan perseroan sebelum acara, yaitu laba bersih yang menjadi hak pemegang saham induk sepanjang Januari-September 2026 sebesar Rp368 miliar, turun 17,4 persen dibandingkan Rp445 miliar pada periode sama 2025, seiring penonton domestik yang melemah 15,3 persen. Meski begitu, kinerja kuartal ketiga 2026 membaik dengan EBITDA, yaitu laba usaha sebelum bunga, pajak, dan penyusutan, naik 14 persen menjadi Rp488 miliar. Perseroan juga telah membagikan dividen interim 2026 sebesar Rp4 per saham dengan total Rp333,1 miliar, dan mencatat kas sekitar Rp1,6 triliun per September 2026.",
+   "Menanggapi pertanyaan investor soal harga saham yang masih di bawah harga penawaran perdana, manajemen menyebut penurunan itu lebih dipengaruhi faktor pasar, termasuk penilaian dari lembaga indeks MSCI, ketimbang kinerja fundamental perseroan. Manajemen mengingatkan bahwa perseroan sempat melakukan pembelian kembali saham (buyback) yang disetujui dalam RUPS 24 Maret 2025 dan berjalan hingga 2026, namun langkah itu belum cukup mengangkat harga saham karena bersamaan dengan pelemahan pasar secara umum."
   ],
   "fotoAdegan": "Customers queuing at a modern cinema concession stand buying popcorn and drinks, dim ambient lighting",
-  "takeaway": "Laporan ini condong negatif bagi fundamental CNMA, karena laba bersih sembilan bulan pertama 2026 turun 17,4 persen dan pendapatan tiket ikut tergerus 7,9 persen akibat penonton domestik yang melemah. Yang tersentuh adalah laba bersih yang jadi dasar perhitungan laba per saham, EBITDA yang menggambarkan kemampuan perseroan menghasilkan kas dari operasional sebelum bunga, pajak, dan penyusutan, serta rasio pembayaran dividen yang dalam dua tahun terakhir melebihi 100 persen laba bersih sehingga sebagian dividen diambil dari kas cadangan, bukan murni dari laba tahun berjalan. Pelaku pasar mencermati pos-pos ini karena menunjukkan apakah perusahaan masih mampu membiayai ekspansi dan dividen dari hasil usahanya sendiri. Kabar baiknya, kinerja kuartal ketiga 2026 justru membaik dengan EBITDA naik 14 persen dan laba bersih kuartalan naik 24,5 persen dibanding periode sama tahun lalu. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose Tahunan pada 28 Desember 2026, saat manajemen biasanya menjelaskan lebih rinci strategi mengatasi penurunan penonton domestik dan proyeksi kinerja kuartal keempat.",
+  "takeaway": "Laporan hasil paparan publik ini condong negatif bagi CNMA, karena mengungkap porsi saham publik perseroan baru sekitar 8 persen, di bawah ambang minimum 12,5 persen yang mulai berlaku Maret 2027, tanpa kejelasan langkah penyelesaiannya. Yang tersentuh adalah jumlah saham beredar di publik dan berpotensi jumlah saham beredar keseluruhan, sebab salah satu opsi yang disebut manajemen adalah penerbitan saham baru, yang bila ditempuh akan menambah jumlah saham beredar sehingga laba per saham pemegang lama berpotensi terdilusi. Pelaku pasar mencermati pos ini karena kegagalan memenuhi aturan free float berisiko berujung sanksi dari Bursa Efek Indonesia, sementara solusi lewat saham baru punya konsekuensi dilusi bagi pemegang saham lama. Yang perlu dipantau berikutnya adalah keputusan konkret perseroan soal pemenuhan free float sebelum tenggat Maret 2027, serta pengumuman resmi proyeksi laba dan pendapatan tahun 2027 yang dijanjikan manajemen akan disampaikan pada kuartal pertama tahun itu.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -8911,7 +9219,16 @@ var ARTICLES = [
     "tanggal": "2026-12-28",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 CNMA"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T14:25:27",
+    "ringkas": "Hasil Paparan Publik CNMA mengungkap porsi saham publik perseroan baru sekitar 8%, di bawah syarat minimum 12,5% yang berlaku Maret 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CNMA_E003_c3a07a24-4512-4f27-ae4b-1c759851c887-20261229142528.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-29T14:25:27"
  },
  {
   "slug": "pico-akuisisi-aset-rp30-3-miliar-kapasitas-drum-plastik-bertambah",
@@ -19972,8 +20289,8 @@ var ARTICLES = [
  {
   "slug": "btel-pemantauan-khusus-15-desember-tambah-kriteria-pendapatan-nihil",
   "category": "Aksi Korporasi",
-  "title": "BTEL Pemantauan Khusus 15 Desember: [Tambah] Kriteria Pendapatan Nihil",
-  "deck": "BEI menambahkan kriteria pemantauan khusus bagi BTEL karena tidak mencatatkan pendapatan atau tidak ada perubahan pendapatan pada laporan keuangan terakhir, efektif 15 Desember 2026.",
+  "title": "BTEL Pemantauan Khusus 30 Desember: Kriteria Pendapatan [Dicabut]",
+  "deck": "BEI mencabut kriteria pemantauan khusus terkait pendapatan nihil bagi BTEL efektif 30 Desember 2026, menyisakan satu kriteria ekuitas negatif yang masih berlaku.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T15:57:48",
@@ -19982,26 +20299,35 @@ var ARTICLES = [
   "emiten": "BTEL",
   "tags": [
    "BTEL",
-   "Bakrie Telecom",
    "Pemantauan Khusus",
-   "BEI"
+   "BEI",
+   "Ekuitas Negatif"
   ],
   "body": [
-   "Bursa Efek Indonesia mengumumkan perubahan status papan pencatatan saham Bakrie Telecom Tbk (BTEL) melalui surat Nomor Peng-UK-00047/BEI.PLP/12-2026. Saham BTEL kini tercatat di Papan Pemantauan Khusus, berubah dari sebelumnya di Papan Pengembangan, dengan perubahan ini berlaku efektif mulai 15 Desember 2026.",
-   "Bursa juga menambahkan satu kriteria pemantauan khusus baru bagi BTEL, yaitu kriteria nomor 3: perusahaan tidak mencatatkan pendapatan, atau tidak ada perubahan pendapatan pada laporan keuangan terakhir dibandingkan laporan sebelumnya. Dengan tambahan ini, BTEL kini memenuhi dua kriteria pemantauan khusus sekaligus, yakni kriteria 3 tersebut dan kriteria 5 yang sudah lebih dulu melekat, yaitu ekuitas negatif pada laporan keuangan terakhir. Dokumen bursa juga mencantumkan status BTEL untuk kriteria saham dengan hak suara multipel sebagai 'Tidak', artinya saham BTEL tidak termasuk kategori tersebut.",
-   "Penambahan kriteria ini melengkapi catatan buruk BTEL yang sebelumnya sudah diberitakan, yaitu opini disclaimer dari auditor dan ekuitas negatif Rp5,97 triliun pada laporan keuangan terakhir. Dengan status pemantauan khusus yang kini ditopang dua kriteria sekaligus, bursa secara formal menandai bahwa kondisi keuangan BTEL masih dalam sorotan ketat."
+   "Bursa Efek Indonesia mencabut salah satu kriteria pemantauan khusus yang membebani saham Bakrie Telecom Tbk (BTEL), melalui surat Nomor Peng-UK-00049/BEI.PLP/12-2026. Kriteria yang dicabut adalah kriteria nomor 3, yaitu perusahaan tidak mencatatkan pendapatan atau tidak ada perubahan pendapatan pada laporan keuangan terakhir. Pencabutan ini berlaku efektif mulai 30 Desember 2026.",
+   "Dengan pencabutan tersebut, BTEL kini hanya memenuhi satu kriteria pemantauan khusus, yaitu kriteria nomor 5: memiliki ekuitas negatif pada laporan keuangan terakhir. Padahal baru dua minggu sebelumnya, pada 15 Desember 2026, bursa justru menambahkan kriteria pendapatan nihil itu sehingga BTEL sempat memenuhi dua kriteria sekaligus. Dokumen bursa tidak menjelaskan rinci alasan teknis di balik pencabutan ini, hanya mencantumkannya sebagai pengurangan kriteria.",
+   "Meski satu kriteria berkurang, status papan pencatatan BTEL tidak berubah. Sahamnya tetap tercatat di Papan Pemantauan Khusus, tidak kembali ke Papan Pengembangan, karena masalah ekuitas negatif Rp5,97 triliun yang sebelumnya sudah diberitakan masih berlaku pada laporan keuangan terakhir. Catatan opini disclaimer dari auditor yang pernah membebani BTEL juga masih menjadi bagian dari riwayat kondisi keuangan perusahaan."
   ],
   "fotoAdegan": "Rusting telecommunication tower standing in an overgrown lot on Jakarta's outskirts, late afternoon light",
-  "takeaway": "Laporan ini negatif bagi BTEL, karena penambahan kriteria pemantauan khusus mengonfirmasi bahwa kondisi keuangan perusahaan belum membaik, bahkan bertambah berat dari yang sudah diberitakan sebelumnya. Dua pos yang tersentuh adalah pendapatan dan ekuitas: tidak adanya pendapatan atau perubahan pendapatan berarti bisnis utama BTEL praktis tidak menghasilkan uang, sementara ekuitas negatif berarti total utang perusahaan sudah melebihi total asetnya, sehingga modal pemegang saham sudah habis bahkan minus. Pelaku pasar memperhatikan dua hal ini karena keduanya jadi indikator paling dasar apakah sebuah perusahaan masih punya fondasi usaha yang jalan. Yang perlu dipantau berikutnya adalah berlakunya perubahan papan pencatatan ini pada 15 Desember 2026, serta apakah BTEL bisa menunjukkan perbaikan pendapatan atau ekuitas pada laporan keuangan berikutnya agar kriteria pemantauan khusus bisa dicabut, bukan bertambah lagi.",
-  "sentimen": "negatif",
+  "takeaway": "Perkembangan ini condong positif bagi BTEL, karena bursa mengurangi satu dari dua kriteria pemantauan khusus yang membebaninya, pertanda ada perbaikan pada sisi pendapatan dibanding laporan sebelumnya. Pos yang tersentuh adalah pendapatan, yakni uang yang masuk dari aktivitas bisnis utama perusahaan, sebab kriteria yang dicabut tadinya menandai BTEL tidak punya pendapatan sama sekali atau pendapatannya tidak berubah dari periode ke periode. Namun masalah paling berat belum tuntas, ekuitas BTEL tetap negatif Rp5,97 triliun, artinya total utang perusahaan masih lebih besar dari total asetnya, sehingga sahamnya tetap tercatat di Papan Pemantauan Khusus, bukan kembali ke papan reguler. Yang perlu dipantau berikutnya adalah laporan keuangan BTEL selanjutnya, apakah ekuitas negatifnya mulai membaik sehingga kriteria terakhir ini juga bisa dicabut, serta bagaimana berlakunya perubahan ini pada 30 Desember 2026 tercermin pada status pencatatan sahamnya.",
+  "sentimen": "positif",
   "peristiwa": "suspensi",
   "judulIdx": "Perubahan Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
   "jadwal": [
    {
-    "tanggal": "2026-12-15",
-    "acara": "Perubahan papan pencatatan BTEL ke Pemantauan Khusus berlaku efektif"
+    "tanggal": "2026-12-30",
+    "acara": "Pencabutan kriteria pendapatan nihil BTEL berlaku efektif"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T16:37:04",
+    "ringkas": "BEI mencabut kriteria pendapatan nihil BTEL efektif 30 Desember 2026, menyisakan kriteria ekuitas negatif.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_BTEL_B031_a7e30a39-bd3a-4451-8afd-ec867a41ed9e-20261229163706.pdf",
+    "judulIdx": "Perubahan Efek Bersifat Ekuitas Dalam Pemantauan Khusus"
+   }
+  ],
+  "diperbarui": "2026-12-29T16:37:04"
  },
  {
   "slug": "efek-pemantauan-khusus-mknt-inru-masuk-imbas-ekuitas-negatif",
@@ -61459,8 +61785,8 @@ var ARTICLES = [
  {
   "slug": "rupst-rupslb-tgra-28-desember-2026-jadwal-dps-1-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TGRA 28 Desember: [Private Placement] Rp210 Miliar Masuk Agenda",
-  "deck": "TGRA resmi mengumumkan agenda RUPSLB 28 Desember 2026: rencana private placement hingga Rp210 miliar dan penambahan modal dasar lewat 165 miliar saham seri B baru.",
+  "title": "RUPSLB TGRA 28 Desember: [Private Placement] Gagal Kuorum, RUPS Kedua",
+  "deck": "RUPSLB TGRA 28 Desember gagal kuorum kehadiran sehingga private placement Rp210 miliar dan kenaikan modal dasar ditunda ke RUPS kedua; RUPST sepakat tak bagi dividen karena masih rugi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T14:29:21",
@@ -61474,14 +61800,14 @@ var ARTICLES = [
    "RUPST"
   ],
   "body": [
-   "PT Terregra Asia Energy Tbk (TGRA) menerbitkan surat panggilan resmi untuk Rapat Umum Pemegang Saham Tahunan (RUPST) dan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Senin, 28 Desember 2026. Berbeda dari pengumuman sebelumnya yang baru sebatas jadwal rapat, panggilan ini sudah memuat agenda lengkap, termasuk rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD), yang di pasar modal lebih dikenal dengan sebutan private placement.",
-   "Dalam agenda RUPSLB, TGRA mengusulkan penerbitan saham baru seri B sebanyak-banyaknya 21 miliar lembar dengan nilai nominal Rp5 per saham dan harga pelaksanaan Rp10 per saham. Jika seluruhnya terserap, dana yang masuk ke kas perusahaan bisa mencapai Rp210 miliar. Perseroan menyebut dana ini akan dipakai untuk memperbaiki posisi keuangan. Agar siap menampung saham baru itu, RUPSLB juga diminta menyetujui kenaikan modal dasar perusahaan lewat penerbitan saham seri B baru sebanyak-banyaknya 165 miliar lembar.",
-   "Selain soal permodalan, agenda RUPSLB juga mencakup persetujuan perubahan susunan direksi dan komisaris, perubahan kedudukan dan alamat lengkap perusahaan, serta penyesuaian kode klasifikasi baku lapangan usaha (KBLI) 2025 perusahaan menjadi KBLI 35120 untuk pembangkitan listrik dari sumber energi terbarukan.",
-   "Pada RUPST yang digelar lebih dulu pukul 10.00 hingga 11.30 WIB, pemegang saham diminta menyetujui laporan tahunan dan laporan keuangan 2025, penetapan penggunaan laba bersih tahun buku 2025 termasuk kemungkinan dividen tunai, besaran remunerasi direksi dan komisaris, serta penunjukan akuntan publik untuk mengaudit laporan keuangan tahun buku 2026. RUPSLB menyusul pada hari yang sama pukul 13.30 WIB. Kedua rapat digelar di Ballroom Fairview Hotel by ARTOTEL, Jalan Radio Dalam Raya No. 1, Cilandak, Jakarta Selatan, dan hanya pemegang saham yang tercatat dalam Daftar Pemegang Saham per Selasa, 1 Desember 2026 pukul 16.00 WIB yang berhak hadir atau memberi suara."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Terregra Asia Energy Tbk (TGRA) yang digelar 28 Desember 2026 gagal mencapai kuorum kehadiran, sehingga seluruh agendanya ditunda. Pemegang saham yang hadir hanya mewakili 1.626.236.730 saham atau 59,14% dari total saham dengan hak suara, padahal Anggaran Dasar perusahaan mensyaratkan kehadiran minimal dua pertiga bagian atau sekitar 66,67% agar rapat ini bisa mengambil keputusan. Akibatnya, rencana penambahan modal tanpa hak memesan efek terlebih dahulu (private placement) hingga Rp210 miliar, kenaikan modal dasar lewat penerbitan sebanyak-banyaknya 165 miliar saham seri B baru, perubahan susunan direksi dan komisaris, perubahan alamat perusahaan, serta penyesuaian kode klasifikasi usaha, semuanya belum diputuskan dan akan dibahas ulang pada RUPS kedua.",
+   "Pada hari yang sama, lebih dulu digelar Rapat Umum Pemegang Saham Tahunan (RUPST) yang dihadiri pemegang saham mewakili 51,89% saham. RUPST menyetujui laporan tahunan dan laporan keuangan 2025 yang telah diaudit dengan opini wajar tanpa pengecualian material, sekaligus membebaskan direksi dan komisaris dari tanggung jawab atas pengurusan dan pengawasan sepanjang tahun buku tersebut. Pemegang saham juga sepakat tidak membagikan dividen tunai karena perusahaan belum mencatat pendapatan dan masih mencatat kerugian, serta melimpahkan kewenangan penetapan gaji dan tunjangan direksi dan komisaris, maupun penunjukan akuntan publik untuk tahun buku 2026, kepada Dewan Komisaris.",
+   "Rencana private placement yang gagal diputuskan ini sebelumnya diumumkan lewat panggilan resmi RUPST-RUPSLB pada 2 Desember 2026. Perseroan mengusulkan penerbitan sebanyak-banyaknya 21 miliar saham biasa seri B dengan nilai nominal Rp5 per saham dan harga pelaksanaan Rp10 per saham, yang jika terserap penuh bisa mendatangkan dana hingga Rp210 miliar ke kas perusahaan untuk memperbaiki posisi keuangan. Karena RUPSLB tidak kuorum, rencana ini maupun perubahan direksi, komisaris, alamat, dan kode klasifikasi usaha yang diajukan dalam agenda yang sama, semuanya tertunda tanpa keputusan setuju maupun tidak setuju.",
+   "Karena RUPSLB tidak menghasilkan keputusan, susunan pengurus perusahaan untuk sementara tidak berubah. Direktur Utama dijabat Djani Sutedja dan Direktur dijabat Daniel Tagu Dedo, sedangkan Komisaris Utama dijabat Ngurah Adnyana dan Komisaris dijabat Roy Petrus Chalim, masing-masing menjabat hingga 20 September 2027."
   ],
   "fotoAdegan": "Technicians inspecting rows of solar panels at a utility-scale solar farm under bright Indonesian daylight",
-  "takeaway": "Rangkaian pengumuman RUPST dan RUPSLB TGRA ini condong negatif bagi pemegang saham lama begitu agenda resminya terbuka, karena inti rapatnya adalah rencana menyuntik dana lewat private placement dengan harga pelaksanaan hanya Rp10 per saham, sementara alasan yang disebutkan perusahaan sendiri adalah memperbaiki posisi keuangan, bukan untuk ekspansi atau proyek baru. Yang tersentuh langsung adalah jumlah saham beredar dan laba per saham, karena menerbitkan sampai 21 miliar saham baru plus menaikkan modal dasar hingga 165 miliar lembar berarti basis saham perusahaan bisa membesar drastis, sehingga porsi laba untuk setiap saham makin kecil kalau rencana ini dieksekusi penuh. Di sisi lain, dana segar hingga Rp210 miliar yang masuk ke kas tetap bisa membantu kondisi keuangan perusahaan, jadi dampaknya tidak bisa dibilang seluruhnya buruk, hanya saja besarnya potensi dilusi membuat laporan ini perlu dibaca hati-hati. Yang perlu dipantau berikutnya adalah hasil RUPST dan RUPSLB pada 28 Desember 2026, terutama apakah pemegang saham menyetujui private placement serta perubahan susunan direksi dan komisaris yang diajukan dalam agenda yang sama.",
-  "sentimen": "negatif",
+  "takeaway": "Perkembangan ini netral bagi pemegang saham TGRA, karena rapat yang seharusnya memutuskan private placement Rp210 miliar justru gagal mencapai kuorum sehingga tidak ada keputusan, baik persetujuan maupun penolakan, yang diambil. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham, sebab rencana penerbitan hingga 21 miliar saham baru yang bisa menggerus porsi laba setiap saham kini tertunda, sementara di sisi lain dana segar Rp210 miliar yang disebut perusahaan untuk memperbaiki posisi keuangannya juga belum cair. RUPST pada hari yang sama memutuskan tidak membagikan dividen karena perusahaan masih merugi dan belum mencatat pendapatan, sehingga tidak ada tambahan hasil bagi pemegang saham dari laba tahun ini. Yang perlu dipantau berikutnya adalah penyelenggaraan RUPS kedua yang dijanjikan perusahaan untuk membahas ulang agenda private placement dan perubahan susunan direksi serta komisaris, karena dokumen ini belum menyebutkan jadwal pastinya.",
+  "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan dan Luar Biasa",
   "jadwal": [
@@ -61504,9 +61830,15 @@ var ARTICLES = [
     "ringkas": "Panggilan resmi RUPST-RUPSLB TGRA terbit, agenda memuat private placement hingga Rp210 miliar dan modal dasar naik 165 miliar saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TGRA_E002_d9c23d6a-dcd4-470e-82f7-88e1fe15749b-20261202175154.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan dan Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-29T14:06:35",
+    "ringkas": "RUPSLB TGRA gagal kuorum sehingga private placement Rp210 miliar ditunda ke RUPS kedua; RUPST sepakat tak bagi dividen karena rugi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TGRA_E013_f244a527-d812-4aba-95d4-9659a957674f-20261229140637.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-02T17:51:52"
+  "diperbarui": "2026-12-29T14:06:35"
  },
  {
   "slug": "shid-semester-i-2026-rugi-menyempit-ke-rp15-07-miliar",

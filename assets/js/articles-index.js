@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ojk-siapkan-aturan-kripto-syariah-ikuti-fatwa-mui",
+  "category": "Pasar Modal",
+  "title": "OJK Siapkan Aturan Kripto [Syariah] Ikuti Fatwa MUI",
+  "deck": "OJK menyiapkan aturan resmi untuk aset kripto berbasis syariah dengan memakai fatwa MUI soal kripto terdukung aset riil sebagai salah satu dasar hukumnya.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/ojk-siapkan-aturan-kripto-syariah-ikuti-fatwa-mui.jpg",
+  "imageV": "my91xyjj",
+  "tags": [
+   "kripto",
+   "syariah",
+   "ojk",
+   "fatwa mui"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486113-ojk-siapkan-kripto-syariah-mengakomodir-fatwa-mui"
+ },
+ {
+  "slug": "kabakom-rumah-bisa-dicicil-lewat-tokenisasi-aset",
+  "category": "UMKM",
+  "title": "Kabakom: Rumah Bisa Dicicil Lewat [Tokenisasi] Aset",
+  "deck": "Kepala Kabakom Syahganda Nainggolan mendorong skema tokenisasi aset agar pekerja bergaji UMP bisa mencicil rumah dan UMKM lebih mudah dapat pembiayaan.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/kabakom-rumah-bisa-dicicil-lewat-tokenisasi-aset.jpg",
+  "imageV": "my91xz3s",
+  "tags": [
+   "tokenisasi",
+   "UMKM",
+   "blockchain",
+   "OJK"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486122-kabakom-bagikan-cara-baru-anak-muda-bergaji-ump-punya-rumah-dalam-5-10-tahun"
+ },
+ {
   "slug": "cadangan-bbm-gorontalo-capai-150-hari-jelang-tahun-baru",
   "category": "Energi",
   "title": "Cadangan BBM Gorontalo [Capai] 150 Hari Jelang Tahun Baru",
@@ -6470,38 +6504,6 @@ var ARTICLES = [
    "dividen"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBRI_E007_0d92a8d0-2938-4b5b-b9b0-3ae1d7193152-20261218100630.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rights-issue-irsx-rp3-72-triliun-hmetd-efektif-dilusi-66-67",
-  "category": "Aksi Korporasi",
-  "title": "Rights Issue IRSX Rp3,72 Triliun: Jadwal HMETD [Dimulai] 29 Desember",
-  "deck": "Folago Global Nusantara (IRSX) merilis jadwal resmi rights issue senilai Rp3,72 triliun ke BEI; cum HMETD 29 Desember, dana dipakai modal kerja lima anak usaha.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IRSX",
-   "rights issue",
-   "HMETD",
-   "PMHMETD I"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IRSX_E021_3ab0b23f-b4a5-4620-b046-821d78cbc28c-20261218085534.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-bmri-rp129-per-saham-total-rp12-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BMRI Rp129 per Saham, [Cair] 15 Januari 2027",
-  "deck": "Bank Mandiri resmi mengumumkan jadwal dividen interim Rp129 per saham ke Bursa, kini memakai basis laporan keuangan per 30 November 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMRI",
-   "dividen interim",
-   "Bank Mandiri",
-   "jadwal dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf",
   "sourceLabel": "IDX"
  }
 ];

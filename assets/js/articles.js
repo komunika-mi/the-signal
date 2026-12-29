@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ojk-siapkan-aturan-kripto-syariah-ikuti-fatwa-mui",
+  "category": "Pasar Modal",
+  "title": "OJK Siapkan Aturan Kripto [Syariah] Ikuti Fatwa MUI",
+  "deck": "OJK menyiapkan aturan resmi untuk aset kripto berbasis syariah dengan memakai fatwa MUI soal kripto terdukung aset riil sebagai salah satu dasar hukumnya.",
+  "image": "assets/img/ojk-siapkan-aturan-kripto-syariah-ikuti-fatwa-mui.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T01:00:47+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486113-ojk-siapkan-kripto-syariah-mengakomodir-fatwa-mui",
+  "tags": [
+   "kripto",
+   "syariah",
+   "ojk",
+   "fatwa mui"
+  ],
+  "body": [
+   "Otoritas Jasa Keuangan tengah merancang beleid resmi untuk aset kripto berlandaskan prinsip syariah, dengan memakai fatwa Dewan Syariah Nasional-Majelis Ulama Indonesia soal kripto \"terdukung\" sebagai salah satu rujukan hukumnya. Fatwa ini penting karena menjadi legitimasi keagamaan bagi masyarakat yang selama ini ragu memasukkan aset kripto ke portofolionya lantaran status kehalalannya belum jelas.",
+   "Kepala Eksekutif Pengawas Inovasi Teknologi Sektor Keuangan, Aset Keuangan Digital, dan Aset Kripto OJK, Adi Budiarso, menyatakan fatwa turunan MUI itu memperkuat dasar bahwa aset kripto yang nilainya ditopang aset riil mendapat restu MUI, sehingga industri nantinya punya payung aturan berupa Peraturan OJK. Pendekatan ini meniru pola yang sudah dipakai di sektor jasa keuangan lain, seperti perbankan syariah, yang sejak lama mengakomodasi prinsip syariah dalam aturan OJK.",
+   "Pengaturan ini berkaitan dengan agenda OJK mengembangkan tokenisasi aset, yaitu representasi digital dari aset nyata seperti emas, surat berharga, sukuk, dan aset dunia nyata lainnya. Fatwa DSN-MUI yang sudah lebih dulu terbit pada tahap awal baru mencakup aset kripto yang didukung komoditas dan surat berharga syariah.",
+   "Pada 2027, OJK berencana mendorong pendalaman pasar aset keuangan digital sekaligus memperluas sosialisasi ke masyarakat. Langkah ini diharapkan menambah pilihan instrumen investasi, seiring OJK menyiapkan penguatan tata kelola, kepastian hukum, dan perlindungan konsumen di ekosistem keuangan digital dalam negeri."
+  ],
+  "fotoAdegan": "Stacked gold bars inside a secure vault, soft overhead lighting highlighting metallic texture, no visible text or labels",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/08/15/689ea058db68c-ilustrasi-koin-kripto_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru tahap penyiapan payung hukum, bukan aturan yang sudah jadi. OJK memakai fatwa MUI soal kripto \"terdukung\", yaitu aset kripto yang nilainya ditopang komoditas atau surat berharga syariah nyata, sebagai dasar untuk menyusun aturan resmi yang disebut POJK nanti. Pihak yang kena dampak adalah penerbit dan platform kripto yang ingin menjual produk berlabel syariah, serta masyarakat yang mencari investasi kripto sesuai prinsip syariah. Yang masih kurang untuk bisa membaca ke mana arah aturan ini adalah draf POJK itu sendiri, sebab OJK belum menyebut kapan aturan itu terbit, sementara rencana 2027 yang disebut baru soal pendalaman pasar dan sosialisasi, bukan soal penerbitan aturannya.",
+  "imageV": "my91xyjj"
+ },
+ {
+  "slug": "kabakom-rumah-bisa-dicicil-lewat-tokenisasi-aset",
+  "category": "UMKM",
+  "title": "Kabakom: Rumah Bisa Dicicil Lewat [Tokenisasi] Aset",
+  "deck": "Kepala Kabakom Syahganda Nainggolan mendorong skema tokenisasi aset agar pekerja bergaji UMP bisa mencicil rumah dan UMKM lebih mudah dapat pembiayaan.",
+  "image": "assets/img/kabakom-rumah-bisa-dicicil-lewat-tokenisasi-aset.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T23:47:12+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486122-kabakom-bagikan-cara-baru-anak-muda-bergaji-ump-punya-rumah-dalam-5-10-tahun",
+  "tags": [
+   "tokenisasi",
+   "UMKM",
+   "blockchain",
+   "OJK"
+  ],
+  "body": [
+   "Kepala Badan Komunikasi Pemerintah (Kabakom) RI Syahganda Nainggolan mengusulkan pemanfaatan teknologi tokenisasi dan blockchain untuk memperluas akses pembiayaan dan kepemilikan aset bagi pelaku usaha mikro, kecil, dan menengah. Usulan ini ia sampaikan dalam Diskusi Akhir Tahun Innovation Outlook 2027 yang digelar Otoritas Jasa Keuangan di Jakarta, Selasa (29/12/2026). Gagasan ini penting karena menyasar persoalan lama, yaitu akses kepemilikan aset besar seperti rumah yang selama ini sulit dijangkau pekerja berpenghasilan rendah.",
+   "Tokenisasi yang dimaksud adalah memecah hak kepemilikan atau manfaat ekonomi dari aset bernilai besar menjadi unit-unit digital kecil yang lebih terjangkau. Syahganda memberi contoh rumah rakyat yang dipecah menjadi token senilai Rp100.000 per unit, sehingga pekerja muda bergaji upah minimum provinsi bisa membeli secara bertahap dan berpotensi memiliki rumah penuh dalam rentang 5 sampai 10 tahun. Menurutnya, mekanisme ini sejalan dengan semangat pemerataan manfaat pertumbuhan ekonomi, karena selama ini hasil pertumbuhan dinilai lebih banyak dinikmati segelintir pihak.",
+   "Selain untuk pembiayaan UMKM, Syahganda menyebut percepatan ekosistem keuangan digital semacam ini membutuhkan fondasi kepercayaan yang kuat dari masyarakat maupun pelaku usaha. Ia menekankan peran OJK sebagai regulator yang krusial dalam memastikan kepastian aturan main serta perlindungan hukum, baik bagi industri maupun masyarakat yang nantinya terlibat dalam skema tokenisasi aset tersebut."
+  ],
+  "fotoAdegan": "Rows of modest subsidized houses under construction in a suburban Indonesian complex, a young worker carrying bricks, overcast afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/29/6b33e2c08ff69-kabakom-ri-syahganda-nainggolan-berbicara-dalam-acara-diskusi-akhir-tahun-innovation-outlook-2027_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang disampaikan di forum ini masih sebatas gagasan dari Kepala Kabakom, bukan aturan atau program yang sudah berjalan. Contoh konkretnya baru berupa ilustrasi, rumah dipecah menjadi token Rp100.000 agar pekerja bergaji UMP bisa mencicil dan memiliki rumah dalam 5 sampai 10 tahun, tanpa disertai skema resmi, lembaga pelaksana, atau aturan OJK yang mengatur praktik ini. Kalau gagasan ini benar dilanjutkan, pihak yang paling terdampak adalah pekerja muda bergaji minimum dan pelaku UMKM yang selama ini kesulitan mengakses pembiayaan lewat jalur perbankan biasa. Yang masih perlu dipantau adalah apakah OJK benar menerbitkan aturan main soal tokenisasi aset, siapa yang akan berperan sebagai penerbit dan penjamin token tersebut, serta kapan skema ini mulai diuji coba, karena tanpa itu wacana ini belum bisa dibaca arahnya sebagai kebijakan yang terukur.",
+  "imageV": "my91xz3s"
+ },
+ {
   "slug": "cadangan-bbm-gorontalo-capai-150-hari-jelang-tahun-baru",
   "category": "Energi",
   "title": "Cadangan BBM Gorontalo [Capai] 150 Hari Jelang Tahun Baru",

@@ -12,8 +12,69 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-29T07:01:44.265+07:00",
+ "diperbarui": "2026-12-30T04:32:22.914+07:00",
  "entri": [
+  {
+   "id": "2026-12-29-3",
+   "edisi": "2026-12-29",
+   "benang": "Energi aman, pangan segar masih bergejolak",
+   "klaim": "Kenaikan harga cabai lebih mungkin mereda karena penyebabnya gangguan distribusi musiman akibat libur, bukan kerusakan struktural pasokan.",
+   "penanda": "Pemantauan harga pangan strategis oleh Bapanas atau Kemendag serta rilis inflasi Desember dari BPS",
+   "tenggat": null,
+   "tenggatLabel": "awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-29-2",
+   "edisi": "2026-12-29",
+   "benang": "Pembiayaan kecil terus diperlonggar jelang Nataru",
+   "klaim": "Akses pembiayaan untuk pekerja berpenghasilan rendah dan UMKM terus diperlonggar menjelang tahun baru.",
+   "penanda": "Angka realisasi penyaluran Kredit Industri Padat Karya setelah aturan baru berlaku",
+   "tenggat": null,
+   "tenggatLabel": "setelah aturan baru berlaku pada awal 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-29-1",
+   "edisi": "2026-12-29",
+   "benang": "Aset dijual, bukan utang yang dilunasi",
+   "klaim": "Kewajiban utang PTPP ditangani lewat restrukturisasi dan penjualan aset, bukan pelunasan dari kas operasional.",
+   "penanda": "Hasil RUPO-RUPSu PTPP yang diumumkan 30 Desember dan rampung-tidaknya pembelian saham dua hotel oleh InJourney dari Hotel Indonesia Natour",
+   "tenggat": "2026-12-31",
+   "tenggatLabel": "InJourney merampungkan pembelian saham hotel paling lambat 31 Desember, sebelum tahun berganti",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "arah-go-private-emiten-2026-12-31",
+   "edisi": null,
+   "isu": "go-private-emiten",
+   "isuNama": "Gelombang Go Private",
+   "benang": "Apakah gelombang emiten keluar dari bursa berlanjut?",
+   "cabang": "Mereda",
+   "klaim": "Gelombang go private di Bursa Efek Indonesia mereda pada akhir Desember 2026, karena proses yang sudah berjalan seperti SMCB, IGAR, HITS, OCAP, dan EPAC mendekati penyelesaian tanpa disusul pengajuan rencana go private sukarela baru dari emiten lain.",
+   "penanda": "Yang perlu dipantau berikutnya adalah rampungnya proses tender offer wajib oleh PT Triple Berkah Bersama yang belum punya tenggat pasti di dokumen ini, efektifnya penghentian segmen kemasan konvensional pada 31 Desember 2026, dan realisasi…",
+   "tenggat": "2026-12-31",
+   "tenggatLabel": "31 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "arah-gagal-bayar-emiten-2026-12-31",
+   "edisi": null,
+   "isu": "gagal-bayar-emiten",
+   "isuNama": "Gagal Bayar dan Restrukturisasi Utang",
+   "benang": "Apakah gagal bayar surat utang emiten meluas, atau tetap kasus per kasus?",
+   "cabang": "Meluas ke lebih banyak emiten",
+   "klaim": "Hingga akhir Desember 2026, gagal bayar surat utang korporasi meluas ke lebih banyak emiten, bukan lagi terbatas pada segelintir penerbit yang sudah lama bermasalah.",
+   "penanda": "Namun untuk pokoknya, perseroan mengajukan perpanjangan jadwal pelunasan dari 28 Desember 2026 menjadi 28 Desember 2027, perubahan tingkat bunga, serta permohonan pengesampingan ketentuan rasio keuangan untuk tahun buku yang berakhir 31…",
+   "tenggat": "2026-12-31",
+   "tenggatLabel": "31 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-28-3",
    "edisi": "2026-12-28",
@@ -3098,8 +3159,13 @@ var RAPOR = {
    "penanda": "Laporan arus kas kuartal ketiga dari masing-masing perusahaan (YUPI, AVIA, RATU)",
    "tenggat": "2026-11-30",
    "tenggatLabel": "laporan arus kas kuartal ketiga dari masing-masing perusahaan yang terbit Oktober hingga November",
-   "status": "menunggu",
-   "bukti": null
+   "status": "patah",
+   "bukti": {
+    "slug": "yupi-jelaskan-ke-bursa-pinjaman-rp800-m-dipakai-bayar-dividen",
+    "judul": "YUPI Jelaskan ke Bursa: Pinjaman Rp800 M Dipakai Bayar Dividen",
+    "tanggal": "29 Desember 2026",
+    "alasan": "Artikel ini menunjukkan penguatan kas YUPI justru berasal dari pinjaman baru Rp800 miliar yang dialihkan untuk bayar dividen, bukan dari kas yang sudah terealisasi dari laba atau penerbitan utang sebelumnya seperti diklaim, sementara AVIA dan RATU sama sekali tidak muncul di arsip."
+   }
   },
   {
    "id": "2026-08-20-2",

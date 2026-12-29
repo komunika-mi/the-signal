@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "dp73lEehKDE",
+  "title": "Wapres Amran Pimpin Rakor Percepatan Investasi",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Wakil Presiden Andi Amran memimpin rapat koordinasi percepatan investasi di Istana Wapres, Jakarta, pada Senin pagi.",
+  "takeaway": "Rapat ini relevan karena menyangkut arah kebijakan pemerintah untuk mempercepat realisasi investasi yang berdampak pada iklim bisnis nasional."
+ },
+ {
   "id": "ODn0a2GjESo",
   "title": "Wapres Pimpin Rapat Koordinasi Investasi Indonesia",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "One On One",
   "summary": "Wakil Menteri Koordinator Perekonomian mengungkap fenomena pelaku usaha yang sengaja memperkecil skala bisnisnya karena enggan berurusan dengan kewajiban pajak.",
   "takeaway": "Fenomena ini menunjukkan perlunya evaluasi kebijakan pajak agar tidak menghambat pertumbuhan UMKM."
- },
- {
-  "id": "-sQOJ077kFs",
-  "title": "Aktivitas Ekonomi Menggeliat, Pernak-Pernik Natal Diburu Pembeli",
-  "category": "Bisnis",
-  "program": "Kabar Utama",
-  "summary": "Jelang Natal dan tahun baru, pusat perbelanjaan ramai oleh pembeli pernak-pernik, menandakan geliat aktivitas ekonomi musiman di sektor ritel.",
-  "takeaway": "Lonjakan belanja musiman seperti ini biasa menjadi penopang konsumsi rumah tangga menjelang akhir tahun."
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "dp73lEehKDE",
+  "title": "Wapres Amran Pimpin Rakor Percepatan Investasi",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Wakil Presiden Andi Amran memimpin rapat koordinasi percepatan investasi di Istana Wapres, Jakarta, pada Senin pagi.",
+  "takeaway": "Rapat ini relevan karena menyangkut arah kebijakan pemerintah untuk mempercepat realisasi investasi yang berdampak pada iklim bisnis nasional.",
+  "terbit": "2026-12-29T01:02:35+00:00"
+ },
+ {
   "id": "ODn0a2GjESo",
   "title": "Wapres Pimpin Rapat Koordinasi Investasi Indonesia",
   "category": "Makroekonomi",

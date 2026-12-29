@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
+  "category": "Aksi Korporasi",
+  "title": "CBMF: Rugi Rp129,11 Miliar 2023, Pabrik Disita Lelang BCA",
+  "deck": "CBMF ungkap laporan tahunan audit 2023: rugi Rp129,11 miliar usai pabrik di Patumbak disita lelang BCA dan banjir Desember 2023 hapus persediaan Rp49,81 miliar.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBMF",
+   "laporan tahunan",
+   "going concern",
+   "lelang eksekusi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_6e25071e-7072-4426-81f9-2b6b6ab204be-20261229222622.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smmt-ke-bursa-piutang-gci-mbjt-us-20-65-juta-lunas-november",
+  "category": "Aksi Korporasi",
+  "title": "SMMT ke Bursa: Piutang GCI-MBJT US$20,65 Juta [Lunas] November",
+  "deck": "SMMT memastikan piutang ke GCI dan MBJT senilai US$20,65 juta sudah lunas pada November 2026, sembari memaparkan cadangan batu bara 311,36 juta ton dan proyeksi tambang hingga 2051.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMMT",
+   "Golden Eagle Energy",
+   "Laporan Keuangan",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SMMT_E023A_cea73800-276b-4d92-ba12-8eae14588eef-20261229213926.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jecx-klarifikasi-rp320-miliar-itu-target-ebitda-bukan-laba-bersih",
+  "category": "Aksi Korporasi",
+  "title": "JECX Klarifikasi: Rp320 Miliar Itu Target [EBITDA], Bukan Laba Bersih",
+  "deck": "PT Nitrasanata Dharma Tbk (JECX) menegaskan angka Rp320 miliar yang disebut saat IPO 7 Juli 2026 adalah target EBITDA, bukan target laba bersih tahun buku 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JECX",
+   "klarifikasi",
+   "EBITDA",
+   "IPO"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_JECX_E019_fa94024d-70c4-4e72-8a49-f990aa6b9022-20261229210810.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "cbdk-suntik-rp490-miliar-modal-ke-3-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "CBDK [Suntik] Rp490 Miliar Modal ke 3 Anak Usaha",
@@ -4499,15 +4547,15 @@ var ARTICLES = [
  {
   "slug": "rupst-krya-28-desember-panggilan-ketiga-usai-kuorum-gagal-2-kali",
   "category": "Aksi Korporasi",
-  "title": "RUPST KRYA 28 Desember: [Panggilan Ketiga] Usai Kuorum Gagal 2 Kali",
-  "deck": "RUPST ketiga KRYA digelar 28 Desember 2026 setelah dua pertemuan sebelumnya gagal capai kuorum; OJK izinkan ambang turun ke 30 persen.",
+  "title": "RUPST KRYA 28 Desember: [Kuorum Tercapai] Laporan Tahunan Disahkan",
+  "deck": "RUPST Ketiga KRYA akhirnya mencapai kuorum 30,66 persen pada 28 Desember 2026 setelah dua kali gagal, menyetujui bulat laporan tahunan 2025 dan remunerasi direksi-komisaris Rp200 juta untuk 2026.",
   "date": "21 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KRYA",
    "RUPST",
-   "kuorum rapat",
-   "tata kelola perusahaan"
+   "Kuorum",
+   "Remunerasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_KRYA_E002_a7a074bf-8862-417d-94b8-9f1e563afc2d-20261221175137.pdf",
   "sourceLabel": "IDX"
@@ -6452,55 +6500,6 @@ var ARTICLES = [
    "Suzuyo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_d07c4402-1d93-4dfe-bf98-4ce23cd6f4b5-20261218082050.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026",
-  "category": "Makroekonomi",
-  "title": "DJP Kantongi Rp1,4 Triliun dari [Pajak] Minimum Global 2026",
-  "deck": "Kemenkeu mencatat penerimaan sementara Rp1,4 triliun dari pajak minimum global sepanjang 2026, baru disetor oleh lima perusahaan multinasional.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026.jpg",
-  "imageV": "mxrzu1uk",
-  "tags": [
-   "pajak minimum global",
-   "DJP",
-   "Kemenkeu",
-   "pajak multinasional"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484305-kemenkeu-catat-penerimaan-rp14-triliun-dari-pajak-minimum-global-2026"
- },
- {
-  "slug": "transaksi-acst-piutang-rp1-22-triliun-dialihkan-ke-untr",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi ACST: Piutang Rp1,22 Triliun [Dialihkan] ke UNTR",
-  "deck": "ACST mengalihkan piutang proyek senilai Rp1,24 triliun ke induk usaha UNTR seharga Rp1,22 triliun untuk mempercepat kas masuk dan memperbaiki ekuitas negatif.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ACST",
-   "UNTR",
-   "transaksi afiliasi",
-   "piutang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ACST_E019_ec271c01-68f3-422e-8d99-8d44b93eb323-20261218004609.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-untr-rp1-22-triliun-novasi-piutang-acset",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi UNTR Rp1,22 Triliun: [Novasi] Piutang ACSET",
-  "deck": "UNTR mengambil alih piutang ACSET senilai Rp1,22 triliun lewat perjanjian novasi pada 16 Desember 2026, untuk mempercepat likuiditas anak usahanya itu.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNTR",
-   "ACSET",
-   "transaksi afiliasi",
-   "novasi piutang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_UNTR_E025A_ad255571-8e5d-4c2f-bf73-49cd47a7ff48-20261218004026.pdf",
   "sourceLabel": "IDX"
  }
 ];

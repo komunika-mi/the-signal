@@ -3,6 +3,140 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
+  "category": "Aksi Korporasi",
+  "title": "CBMF: Rugi Rp129,11 Miliar 2023, Pabrik Disita Lelang BCA",
+  "deck": "CBMF ungkap laporan tahunan audit 2023: rugi Rp129,11 miliar usai pabrik di Patumbak disita lelang BCA dan banjir Desember 2023 hapus persediaan Rp49,81 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T22:26:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_6e25071e-7072-4426-81f9-2b6b6ab204be-20261229222622.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBMF",
+  "tags": [
+   "CBMF",
+   "laporan tahunan",
+   "going concern",
+   "lelang eksekusi"
+  ],
+  "body": [
+   "PT Cahaya Bintang Medan Tbk (CBMF) pada 29 Desember 2026 menyampaikan laporan keuangan tahunan auditan untuk tahun buku 2023, baru diotorisasi 24 Desember 2026, hampir tiga tahun setelah periode itu berakhir. Laporan ini mengungkap rugi neto setahun penuh Rp129.109.707.751, jauh lebih besar dari rugi kuartalan yang sebelumnya diketahui publik, dengan ekuitas akhir 2023 tercatat Rp120.213.474.486, angka yang selama ini hanya dikenal sebagai saldo awal tahun 2024.",
+   "Penyebab utama rugi besar itu adalah dua kejadian yang baru terungkap lewat laporan ini: pelepasan paksa tanah dan bangunan pabrik Perseroan di Patumbak, Deli Serdang, setelah PT Bank Central Asia Tbk memenangkan lelang eksekusi hak tanggungan dan CBMF kalah berturut-turut di Pengadilan Negeri Lubuk Pakam pada 6 Juli 2023 dan Pengadilan Tinggi Medan pada 19 Oktober 2023, sehingga Perseroan mengakui rugi pelepasan aset tetap Rp60.597.888.826; serta banjir pada 26 Desember 2023 di sekitar lokasi Perseroan yang menghapus persediaan senilai Rp49.811.266.365. Banjir ini berbeda dari banjir 27 November 2024 yang selama ini menjadi penjelasan tunggal atas ambruknya kinerja CBMF.",
+   "Akibat dua kejadian itu, total aset Perseroan anjlok 52,33 persen dari Rp365.809.492.326 pada akhir 2022 menjadi Rp174.391.877.074 pada akhir 2023, sementara total liabilitas turun 53,38 persen dari Rp116.211.054.526 menjadi Rp54.178.402.588 akibat penyesuaian pencatatan utang bank yang agunannya sudah dieksekusi. Pendapatan setahun penuh juga anjlok dari Rp23.624.767.020 pada 2022 menjadi Rp3.203.826.734 pada 2023. Kas dan bank Perseroan pada akhir 2023 hanya tersisa Rp436.682.712, jauh di bawah liabilitas jangka pendek Rp54.177.197.793, kondisi yang membuat auditor independen sudah menyertakan paragraf penekanan soal ketidakpastian kelangsungan usaha sejak laporan tahun buku 2023 ini, bukan baru muncul di laporan 2024.",
+   "Dengan laporan ini, rentetan data keuangan CBMF yang terungkap sepanjang akhir Desember 2026 kini lengkap sejak 2023: setelah rugi Rp129,11 miliar dan ekuitas Rp120,21 miliar di akhir 2023, ekuitas terus menyusut sepanjang 2024 sebelum banjir November 2024 menghapus persediaan Rp119,05 miliar dan membuat ekuitas berbalik defisit Rp23,66 miliar di akhir 2024, lalu membaik tipis sebelum melemah lagi menjadi minus Rp23,90 miliar di akhir 2025. Sebagai rencana pemulihan, manajemen CBMF mengalihkan fokus bisnis ke perdagangan dan distribusi produk furnitur serta menandatangani perjanjian pinjaman dengan PT Mikap Indo Utama pada 15 Desember 2026 dengan fasilitas maksimum Rp20 miliar."
+  ],
+  "fotoAdegan": "Workers stacking wooden furniture pieces in a dim warehouse, forklift nearby, stacks of chairs and cabinets under dusty skylight",
+  "takeaway": "Laporan ini negatif bagi CBMF karena mengungkap bahwa keterpurukan perusahaan sudah dimulai setahun lebih awal dari yang diketahui publik, lewat hilangnya pabrik utama di Patumbak yang disita bank lewat lelang eksekusi dan banjir terpisah pada akhir Desember 2023, bukan cuma banjir November 2024 yang selama ini jadi penjelasan tunggal. Pos yang tersentuh adalah total aset, yang anjlok 52,33 persen dari Rp365,81 miliar menjadi Rp174,39 miliar dalam setahun, serta ekuitas yang turun jadi Rp120,21 miliar di akhir 2023, bantalan kekayaan pemegang saham yang terus menipis sebelum akhirnya berbalik minus pada akhir 2024. Lelang eksekusi hak tanggungan sendiri berarti bank menjual paksa agunan, dalam hal ini tanah dan pabrik, karena pinjaman yang dijaminkannya bermasalah, dan CBMF mengakui rugi Rp60,60 miliar dari pelepasan aset itu setelah kalah di pengadilan sepanjang 2023. Kas perusahaan saat itu hanya Rp436,68 juta, jauh di bawah liabilitas jangka pendek Rp54,18 miliar, kondisi yang sama yang memicu paragraf keraguan kelangsungan usaha dari auditor di laporan-laporan berikutnya. Yang perlu dipantau berikutnya adalah pencairan fasilitas pinjaman Rp20 miliar dari PT Mikap Indo Utama yang diteken 15 Desember 2026, serta apakah masih ada laporan periode lain yang belum disampaikan CBMF ke bursa.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T22:25:40",
+    "ringkas": "CBMF akhirnya menyampaikan laporan keuangan kuartal III 2025, telat lebih setahun, dengan ekuitas masih minus Rp23,74 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_81f27b0a-2813-4e50-a69b-43fe6e076e8c-20261229222542.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:25:06",
+    "ringkas": "CBMF turut menyampaikan laporan kuartal II 2025, telat setahun lebih, ekuitas minus Rp23,65 miliar dan laba bersih tipis Rp3,64 juta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_1f6ea4f6-25c7-4a0e-a2f3-7df480296f7d-20261229222508.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:24:03",
+    "ringkas": "Laporan tahunan audit 2024 CBMF ungkap rugi Rp143,87 miliar akibat penghapusan persediaan Rp119,05 miliar pasca banjir November 2024.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_67ee4f6d-0074-45d8-a7bb-2b0c05130ec5-20261229222404.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:23:33",
+    "ringkas": "CBMF ungkap laporan kuartal III 2024 telat: ekuitas masih Rp104,79 miliar sebelum banjir, tapi pendapatan sembilan bulan sudah anjlok 58 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_bdd72fbc-a022-429b-8077-c98e46ed834c-20261229222335.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:22:45",
+    "ringkas": "CBMF akhirnya sampaikan laporan kuartal II 2024, telat lebih dua tahun, ekuitas saat itu Rp109,27 miliar, pendapatan turun 62 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_e553f711-6214-41d7-8bb7-b54eef9d011b-20261229222247.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:22:18",
+    "ringkas": "CBMF akhirnya sampaikan laporan kuartal I 2024, telat lebih dua tahun, ekuitas Rp113,68 miliar, pendapatan turun 66 persen sebelum banjir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_d57d901e-5d31-4aa2-bc58-fb6e67270f8d-20261229222219.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:21:57",
+    "ringkas": "CBMF ungkap laporan tahunan audit 2023: rugi Rp129,11 miliar usai pabrik Patumbak disita lelang BCA dan banjir Desember 2023 hapus persediaan Rp49,81 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_0d57ec91-d78d-4998-a1aa-bbfb3e340285-20261229222159.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   }
+  ],
+  "diperbarui": "2026-12-29T22:21:57"
+ },
+ {
+  "slug": "smmt-ke-bursa-piutang-gci-mbjt-us-20-65-juta-lunas-november",
+  "category": "Aksi Korporasi",
+  "title": "SMMT ke Bursa: Piutang GCI-MBJT US$20,65 Juta [Lunas] November",
+  "deck": "SMMT memastikan piutang ke GCI dan MBJT senilai US$20,65 juta sudah lunas pada November 2026, sembari memaparkan cadangan batu bara 311,36 juta ton dan proyeksi tambang hingga 2051.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T21:39:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SMMT_E023A_cea73800-276b-4d92-ba12-8eae14588eef-20261229213926.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMMT",
+  "tags": [
+   "SMMT",
+   "Golden Eagle Energy",
+   "Laporan Keuangan",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "Golden Eagle Energy Tbk (SMMT) menyampaikan tanggapan resmi atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-16037/BEI.PP1/12-2026 tanggal 22 Desember 2026, yang mempertanyakan laporan keuangan interim tidak diaudit per 30 September 2026. Dalam tanggapan itu, Perseroan merinci bahwa kegiatan operasionalnya dijalankan terutama lewat anak usaha PT Triaryani (TRA), kontributor utama pendapatan konsolidasian. Selama sembilan bulan pertama 2026, Perseroan mencatat pendapatan US$147,44 juta dan laba bersih US$14,11 juta, dengan total aset US$184,38 juta. Berdasarkan standar JORC, cadangan batu bara yang tersisa adalah 311,36 juta metrik ton, dengan rencana produksi 13,8 juta ton pada 2027 naik bertahap hingga 25 juta ton pada 2031. Perseroan memproyeksikan tambang bisa beroperasi sampai 2051, dengan syarat memperoleh dua kali perpanjangan Izin Usaha Pertambangan, masing-masing 10 tahun.",
+   "Soal kas, Perseroan menjelaskan saldo kas dan bank naik 211,3 persen dari US$4,25 juta menjadi US$13,21 juta, didorong penerimaan kas dari pelanggan US$146,52 juta dan arus kas operasi bersih US$23,16 juta. Namun dari jumlah itu, US$21 juta tersimpan di rekening bank yang dibatasi penggunaannya, terkait fasilitas devisa hasil ekspor dari PT Bank Mandiri (Persero) Tbk dengan batas maksimum Rp900 miliar, berlaku sampai 13 April 2028. Dana itu baru bisa ditarik setelah fasilitas pinjaman dilunasi seluruhnya, kecuali ada persetujuan khusus dari Bank Mandiri. Terkait piutang usaha yang sempat melonjak 660,1 persen menjadi US$22,25 juta, Perseroan menegaskan piutang kepada Geo Coal International Pte. Ltd. senilai US$12,58 juta dan PT Marga Bara Jaya Terminal senilai US$8,08 juta sudah dilunasi penuh pada November 2026, sehingga tidak diperlukan cadangan kerugian kredit ekspektasian.",
+   "Di sisi lain, nilai investasi pada entitas asosiasi PT Internasional Prima Coal (IPC) turun 4,7 persen menjadi US$24,21 juta, setelah pendapatan IPC anjlok 89,4 persen dari US$32,70 juta menjadi US$3,46 juta dan berbalik dari laba menjadi rugi. Penyebabnya adalah persetujuan Rencana Kerja dan Anggaran Biaya (RKAB) 2026 yang baru terbit Oktober 2026, sehingga produksi batu bara IPC sempat tertahan. Perseroan juga melaporkan aset aktivitas pengupasan lapisan tanah (stripping) naik 223,3 persen menjadi US$30,52 juta akibat kegiatan pengupasan overburden yang meningkat, aset tetap bersih naik 66 persen menjadi US$3,01 juta untuk pembangunan mess pekerja di area TRA yang ditargetkan rampung 2027, serta pajak dibayar di muka naik 69,2 persen menjadi US$18,88 juta, sebagian besar berasal dari lebih bayar PPN. Perseroan masih menyimpan saldo pajak dibayar di muka US$453.896 terkait sengketa pajak PPh badan TRA tahun 2024 yang keberatannya belum diputus Direktorat Jenderal Pajak."
+  ],
+  "fotoAdegan": "Coal mining excavator loading overburden onto a haul truck at an open-pit mine, dusty morning light",
+  "takeaway": "Secara keseluruhan tanggapan ini netral bagi pemegang saham, karena justru meluruskan kekhawatiran yang sempat muncul: piutang besar ke Geo Coal International dan Marga Bara Jaya Terminal yang sebelumnya dipertanyakan Bursa sudah dilunasi penuh pada November 2026, sementara bisnis inti lewat anak usaha Triaryani tetap mencetak laba US$14,11 juta dalam sembilan bulan. Yang perlu diperhatikan adalah laba atas investasi di PT Internasional Prima Coal, entitas asosiasi yang kinerjanya ikut memengaruhi laba konsolidasian lewat pos bagian laba rugi, karena pendapatannya anjlok 89 persen dan berbalik rugi akibat izin produksi tahunan yang baru terbit Oktober 2026. Dana tunai US$21 juta yang tersimpan di rekening terbatas juga belum bisa dipakai Perseroan karena terikat jaminan fasilitas pinjaman devisa ekspor dari Bank Mandiri sampai pinjaman itu lunas, sehingga kas yang terlihat besar tidak seluruhnya siap pakai untuk operasional. Yang perlu dipantau berikutnya adalah pemulihan produksi dan pendapatan Internasional Prima Coal menyusul terbitnya izin RKAB Oktober 2026, serta keputusan atas keberatan pajak Triaryani tahun 2024 senilai US$453.896 yang belum juga turun sampai tanggapan ini disampaikan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2028-04-13",
+    "acara": "Jatuh tempo fasilitas ekspor Bank Mandiri yang mengikat kas US$21 juta"
+   }
+  ]
+ },
+ {
+  "slug": "jecx-klarifikasi-rp320-miliar-itu-target-ebitda-bukan-laba-bersih",
+  "category": "Aksi Korporasi",
+  "title": "JECX Klarifikasi: Rp320 Miliar Itu Target [EBITDA], Bukan Laba Bersih",
+  "deck": "PT Nitrasanata Dharma Tbk (JECX) menegaskan angka Rp320 miliar yang disebut saat IPO 7 Juli 2026 adalah target EBITDA, bukan target laba bersih tahun buku 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T21:08:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_JECX_E019_fa94024d-70c4-4e72-8a49-f990aa6b9022-20261229210810.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JECX",
+  "tags": [
+   "JECX",
+   "klarifikasi",
+   "EBITDA",
+   "IPO"
+  ],
+  "body": [
+   "PT Nitrasanata Dharma Tbk (JECX), emiten yang bergerak di bidang rumah sakit dan klinik swasta, mengklarifikasi pemberitaan seputar pencatatan perdana sahamnya di Bursa Efek Indonesia pada 7 Juli 2026. Dalam surat bernomor 10/JECX/XII/2026 tertanggal 29 Desember 2026 yang ditujukan kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia, manajemen menyatakan bahwa angka Rp320 miliar yang saat itu banyak disebut dalam pemberitaan sebagai target laba bersih tahun buku 2026, sebenarnya adalah target EBITDA konsolidasian Perseroan dan entitas anak berdasarkan anggaran awal tahun 2026, bukan target laba bersih.",
+   "Perseroan menjelaskan bahwa EBITDA adalah laba sebelum dikurangi bunga, pajak, penyusutan, dan amortisasi, sementara laba bersih sudah memperhitungkan keempat komponen tersebut ditambah pendapatan dan beban lain-lain. Dengan demikian, angka Rp320 miliar tidak bisa disamakan dengan proyeksi laba bersih yang sebelumnya beredar di publik. Perseroan menegaskan klarifikasi ini hanya menjelaskan indikator keuangan dalam anggaran awal, bukan proyeksi terkini maupun konfirmasi bahwa target tersebut akan tercapai.",
+   "Untuk mengukur realisasi kinerja, Perseroan merujuk pemegang saham dan investor pada laporan keuangan konsolidasian interim per 30 September 2026 yang telah dipublikasikan, sementara kinerja satu tahun penuh baru akan disampaikan melalui laporan keuangan konsolidasian tahun buku 2026 yang telah diaudit. Surat klarifikasi ini ditandatangani oleh Muharyanto, S.H., M.H., C.L.A., selaku Corporate Secretary Perseroan."
+  ],
+  "fotoAdegan": "Quiet hallway inside an Indonesian private hospital with staff in scrubs walking past rows of patient room doors",
+  "takeaway": "Klarifikasi ini condong negatif bagi ekspektasi investor, karena target Rp320 miliar yang semula dibaca pasar sebagai laba bersih ternyata adalah target EBITDA, angka yang jauh lebih besar daripada laba bersih karena belum dipotong bunga utang, pajak, dan penyusutan aset rumah sakit yang biasanya besar. Dengan koreksi ini, laba bersih riil Perseroan untuk tahun buku 2026 kemungkinan jauh di bawah Rp320 miliar, dan itu berarti laba per saham yang bisa dinikmati pemegang saham juga lebih kecil dari yang sempat diperkirakan publik saat IPO. Yang perlu dipantau berikutnya adalah laporan keuangan konsolidasian tahun buku 2026 yang telah diaudit, karena di situlah angka laba bersih sebenarnya baru akan terlihat. Sebelum laporan audit itu terbit, publik hanya bisa menengok laporan keuangan interim per 30 September 2026 yang sudah dipublikasikan Perseroan untuk membaca arah kinerjanya.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Klarifikasi atas Informasi Target Kinerja Tahun Buku 2026"
+ },
+ {
   "slug": "cbdk-suntik-rp490-miliar-modal-ke-3-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "CBDK [Suntik] Rp490 Miliar Modal ke 3 Anak Usaha",
@@ -8856,8 +8990,8 @@ var ARTICLES = [
  {
   "slug": "rupst-krya-28-desember-panggilan-ketiga-usai-kuorum-gagal-2-kali",
   "category": "Aksi Korporasi",
-  "title": "RUPST KRYA 28 Desember: [Panggilan Ketiga] Usai Kuorum Gagal 2 Kali",
-  "deck": "RUPST ketiga KRYA digelar 28 Desember 2026 setelah dua pertemuan sebelumnya gagal capai kuorum; OJK izinkan ambang turun ke 30 persen.",
+  "title": "RUPST KRYA 28 Desember: [Kuorum Tercapai] Laporan Tahunan Disahkan",
+  "deck": "RUPST Ketiga KRYA akhirnya mencapai kuorum 30,66 persen pada 28 Desember 2026 setelah dua kali gagal, menyetujui bulat laporan tahunan 2025 dan remunerasi direksi-komisaris Rp200 juta untuk 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "21 Desember 2026",
   "isoDate": "2026-12-21T17:51:36",
@@ -8867,29 +9001,35 @@ var ARTICLES = [
   "tags": [
    "KRYA",
    "RUPST",
-   "kuorum rapat",
-   "tata kelola perusahaan"
+   "Kuorum",
+   "Remunerasi"
   ],
   "body": [
-   "PT Bangun Karya Perkasa Jaya Tbk (KRYA) kembali memanggil pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan, kali ini untuk ketiga kalinya. Rapat akan digelar Senin, 28 Desember 2026, pukul 13.00 sampai 14.00 WIB, di Jalan Wijaya I Nomor 67, Kebayoran Baru, Jakarta Selatan, dan bisa diikuti lewat sistem elektronik eASY.KSEI. Panggilan ketiga ini muncul karena RUPST dan RUPSLB Kedua yang digelar 12 Agustus 2026 secara elektronik gagal memenuhi kuorum kehadiran untuk seluruh mata acara.",
-   "Karena ini sudah panggilan ketiga, Otoritas Jasa Keuangan melalui surat Nomor S-119/PM.2/2026 tanggal 4 Desember 2026 mengizinkan ambang kuorum diturunkan: rapat sah digelar asal dihadiri pemegang saham yang mewakili minimal 30 persen dari seluruh saham berhak suara, dan keputusan sah jika disetujui lebih dari separuh saham yang hadir. Pemegang saham yang berhak ikut adalah mereka yang namanya tercatat di Daftar Pemegang Saham per 18 Desember 2026 pukul 16.00 WIB, yang diterbitkan oleh biro administrasi efek PT Bima Registra.",
-   "Tiga agenda akan dibahas. Pertama, pengesahan laporan tahunan dan laporan keuangan konsolidasian untuk tahun buku 2025, sekaligus pemberian pelunasan dan pembebasan tanggung jawab penuh kepada direksi dan dewan komisaris atas tindakan pengurusan dan pengawasan selama 2025. Kedua, pemberian wewenang kepada dewan komisaris untuk menunjuk akuntan publik atau kantor akuntan publik yang akan mengaudit laporan keuangan tahun buku 2026. Ketiga, penetapan gaji dan honorarium bagi anggota dewan komisaris, serta wewenang bagi komisaris untuk menetapkan remunerasi direksi. Notaris yang ditunjuk adalah Prita Miranti Suyudi, S.H., M.Kn., dan perseroan menyatakan tidak menyediakan makanan, minuman, atau suvenir dalam rapat ini."
+   "PT Bangun Karya Perkasa Jaya Tbk (KRYA) akhirnya berhasil menggelar Rapat Umum Pemegang Saham Tahunan pada percobaan ketiga, Senin, 28 Desember 2026. Rapat dihadiri pemegang saham yang mewakili 510.086.300 saham atau 30,6553 persen dari total 1.663.943.474 saham berhak suara, memenuhi ambang kuorum minimal 30 persen yang diizinkan Otoritas Jasa Keuangan lewat surat Nomor S-119/PM.2/2026. Seluruh pemegang saham yang hadir menyetujui ketiga mata acara rapat tanpa satu pun suara tidak setuju atau abstain.",
+   "Tiga keputusan resmi disahkan. Pertama, laporan tahunan dan laporan keuangan konsolidasian untuk tahun buku 2025 disetujui, sekaligus direksi dan dewan komisaris diberi pelunasan dan pembebasan tanggung jawab penuh atas tindakan pengurusan dan pengawasan selama 2025. Kedua, dewan komisaris diberi wewenang menunjuk akuntan publik atau kantor akuntan publik untuk mengaudit laporan keuangan tahun buku 2026. Ketiga, remunerasi berupa gaji dan honorarium bagi dewan komisaris dan direksi untuk tahun buku 2026 ditetapkan dengan alokasi gabungan Rp200 juta, dengan rincian porsi direksi ditentukan kemudian oleh dewan komisaris dari sisa alokasi setelah bagian komisaris.",
+   "Rapat kali ini merupakan panggilan ketiga setelah RUPST dan RUPSLB Kedua pada 12 Agustus 2026 gagal memenuhi kuorum kehadiran. Karena dua kali gagal, OJK mengizinkan ambang kuorum diturunkan menjadi minimal 30 persen dari seluruh saham berhak suara, dengan keputusan sah jika disetujui lebih dari separuh saham yang hadir, sebuah kelonggaran yang akhirnya memungkinkan rapat ini terlaksana.",
+   "Susunan direksi dan dewan komisaris tidak berubah dari sebelumnya, yakni William Teng sebagai Direktur Utama bersama Brigitta Notoatmodjo dan Nadira Zatina Kamil sebagai Direktur, serta Shenia Ayu Pangesti sebagai Komisaris Utama dan William Ong sebagai Komisaris Independen. Notaris Prita Miranti Suyudi mengeluarkan surat keterangan yang mencatat jalannya rapat dan hasil pemungutan suara tersebut."
   ],
   "fotoAdegan": "Rows of empty chairs arranged in a modest conference room inside a Jakarta office building, soft morning light through windows",
-  "takeaway": "Laporan ini netral bagi fundamental KRYA, karena ketiga agenda rapat bersifat rutin tahunan dan tidak memuat keputusan korporasi besar seperti aksi penambahan modal atau perubahan bisnis. Yang justru menonjol adalah fakta bahwa ini sudah panggilan ketiga karena dua rapat sebelumnya gagal mencapai kuorum kehadiran, sebuah sinyal rendahnya partisipasi pemegang saham yang membuat OJK sampai perlu menerbitkan izin khusus untuk menurunkan ambang kuorum menjadi 30 persen. Dari sisi pos kinerja, agenda penetapan remunerasi direksi dan komisaris memang akan menambah beban operasional perusahaan, meski besarannya kemungkinan tidak signifikan terhadap laba secara keseluruhan. Yang perlu dipantau berikutnya adalah apakah RUPST Ketiga pada 28 Desember 2026 benar-benar mencapai kuorum 30 persen itu, sebab jika gagal lagi, pengesahan laporan tahunan dan penunjukan auditor untuk tahun buku 2026 akan tertunda lebih lama.",
+  "takeaway": "Hasil RUPST ini netral bagi fundamental KRYA, karena tercapainya kuorum hanya menuntaskan ketidakpastian prosedural yang sempat terjadi akibat dua rapat gagal sebelumnya, sementara ketiga agenda yang disahkan bersifat administratif rutin tanpa aksi korporasi besar seperti penambahan modal atau perubahan bisnis. Pos kinerja yang tersentuh hanya beban remunerasi direksi dan komisaris sebesar Rp200 juta untuk tahun buku 2026, yakni ongkos gaji dan honorarium bagi pengurus perusahaan, dan angka ini relatif kecil dibanding skala perusahaan dengan 1,66 miliar saham beredar sehingga dampaknya ke laba per saham praktis tidak terasa. Pelaku pasar sebaiknya memperhatikan siapa akuntan publik atau kantor akuntan publik yang akan ditunjuk dewan komisaris untuk mengaudit laporan keuangan tahun buku 2026, karena pilihan auditor itu akan memengaruhi kredibilitas laporan keuangan KRYA ke depan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-18",
-    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPST"
-   },
-   {
     "tanggal": "2026-12-28",
-    "acara": "RUPST Ketiga KRYA: pengesahan laporan tahunan dan remunerasi"
+    "acara": "RUPST Ketiga KRYA terlaksana, laporan tahunan 2025 disahkan"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T21:37:09",
+    "ringkas": "RUPST Ketiga KRYA mencapai kuorum 30,66 persen pada 28 Desember 2026, menyetujui bulat laporan tahunan 2025 dan remunerasi Rp200 juta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_KRYA_E013_d37a339b-19ee-4666-9fa7-faa08ee4e5a3-20261229213711.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-29T21:37:09"
  },
  {
   "slug": "public-expose-tgra-ekuitas-turun-47-8-imbas-impairment-aset",
@@ -79937,8 +80077,8 @@ var ARTICLES = [
  {
   "slug": "futr-jadwalkan-rupslb-14-desember-agenda-belum-diumumkan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FUTR 23 Desember: [Ditunda] Tunggu Klarifikasi OJK",
-  "deck": "FUTR menunda RUPSLB dari 14 ke 23 Desember 2026 di lokasi yang sama karena OJK masih meminta klarifikasi atas rencana penambahan usaha. Agenda tidak berubah.",
+  "title": "RUPSLB FUTR 23 Desember: [Direktur Baru] dan Usaha Tambahan Disetujui",
+  "deck": "RUPSLB FUTR yang digelar 23 Desember menyetujui penambahan dua lini usaha baru dan mengganti Direktur Dana Wijaya dengan Adriansyah, didukung lebih dari 70 persen suara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T21:55:40",
@@ -79948,17 +80088,17 @@ var ARTICLES = [
   "tags": [
    "FUTR",
    "RUPSLB",
-   "OJK",
-   "penundaan rapat"
+   "pergantian direksi",
+   "penambahan usaha"
   ],
   "body": [
-   "PT Futura Energi Global Tbk (FUTR) menunda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang semula dijadwalkan Senin, 14 Desember 2026, menjadi Rabu, 23 Desember 2026, pukul 11.00 WIB, masih di tempat yang sama, Hotel Gran Mahakam, Jalan Mahakam I No. 6, Kebayoran Baru, Jakarta Selatan. Lewat surat bernomor 120/FUTR-OJK/RUPS/XII/2026 tertanggal 14 Desember 2026, perseroan menyebut penundaan ini terjadi karena Otoritas Jasa Keuangan (OJK) masih meminta tambahan informasi dan klarifikasi atas keterbukaan informasi yang sudah disampaikan terkait rencana penambahan kegiatan usaha perseroan.",
-   "Perseroan menegaskan agenda RUPSLB tidak berubah, tetap mengikuti pemanggilan resmi 20 November 2026, yaitu persetujuan penambahan kegiatan usaha sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 beserta perubahan Pasal 3 Anggaran Dasar, dan perubahan susunan Direksi. Karena memakai mekanisme penundaan, bukan pembatalan, FUTR tidak perlu melakukan pemanggilan ulang sesuai Pasal 19 ayat (3) Peraturan OJK No. 15/POJK.04/2020, sehingga pemegang saham yang berhak hadir tetap ditentukan dari Daftar Pemegang Saham per penutupan perdagangan 19 November 2026.",
-   "Sebelumnya pada 10 Desember 2026, perseroan juga sudah memindahkan lokasi rapat dari Gedung Graha Parama ke Hotel Gran Mahakam tanpa mengubah tanggal maupun agenda. RUPSLB ini muncul setelah FUTR membukukan rugi bersih Rp7,75 miliar dengan pendapatan yang susut 64 persen, sehingga rencana penambahan lini usaha dan pergantian direksi masih dibaca sebagai bagian dari upaya perseroan menata ulang arah bisnis.",
-   "Perseroan berjanji akan mengumumkan keterbukaan informasi tambahan atau perubahan kepada pemegang saham sesuai ketentuan yang berlaku, untuk memastikan setiap mata acara sudah dijelaskan memadai sebelum pengambilan keputusan dalam RUPSLB."
+   "PT Futura Energi Global Tbk (FUTR) akhirnya menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 23 Desember 2026, di Hotel Gran Mahakam, Kebayoran Baru, Jakarta Selatan, dan menyetujui dua agenda yang sebelumnya tertunda. Rapat dihadiri pemegang saham yang mewakili 4.707.911.782 saham atau 70,95 persen dari total 6.635.551.959 saham dengan hak suara yang sah.",
+   "Agenda pertama, penambahan kegiatan usaha perseroan berupa Aktivitas Perusahaan Induk (KBLI 64210) dan Aktivitas Administrasi Kantor dan Penunjang Kantor (KBLI 82100) sekaligus perubahan Pasal 3 Anggaran Dasar agar sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, disetujui 4.707.832.582 suara atau 99,998 persen. Yang menolak hanya 200 suara dan abstain 79.000 suara.",
+   "Agenda kedua, pergantian direksi, menyetujui pengunduran diri Dana Wijaya sebagai Direktur dan menggantinya dengan Adriansyah, dengan masa jabatan melanjutkan sisa periode direktur yang digantikan hingga penutupan RUPS Tahunan untuk tahun buku 2029 pada 2030. Susunan direksi perseroan kini terdiri dari Anggara Suryawan sebagai Direktur Utama, E. Andy Chrisna, dan Adriansyah. Agenda ini disetujui 4.707.765.982 suara atau 99,997 persen, dengan 66.700 suara menolak dan 79.100 suara abstain. Dewan Komisaris tetap dipimpin Sutanto sebagai Komisaris Utama, sementara Harry Maryanto selaku Komisaris Independen bertindak sebagai pimpinan rapat.",
+   "RUPSLB ini sempat tertunda dua kali, dari rencana semula 14 Desember 2026 menjadi 23 Desember 2026, setelah Otoritas Jasa Keuangan (OJK) meminta klarifikasi tambahan atas rencana penambahan usaha, serta sempat berpindah lokasi dari Gedung Graha Parama ke Hotel Gran Mahakam tanpa mengubah agenda. Rencana perluasan usaha dan pergantian direksi ini muncul setelah FUTR membukukan rugi bersih Rp7,75 miliar dengan pendapatan yang susut 64 persen, sehingga langkah ini masih dibaca sebagai bagian dari upaya perseroan menata ulang arah bisnisnya."
   ],
   "fotoAdegan": "Empty corporate boardroom in a Jakarta office tower with a video conferencing camera on the table and city skyline through large windows, soft morning light",
-  "takeaway": "Penundaan ini netral bagi FUTR karena yang bergeser hanya tanggal rapat, bukan keputusan bisnis atau angka keuangan apa pun. Tidak ada pos ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang tersentuh, sebab OJK baru meminta tambahan penjelasan atas rencana penambahan usaha sebelum keputusan itu diambil pemegang saham. Permintaan klarifikasi dari OJK memang menandakan keterbukaan informasi sebelumnya belum dianggap lengkap, tetapi ini soal kelengkapan dokumen, bukan soal kesehatan keuangan perseroan. Yang perlu dipantau berikutnya adalah apakah FUTR menerbitkan keterbukaan informasi tambahan untuk menjawab OJK, serta hasil RUPSLB yang kini dijadwalkan Rabu, 23 Desember 2026 pukul 11.00 WIB di Hotel Gran Mahakam, karena di situlah baru akan diketahui nama direksi baru dan lini usaha tambahan yang disetujui.",
+  "takeaway": "Hasil RUPSLB ini netral bagi FUTR, sebab yang disetujui adalah keputusan tata kelola, yaitu perluasan izin lini usaha dan pergantian satu kursi direktur, bukan transaksi yang langsung mengubah angka keuangan perseroan. Jumlah saham beredar, ekuitas, arus kas, dan laba per saham tidak tersentuh oleh keputusan ini, karena penambahan kegiatan usaha ke bidang aktivitas perusahaan induk baru sebatas izin di Anggaran Dasar, belum tentu berarti ada akuisisi atau unit usaha baru yang sudah beroperasi. Dukungan suara yang sangat tinggi, di atas 99,99 persen untuk kedua agenda, menunjukkan tidak ada perlawanan berarti dari pemegang saham. Yang perlu dipantau berikutnya adalah apakah FUTR benar merealisasikan rencana sebagai perusahaan induk lewat akuisisi atau pembentukan anak usaha, serta bagaimana kinerja direksi baru di bawah kepemimpinan Direktur Utama Anggara Suryawan menyusul rugi bersih yang masih membebani perseroan.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -79978,9 +80118,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB FUTR ditunda dari 14 ke 23 Desember 2026 karena OJK masih meminta klarifikasi atas rencana penambahan usaha.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_FUTR_E019_81abc770-73e5-406c-9935-3fc7adca4fb0-20261214103227.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya PENGUMUMAN PENUNDAAN RAPAT UMUM PEMEGANG SAHAM LUAR BIASA (“RUPSLB”)"
+   },
+   {
+    "tanggal": "2026-12-29T22:29:41",
+    "ringkas": "RUPSLB FUTR 23 Desember menyetujui penambahan dua lini usaha dan mengganti Direktur Dana Wijaya dengan Adriansyah.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_FUTR_E013_9ac97f49-95e5-4b24-b483-975bafbd63d8-20261229222943.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-14T10:32:26",
+  "diperbarui": "2026-12-29T22:29:41",
   "jadwal": [
    {
     "tanggal": "2026-11-19",

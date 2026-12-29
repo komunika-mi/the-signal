@@ -3,6 +3,62 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru",
+  "category": "Bisnis",
+  "title": "KPPU [Pantau] Kenaikan Harga Cabai di Medan Jelang Tahun Baru",
+  "deck": "KPPU Medan ikut menelusuri penyebab kenaikan harga cabai jelang pergantian tahun, dari faktor panen dan distribusi hingga dugaan sebagian pedagang menaikkan harga.",
+  "image": "assets/img/kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T10:10:16.040Z",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-cermati-kenaikan-harga-cabai-dalam-rakor-tpid-kota-medan",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha",
+  "tags": [
+   "KPPU",
+   "Harga Cabai",
+   "TPID Medan",
+   "Persaingan Usaha"
+  ],
+  "body": [
+   "Komisi Pengawas Persaingan Usaha (KPPU) Kantor Wilayah I Medan ikut membahas kenaikan harga cabai dalam rapat koordinasi Tim Pengendalian Inflasi Daerah (TPID) Kota Medan, Selasa (29/12). Fokus KPPU adalah memastikan apakah kenaikan harga murni dipicu faktor pasokan dan cuaca, atau ada indikasi pengaturan harga oleh pedagang, hal yang penting diketahui konsumen yang harus membayar cabai lebih mahal menjelang Tahun Baru 2027.",
+   "Rapat di Kantor Wali Kota Medan ini dipimpin Asisten Perekonomian dan Pembangunan Pemkot Medan, Citra Effendi Capah, dan dihadiri perwakilan Bank Indonesia Sumatera Utara, Satgas Pangan Polri, Kejaksaan, TNI, BPS, Perumda, serta KPPU Medan. Salah satu bahasan utama adalah hasil inspeksi mendadak Pemkot Medan di Pasar Induk Lau Cih pada 26 Desember 2026, yang menemukan beberapa penyebab kenaikan harga cabai: berkurangnya aktivitas panen karena sebagian petani libur saat Natal, kemacetan di jalur distribusi Berastagi-Medan, cuaca yang menghambat panen dan pengiriman, serta informasi bahwa sebagian pedagang menaikkan harga saat momen libur akhir tahun.",
+   "Dari sisi pengawasan persaingan usaha, KPPU menyatakan kenaikan harga pangan perlu dianalisis secara menyeluruh dengan melihat kondisi pasokan, jalur distribusi, struktur pasar, dan perilaku pedagang, bukan disimpulkan sepihak. Indikator yang akan dicermati antara lain apakah pasokan dikuasai segelintir pelaku usaha, apakah pola kenaikan harga sejalan dengan kondisi pasar yang sebenarnya, apakah ada indikasi komunikasi antarpedagang untuk menyamakan harga, serta apakah ada hambatan bagi pemasok atau pedagang baru untuk masuk ke pasar.",
+   "KPPU menggarisbawahi bahwa harga yang naik bersamaan di banyak pedagang tidak otomatis membuktikan adanya praktik kartel, karena dugaan pelanggaran tetap harus didalami dengan bukti yang memadai. Melalui rapat ini, KPPU Medan mendorong sinergi antarinstansi untuk menjaga kelancaran rantai pasok cabai dan memastikan mekanisme pasar berjalan sehat menjelang pergantian tahun."
+  ],
+  "fotoAdegan": "Workers unloading sacks of fresh red chili peppers from a truck at a crowded wholesale produce market before dawn",
+  "fotoSumber": "https://kppu.go.id/uploads/news/1798531051_6b3367eb1d52f_12.jpeg",
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "takeaway": "Yang berubah di sini bukan keputusan, melainkan proses: KPPU mulai memetakan penyebab kenaikan harga cabai jelang pergantian tahun, mulai dari panen yang berkurang karena petani libur Natal, kemacetan jalur Berastagi-Medan, cuaca buruk, sampai dugaan sebagian pedagang menaikkan harga saat libur akhir tahun. Yang terdampak langsung adalah konsumen yang membeli cabai lebih mahal, sementara sorotan juga mengarah ke jalur distribusi dan pasar induk tempat inspeksi dilakukan. KPPU sendiri menegaskan kenaikan harga yang terjadi bersamaan di banyak pedagang belum tentu bukti adanya pengaturan harga bareng-bareng, jadi belum ada kesimpulan apakah ini praktik curang atau sekadar faktor musiman. Yang masih ditunggu adalah apakah KPPU menindaklanjuti temuan inspeksi ini dengan penelusuran lebih dalam terhadap pedagang atau distributor tertentu, atau pemantauan ini berhenti begitu musim tahun baru lewat.",
+  "imageV": "my8jtn7z"
+ },
+ {
+  "slug": "jelang-tahun-baru-bawang-murah-tapi-cabai-masih-mahal",
+  "category": "Makroekonomi",
+  "title": "Jelang Tahun Baru, Bawang Murah tapi Cabai Masih [Mahal]",
+  "deck": "Pengecekan Mendag dan Menko Pangan di Pasar Induk Kramat Jati menunjukkan stok bapok jelang Tahun Baru 2027 cukup, harga bawang bahkan di bawah acuan, sementara cabai masih mahal akibat cuaca.",
+  "image": "assets/img/jelang-tahun-baru-bawang-murah-tapi-cabai-masih-mahal.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T10:08:24.506Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pasokan-bapok-jelang-tahun-baru-tercukupi-harga-terkendali",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "bahan pokok",
+   "harga cabai",
+   "harga bawang",
+   "Kemendag"
+  ],
+  "body": [
+   "Menteri Perdagangan Budi Santoso bersama Menteri Koordinator Bidang Pangan Zulkifli Hasan meninjau Pasar Induk Kramat Jati, Jakarta Timur, Selasa (29/12), untuk memastikan ketersediaan bahan pokok menjelang pergantian tahun. Hasil pengecekan menunjukkan stok beras program Stabilisasi Pasokan dan Harga Pangan (SPHP) melimpah, sementara harga sebagian besar komoditas berada di kisaran harga acuan maupun harga eceran tertinggi. Pemantauan ini penting karena permintaan bahan pokok biasanya melonjak menjelang Tahun Baru, dan lonjakan harga di momen itu langsung terasa di kantong konsumen.",
+   "Harga bawang merah di pasar tersebut tercatat Rp20.000-Rp22.000 per kilogram untuk kualitas standar dan sekitar Rp30.000 per kilogram untuk kualitas bagus, jauh di bawah harga acuan pemerintah sebesar Rp36.500-Rp41.500 per kilogram. Bawang putih juga dijual sekitar Rp30.000 per kilogram, lebih murah dari harga acuan Rp38.000 per kilogram. Kemendag mencatat pasokan harian bawang merah di Pasar Induk Kramat Jati mencapai lebih dari 90 ton, didatangkan dari sentra produksi di Jawa Tengah dan Jawa Timur. Kondisi berbeda terjadi pada cabai: cabai merah keriting dijual Rp55.000 per kilogram, cabai rawit merah Rp65.000 per kilogram, dan cabai merah besar Rp70.000 per kilogram, karena cuaca buruk menghambat petani memetik hasil panen sehingga pasokan ke pasar berkurang.",
+   "Pemantauan serupa juga dilakukan di Lampung sehari sebelumnya, dengan hasil pasokan bapok yang disebut mencukupi dan harga stabil. Menko Zulkifli Hasan mengklaim ketersediaan pangan, mencakup cabai, bawang, beras, daging ayam, telur, dan daging, akan tetap aman bukan hanya untuk Natal dan Tahun Baru, melainkan juga hingga Ramadan dan Idulfitri yang jatuh pada Maret 2027. Untuk menjaga harga beras tetap terjangkau, pemerintah bersama Perum Bulog melanjutkan operasi pasar lewat penyaluran beras SPHP.",
+   "Di lapangan, pedagang cabai bernama Bagol menyebut pasokan cabai yang ia jual masih cukup dengan harga cabai merah keriting Rp50.000 per kilogram, dan menyebut naik turunnya harga mengikuti cuaca. Pedagang lain, Alvin, mengatakan harga cabai rawit merah sempat menyentuh Rp100.000 per kilogram sebelum turun ke Rp70.000 per kilogram saat ini, dengan penyebab utama penurunan pasokan adalah sebagian petani yang libur selama masa Natal dan Tahun Baru. Ia memperkirakan harga berpotensi turun lagi setelah masa libur usai."
+  ],
+  "fotoAdegan": "Market porters arranging crates of red chilies and shallots at a busy wholesale vegetable market stall, early morning light, Indonesia.",
+  "fotoSumber": "https://www.kemendag.go.id/albums/YEXDDwBQa63l24nfkQFljQrtDvWYMdU5UsifOTlk.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah konkret di lapangan: harga bawang merah dan bawang putih di pasar induk ini sekarang berada di bawah harga acuan pemerintah, sementara harga cabai rawit dan cabai merah masih tinggi karena cuaca buruk mengganggu panen. Konsumen jelas diuntungkan oleh bawang yang murah, tapi Menko Pangan sendiri menyinggung perlunya keuntungan yang wajar bagi produsen, sebuah isyarat bahwa harga bawang yang terlalu rendah bisa menggerus pendapatan petani, bukan cuma kabar baik satu arah. Pemerintah juga mengklaim pasokan pangan akan tetap aman sampai Ramadan dan Lebaran pada Maret 2027, klaim yang masih terlalu jauh ke depan untuk dipastikan sekarang. Yang perlu dicermati dalam beberapa pekan ke depan adalah apakah harga cabai benar turun begitu musim libur usai dan petani kembali memanen, seperti perkiraan pedagang di pasar, karena itu akan menunjukkan apakah lonjakan harga cabai kali ini murni musiman atau ada masalah pasokan yang lebih dalam.",
+  "imageV": "my8jtwxp"
+ },
+ {
   "slug": "pengurangan-modal-goto-musnahkan-32-19-miliar-saham-treasuri",
   "category": "Aksi Korporasi",
   "title": "Pengurangan Modal GOTO: [Musnahkan] 32,19 Miliar Saham Treasuri",
@@ -417,7 +473,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Perubahan intinya menurunkan syarat masuk program kredit untuk industri padat karya: jumlah pekerja minimal turun dari 50 jadi 25 orang, uang muka beli mesin untuk usaha kecil turun jadi 10 persen, dan sektor yang bisa mengakses bertambah dari 6 ke 11, termasuk kerajinan, kimia, elektronika, industri kreatif digital, serta transportasi. Yang kena dampak langsung adalah pengusaha kecil-menengah di sektor tekstil, alas kaki, dan makanan-minuman, terutama yang berada di luar Jawa, karena penyaluran saat ini masih 92 persen terpusat di Jawa dan nyaris seluruhnya lewat tiga bank milik negara. Realisasi memang melonjak hampir 13 kali lipat dibanding tahun lalu, tapi sampai pertengahan Desember baru sekitar 42 persen dari target tahun ini, jadi longgarnya aturan belum tentu langsung menutup kesenjangan penyaluran di luar Jawa itu. Yang akan menentukan apakah pelonggaran ini benar-benar menjangkau lebih banyak usaha di luar Jawa adalah terbitnya revisi aturan Kementerian Perindustrian yang memperluas daftar kategori usaha penerima manfaat menjadi 245 kategori, aturan itu sudah rampung dibahas pada 17 Desember 2026 tapi belum resmi diberlakukan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ayls-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",

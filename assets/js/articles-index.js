@@ -5,6 +5,42 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru",
+  "category": "Bisnis",
+  "title": "KPPU [Pantau] Kenaikan Harga Cabai di Medan Jelang Tahun Baru",
+  "deck": "KPPU Medan ikut menelusuri penyebab kenaikan harga cabai jelang pergantian tahun, dari faktor panen dan distribusi hingga dugaan sebagian pedagang menaikkan harga.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru.jpg",
+  "imageV": "my8jtn7z",
+  "tags": [
+   "KPPU",
+   "Harga Cabai",
+   "TPID Medan",
+   "Persaingan Usaha"
+  ],
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-cermati-kenaikan-harga-cabai-dalam-rakor-tpid-kota-medan",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "jelang-tahun-baru-bawang-murah-tapi-cabai-masih-mahal",
+  "category": "Makroekonomi",
+  "title": "Jelang Tahun Baru, Bawang Murah tapi Cabai Masih [Mahal]",
+  "deck": "Pengecekan Mendag dan Menko Pangan di Pasar Induk Kramat Jati menunjukkan stok bapok jelang Tahun Baru 2027 cukup, harga bawang bahkan di bawah acuan, sementara cabai masih mahal akibat cuaca.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/jelang-tahun-baru-bawang-murah-tapi-cabai-masih-mahal.jpg",
+  "imageV": "my8jtwxp",
+  "tags": [
+   "bahan pokok",
+   "harga cabai",
+   "harga bawang",
+   "Kemendag"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pasokan-bapok-jelang-tahun-baru-tercukupi-harga-terkendali",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "pengurangan-modal-goto-musnahkan-32-19-miliar-saham-treasuri",
   "category": "Aksi Korporasi",
   "title": "Pengurangan Modal GOTO: [Musnahkan] 32,19 Miliar Saham Treasuri",
@@ -6478,38 +6514,6 @@ var ARTICLES = [
    "investasi strategis"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ERAA_E019_acabc9b2-ca02-4b72-8ac3-c3bde36d5e61-20261217181815.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
-  "category": "Aksi Korporasi",
-  "title": "BBYB: OJK Efektifkan Christian Lesmana Jadi [Direktur Utama]",
-  "deck": "OJK menyetujui fit and proper test Christian Lesmana sebagai Direktur Utama BBYB, efektif sejak 14 Desember 2026, menyusul keputusan RUPSLB 29 Oktober 2026.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBYB",
-   "Bank Neo Commerce",
-   "perubahan direksi",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BBYB_E036_77a628ab-30c0-44ab-b332-20f3abe165a3-20261217175618.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "csis-cuan-teken-mou-it-dan-smart-agriculture-dengan-snt",
-  "category": "Aksi Korporasi",
-  "title": "CSIS: CUAN Teken [MoU] IT dan Smart Agriculture dengan SNT",
-  "deck": "Anak usaha CSIS, CUAN, menandatangani nota kesepahaman dengan PT Satata Neka Tama untuk membangun infrastruktur IT dan Smart Agriculture di lahan yang dikelola CUAN.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CSIS",
-   "CUAN",
-   "MoU",
-   "Smart Agriculture"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_CSIS_E019_7bf4b85c-55af-4c60-8462-1448ca58d631-20261217173017.pdf",
   "sourceLabel": "IDX"
  }
 ];

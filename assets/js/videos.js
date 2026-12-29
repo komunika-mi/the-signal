@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Cx0WEzhXsYU",
+  "title": "Konser BTS Beri Dampak Perputaran Ekonomi di Indonesia",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Konser BTS di Gelora Bung Karno turut menggerakkan roda ekonomi di berbagai sektor, termasuk peluang usaha merchandise dan jasa foto yang dimanfaatkan para penggemar.",
+  "takeaway": "Menunjukkan bagaimana gelaran hiburan berskala besar bisa memicu perputaran usaha kecil di sekitarnya, relevan bagi pembaca yang mengikuti dinamika ekonomi kreatif.",
+  "terbit": "2026-12-29T08:56:51+00:00"
+ },
+ {
   "id": "IbRv5xUfcUY",
   "title": "Tarif TransJakarta Bakal Naik per 2 Januari 2027",
   "category": "Bisnis",

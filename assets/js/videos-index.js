@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Cx0WEzhXsYU",
+  "title": "Konser BTS Beri Dampak Perputaran Ekonomi di Indonesia",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Konser BTS di Gelora Bung Karno turut menggerakkan roda ekonomi di berbagai sektor, termasuk peluang usaha merchandise dan jasa foto yang dimanfaatkan para penggemar.",
+  "takeaway": "Menunjukkan bagaimana gelaran hiburan berskala besar bisa memicu perputaran usaha kecil di sekitarnya, relevan bagi pembaca yang mengikuti dinamika ekonomi kreatif."
+ },
+ {
   "id": "IbRv5xUfcUY",
   "title": "Tarif TransJakarta Bakal Naik per 2 Januari 2027",
   "category": "Bisnis",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "One On One",
   "summary": "Wakil Menteri Koordinator Perekonomian menjelaskan faktor di balik penurunan angka pengangguran, seiring pertumbuhan ekonomi yang ditopang sektor manufaktur dan realisasi investasi.",
   "takeaway": "Data ketenagakerjaan menjadi indikator penting untuk menilai kualitas pertumbuhan ekonomi, bukan sekadar angka di atas kertas."
- },
- {
-  "id": "q-geMa9JmTE",
-  "title": "Wamenko Perekonomian: Pemerintah Siapkan Program untuk Kelas Menengah",
-  "category": "Makroekonomi",
-  "program": "One On One",
-  "summary": "Pemerintah tengah menyiapkan sejumlah program untuk menjaga daya beli dan mendukung kelompok kelas menengah, di tengah pertumbuhan ekonomi yang mencapai 5,45 persen.",
-  "takeaway": "Kebijakan untuk kelas menengah relevan karena kelompok ini menjadi penggerak utama konsumsi domestik."
  }
 ];

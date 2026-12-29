@@ -3,6 +3,125 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "gems-dirikan-anak-usaha-pelabuhan-kml-modal-rp5-miliar",
+  "category": "Aksi Korporasi",
+  "title": "GEMS Dirikan Anak Usaha Pelabuhan KML, [Modal] Rp5 Miliar",
+  "deck": "GEMS mendirikan anak usaha baru PT Karya Maritim Lestari (KML) bergerak di jasa pelabuhan, dengan modal disetor Rp5 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T07:11:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_GEMS_E019_88bfcb07-1efc-4c7a-ab66-6b09546c9ff7-20261229071159.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GEMS",
+  "tags": [
+   "GEMS",
+   "Golden Energy Mines",
+   "anak usaha",
+   "pelabuhan"
+  ],
+  "body": [
+   "PT Golden Energy Mines Tbk (GEMS) mendirikan anak usaha baru bernama PT Karya Maritim Lestari (KML) berdasarkan Akta Pendirian Nomor 262 tanggal 28 Desember 2026 yang dibuat di hadapan notaris Hannywati Gunawan di Jakarta. KML akan bergerak di bidang jasa pelabuhan laut sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 52221, yaitu aktivitas pelayanan kepelabuhan laut.",
+   "Modal dasar KML ditetapkan sebesar Rp5 miliar yang terbagi dalam 5.000 saham dengan nilai Rp1 juta per saham, dan seluruhnya langsung ditempatkan serta disetor penuh. GEMS menggenggam 4.999 saham atau 99,98 persen senilai Rp4.999.000.000, sementara PT Roundhill Capital Indonesia memegang 1 saham sisanya atau 0,02 persen senilai Rp1 juta.",
+   "Dalam laporan keterbukaan informasi ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia, GEMS menyatakan pendirian KML tidak berdampak terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. GEMS sendiri menjalankan bisnis pertambangan batu bara melalui anak usaha serta perdagangan batu bara, sehingga unit jasa kepelabuhan baru ini berpotensi menunjang rantai logistik pengangkutan batu bara grup."
+  ],
+  "fotoAdegan": "Small tugboats maneuvering near a quiet coal loading jetty at dawn, workers checking mooring ropes on a wooden dock",
+  "takeaway": "Laporan ini netral bagi GEMS karena modal awal Rp5 miliar untuk anak usaha baru ini amat kecil dibanding skala bisnis GEMS yang bernilai triliunan rupiah, dan perseroan sendiri menegaskan tidak ada dampak terhadap operasional, hukum, keuangan, maupun kelangsungan usahanya. Yang tersentuh hanya arus kas konsolidasi, karena dana yang disetor ke KML cuma berpindah dari kas induk ke entitas yang 99,98 persen sahamnya tetap dipegang GEMS sendiri, sehingga ekuitas konsolidasi grup praktis tidak berubah. Yang perlu dipantau selanjutnya adalah apakah KML benar-benar dipakai untuk mendukung logistik pengangkutan batu bara GEMS, karena dokumen ini belum menyebut rencana operasional atau suntikan modal lanjutan bagi anak usaha tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian Entitas Anak Perusahaan"
+ },
+ {
+  "slug": "merger-towr-kin-dnt-gabung-ke-protelindo-efektif-1-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Merger TOWR: KIN-DNT Gabung ke Protelindo, [Efektif] 1 Januari 2027",
+  "deck": "Protelindo menyerap dua anak usaha, KIN dan DNT, lewat penggabungan yang berlaku efektif 1 Januari 2027, tanpa mengubah struktur pengendalian TOWR.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T07:02:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TOWR_E019_0af2e0e1-89c0-4151-9736-2895d8e65aae-20261229070233.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOWR",
+  "tags": [
+   "TOWR",
+   "Protelindo",
+   "Merger",
+   "Penggabungan Usaha"
+  ],
+  "body": [
+   "Sarana Menara Nusantara Tbk (TOWR) menyampaikan keterbukaan informasi bahwa anak usahanya, PT Profesional Telekomunikasi Indonesia (Protelindo), akan menggabungkan dua perusahaan terkendali lain, yaitu PT Komet Infra Nusantara (KIN) dan PT Darmanusa Tritunggal (DNT), ke dalam dirinya. Protelindo bertindak sebagai perusahaan yang menerima penggabungan, sementara KIN dan DNT akan bubar demi hukum tanpa likuidasi lebih dulu, dan seluruh aset, utang, serta karyawannya beralih ke Protelindo. Penggabungan ini dijadwalkan berlaku efektif pada 1 Januari 2027.",
+   "Ringkasan rancangan penggabungan telah diumumkan di Harian Kontan dan Harian Ekonomi Neraca pada 17 November 2026. Rencana ini sudah disetujui Dewan Komisaris masing-masing perusahaan pada 13 November 2026, sedangkan persetujuan pemegang saham ditempuh lewat keputusan sirkuler pengganti RUPSLB yang dijadwalkan ditandatangani pada 28 Desember 2026. Setelah penggabungan efektif, modal ditempatkan dan disetor Protelindo tercatat 58,32 miliar saham, dengan 99,99 persen dimiliki TOWR dan sisanya 0,01 persen oleh Ferdinandus Aming Santoso, yang juga akan menjabat Presiden Komisaris Protelindo. Direksi baru Protelindo dipimpin Eko Santoso Hadiprodjo sebagai Presiden Direktur bersama Popo Jatmiko sebagai direktur, dengan Indra Gunawan sebagai komisaris.",
+   "Data keuangan proforma menunjukkan penggabungan ini menambah total aset Protelindo dari Rp48,79 triliun menjadi sekitar Rp49,01 triliun, dan total ekuitas naik dari Rp21,05 triliun menjadi Rp21,23 triliun setelah memperhitungkan penyesuaian eliminasi sekitar Rp952 miliar. Manajemen menegaskan penggabungan ini bukan transaksi material menurut POJK 17/2020 dan tidak mengubah struktur pengendalian TOWR atas kelompok usahanya, karena seluruh pihak yang terlibat memang sudah berada dalam satu grup yang sama."
+  ],
+  "fotoAdegan": "Technicians in safety harnesses inspecting a steel telecommunication tower at a rural site in Central Java, soft afternoon light.",
+  "takeaway": "Laporan ini netral bagi TOWR karena penggabungan ini murni perapihan struktur internal antar perusahaan dalam satu grup, bukan transaksi dengan pihak luar, dan tidak melibatkan dana segar masuk, pelunasan utang, maupun perubahan pengendalian. Pos yang tersentuh adalah total aset dan ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, yang pada Protelindo naik tipis dari Rp48,79 triliun menjadi Rp49,01 triliun untuk aset dan dari Rp21,05 triliun menjadi Rp21,23 triliun untuk ekuitas setelah digabung dengan KIN dan DNT, kenaikan yang relatif kecil dibanding skala usaha Protelindo sehingga belum mengubah gambaran kesehatan keuangannya secara berarti. Yang perlu dipantau berikutnya adalah penandatanganan Akta Penggabungan menyusul keputusan sirkuler pemegang saham ketiga perusahaan yang dijadwalkan pada 28 Desember 2026, serta tanggal efektif penggabungan pada 1 Januari 2027 yang menandai kapan konsolidasi ini resmi berlaku.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-13",
+    "acara": "Dewan Komisaris setujui rancangan penggabungan Protelindo, KIN, DNT"
+   },
+   {
+    "tanggal": "2026-11-17",
+    "acara": "Pengumuman ringkasan rancangan penggabungan di surat kabar"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penandatanganan keputusan sirkuler pemegang saham pengganti RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Penggabungan KIN dan DNT ke Protelindo berlaku efektif"
+   }
+  ]
+ },
+ {
+  "slug": "penggabungan-usaha-prtl-merger-kin-dnt-efektif-2027",
+  "category": "Aksi Korporasi",
+  "title": "Penggabungan Usaha PRTL: [Merger] KIN-DNT Efektif 2027",
+  "deck": "PRTL menggabungkan dua anak usahanya, KIN dan DNT, ke dalam dirinya sendiri mulai 1 Januari 2027 sebagai bagian penyederhanaan struktur Grup SMN.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T07:00:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PRTL_E019_6ef95f77-abbb-4c9b-8f15-5e5b09222fd5-20261229070043.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PRTL",
+  "tags": [
+   "PRTL",
+   "merger",
+   "SMN",
+   "penggabungan usaha"
+  ],
+  "body": [
+   "PT Profesional Telekomunikasi Indonesia (PRTL) akan menggabungkan dua anak usahanya, PT Komet Infra Nusantara (KIN) dan PT Darmanusa Tritunggal (DNT), ke dalam dirinya sendiri. Berdasarkan keterbukaan informasi yang disampaikan ke OJK pada 28 Desember 2026, KIN dan DNT berstatus sebagai perusahaan yang melakukan penggabungan dan akan bubar demi hukum tanpa likuidasi, sementara PRTL bertindak sebagai perusahaan yang menerima penggabungan sehingga seluruh aset, kewajiban, tagihan, dan karyawan KIN serta DNT beralih ke PRTL. Penggabungan ini dijadwalkan berlaku efektif pada 1 Januari 2027.",
+   "Perseroan menyebut penggabungan ini sebagai bagian dari restrukturisasi dan penyederhanaan struktur korporasi dalam kelompok usaha PT Sarana Menara Nusantara Tbk (SMN), pemegang 58.322.620.186 saham atau 99,99 persen dari total 58.322.620.187 saham PRTL yang beredar, dengan sisa satu saham dimiliki Ferdinandus Aming Santoso. Rancangan penggabungan telah disetujui oleh Dewan Komisaris masing-masing perusahaan pada 13 November 2026 dan ringkasannya diumumkan di Harian Kontan serta Harian Ekonomi Neraca pada 17 November 2026. Persetujuan pemegang saham belum final dan akan ditempuh lewat keputusan sirkuler sebagai pengganti RUPSLB, dan perseroan menegaskan penggabungan ini bukan Transaksi Material menurut POJK No. 17/POJK.04/2020.",
+   "Data keuangan per 30 Juni 2026 menunjukkan KIN memiliki total aset Rp1.136.496 juta dengan ekuitas Rp1.100.375 juta, sementara Protelindo sendiri mencatat total aset Rp48.791.534 juta dan ekuitas Rp21.048.725 juta pada periode yang sama. Secara proforma, setelah digabung dengan penyesuaian eliminasi senilai Rp951.917 juta, total aset gabungan diperkirakan naik menjadi Rp49.008.810 juta dan ekuitas gabungan menjadi Rp21.227.048 juta. Susunan pengurus PRTL pascapenggabungan juga disebutkan dalam dokumen: Ferdinandus Aming Santoso menjabat Presiden Komisaris dan Indra Gunawan sebagai Komisaris, sementara Eko Santoso Hadiprodjo menjadi Presiden Direktur dan Popo Jatmiko sebagai Direktur."
+  ],
+  "fotoAdegan": "Technicians checking cables on a telecommunications tower against a cloudy Indonesian sky, safety harnesses visible, wide angle shot",
+  "takeaway": "Penggabungan ini netral bagi PRTL karena murni konsolidasi internal dalam Grup SMN, tanpa mengubah pihak pengendali perusahaan dan tanpa memenuhi kriteria transaksi material. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang menggambarkan kekayaan bersih perusahaan, yang secara proforma naik dari Rp21,05 triliun menjadi Rp21,23 triliun karena aset KIN dan DNT ikut masuk ke pembukuan PRTL setelah dikurangi penyesuaian eliminasi antarperusahaan. Kenaikan ini bukan hasil kinerja operasional baru, melainkan sekadar penggabungan tiga neraca yang sebelumnya terpisah menjadi satu. Yang perlu dipantau berikutnya adalah penandatanganan Akta Penggabungan serta persetujuan pemegang saham lewat keputusan sirkuler pengganti RUPSLB, dan kepastian berlakunya penggabungan pada tanggal efektif 1 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-13",
+    "acara": "Persetujuan Dewan Komisaris atas rancangan penggabungan"
+   },
+   {
+    "tanggal": "2026-11-17",
+    "acara": "Pengumuman ringkasan rancangan penggabungan di surat kabar"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Rencana penandatanganan keputusan sirkuler pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Tanggal efektif penggabungan KIN dan DNT ke dalam PRTL"
+   }
+  ]
+ },
+ {
   "slug": "laba-timah-melonjak-584-antam-tertinggi-rp9-66-t",
   "category": "BUMN",
   "title": "Laba Timah [Melonjak] 584%, Antam Tertinggi Rp9,66 T",
@@ -19152,8 +19271,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-wico-20-januari-2027-agendakan-jual-gudang-ganti-direksi",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB WICO 20 Januari 2027: [Agendakan] Jual Gudang & Ganti Direksi",
-  "deck": "RUPSLB WICO digelar 20 Januari 2027 dengan agenda pergantian direksi-komisaris dan penjualan gudang di Bandung yang bisa melebihi 50 persen kekayaan bersih perseroan.",
+  "title": "RUPSLB WICO 20 Januari 2027: [Pemanggilan] Resmi Terbit",
+  "deck": "Pemanggilan resmi RUPSLB WICO terbit untuk 20 Januari 2027: agenda penggantian direksi-komisaris dan penjualan gudang Bandung, kuasa elektronik ditutup 19 Januari 2027 pukul 12.00 WIB.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T13:30:30",
@@ -19163,37 +19282,42 @@ var ARTICLES = [
   "tags": [
    "WICO",
    "RUPSLB",
-   "Penjualan Aset",
-   "Pergantian Direksi"
+   "penjualan aset",
+   "pergantian direksi-komisaris"
   ],
   "body": [
-   "PT Wicaksana Overseas International Tbk (WICO) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 20 Januari 2027, pukul 11.00 WIB. Rapat digelar secara elektronik melalui sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan tempat pelaksanaan fisik terbatas di AIA Central Lantai 39, Jalan Jenderal Sudirman, Jakarta. Dua agenda utama akan dibahas: persetujuan penggantian komposisi Direksi dan Dewan Komisaris Perseroan, serta persetujuan penjualan atau pengalihan aset perseroan.",
-   "Aset yang akan dijual adalah gudang di Jalan Soekarno Hatta No. 853, Kelurahan Cipadung Wetan, Kecamatan Panyileukan, Kota Bandung, Jawa Barat. Perseroan menyebutkan nilai transaksi penjualan gudang ini, baik dalam satu transaksi maupun gabungan beberapa transaksi yang saling terkait maupun tidak, berpotensi melampaui 50 persen dari total kekayaan bersih perseroan. Dokumen pengumuman belum merinci harga jual, calon pembeli, maupun alasan di balik rencana pelepasan aset tersebut.",
-   "Pemegang saham yang berhak hadir dalam RUPSLB adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham per penutupan perdagangan Senin, 28 Desember 2026. Pemanggilan resmi rapat akan diumumkan pada 29 Desember 2026 melalui situs web KSEI, Bursa Efek Indonesia, dan Wicaksana. Pemegang saham yang mewakili minimal 1/20 dari total saham perseroan dapat mengusulkan agenda tambahan secara tertulis, dengan batas waktu diterima direksi paling lambat 22 Desember 2026. Perseroan juga menyediakan layanan e-proxy dan e-voting melalui eASY.KSEI bagi pemegang saham yang ingin memberi kuasa secara elektronik."
+   "PT Wicaksana Overseas International Tbk (WICO) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 29 Desember 2026. Rapat tetap dijadwalkan Rabu, 20 Januari 2027 pukul 11.00 WIB, digelar elektronik melalui eASY.KSEI dengan tempat fisik terbatas di AIA Central Lantai 39, Jalan Jenderal Sudirman, Jakarta. Pemanggilan ini juga membuka tenggat baru: pemegang saham yang ingin memberi kuasa elektronik (e-proxy) harus melakukannya paling lambat Selasa, 19 Januari 2027 pukul 12.00 WIB, atau satu hari kerja sebelum rapat, melalui situs AKSES KSEI.",
+   "Dua agenda utama tidak berubah dari pengumuman sebelumnya, yaitu persetujuan penggantian komposisi Direksi dan Dewan Komisaris Perseroan, serta persetujuan penjualan atau pengalihan gudang di Jalan Soekarno Hatta No. 853, Kelurahan Cipadung Wetan, Kecamatan Panyileukan, Kota Bandung, Jawa Barat. Nilai transaksi penjualan gudang ini, baik dalam satu transaksi maupun gabungan beberapa transaksi, disebut berpotensi melampaui 50 persen dari total kekayaan bersih perseroan. Harga jual, calon pembeli, dan nama calon direksi-komisaris baru belum diungkap dalam pemanggilan ini; Wicaksana menyebut rinciannya akan tersedia dalam bahan rapat di situs webnya.",
+   "Pemanggilan juga menegaskan bahwa pemegang saham yang berhak hadir adalah mereka yang tercatat dalam Daftar Pemegang Saham per penutupan perdagangan Senin, 28 Desember 2026. Notaris yang ditunjuk untuk membantu pelaksanaan rapat adalah Amriyati Amin Supriyadi, S.H., M.H., sementara biro administrasi efeknya adalah PT Datindo Entrycom. Dalam sesi tanya jawab nanti, setiap agenda dibatasi maksimal tiga penanya dengan satu pertanyaan per orang, dan pemungutan suara untuk tiap agenda dibuka maksimal lima menit."
   ],
   "fotoAdegan": "Workers maneuvering a forklift between stacked pallets inside a large industrial warehouse in Indonesia, afternoon light filtering through high windows.",
-  "takeaway": "Laporan ini netral karena dua agenda besarnya, yakni pergantian direksi-komisaris dan rencana penjualan gudang di Bandung, belum menyebutkan harga, calon pembeli, atau alasan transaksi, sehingga belum bisa dinilai menguntungkan atau merugikan pemegang saham. Yang tersentuh di sini adalah kekayaan bersih perseroan, yaitu total aset dikurangi utang yang jadi hak pemegang saham, karena nilai gudang yang akan dijual disebut bisa melampaui separuh dari kekayaan bersih itu, sehingga transaksinya bisa mengubah signifikan struktur aset perseroan. Pelaku pasar perlu menunggu hasil RUPSLB pada 20 Januari 2027 untuk melihat apakah penjualan disetujui dan siapa susunan direksi-komisaris yang baru, sekaligus menunggu pengungkapan harga dan pembeli gudang saat transaksinya benar-benar berjalan. Pemegang saham yang ingin mengusulkan agenda tambahan harus menyampaikannya paling lambat 22 Desember 2026.",
+  "takeaway": "Pemanggilan resmi ini netral bagi pemegang saham karena belum mengubah substansi dua agenda RUPSLB, yaitu pergantian direksi-komisaris dan penjualan gudang Bandung, dan dokumen ini pun belum membuka harga, calon pembeli, atau nama calon direksi-komisaris baru. Yang tersentuh tetap kekayaan bersih perseroan, yakni total aset dikurangi utang yang jadi hak pemegang saham, karena nilai gudang yang akan dijual disebut bisa melampaui separuh dari kekayaan bersih itu sehingga berpotensi mengubah signifikan struktur aset perseroan. Pelaku pasar perlu mencermati dua titik waktu konkret, yaitu batas akhir pemberian kuasa elektronik pada Selasa, 19 Januari 2027 pukul 12.00 WIB bagi yang tidak hadir langsung, dan hasil pemungutan suara pada RUPSLB 20 Januari 2027 yang akan menentukan apakah penjualan gudang dan susunan direksi-komisaris baru itu disetujui.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-22",
-    "acara": "Batas akhir usulan agenda tambahan dari pemegang saham"
-   },
-   {
     "tanggal": "2026-12-28",
-    "acara": "Pencatatan pemegang saham yang berhak hadir RUPS (DPS)"
+    "acara": "Pencatatan pemegang saham berhak hadir RUPSLB (DPS)"
    },
    {
-    "tanggal": "2026-12-29",
-    "acara": "Pemanggilan resmi RUPSLB diumumkan"
+    "tanggal": "2027-01-19",
+    "acara": "Batas akhir pemberian kuasa elektronik (e-proxy) pukul 12.00 WIB"
    },
    {
     "tanggal": "2027-01-20",
-    "acara": "RUPSLB digelar, keputusan agenda penjualan aset dan direksi"
+    "acara": "RUPSLB digelar, putuskan penjualan gudang dan pergantian direksi-komisaris"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T07:01:56",
+    "ringkas": "Pemanggilan resmi RUPSLB WICO terbit dengan tenggat pemberian kuasa elektronik 19 Januari 2027, agenda tetap sama.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_WICO_E002_b5471a0e-d1b7-4023-8b64-bc86aa3814a7-20261229070158.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-29T07:01:56"
  },
  {
   "slug": "pelunasan-obligasi-bssb-rp620-miliar-siap-jatuh-tempo-29-desember",

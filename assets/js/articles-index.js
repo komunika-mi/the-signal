@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "gems-dirikan-anak-usaha-pelabuhan-kml-modal-rp5-miliar",
+  "category": "Aksi Korporasi",
+  "title": "GEMS Dirikan Anak Usaha Pelabuhan KML, [Modal] Rp5 Miliar",
+  "deck": "GEMS mendirikan anak usaha baru PT Karya Maritim Lestari (KML) bergerak di jasa pelabuhan, dengan modal disetor Rp5 miliar.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "Golden Energy Mines",
+   "anak usaha",
+   "pelabuhan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_GEMS_E019_88bfcb07-1efc-4c7a-ab66-6b09546c9ff7-20261229071159.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-towr-kin-dnt-gabung-ke-protelindo-efektif-1-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Merger TOWR: KIN-DNT Gabung ke Protelindo, [Efektif] 1 Januari 2027",
+  "deck": "Protelindo menyerap dua anak usaha, KIN dan DNT, lewat penggabungan yang berlaku efektif 1 Januari 2027, tanpa mengubah struktur pengendalian TOWR.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOWR",
+   "Protelindo",
+   "Merger",
+   "Penggabungan Usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TOWR_E019_0af2e0e1-89c0-4151-9736-2895d8e65aae-20261229070233.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "penggabungan-usaha-prtl-merger-kin-dnt-efektif-2027",
+  "category": "Aksi Korporasi",
+  "title": "Penggabungan Usaha PRTL: [Merger] KIN-DNT Efektif 2027",
+  "deck": "PRTL menggabungkan dua anak usahanya, KIN dan DNT, ke dalam dirinya sendiri mulai 1 Januari 2027 sebagai bagian penyederhanaan struktur Grup SMN.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PRTL",
+   "merger",
+   "SMN",
+   "penggabungan usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PRTL_E019_6ef95f77-abbb-4c9b-8f15-5e5b09222fd5-20261229070043.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "laba-timah-melonjak-584-antam-tertinggi-rp9-66-t",
   "category": "BUMN",
   "title": "Laba Timah [Melonjak] 584%, Antam Tertinggi Rp9,66 T",
@@ -6474,55 +6522,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja"
- },
- {
-  "slug": "buyback-folk-18-desember-pembelian-maksimal-200-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "Buyback FOLK 18 Desember: [Pembelian] Maksimal 200 Juta Saham",
-  "deck": "FOLK akan membeli kembali maksimal 200 juta saham (4,89% saham beredar) seharga maksimal Rp113 per saham, periode 18 Desember 2026-17 Maret 2027, didanai Rp20 miliar dari kas internal.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FOLK",
-   "buyback",
-   "pasar modal",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a-20261217110913.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tyre-tanggapi-permintaan-bursa-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "TYRE Tanggapi Permintaan Bursa: [Tak Ada] Info Material",
-  "deck": "TYRE menjawab permintaan penjelasan Bursa soal volatilitas sahamnya: tidak ada informasi material tersembunyi dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TYRE",
-   "Bursa Efek Indonesia",
-   "Volatilitas Saham",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TYRE_E023A_2be5cdec-85f1-473c-9850-c3f7e6546228-20261217102730.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen",
-  "category": "Industri",
-  "title": "Produksi Mobil Listrik dan Hybrid RI [Naik] 116 Persen",
-  "deck": "Kemenperin catat produksi kendaraan listrik dan hybrid RI naik 116,6 persen jadi 227.606 unit sepanjang Januari-Oktober 2026, seiring pangsa pasarnya melonjak ke 28,9 persen.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen.jpg",
-  "imageV": "mxqwudn4",
-  "tags": [
-   "mobil listrik",
-   "industri otomotif",
-   "Kemenperin",
-   "TKDN"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/kementerian-perindustrian-produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
  }
 ];

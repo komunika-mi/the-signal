@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "syarat-kredit-padat-karya-dilonggarkan-plafon-naik-jadi-rp2-m",
+  "category": "Perbankan",
+  "title": "Syarat Kredit Padat Karya [Dilonggarkan], Plafon Naik jadi Rp2 M",
+  "deck": "Pemerintah merevisi aturan Kredit Industri Padat Karya, menurunkan syarat jumlah pekerja dan uang muka agar lebih banyak usaha kecil-menengah bisa mengakses pembiayaan hingga Rp10 miliar.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/teller-bank.jpg",
+  "tags": [
+   "KIPK",
+   "Industri Padat Karya",
+   "Bank Indonesia",
+   "Kredit UMKM"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7323/sinergi-kebijakan-pemerintah-dan-bank-indonesia-perkuat-pembiayaan-industri-padat-karya-untuk-dorong-penyerapan-tenaga-kerja",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "ayls-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
   "category": "Aksi Korporasi",
   "title": "AYLS Jawab Bursa soal Volatilitas Saham: [Tak Ada] Info Material",
@@ -6495,23 +6511,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-e73fdfb4-d675-45a6-a2a6-6388c0bd219f-1/FinancialStatement-2026-III-DOOH.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026",
-  "category": "Industri",
-  "title": "Penjualan Mobil RI [Dekati] Target 850 Ribu Unit di 2026",
-  "deck": "Distribusi mobil dari pabrik ke dealer sepanjang Januari-November 2026 mencapai 845.539 unit, mendekati target tahunan GAIKINDO sebesar 850 ribu unit.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026.jpg",
-  "imageV": "mxra9aml",
-  "tags": [
-   "GAIKINDO",
-   "Otomotif",
-   "Penjualan Mobil",
-   "ASEAN"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/kerjasama-dan-dukungan-pemerintah-dorong-industri-otomotif-ri-tumbuh-positif-di-2026/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
  }
 ];

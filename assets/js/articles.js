@@ -3,6 +3,94 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ayls-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "AYLS Jawab Bursa soal Volatilitas Saham: [Tak Ada] Info Material",
+  "deck": "AYLS menegaskan tidak ada informasi material di balik pergerakan harga sahamnya, setelah Bursa meminta penjelasan atas volatilitas transaksi pada 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T12:20:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_AYLS_E023A_fe9decfb-b585-4b9b-9d37-1e8819590244-20261229122025.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AYLS",
+  "tags": [
+   "AYLS",
+   "volatilitas saham",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Arkayana Lestari Grup Tbk (AYLS) menjawab surat Bursa Efek Indonesia No. S-16172/BEI.PP3/12-2026 tanggal 23 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efek perseroan. Dalam surat balasan bernomor 0007/LO-AYL/XII/2026 tertanggal 29 Desember 2026, manajemen menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi harga saham atau keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang keterbukaan informasi maupun Peraturan Bursa Nomor I-E.",
+   "Perseroan juga menegaskan tidak mengetahui adanya aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham. Soal kemungkinan aksi korporasi dalam tiga bulan ke depan yang bisa berdampak pada pencatatan sahamnya di bursa, AYLS menyebut rencana semacam itu masih dalam tahap evaluasi dan belum final, serta berjanji akan menyampaikan keterbukaan informasi begitu ada keputusan yang mengikat.",
+   "Mengenai rencana pemegang saham utama, corporate secretary perseroan menyatakan telah mengonfirmasi langsung kepada pemegang saham utama, dan hasilnya pemegang saham utama tidak memiliki rencana mengubah kepemilikan sahamnya di AYLS untuk saat ini. Surat tanggapan ini ditandatangani oleh Tony Muhammad Pahlevi atas nama PT Arkayana Lestari Grup Tbk."
+  ],
+  "fotoAdegan": "Wide shot of a stock exchange trading floor, brokers in formal attire walking briskly, blurred digital displays in the background",
+  "takeaway": "Jawaban ini netral bagi fundamental AYLS, karena isinya hanya konfirmasi standar bahwa tidak ada informasi tersembunyi, tanpa data baru soal kinerja atau rencana korporasi yang mengikat. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh dalam surat ini, dan itu justru jadi catatan penting buat investor: lonjakan atau penurunan harga saham AYLS belakangan ini, yang membuat Bursa sampai bertanya, ternyata tidak didukung perubahan nilai perusahaan apa pun sejauh yang diketahui manajemen, sehingga pergerakan harga lebih mencerminkan spekulasi pasar ketimbang perubahan fundamental. Yang perlu dipantau selanjutnya adalah apakah Bursa akhirnya menetapkan status pemantauan khusus atas volatilitas saham AYLS, dan apakah rencana strategis yang disebut masih 'dalam tahap evaluasi' itu berubah jadi keterbukaan informasi resmi, karena dokumen ini sendiri tidak mencantumkan tanggal kepastian kapan evaluasi itu akan rampung.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "sofn-11-desember-hafid-hadeli-resmi-jadi-presiden-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "SOFN 11 Desember: Hafid Hadeli Resmi Jadi [Presiden Komisaris]",
+  "deck": "Hafid Hadeli resmi menjabat Presiden Komisaris SOFN merangkap Komisaris Independen efektif 11 Desember 2026, menggantikan Keishi Iwamoto yang mundur.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T10:54:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SOFN_E036_b3db433e-05ca-4ff2-948f-750846a5e0ca-20261229105414.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOFN",
+  "tags": [
+   "SOFN",
+   "Perubahan Pengurus",
+   "Komisaris Independen",
+   "Summit Oto Finance"
+  ],
+  "body": [
+   "PT Summit Oto Finance (SOFN) melaporkan bahwa Hafid Hadeli resmi menjabat Presiden Komisaris sekaligus merangkap Komisaris Independen perseroan, efektif 11 Desember 2026. Ia menggantikan Keishi Iwamoto yang mengundurkan diri dari posisi Presiden Komisaris. Pengangkatan ini mengacu pada Akta Pernyataan Keputusan Pemegang Saham tanggal 23 Desember 2026 serta hasil uji kelayakan dan kepatutan (fit and proper test) Otoritas Jasa Keuangan, dengan surat keputusan OJK bernomor KEP-68/D.06/2026 tertanggal 11 Desember 2026. Masa jabatan Hadeli berlaku hingga 1 Oktober 2029.",
+   "Perubahan ini merupakan bagian dari penyegaran susunan pengurus yang disetujui RUPS pada 8 Oktober 2026. Seluruh jajaran direksi dipertahankan untuk periode baru hingga 1 Oktober 2029, yaitu Presiden Direktur Christopher serta Direktur Yanuar Pribadi, Kemaludin Fajar, Kenji Okada, Nobuhiro Moroo, Toshiyuki Mitsui, dan Pieter Maruli Panjaitan. Di jajaran komisaris, Takanori Otsuka, Murniaty Santoso, dan Muliawan Gunadi Kartarahardja juga diangkat kembali untuk masa jabatan yang sama, sementara Yuki Nobuta diangkat kembali sebagai Komisaris efektif 26 November 2026. Christopher sebagai Presiden Direktur turut mulai efektif pada tanggal yang sama, 26 November 2026.",
+   "Dokumen lampiran juga mencantumkan dua nama tambahan dalam susunan pengurus, yaitu Michellina Laksmi Triwardhany sebagai Komisaris dan Gede Bayu Kurniawan sebagai Direktur, yang menurut keterangan dalam dokumen baru akan efektif menjabat setelah memperoleh persetujuan OJK. Perseroan menegaskan bahwa perubahan pengurus ini tidak membawa dampak terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha SOFN."
+  ],
+  "fotoAdegan": "Empty boardroom with a long polished table and rows of leather chairs in a Jakarta office tower, soft afternoon light through blinds",
+  "takeaway": "Perubahan ini netral bagi fundamental SOFN, karena murni pergantian pengawas dan pengurus lewat jalur RUPS dan uji kelayakan OJK yang lazim, bukan transaksi yang menggerakkan uang perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, atau laba per saham yang tersentuh di sini, sebab laporan ini soal siapa yang duduk mengawasi manajemen, bukan soal keuangan perseroan, sejalan dengan pernyataan perseroan sendiri bahwa tidak ada dampak operasional atau keuangan. Yang perlu dipantau berikutnya adalah status efektif dua nama tambahan dalam susunan pengurus, Michellina Laksmi Triwardhany dan Gede Bayu Kurniawan, yang menurut dokumen masih menunggu persetujuan OJK sebelum benar-benar menjabat.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
+  "slug": "mfmi-suspensi-berlanjut-free-float-masih-di-bawah-15",
+  "category": "Aksi Korporasi",
+  "title": "MFMI: [Suspensi] Berlanjut, Free Float Masih di Bawah 15%",
+  "deck": "MFMI masih belum penuhi syarat free float minimum 15% yang diwajibkan BEI, dengan tenggat baru 31 Maret 2029.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T10:52:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MFMI_E019_382a9b80-67dc-49b6-840d-d01757418885-20261229105257.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MFMI",
+  "tags": [
+   "MFMI",
+   "suspensi saham",
+   "free float",
+   "Multifiling Mitra Indonesia"
+  ],
+  "body": [
+   "Multifiling Mitra Indonesia Tbk (MFMI) melaporkan ke Bursa Efek Indonesia bahwa hingga 29 Desember 2026 perusahaan belum berhasil menuntaskan kewajiban sell-down atau menjual sebagian saham pemegang saham utamanya ke publik, yang diperlukan untuk memenuhi syarat minimum free float. Kewajiban ini bermula dari surat sanksi suspensi BEI No. S00977/BEI.PLP/01-2025 tertanggal 31 Januari 2025, yang mewajibkan MFMI menaikkan porsi saham beredar bebas di publik dari 7,5 persen menjadi 15 persen sesuai Peraturan I-A, dengan masa transisi yang diberikan sampai 31 Maret 2029.",
+   "Dalam laporan ini, MFMI menyebut proses pemenuhan syarat tersebut kompleks dan terkendala kondisi pasar saat ini, sehingga belum bisa dirampungkan. Perusahaan bersama Iron Mountain Asia Pte. Ltd., selaku pemegang saham utama, mengaku masih mengevaluasi berbagai metode dan skenario untuk menyusun rencana konkret, yang diharapkan sekaligus bisa mendongkrak kinerja bisnis perusahaan. Surat ini ditandatangani oleh Senjaya Bidjaksana atas nama MFMI.",
+   "Perusahaan menyatakan bahwa kondisi ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya. Saham MFMI sendiri tetap dalam status suspensi sejak Januari 2025 sampai syarat free float terpenuhi."
+  ],
+  "fotoAdegan": "Workers moving rows of document storage boxes on tall steel shelving inside a records archive warehouse",
+  "takeaway": "Laporan ini condong negatif bagi emiten karena hampir dua tahun sejak suspensi dimulai, MFMI masih belum punya rencana konkret untuk memenuhi syarat free float dan hanya menyebut sedang 'mengevaluasi metode dan skenario'. Yang tersentuh di sini adalah struktur kepemilikan saham, tepatnya free float, yaitu porsi saham yang beredar bebas di publik dan tidak dikuasai pemegang saham pengendali; pasar memperhatikan angka ini karena BEI mensyaratkan minimum tertentu supaya saham cukup banyak diperjualbelikan dan harganya mencerminkan kondisi pasar, dan selama syarat ini belum terpenuhi perdagangan saham MFMI tetap dibekukan sehingga pemegang saham publik tak bisa menjual atau membeli sahamnya di bursa. Yang perlu dipantau berikutnya adalah tenggat 31 Maret 2029, batas akhir masa transisi yang diberikan BEI, serta apakah MFMI dan Iron Mountain Asia Pte. Ltd. akhirnya mengumumkan skema konkret sebelum tenggat itu tiba.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi",
+  "jadwal": [
+   {
+    "tanggal": "2029-03-31",
+    "acara": "Batas akhir masa transisi pemenuhan free float minimum 15%"
+   }
+  ]
+ },
+ {
   "slug": "waran-terstruktur-bq-atas-brpt-ammn-isat-listing-14-jan-2027",
   "category": "Aksi Korporasi",
   "title": "Waran Terstruktur BQ atas BRPT/AMMN/ISAT, [Listing] 14 Jan 2027",
@@ -19878,8 +19966,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mapi-20-januari-2027-jadwal-dps-28-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MAPI 20 Januari 2027: [Jadwal] DPS 28 Desember 2026",
-  "deck": "MAPI menjadwalkan RUPSLB pada 20 Januari 2027 di Jakarta, dengan batas pencatatan pemegang saham yang berhak hadir pada 28 Desember 2026.",
+  "title": "RUPSLB MAPI 20 Jan 2027: [Pinjaman] Rp500 M ke Manajemen Diusulkan",
+  "deck": "Pemanggilan resmi RUPSLB MAPI 20 Januari 2027 mengungkap agenda: pinjaman hingga Rp500 miliar berbunga 8 persen setahun untuk manajemen dan anak usaha beli saham MAPI.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T10:57:06",
@@ -19889,37 +19977,38 @@ var ARTICLES = [
   "tags": [
    "MAPI",
    "RUPSLB",
-   "Mitra Adiperkasa",
-   "pasar modal"
+   "pinjaman saham",
+   "Mitra Adiperkasa"
   ],
   "body": [
-   "PT Mitra Adiperkasa Tbk (MAPI) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 20 Januari 2027 pukul 10.00 WIB. Rapat akan berlangsung secara fisik di MAP Retail Academy, Sahid Sudirman Center lantai 58, Jalan Jenderal Sudirman Kav. 86 Jakarta Pusat, sekaligus secara elektronik lewat fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia.",
-   "Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) MAPI sampai 28 Desember 2026 pukul 16.15 WIB, baik yang dicatat lewat biro administrasi efek PT Datindo Entrycom untuk saham di luar penitipan kolektif, maupun yang tercatat di rekening efek atau bank kustodian KSEI pada penutupan perdagangan di Bursa Efek Indonesia tanggal yang sama. Surat pemanggilan resmi yang memuat agenda rapat baru akan diterbitkan pada 29 Desember 2026, lewat situs eASY.KSEI, situs Bursa Efek Indonesia, dan situs resmi MAPI.",
-   "Perseroan mempersilakan pemegang saham mengusulkan mata acara tambahan, dengan syarat diajukan oleh pemegang satu per dua puluh atau lebih dari total saham berhak suara dan diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan. MAPI juga menganjurkan pemegang saham memberi kuasa lewat mekanisme e-Proxy di eASY.KSEI, yang bisa diakses sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, yakni 19 Januari 2027. Surat ini ditandatangani Corporate Secretary MAPI, Eva Andrianie."
+   "PT Mitra Adiperkasa Tbk (MAPI) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 29 Desember 2026, dan untuk pertama kalinya mengumumkan agenda rapat yang sebelumnya belum diungkap. Perseroan meminta persetujuan pemegang saham untuk memberi fasilitas pinjaman kepada sejumlah Key Manager dan/atau anak perusahaannya, dengan total nilai tidak lebih dari Rp500 miliar dan bunga 8 persen per tahun. Dana pinjaman itu akan dipakai penerimanya untuk membeli saham MAPI di pasar, sehingga diharapkan menambah porsi kepemilikan manajemen di perusahaan. Dalam agenda yang sama, direksi juga meminta wewenang untuk menetapkan sendiri siapa saja yang berhak menerima pinjaman, berapa alokasinya, serta jadwal pencairan dan cara pembayaran kembalinya.",
+   "RUPSLB tetap dijadwalkan Rabu, 20 Januari 2027 pukul 10.00 WIB, digelar secara fisik di MAP Retail Academy, Sahid Sudirman Center lantai 58, Jakarta Pusat, dan secara elektronik lewat fasilitas eASY.KSEI. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham MAPI sampai 28 Desember 2026, sebagaimana sudah diumumkan sebelumnya. Perseroan mengimbau pemegang saham memberi kuasa lewat e-Proxy di eASY.KSEI sejak tanggal pemanggilan ini hingga 19 Januari 2027, sehari sebelum rapat. Rapat sah mengambil keputusan jika dihadiri pemegang saham dengan suara lebih dari separuh total saham berhak suara, dan kehadiran fisik dibatasi maksimal 30 orang sesuai aturan OJK.",
+   "Surat pemanggilan ditandatangani Corporate Secretary MAPI, Eva Andrianie, dengan notaris pendamping rapat Hannywati Gunawan dan PT Datindo Entrycom sebagai biro administrasi efek."
   ],
   "fotoAdegan": "Shoppers browsing clothing racks in a bright department store inside a Jakarta shopping mall, afternoon light",
-  "takeaway": "Laporan ini netral bagi emiten, karena isinya baru pengumuman jadwal RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya terhadap kinerja perusahaan. Yang disentuh di sini adalah soal hak suara, yaitu pemegang saham yang namanya tercatat di Daftar Pemegang Saham MAPI sampai 28 Desember 2026 yang berhak hadir dan memberi suara dalam RUPSLB, sehingga investor yang baru membeli saham setelah tanggal itu belum tentu punya hak suara di rapat ini. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 29 Desember 2026, karena di situlah agenda RUPSLB akan diumumkan lengkap dengan usulan keputusannya, serta batas akhir pemberian kuasa elektronik pada 19 Januari 2027, sehari sebelum rapat digelar pada 20 Januari 2027.",
+  "takeaway": "Laporan ini netral bagi emiten, karena agenda pinjaman ke manajemen ini punya dua sisi yang saling menyeimbangkan dan belum tentu menguntungkan atau merugikan perusahaan. Yang tersentuh adalah arus kas perusahaan, sebab dana hingga Rp500 miliar akan keluar sebagai pinjaman, bukan dipakai untuk operasional atau ekspansi bisnis, meski perusahaan tetap mendapat bunga 8 persen per tahun dari pinjaman itu sebagai pemasukan; di sisi lain, skema ini tidak menambah jumlah saham beredar karena dananya dipakai membeli saham yang sudah ada di pasar, bukan menerbitkan saham baru, sehingga tidak langsung berdampak ke laba per saham. Tujuan di baliknya, mendorong manajemen ikut memiliki saham perusahaan, lazim dibaca pasar sebagai upaya menyelaraskan kepentingan manajemen dengan pemegang saham, tapi karena ini transaksi dengan pihak terafiliasi, keputusannya tetap bergantung pada persetujuan pemegang saham independen. Yang perlu dipantau berikutnya adalah hasil pemungutan suara di RUPSLB pada 20 Januari 2027, serta batas akhir pemberian kuasa elektronik pada 19 Januari 2027 bagi pemegang saham yang tidak hadir langsung.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
-   {
-    "tanggal": "2026-12-28",
-    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB (DPS)"
-   },
-   {
-    "tanggal": "2026-12-29",
-    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
-   },
    {
     "tanggal": "2027-01-19",
     "acara": "Batas akhir pemberian kuasa elektronik e-Proxy"
    },
    {
     "tanggal": "2027-01-20",
-    "acara": "Pelaksanaan RUPSLB MAPI"
+    "acara": "RUPSLB MAPI, agenda pinjaman beli saham Rp500 miliar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T10:50:50",
+    "ringkas": "Agenda RUPSLB MAPI terungkap: pinjaman hingga Rp500 miliar bunga 8 persen untuk manajemen beli saham perusahaan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MAPI_E002_979e2fa8-91da-46a6-8541-f00004c44234-20261229105052.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-29T10:50:50"
  },
  {
   "slug": "arko-direksi-tambah-1-51-juta-saham-hak-suara-ke-0-61",
@@ -56790,8 +56879,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-inov-28-desember-dps-pemegang-saham-dicatat-3-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB INOV 28 Desember: [Pemanggilan] Agendakan Divestasi Urecel",
-  "deck": "Pemanggilan resmi RUPSLB INOV terbit, menegaskan agenda persetujuan divestasi 45,8 persen saham Urecel ke CIP Capital pada 28 Desember 2026, lengkap notaris dan BAE penyelenggara.",
+  "title": "RUPSLB INOV 28 Desember: Divestasi Urecel Disetujui",
+  "deck": "RUPSLB INOV pada 28 Desember 2026 menyetujui divestasi 45,8 persen saham Urecel ke CIP Capital dengan 100 persen suara setuju dari pemegang saham yang hadir, mewakili 76,01 persen hak suara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T18:09:34",
@@ -56805,13 +56894,13 @@ var ARTICLES = [
    "CIP Capital"
   ],
   "body": [
-   "PT Inocycle Technology Group Tbk (INOV) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 4 Desember 2026. Pemanggilan ini memastikan RUPSLB digelar Senin, 28 Desember 2026 pukul 14.00 WIB di kantor Perseroan, Kawasan Industri Pasar Kemis, Tangerang, dengan agenda tunggal persetujuan transaksi material, yaitu pelepasan 45,8 persen saham anak usaha PT Urecel Indonesia (Urecel) kepada CIP Capital Pte Ltd dari Singapura. Rapat akan diselenggarakan secara elektronik lewat aplikasi eASY.KSEI, dengan Melisa Salim sebagai notaris dan PT Adimitra Jasa Korpora sebagai Biro Administrasi Efek yang membantu penyelenggaraan.",
-   "Dalam dokumen pemanggilan, INOV menegaskan transaksi penjualan saham Urecel ini dilakukan dengan pihak ketiga yang tidak terafiliasi dengan Perseroan dan tidak mengandung benturan kepentingan. Karena nilai transaksi diperkirakan melebihi 50 persen ekuitas Perseroan, aturan Otoritas Jasa Keuangan mewajibkan persetujuan pemegang saham lewat RUPSLB sebelum transaksi bisa dijalankan.",
-   "Sebelumnya, penilai independen KJPP Yufrizal, Deny Kamal dan Rekan telah menetapkan nilai pasar saham Urecel yang dilepas sebesar Rp258,16 miliar per 30 Juni 2026 dan menyatakan harga itu wajar bagi INOV maupun pemegang sahamnya. INOV beralasan pelepasan ini untuk memusatkan sumber daya ke bisnis inti daur ulang plastik dan serat sintetis, sekaligus mendapat dana tunai untuk modal kerja, membayar kewajiban keuangan, dan memperkuat posisi keuangan Perseroan. Penegasan soal non-afiliasi dalam pemanggilan ini belum menjawab kekhawatiran yang sempat dicatat sebelumnya, bahwa CIP Capital baru berdiri di Singapura pada 20 November 2025 dengan modal disetor hanya 1 dolar Singapura, dan dokumen keterbukaan INOV belum pernah menjelaskan dari mana dana pembelian senilai Rp258,16 miliar itu akan berasal.",
-   "Pemegang saham yang berhak hadir dan memberi suara dalam RUPSLB adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 3 Desember 2026. Pemberian kuasa elektronik lewat eASY.KSEI dibuka sampai paling lambat 1 hari kerja sebelum rapat, dan menurut jadwal yang sudah diumumkan sebelumnya, batas akhirnya Kamis, 24 Desember 2026. Struktur kepemilikan INOV tidak berubah: PT Samudera Industri menguasai 66,38 persen saham, Sandiana Soemarko 10,04 persen, dan sisanya 23,58 persen dimiliki publik dengan kepemilikan masing-masing di bawah 5 persen."
+   "PT Inocycle Technology Group Tbk (INOV) merampungkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 28 Desember 2026, dan pemegang saham menyetujui rencana pelepasan 45,8 persen saham anak usaha PT Urecel Indonesia (Urecel) kepada CIP Capital Pte Ltd dari Singapura. Rapat dihadiri pemegang saham yang mewakili 1.374.464.300 saham atau 76,01 persen dari seluruh saham berhak suara. Seluruh suara yang sah, 100 persen atau 1.373.774.600 suara, menyatakan setuju, tanpa ada suara menolak, sementara 689.700 suara abstain. Selain menyetujui transaksi, rapat juga memberi kuasa kepada direksi untuk menandatangani akta jual beli saham dan dokumen lain yang diperlukan agar transaksi bisa dieksekusi.",
+   "Keputusan ini menindaklanjuti pemanggilan resmi yang terbit 4 Desember 2026, yang menegaskan agenda tunggal rapat adalah persetujuan transaksi material tersebut karena nilainya diperkirakan melebihi 50 persen ekuitas Perseroan. Rapat dipimpin Widhyawan Prawiraatmadja selaku Komisaris Independen, dengan Melisa Salim sebagai notaris dan Adimitra Jasa Korpora sebagai Biro Administrasi Efek penyelenggara. Kuorum persetujuan relatif mudah tercapai karena pemegang saham pengendali, PT Samudera Industri, menguasai 66,38 persen saham INOV.",
+   "Nilai pelepasan 45,8 persen saham Urecel ini sebelumnya ditetapkan penilai independen KJPP Yufrizal, Deny Kamal dan Rekan sebesar Rp258,16 miliar per 30 Juni 2026, dan dinyatakan wajar bagi INOV maupun pemegang sahamnya. INOV beralasan pelepasan ini untuk memusatkan sumber daya ke bisnis inti daur ulang plastik dan serat sintetis, sekaligus memperoleh dana tunai untuk modal kerja dan membayar kewajiban keuangan.",
+   "Persetujuan RUPSLB ini belum menjawab kekhawatiran yang sudah dicatat sejak awal, yaitu CIP Capital baru berdiri di Singapura pada 20 November 2025 dengan modal disetor hanya 1 dolar Singapura, dan dokumen keterbukaan INOV sejauh ini belum pernah menjelaskan dari mana dana pembelian senilai Rp258,16 miliar itu akan berasal."
   ],
   "fotoAdegan": "Workers sorting bales of crushed plastic bottles on a conveyor belt inside a recycling factory, industrial lighting.",
-  "takeaway": "Pemanggilan resmi ini condong netral bagi pemegang saham INOV, sebab isinya menegaskan ulang rencana yang sudah diketahui dan menyatakan transaksi dilakukan dengan pihak tak terafiliasi tanpa benturan kepentingan, tapi tidak menjawab kekhawatiran soal kemampuan keuangan pembeli yang sudah dicatat sebelumnya. Pos yang tersentuh tetap arus kas dan ekuitas Perseroan: dana Rp258,16 miliar yang masuk kalau transaksi tuntas bisa menambah kas untuk modal kerja dan membayar utang, sementara ekuitas berubah karena Urecel, yang nilainya menyumbang lebih dari separuh ekuitas INOV, akan lepas dari laporan keuangan gabungan Perseroan. Yang perlu dipantau berikutnya adalah keputusan pemegang saham dalam RUPSLB pada Senin, 28 Desember 2026, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada Kamis, 24 Desember 2026, mengingat pemegang saham pengendali PT Samudera Industri menguasai 66,38 persen suara sehingga persetujuan relatif mudah dicapai.",
+  "takeaway": "Persetujuan RUPSLB ini condong netral bagi pemegang saham INOV, sebab hasilnya sudah bisa ditebak lewat kendali suara pemegang saham mayoritas, dan yang disetujui baru izin untuk menjalankan transaksi, bukan bukti transaksi sudah benar-benar tuntas dibayar. Pos yang tersentuh adalah ekuitas dan arus kas Perseroan: begitu transaksi berjalan, Urecel yang menyumbang lebih dari separuh ekuitas INOV akan lepas dari laporan keuangan gabungan, sementara dana Rp258,16 miliar yang masuk bisa menambah kas untuk modal kerja dan membayar utang, asalkan pembeli benar-benar mampu membayar. Yang perlu dipantau berikutnya adalah penandatanganan akta jual beli saham dan pengumuman penyelesaian transaksi oleh direksi, karena sampai hari ini INOV belum pernah menjelaskan sumber dana CIP Capital, perusahaan Singapura yang baru berdiri dengan modal disetor hanya 1 dolar Singapura, untuk membayar Rp258,16 miliar tersebut.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
@@ -56837,9 +56926,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB INOV terbit 4 Desember 2026, menegaskan agenda divestasi Urecel serta notaris dan BAE penyelenggara.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_INOV_E002_6a6ee8ef-b033-408d-8242-b908e1af0312-20261204095616.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-29T11:18:08",
+    "ringkas": "RUPSLB INOV menyetujui divestasi 45,8 persen saham Urecel ke CIP Capital dengan suara bulat, kuorum kehadiran 76,01 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_INOV_E013_55888fcf-436d-493a-8efa-d2500c0325e4-20261229111810.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-04T09:56:15"
+  "diperbarui": "2026-12-29T11:18:08"
  },
  {
   "slug": "public-expose-blue-24-november-laba-turun-5-pendapatan-naik-5-6",
@@ -101384,8 +101479,8 @@ var ARTICLES = [
  {
   "slug": "unsp-batalkan-rupslb-yang-dijadwalkan-20-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB UNSP 23 Desember: [Pemanggilan] Resmi, Agenda Final 3 Poin",
-  "deck": "Pemanggilan resmi RUPSLB UNSP terbit 1 Desember, dengan tiga agenda: peningkatan modal dasar, studi kelayakan usaha baru CPKO-gas, dan perubahan anggaran dasar perseroan.",
+  "title": "RUPSLB UNSP 23 Desember: [Modal Dasar] Naik Jadi Rp11,74 Triliun",
+  "deck": "RUPSLB UNSP yang digelar 23 Desember 2026 menyetujui ketiga agenda, termasuk kenaikan modal dasar perseroan menjadi Rp11,74 triliun, dengan kuorum kehadiran 82,03 persen pemegang saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "26 Oktober 2026",
   "isoDate": "2026-10-26T07:19:07",
@@ -101395,17 +101490,18 @@ var ARTICLES = [
   "tags": [
    "UNSP",
    "RUPSLB",
-   "Bakrie Sumatera Plantations",
-   "modal dasar"
+   "modal dasar",
+   "Bakrie Sumatera Plantations"
   ],
   "body": [
-   "Bakrie Sumatera Plantations Tbk (UNSP) resmi menerbitkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 1 Desember 2026, sesuai tenggat yang sebelumnya dijadwalkan. Rapat akan digelar Rabu, 23 Desember 2026 pukul 14.00 WIB di The Bridge Function Rooms, Horison Suites & Residences Rasuna, Jakarta Selatan, dengan opsi hadir secara elektronik lewat eASY.KSEI. Pemanggilan ini memastikan agenda final RUPSLB terdiri dari tiga mata acara: persetujuan peningkatan modal dasar perseroan, persetujuan pembahasan studi kelayakan perubahan kegiatan usaha sehubungan dengan penambahan klasifikasi baku lapangan usaha (KBLI) baru, dan persetujuan perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha perseroan untuk menyesuaikan dengan KBLI 2025.",
-   "Agenda ini lebih luas dari yang sebelumnya diketahui publik. Pemberitahuan rencana rapat pada November hanya menyebut rencana menambah dua lini usaha baru, yaitu industri minyak inti sawit (CPKO) dan produksi gas alam dan buatan. Pemanggilan resmi ini menambahkan satu agenda yang sebelumnya tidak disebut secara eksplisit, yaitu persetujuan peningkatan modal dasar perseroan, batas maksimum jumlah saham yang boleh diterbitkan perseroan sesuai anggaran dasar. Dokumen ini tidak menyebutkan berapa besar kenaikan modal dasar yang diusulkan.",
-   "Studi kelayakan independen yang disertakan dalam pemberitahuan sebelumnya masih menjadi dasar rencana penambahan usaha CPKO. Kantor Jasa Penilai Publik Syarif, Endang dan Rekan menilai proyek pembangunan unit pengolahan inti sawit berkapasitas 250 ton per hari ini layak secara finansial, dengan proyeksi nilai sekarang bersih (NPV) Rp231,007 miliar dan tingkat pengembalian internal (IRR) 27,04 persen, jauh di atas asumsi biaya modal 8,91 persen, serta masa pengembalian investasi sekitar 6 tahun 2 bulan.",
-   "Pemegang saham yang berhak hadir dan memberi suara dalam RUPSLB ini adalah yang tercatat dalam Daftar Pemegang Saham per 30 November 2026. Rapat ini merupakan pengganti RUPSLB yang semula dijadwalkan 20 November 2026 namun dibatalkan sepihak tanpa penjelasan lewat surat 26 Oktober 2026. Berdasarkan DPS per 12 November 2026, komposisi pemegang saham UNSP adalah Poseidon Corporate Services Ltd. 55,64 persen, PT Bakrie Capital Indonesia 5,21 persen, dan publik 39,15 persen dengan kepemilikan masing-masing di bawah 5 persen."
+   "Bakrie Sumatera Plantations Tbk (UNSP) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 23 Desember 2026, pukul 14.15 hingga 14.53 WIB di Hotel Horison Suites & Residences Rasuna, Jakarta Selatan, dan secara elektronik lewat eASY.KSEI. Rapat dihadiri pemegang saham yang mewakili 13.949.246.182 saham, setara 82,03 persen dari total saham dengan hak suara sah yang diterbitkan perseroan. Ketiga agenda yang diumumkan dalam pemanggilan resmi 1 Desember lalu disetujui semuanya.",
+   "Agenda pertama, persetujuan kenaikan modal dasar perseroan, disetujui 99,19 persen suara yang hadir (13.836.039.416 saham), dengan 0,81 persen suara menolak (113.206.766 saham) dan tidak ada abstain. Modal dasar UNSP kini resmi naik menjadi Rp11,74 triliun, setelah pada pemberitahuan sebelumnya besaran kenaikan ini belum diungkapkan ke publik.",
+   "Agenda kedua, persetujuan pembahasan studi kelayakan atas rencana penambahan usaha baru sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI), yakni industri minyak inti sawit (CPKO) dan produksi gas, disetujui 99,99 persen suara. Agenda ketiga, perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha perseroan agar sesuai KBLI 2025, sekaligus pemberian kuasa kepada direksi atau sekretaris perusahaan untuk menyatakan kembali keputusan tersebut di hadapan notaris, juga disetujui dengan persentase suara yang sama.",
+   "RUPSLB ini merupakan pengganti rapat yang semula dijadwalkan 20 November 2026 namun dibatalkan sepihak lewat surat 26 Oktober 2026, lalu dijadwalkan ulang dan resmi dipanggil pada 1 Desember 2026. Studi kelayakan independen oleh Kantor Jasa Penilai Publik Syarif, Endang dan Rekan menilai proyek pengolahan inti sawit berkapasitas 250 ton per hari ini layak secara finansial, dengan proyeksi nilai sekarang bersih (NPV) Rp231,007 miliar dan tingkat pengembalian internal (IRR) 27,04 persen, jauh di atas asumsi biaya modal 8,91 persen, serta masa pengembalian investasi sekitar 6 tahun 2 bulan.",
+   "Berdasarkan Daftar Pemegang Saham per 12 November 2026, komposisi pemegang saham UNSP adalah Poseidon Corporate Services Ltd. dengan 55,64 persen, PT Bakrie Capital Indonesia 5,21 persen, dan publik 39,15 persen dengan kepemilikan masing-masing di bawah 5 persen. Akta notaris resmi atas keputusan RUPSLB ini, yaitu Akta Berita Acara Rapat Nomor 66 tertanggal 23 Desember 2026, masih dalam proses penyelesaian di kantor notaris Aulia Taufani, S.H."
   ],
   "fotoAdegan": "Rows of oil palm trees on a plantation with workers loading harvested fruit bunches onto a truck, overcast morning",
-  "takeaway": "Pemanggilan ini tetap netral bagi UNSP: belum ada keputusan final yang mengubah neraca perseroan, tapi munculnya agenda baru soal peningkatan modal dasar, yang tidak disebut dalam pemberitahuan sebelumnya, membuat rapat ini perlu dicermati lebih dekat karena berpotensi membuka jalan bagi penerbitan saham baru di masa depan. Yang tersentuh bila agenda ini disetujui adalah jumlah saham beredar dan arus kas: modal dasar adalah batas maksimum saham yang boleh diterbitkan perseroan, jadi menaikkannya tidak langsung menambah saham beredar, tapi membuka ruang penerbitan saham baru nanti yang bisa mendilusi laba per saham pemegang saham lama, sementara proyek CPKO sendiri butuh belanja modal baru yang membebani arus kas. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 23 Desember 2026 yang akan menentukan apakah ketiga agenda ini disetujui, termasuk berapa besar kenaikan modal dasar yang akhirnya diusulkan karena dokumen ini belum menyebutkan angkanya.",
+  "takeaway": "Hasil RUPSLB ini netral bagi UNSP. Ketiga agenda disetujui dengan suara mayoritas mutlak, tapi keputusan ini baru membuka ruang hukum, belum benar-benar mengubah neraca atau kinerja perseroan hari ini. Yang tersentuh adalah jumlah saham beredar dan laba per saham: modal dasar, yaitu batas maksimum saham yang boleh diterbitkan perseroan, kini resmi naik menjadi Rp11,74 triliun, sehingga perseroan mendapat ruang jauh lebih besar untuk menerbitkan saham baru kapan saja; jika saham baru itu benar-benar diterbitkan nanti, kepemilikan pemegang saham lama berpotensi terdilusi. Yang perlu dipantau berikutnya adalah penerbitan salinan akta notaris resmi atas keputusan ini, karena Akta Nomor 66 tertanggal 23 Desember 2026 masih dalam proses penyelesaian dan akan menentukan kapan perubahan anggaran dasar ini berlaku efektif secara hukum, serta langkah konkret perseroan merealisasikan proyek pengolahan inti sawit (CPKO) dan usaha gas baru yang studi kelayakannya sudah disetujui.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -101419,9 +101515,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB UNSP terbit 1 Desember, menambahkan agenda persetujuan peningkatan modal dasar selain penambahan usaha CPKO dan gas.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_UNSP_E002_ef0de68a-099c-44ee-a955-f3b413706a02-20261201135504.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-29T11:40:19",
+    "ringkas": "RUPSLB UNSP 23 Desember menyetujui kenaikan modal dasar jadi Rp11,74 triliun serta studi kelayakan dan perubahan anggaran dasar terkait usaha baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_UNSP_E013_1d3211be-a4a7-4353-8378-f350535c2ffc-20261229114021.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-01T13:55:03",
+  "diperbarui": "2026-12-29T11:40:19",
   "jadwal": [
    {
     "tanggal": "2026-11-30",

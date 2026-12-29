@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ayls-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "AYLS Jawab Bursa soal Volatilitas Saham: [Tak Ada] Info Material",
+  "deck": "AYLS menegaskan tidak ada informasi material di balik pergerakan harga sahamnya, setelah Bursa meminta penjelasan atas volatilitas transaksi pada 23 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AYLS",
+   "volatilitas saham",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_AYLS_E023A_fe9decfb-b585-4b9b-9d37-1e8819590244-20261229122025.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sofn-11-desember-hafid-hadeli-resmi-jadi-presiden-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "SOFN 11 Desember: Hafid Hadeli Resmi Jadi [Presiden Komisaris]",
+  "deck": "Hafid Hadeli resmi menjabat Presiden Komisaris SOFN merangkap Komisaris Independen efektif 11 Desember 2026, menggantikan Keishi Iwamoto yang mundur.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOFN",
+   "Perubahan Pengurus",
+   "Komisaris Independen",
+   "Summit Oto Finance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SOFN_E036_b3db433e-05ca-4ff2-948f-750846a5e0ca-20261229105414.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mfmi-suspensi-berlanjut-free-float-masih-di-bawah-15",
+  "category": "Aksi Korporasi",
+  "title": "MFMI: [Suspensi] Berlanjut, Free Float Masih di Bawah 15%",
+  "deck": "MFMI masih belum penuhi syarat free float minimum 15% yang diwajibkan BEI, dengan tenggat baru 31 Maret 2029.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MFMI",
+   "suspensi saham",
+   "free float",
+   "Multifiling Mitra Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MFMI_E019_382a9b80-67dc-49b6-840d-d01757418885-20261229105257.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "waran-terstruktur-bq-atas-brpt-ammn-isat-listing-14-jan-2027",
   "category": "Aksi Korporasi",
   "title": "Waran Terstruktur BQ atas BRPT/AMMN/ISAT, [Listing] 14 Jan 2027",
@@ -6465,55 +6513,5 @@ var ARTICLES = [
   "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
   "sourceUrl": "https://www.gaikindo.or.id/kerjasama-dan-dukungan-pemerintah-dorong-industri-otomotif-ri-tumbuh-positif-di-2026/",
   "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "menteri-esdm-ke-tokyo-desak-percepatan-fid-proyek-masela",
-  "category": "Energi",
-  "title": "Menteri ESDM ke Tokyo Desak Percepatan [FID] Proyek Masela",
-  "deck": "Menteri ESDM Bahlil Lahadalia mendesak percepatan keputusan investasi akhir proyek gas Masela senilai Rp385 triliun, yang ditargetkan membuka 12.000 lapangan kerja saat puncak konstruksi.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/menteri-esdm-ke-tokyo-desak-percepatan-fid-proyek-masela.jpg",
-  "imageV": "mxra9c6g",
-  "tags": [
-   "Masela",
-   "LNG",
-   "FID",
-   "INPEX"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp385-triliun-siap-buka-12000-lapangan-kerja",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "gtsi-siapkan-investasi-us-100-150-juta-untuk-infrastruktur-gas-2027",
-  "category": "Aksi Korporasi",
-  "title": "GTSI Siapkan Investasi [US$100-150 Juta] untuk Infrastruktur Gas 2027",
-  "deck": "GTSI menyiapkan belanja modal US$100-150 juta pada 2027 untuk mengonversi kapal LNG jadi FSRU dan menambah armada, setelah volume kargo LNG tumbuh 34% sepanjang 2026.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTSI",
-   "LNG",
-   "FSRU",
-   "Public Expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_GTSI_E019_cd3c4e07-0036-4e73-a56a-7f7b4ff12503-20261217142403.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pengambilalihan-widi-56-77-saham-dijual-ke-adfs",
-  "category": "Aksi Korporasi",
-  "title": "Pengambilalihan WIDI: [56,77%] Saham Dijual ke ADFS",
-  "deck": "PT Anugrah Duta Food Services menegosiasikan pembelian hingga 908,34 juta saham (56,77%) WIDI dari pendiri Bernard Widianto, dan akan jadi pengendali baru yang wajib gelar tender offer.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIDI",
-   "akuisisi",
-   "pengambilalihan",
-   "tender offer"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_WIDI_E019_e83c7968-1dc0-4224-b43a-a0badf9e3ce8-20261217141134.pdf",
-  "sourceLabel": "IDX"
  }
 ];

@@ -1076,7 +1076,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Perubahan intinya menurunkan syarat masuk program kredit untuk industri padat karya: jumlah pekerja minimal turun dari 50 jadi 25 orang, uang muka beli mesin untuk usaha kecil turun jadi 10 persen, dan sektor yang bisa mengakses bertambah dari 6 ke 11, termasuk kerajinan, kimia, elektronika, industri kreatif digital, serta transportasi. Yang kena dampak langsung adalah pengusaha kecil-menengah di sektor tekstil, alas kaki, dan makanan-minuman, terutama yang berada di luar Jawa, karena penyaluran saat ini masih 92 persen terpusat di Jawa dan nyaris seluruhnya lewat tiga bank milik negara. Realisasi memang melonjak hampir 13 kali lipat dibanding tahun lalu, tapi sampai pertengahan Desember baru sekitar 42 persen dari target tahun ini, jadi longgarnya aturan belum tentu langsung menutup kesenjangan penyaluran di luar Jawa itu. Yang akan menentukan apakah pelonggaran ini benar-benar menjangkau lebih banyak usaha di luar Jawa adalah terbitnya revisi aturan Kementerian Perindustrian yang memperluas daftar kategori usaha penerima manfaat menjadi 245 kategori, aturan itu sudah rampung dibahas pada 17 Desember 2026 tapi belum resmi diberlakukan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "mcol-suntik-rp127-5-miliar-ke-jv-digital-diversifikasi-bisnis",

@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-25T03:12:46.586+07:00",
+ "diperbarui": "2026-12-29T07:01:44.265+07:00",
  "entri": [
+  {
+   "id": "2026-12-28-3",
+   "edisi": "2026-12-28",
+   "benang": "Pertumbuhan daerah jadi argumen jawab kritik",
+   "klaim": "Pertumbuhan dan investasi daerah, seperti Batam, dipakai pemerintah sebagai argumen utama untuk menjawab kritik publik soal kondisi ekonomi.",
+   "penanda": "Realisasi sisa target investasi Batam Rp10,3 triliun dari total Rp70 triliun di triwulan IV, lewat rilis realisasi investasi tahunan BKPM",
+   "tenggat": "2027-01-31",
+   "tenggatLabel": "rilis realisasi investasi tahunan BKPM, biasanya awal akhir Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-28-2",
+   "edisi": "2026-12-28",
+   "benang": "Komoditas tambang topang surplus dagang",
+   "klaim": "Arahnya menguat, dengan sektor tambang menjadi salah satu penopang utama surplus perdagangan yang terus naik enam periode beruntun.",
+   "penanda": "Rilis data ekspor November dari BPS",
+   "tenggat": "2027-01-10",
+   "tenggatLabel": "rilis data ekspor November dari BPS awal Januari",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-28-1",
+   "edisi": "2026-12-28",
+   "benang": "Utang jatuh tempo diperpanjang, bukan dilunasi",
+   "klaim": "Restrukturisasi utang WIKA, BUMA, dan ADCP menunjukkan arah penundaan berjenjang alih-alih pelunasan, menandakan tekanan arus kas di segmen konstruksi dan jasa tambang belum mereda.",
+   "penanda": "Keputusan kreditur ADCP atas permohonan keringanan covenant",
+   "tenggat": null,
+   "tenggatLabel": null,
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-24-3",
    "edisi": "2026-12-24",
@@ -146,8 +179,13 @@ var RAPOR = {
    "penanda": "Yang perlu dipantau berikutnya adalah pelunasan Obligasi I BUMA Tahun 2023 Seri B pada 28 Desember 2026 sebagai ujian terdekat, hasil pembahasan penjadwalan ulang pinjaman perbankan yang ditargetkan selesai tahun depan, dan pelunasan…",
    "tenggat": "2026-12-28",
    "tenggatLabel": "28 Desember 2026",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "obligasi-bold01b-jatuh-tempo-perpanjangan-pokok-diajukan-ke-rupo",
+    "judul": "Obligasi BOLD01B Jatuh Tempo: Perpanjangan Pokok Diajukan ke RUPO",
+    "tanggal": "28 Desember 2026",
+    "alasan": "Pada 28 Desember 2026 BUMA (BOLD01B) gagal melunasi penuh pokok obligasi dan mengajukan perpanjangan ke RUPO, sejalan dengan rangkaian gagal bayar WIKA (RUPO/RUPSU 22 Desember), sementara tidak ada artikel arsip yang menunjukkan penerbit baru di luar WIKA dan BUMA ikut gagal bayar untuk pertama kalinya."
+   }
   },
   {
    "id": "2026-12-18-3",
@@ -157,8 +195,13 @@ var RAPOR = {
    "penanda": "Apakah pelunasan obligasi BUMA oleh DOID berjalan sesuai jadwal pada 28 Desember 2026 atau butuh langkah tambahan menjelang jatuh tempo utang 2027.",
    "tenggat": "2026-12-28",
    "tenggatLabel": "pelunasan obligasi BUMA pada 28 Desember 2026",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "obligasi-bold01b-jatuh-tempo-perpanjangan-pokok-diajukan-ke-rupo",
+    "judul": "Obligasi BOLD01B Jatuh Tempo: Perpanjangan Pokok Diajukan ke RUPO",
+    "tanggal": "28 Desember 2026",
+    "alasan": "Artikel ini melaporkan BUMA (penerbit BOLD01B) tidak langsung melunasi pokok Rp200,57 miliar yang jatuh tempo dan malah mengajukan perpanjangan ke RUPO, menunjukkan butuh langkah tambahan sesuai penanda uji."
+   }
   },
   {
    "id": "2026-12-18-2",
@@ -974,7 +1017,7 @@ var RAPOR = {
    "penanda": "Yang perlu dipantau adalah hasil RUPSLB pada 12 November 2026, terutama siapa yang dikonfirmasi sebagai pengendali baru dan siapa susunan direksi-komisaris yang disetujui, karena dokumen pemanggilan ini belum mengungkap nama-namanya.",
    "tenggat": "2026-11-12",
    "tenggatLabel": "12 November 2026",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1106,7 +1149,7 @@ var RAPOR = {
    "penanda": "Rilis pertumbuhan ekonomi kuartal III 2026 dari BPS",
    "tenggat": "2026-11-10",
    "tenggatLabel": "rilis pertumbuhan ekonomi kuartal III 2026 dari BPS yang biasanya keluar awal November",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1634,7 +1677,7 @@ var RAPOR = {
    "penanda": "Untuk memastikan apakah ini tren berkelanjutan atau sekadar penyesuaian satu periode, peninjauan berikutnya pada 11 November 2026 akan jadi penanda paling jelas.",
    "tenggat": "2026-11-11",
    "tenggatLabel": "11 November 2026",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1868,7 +1911,7 @@ var RAPOR = {
    "penanda": "Data penjualan eceran dan belanja riil yang akan dirilis Bank Indonesia, serta data investasi kuartal III dari BKPM",
    "tenggat": "2026-11-10",
    "tenggatLabel": "awal November (rilis data penjualan eceran dan belanja riil BI, serta data investasi kuartal III BKPM)",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1934,7 +1977,7 @@ var RAPOR = {
    "penanda": "Data impor barang modal September dari BPS, apakah kembali naik tanpa menunggu kepastian aturan insentif pajak baru",
    "tenggat": "2026-11-10",
    "tenggatLabel": "dirilis BPS awal November",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1945,7 +1988,7 @@ var RAPOR = {
    "penanda": "Apakah arus kas operasi membalik positif pada laporan keuangan kuartal III 2026",
    "tenggat": "2026-11-10",
    "tenggatLabel": "saat laporan keuangan kuartal III 2026 terbit akhir Oktober atau awal November",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -2059,7 +2102,7 @@ var RAPOR = {
    "penanda": "Data inflasi dan penjualan eceran Oktober dari Bank Indonesia, untuk melihat apakah tekanan pangan ini mereda atau menjalar lebih jauh.",
    "tenggat": "2026-11-10",
    "tenggatLabel": "data inflasi dan penjualan eceran Oktober dari Bank Indonesia",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

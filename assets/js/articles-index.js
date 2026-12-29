@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026",
+  "category": "Energi",
+  "title": "Pengamat Nilai RI [Jaga] Stabilitas Energi Sepanjang 2026",
+  "deck": "Pengamat energi Kadin menilai pemerintah berhasil menjaga stabilitas dan keterjangkauan BBM, LPG, serta listrik sepanjang 2026 di tengah gejolak harga energi global.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026.jpg",
+  "imageV": "my98d7fz",
+  "tags": [
+   "BBM",
+   "LPG",
+   "listrik",
+   "subsidi energi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486133-pengamat-energi-nilai-pemerintah-berhasil-jaga-stabilitas-energi-sepanjang-2026"
+ },
+ {
   "slug": "ojk-siapkan-aturan-kripto-syariah-ikuti-fatwa-mui",
   "category": "Pasar Modal",
   "title": "OJK Siapkan Aturan Kripto [Syariah] Ikuti Fatwa MUI",
@@ -6488,22 +6505,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SKBM_E001_729046ca-5136-443b-a521-ee3ff7e40130-20261218103135.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-bbri-rp140-per-saham-cair-15-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BBRI Rp140 per Saham, [Cair] 15 Januari 2027",
-  "deck": "BRI akan membagikan dividen interim Rp140 per saham, total maksimal Rp21,09 triliun, dari laba sembilan bulan pertama 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBRI",
-   "dividen interim",
-   "Bank Rakyat Indonesia",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBRI_E007_0d92a8d0-2938-4b5b-b9b0-3ae1d7193152-20261218100630.pdf",
   "sourceLabel": "IDX"
  }
 ];

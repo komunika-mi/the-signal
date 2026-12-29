@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026",
+  "category": "Energi",
+  "title": "Pengamat Nilai RI [Jaga] Stabilitas Energi Sepanjang 2026",
+  "deck": "Pengamat energi Kadin menilai pemerintah berhasil menjaga stabilitas dan keterjangkauan BBM, LPG, serta listrik sepanjang 2026 di tengah gejolak harga energi global.",
+  "image": "assets/img/pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T04:01:07+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486133-pengamat-energi-nilai-pemerintah-berhasil-jaga-stabilitas-energi-sepanjang-2026",
+  "tags": [
+   "BBM",
+   "LPG",
+   "listrik",
+   "subsidi energi"
+  ],
+  "body": [
+   "Feiral Rizky Batubara, Wakil Ketua Komite Tetap Perencanaan Pengembangan Energi Baru dan Terbarukan Kadin Indonesia, menilai pemerintah berhasil menjaga stabilitas dan keterjangkauan BBM, LPG, dan listrik bagi masyarakat sepanjang 2026, di tengah gejolak geopolitik dan naik turunnya harga energi dunia. Penilaian ini menyangkut kebutuhan dasar yang dipakai hampir semua rumah tangga dan pelaku usaha setiap hari, sehingga stabil atau tidaknya langsung terasa di dompet masyarakat.",
+   "Menurut Feiral, APBN berperan sebagai penyangga yang menyerap sebagian kenaikan harga energi global, sehingga kenaikan itu tidak langsung dibebankan ke masyarakat maupun dunia usaha. Ia menilai ketahanan energi tidak cukup hanya dari sisi harga yang stabil, tapi juga harus ditopang pasokan yang terjamin dan distribusi BBM serta LPG yang lancar ke seluruh daerah. Tiga hal ini, yakni ketahanan pasokan, keterjangkauan harga, dan keberlanjutan anggaran jangka panjang, menurutnya perlu dikelola bersamaan, bukan sendiri-sendiri.",
+   "Feiral juga menegaskan subsidi energi sebaiknya tidak dipandang semata sebagai beban anggaran negara, melainkan bentuk perlindungan terhadap daya beli masyarakat sekaligus penopang produktivitas UMKM, sektor transportasi, pertanian, perikanan, hingga industri. Baginya, manfaat subsidi mesti dinilai bukan hanya dari besaran dana yang dikeluarkan negara, tapi juga dari daya beli yang terjaga dan aktivitas ekonomi yang tetap berjalan di tengah tekanan harga global."
+  ],
+  "fotoAdegan": "Workers loading small LPG gas cylinders onto a delivery truck at a busy distribution depot, morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/10/01/6abe6ef721920-pertamina-patra-niaga-dukung-program-koperasi-desakelurahan-merah-putih-melalui-penyaluran-lpg_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Penilaian ini tidak disertai angka konkret, misalnya berapa besar subsidi BBM, LPG, dan listrik yang sudah dikeluarkan sepanjang 2026 atau seberapa besar APBN menahan kenaikan harga energi global itu. Yang disebut jelas terdampak adalah pengguna BBM dan LPG bersubsidi sehari-hari, termasuk UMKM, sektor transportasi, pertanian, dan perikanan yang disebut eksplisit sebagai penerima manfaat subsidi. Supaya arah kebijakan energi di 2027 bisa dibaca lebih jelas, yang perlu dicermati adalah angka alokasi subsidi energi dalam APBN tahun depan serta ada tidaknya penyesuaian harga BBM atau LPG bersubsidi yang biasanya diumumkan menjelang pergantian tahun.",
+  "imageV": "my98d7fz"
+ },
+ {
   "slug": "ojk-siapkan-aturan-kripto-syariah-ikuti-fatwa-mui",
   "category": "Pasar Modal",
   "title": "OJK Siapkan Aturan Kripto [Syariah] Ikuti Fatwa MUI",

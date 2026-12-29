@@ -25,15 +25,15 @@ var ARTICLES = [
  {
   "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
   "category": "Aksi Korporasi",
-  "title": "CBMF: Rugi Rp129,11 Miliar 2023, Pabrik Disita Lelang BCA",
-  "deck": "CBMF ungkap laporan tahunan audit 2023: rugi Rp129,11 miliar usai pabrik di Patumbak disita lelang BCA dan banjir Desember 2023 hapus persediaan Rp49,81 miliar.",
+  "title": "CBMF [Kuartal I 2025]: Ekuitas Minus Rp23,63 Miliar",
+  "deck": "CBMF akhirnya sampaikan laporan keuangan kuartal I 2025, telat lebih setahun: laba tipis Rp29,45 juta, ekuitas masih minus Rp23,63 miliar per Maret 2025.",
   "date": "29 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "CBMF",
-   "laporan tahunan",
-   "going concern",
-   "lelang eksekusi"
+   "laporan keuangan",
+   "kuartal I 2025",
+   "ekuitas negatif"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_6e25071e-7072-4426-81f9-2b6b6ab204be-20261229222622.pdf",
   "sourceLabel": "IDX"
@@ -85,6 +85,22 @@ var ARTICLES = [
    "IPO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_JECX_E019_fa94024d-70c4-4e72-8a49-f990aa6b9022-20261229210810.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-smgr-rp1-62-triliun-7-anak-usaha-distribusi-gabung-ke-sid",
+  "category": "Aksi Korporasi",
+  "title": "Merger SMGR Rp1,62 Triliun: 7 Anak Usaha Distribusi [Gabung] ke SID",
+  "deck": "SIG merampungkan penggabungan tujuh anak usaha distribusi senilai Rp1,62 triliun ke PT Semen Indonesia Distributor, efektif 23 Desember 2026, tanpa perlu persetujuan RUPS.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMGR",
+   "merger",
+   "transaksi afiliasi",
+   "SID"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SMGR_E025A_399aaf81-55b8-445d-9f21-43ae93343357-20261229205412.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6487,22 +6503,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-naik-rp15-000-jadi-rp2-473-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Naik] Rp15.000, Jadi Rp2.473.000/Gram",
-  "deck": "Harga emas Antam hari ini naik Rp15.000 menjadi Rp2.473.000 per gram, sementara harga buyback ikut naik Rp19.000 menjadi Rp2.205.000 per gram.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/harga-emas-antam-naik-rp15-000-jadi-rp2-473-000-gram.jpg",
-  "imageV": "mxsmg5fe",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484326-naik-rp15000-harga-emas-antam-hari-ini-18-desember-2026-jadi-rp2473000-per-gram"
  }
 ];

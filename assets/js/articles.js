@@ -33,8 +33,8 @@ var ARTICLES = [
  {
   "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
   "category": "Aksi Korporasi",
-  "title": "CBMF: Rugi Rp129,11 Miliar 2023, Pabrik Disita Lelang BCA",
-  "deck": "CBMF ungkap laporan tahunan audit 2023: rugi Rp129,11 miliar usai pabrik di Patumbak disita lelang BCA dan banjir Desember 2023 hapus persediaan Rp49,81 miliar.",
+  "title": "CBMF [Kuartal I 2025]: Ekuitas Minus Rp23,63 Miliar",
+  "deck": "CBMF akhirnya sampaikan laporan keuangan kuartal I 2025, telat lebih setahun: laba tipis Rp29,45 juta, ekuitas masih minus Rp23,63 miliar per Maret 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "29 Desember 2026",
   "isoDate": "2026-12-29T22:26:20",
@@ -43,19 +43,19 @@ var ARTICLES = [
   "emiten": "CBMF",
   "tags": [
    "CBMF",
-   "laporan tahunan",
-   "going concern",
-   "lelang eksekusi"
+   "laporan keuangan",
+   "kuartal I 2025",
+   "ekuitas negatif"
   ],
   "body": [
-   "PT Cahaya Bintang Medan Tbk (CBMF) pada 29 Desember 2026 menyampaikan laporan keuangan tahunan auditan untuk tahun buku 2023, baru diotorisasi 24 Desember 2026, hampir tiga tahun setelah periode itu berakhir. Laporan ini mengungkap rugi neto setahun penuh Rp129.109.707.751, jauh lebih besar dari rugi kuartalan yang sebelumnya diketahui publik, dengan ekuitas akhir 2023 tercatat Rp120.213.474.486, angka yang selama ini hanya dikenal sebagai saldo awal tahun 2024.",
-   "Penyebab utama rugi besar itu adalah dua kejadian yang baru terungkap lewat laporan ini: pelepasan paksa tanah dan bangunan pabrik Perseroan di Patumbak, Deli Serdang, setelah PT Bank Central Asia Tbk memenangkan lelang eksekusi hak tanggungan dan CBMF kalah berturut-turut di Pengadilan Negeri Lubuk Pakam pada 6 Juli 2023 dan Pengadilan Tinggi Medan pada 19 Oktober 2023, sehingga Perseroan mengakui rugi pelepasan aset tetap Rp60.597.888.826; serta banjir pada 26 Desember 2023 di sekitar lokasi Perseroan yang menghapus persediaan senilai Rp49.811.266.365. Banjir ini berbeda dari banjir 27 November 2024 yang selama ini menjadi penjelasan tunggal atas ambruknya kinerja CBMF.",
-   "Akibat dua kejadian itu, total aset Perseroan anjlok 52,33 persen dari Rp365.809.492.326 pada akhir 2022 menjadi Rp174.391.877.074 pada akhir 2023, sementara total liabilitas turun 53,38 persen dari Rp116.211.054.526 menjadi Rp54.178.402.588 akibat penyesuaian pencatatan utang bank yang agunannya sudah dieksekusi. Pendapatan setahun penuh juga anjlok dari Rp23.624.767.020 pada 2022 menjadi Rp3.203.826.734 pada 2023. Kas dan bank Perseroan pada akhir 2023 hanya tersisa Rp436.682.712, jauh di bawah liabilitas jangka pendek Rp54.177.197.793, kondisi yang membuat auditor independen sudah menyertakan paragraf penekanan soal ketidakpastian kelangsungan usaha sejak laporan tahun buku 2023 ini, bukan baru muncul di laporan 2024.",
-   "Dengan laporan ini, rentetan data keuangan CBMF yang terungkap sepanjang akhir Desember 2026 kini lengkap sejak 2023: setelah rugi Rp129,11 miliar dan ekuitas Rp120,21 miliar di akhir 2023, ekuitas terus menyusut sepanjang 2024 sebelum banjir November 2024 menghapus persediaan Rp119,05 miliar dan membuat ekuitas berbalik defisit Rp23,66 miliar di akhir 2024, lalu membaik tipis sebelum melemah lagi menjadi minus Rp23,90 miliar di akhir 2025. Sebagai rencana pemulihan, manajemen CBMF mengalihkan fokus bisnis ke perdagangan dan distribusi produk furnitur serta menandatangani perjanjian pinjaman dengan PT Mikap Indo Utama pada 15 Desember 2026 dengan fasilitas maksimum Rp20 miliar."
+   "PT Cahaya Bintang Medan Tbk (CBMF) pada 29 Desember 2026 turut menyampaikan laporan keuangan kuartal I 2025 untuk periode yang berakhir 31 Maret 2025, tidak diaudit, baru diotorisasi 24 Desember 2026. Laporan ini mencatat laba neto tipis Rp29.453.472 untuk kuartal tersebut, berbalik dari rugi Rp6.531.023.708 pada kuartal I 2024, sementara ekuitas per 31 Maret 2025 tercatat minus Rp23.629.358.722, membaik tipis dari minus Rp23.658.812.194 pada akhir 2024.",
+   "Perbaikan itu terutama didorong beban pokok penjualan yang turun tajam dari Rp6,59 miliar pada kuartal I 2024 menjadi Rp467,36 juta, sehingga laba kotor berbalik positif Rp304,93 juta. Namun kondisi keuangan Perseroan tetap rapuh: total aset hanya Rp26,27 miliar, sementara total liabilitas mencapai Rp49,90 miliar, dan kas di tangan cuma Rp1,02 miliar, jauh di bawah liabilitas jangka pendek Rp49,88 miliar.",
+   "Keterpurukan CBMF ini berakar dari rangkaian kejadian yang terungkap lewat laporan-laporan telat sepanjang Desember 2026: rugi Rp129,11 miliar pada 2023 akibat pabrik di Patumbak disita lelang eksekusi BCA dan banjir Desember 2023 yang menghapus persediaan Rp49,81 miliar, lalu rugi Rp143,87 miliar pada 2024 akibat banjir November 2024 yang menghapus persediaan Rp119,05 miliar hingga ekuitas berbalik defisit Rp23,66 miliar di akhir 2024. Setelah sempat membaik tipis di kuartal I 2025 ini, ekuitas kembali melemah menjadi minus Rp23,65 miliar pada kuartal II 2025 dan minus Rp23,74 miliar pada kuartal III 2025.",
+   "Sebagai rencana pemulihan, manajemen CBMF mengalihkan fokus bisnis ke perdagangan dan distribusi produk furnitur serta menandatangani perjanjian pinjaman dengan PT Mikap Indo Utama pada 15 Desember 2026 dengan fasilitas maksimum Rp20 miliar."
   ],
   "fotoAdegan": "Workers stacking wooden furniture pieces in a dim warehouse, forklift nearby, stacks of chairs and cabinets under dusty skylight",
-  "takeaway": "Laporan ini negatif bagi CBMF karena mengungkap bahwa keterpurukan perusahaan sudah dimulai setahun lebih awal dari yang diketahui publik, lewat hilangnya pabrik utama di Patumbak yang disita bank lewat lelang eksekusi dan banjir terpisah pada akhir Desember 2023, bukan cuma banjir November 2024 yang selama ini jadi penjelasan tunggal. Pos yang tersentuh adalah total aset, yang anjlok 52,33 persen dari Rp365,81 miliar menjadi Rp174,39 miliar dalam setahun, serta ekuitas yang turun jadi Rp120,21 miliar di akhir 2023, bantalan kekayaan pemegang saham yang terus menipis sebelum akhirnya berbalik minus pada akhir 2024. Lelang eksekusi hak tanggungan sendiri berarti bank menjual paksa agunan, dalam hal ini tanah dan pabrik, karena pinjaman yang dijaminkannya bermasalah, dan CBMF mengakui rugi Rp60,60 miliar dari pelepasan aset itu setelah kalah di pengadilan sepanjang 2023. Kas perusahaan saat itu hanya Rp436,68 juta, jauh di bawah liabilitas jangka pendek Rp54,18 miliar, kondisi yang sama yang memicu paragraf keraguan kelangsungan usaha dari auditor di laporan-laporan berikutnya. Yang perlu dipantau berikutnya adalah pencairan fasilitas pinjaman Rp20 miliar dari PT Mikap Indo Utama yang diteken 15 Desember 2026, serta apakah masih ada laporan periode lain yang belum disampaikan CBMF ke bursa.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan ini netral bagi CBMF: laba tipis Rp29,45 juta untuk kuartal I 2025 memang berbalik dari rugi pada periode yang sama tahun lalu, tapi nilainya terlalu kecil dibanding akumulasi defisit Rp231,34 miliar untuk mengubah gambaran perusahaan yang masih dalam kondisi keuangan rapuh. Pos yang tersentuh adalah ekuitas, selisih antara aset dan utang yang jadi bantalan kekayaan pemegang saham, yang membaik tipis menjadi minus Rp23,63 miliar namun tetap negatif, ditambah arus kas operasi yang cuma positif Rp6,52 juta sementara kas di tangan hanya Rp1,02 miliar, jauh di bawah utang jangka pendek Rp49,88 miliar, sehingga risiko likuiditas belum reda. Yang perlu dipantau berikutnya adalah apakah pencairan fasilitas pinjaman Rp20 miliar dari PT Mikap Indo Utama yang diteken 15 Desember 2026 benar terealisasi, serta apakah perbaikan ekuitas di kuartal I 2025 ini bisa bertahan, mengingat angkanya justru kembali melemah pada kuartal II dan III 2025.",
+  "sentimen": "netral",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan",
   "pembaruan": [
@@ -100,9 +100,15 @@ var ARTICLES = [
     "ringkas": "CBMF ungkap laporan tahunan audit 2023: rugi Rp129,11 miliar usai pabrik Patumbak disita lelang BCA dan banjir Desember 2023 hapus persediaan Rp49,81 miliar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_0d57ec91-d78d-4998-a1aa-bbfb3e340285-20261229222159.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-29T22:24:31",
+    "ringkas": "CBMF sampaikan laporan kuartal I 2025: laba tipis Rp29,45 juta, ekuitas masih minus Rp23,63 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_e9c474eb-fb90-4173-af65-c17dae079804-20261229222432.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
    }
   ],
-  "diperbarui": "2026-12-29T22:21:57"
+  "diperbarui": "2026-12-29T22:24:31"
  },
  {
   "slug": "bunga-8-kpps-jadi-modal-nasabah-mekaar-hadapi-nataru",
@@ -189,6 +195,40 @@ var ARTICLES = [
   "takeaway": "Klarifikasi ini condong negatif bagi ekspektasi investor, karena target Rp320 miliar yang semula dibaca pasar sebagai laba bersih ternyata adalah target EBITDA, angka yang jauh lebih besar daripada laba bersih karena belum dipotong bunga utang, pajak, dan penyusutan aset rumah sakit yang biasanya besar. Dengan koreksi ini, laba bersih riil Perseroan untuk tahun buku 2026 kemungkinan jauh di bawah Rp320 miliar, dan itu berarti laba per saham yang bisa dinikmati pemegang saham juga lebih kecil dari yang sempat diperkirakan publik saat IPO. Yang perlu dipantau berikutnya adalah laporan keuangan konsolidasian tahun buku 2026 yang telah diaudit, karena di situlah angka laba bersih sebenarnya baru akan terlihat. Sebelum laporan audit itu terbit, publik hanya bisa menengok laporan keuangan interim per 30 September 2026 yang sudah dipublikasikan Perseroan untuk membaca arah kinerjanya.",
   "sentimen": "negatif",
   "judulIdx": "Informasi atau Fakta Material lainnya Klarifikasi atas Informasi Target Kinerja Tahun Buku 2026"
+ },
+ {
+  "slug": "merger-smgr-rp1-62-triliun-7-anak-usaha-distribusi-gabung-ke-sid",
+  "category": "Aksi Korporasi",
+  "title": "Merger SMGR Rp1,62 Triliun: 7 Anak Usaha Distribusi [Gabung] ke SID",
+  "deck": "SIG merampungkan penggabungan tujuh anak usaha distribusi senilai Rp1,62 triliun ke PT Semen Indonesia Distributor, efektif 23 Desember 2026, tanpa perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T20:54:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SMGR_E025A_399aaf81-55b8-445d-9f21-43ae93343357-20261229205412.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMGR",
+  "tags": [
+   "SMGR",
+   "merger",
+   "transaksi afiliasi",
+   "SID"
+  ],
+  "body": [
+   "PT Semen Indonesia (Persero) Tbk (SIG) merampungkan penggabungan tujuh anak usaha di lini distribusi, yaitu PT Semen Kupang Indonesia, PT Semen Indonesia International, PT Bima Sepaja Abadi, PT Bima Sepaja Abadi Logistik, PT Sepatim Batamtama, PT Sinergi Informatika Semen Indonesia, dan PT Sinergi Mitra Investama, ke dalam PT Semen Indonesia Distributor (SID) sebagai entitas yang menerima penggabungan. Transaksi ini tercatat efektif pada 23 Desember 2026 setelah terbit persetujuan Menteri Hukum atas perubahan anggaran dasar SID melalui Keputusan Nomor AHU-0036935.AH.01.10.Tahun 2026. Nilai transaksi penggabungan tercatat Rp1.618.608.630.695 atau sekitar Rp1,62 triliun, setara 3,38 persen dari ekuitas SIG per 30 Juni 2026 sebesar Rp47,88 triliun, sehingga tergolong transaksi afiliasi namun bukan transaksi material dan tidak memerlukan persetujuan RUPS Perseroan.",
+   "Seluruh tujuh entitas yang melebur merupakan perusahaan terkendali SIG dengan kepemilikan langsung maupun tidak langsung. SIG tercatat memiliki langsung 99,48 persen saham Semen Kupang Indonesia, 85 persen Semen Indonesia International, 85 persen Sinergi Informatika Semen Indonesia, dan 99,24 persen Sinergi Mitra Investama, sementara Bima Sepaja Abadi dan Sepatim Batamtama dikuasai lewat PT Semen Padang. Setelah penggabungan, SIG memegang langsung 64,685 persen saham SID, dengan porsi efektif naik dari 73,28 persen menjadi 93,50 persen karena sebelumnya SID dipegang lewat PT Semen Indonesia Logistik (SILOG) sebesar 99,50 persen. Penilai independen KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai Danar Wihandoyo, menyatakan nilai transaksi wajar karena hanya 0,78 persen lebih rendah dari hasil penilaian 100 persen ekuitas seluruh entitas sebesar Rp1.631,41 miliar, masih dalam batas toleransi kewajaran plus minus 7,5 persen sesuai aturan OJK.",
+   "Secara akuntansi, penggabungan ini menimbulkan dampak satu kali berupa biaya transaksi Rp13,95 miliar dan utang pajak penghasilan badan Rp265,63 miliar, total Rp279,58 miliar, yang menekan ekuitas proforma SIG sebesar 0,58 persen dan membalik laba tahun berjalan konsolidasi dari untung Rp207,01 miliar menjadi rugi proforma Rp72,57 miliar. Kontribusi positif penggabungan baru terasa mulai 2027, dengan tambahan laba diproyeksikan Rp98,22 miliar pada tahun itu dan terus naik hingga Rp189,28 miliar pada 2030. SIG menyebut langkah ini sebagai bagian dari streamlining delapan entitas distribusi dan perdagangan grup menjadi satu entitas yaitu SID, mengikuti arahan PT Danantara Asset Management (DAM) selaku pengendali akhir perseroan dalam penataan anak usaha BUMN."
+  ],
+  "fotoAdegan": "Cargo trucks loaded with cement bags leaving a concrete distribution warehouse yard in Indonesia, overcast morning light",
+  "takeaway": "Laporan ini netral bagi SIG sebagai induk yang tercatat di bursa, karena transaksinya adalah restrukturisasi internal antar anak usaha yang sama-sama dikendalikan SIG, nilainya cuma 3,38 persen dari ekuitas sehingga tidak tergolong material dan tidak mengubah total aset konsolidasi Rp74,62 triliun. Yang tersentuh adalah ekuitas dan laba bersih konsolidasi SIG: beban pajak final sekali bayar Rp265,63 miliar membuat laba tahun berjalan proforma berbalik jadi rugi Rp72,57 miliar, padahal sebelumnya untung Rp207,01 miliar, dan pelaku pasar memperhatikan pos ini karena laba konsolidasi dipakai menghitung laba per saham sehingga penurunan sesaat ini bisa membuat rasio itu terlihat buruk di laporan kuartal mendatang meski sifatnya satu kali. Yang perlu dipantau berikutnya adalah realisasi kontribusi laba SID mulai tahun buku 2027, karena penilai memproyeksikan tambahan laba baru positif Rp98,22 miliar pada tahun itu dan naik ke Rp189,28 miliar pada 2030, sementara dokumen ini juga mencatat sejumlah risiko yang belum tuntas seperti piutang bermasalah SII serta proses novasi pinjaman SMI dan SISI ke BNI dan Maybank.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Penggabungan tujuh anak usaha distribusi resmi efektif"
+   }
+  ]
  },
  {
   "slug": "cbdk-suntik-rp490-miliar-modal-ke-3-anak-usaha",
@@ -21936,8 +21976,8 @@ var ARTICLES = [
  {
   "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",
   "category": "Aksi Korporasi",
-  "title": "BTEL Q1 2026: [Defisiensi Modal] Tetap Rp5,97 Triliun",
-  "deck": "Laporan interim per Maret 2026: BTEL catat laba tipis Rp4,47 miliar, tapi defisiensi modal masih Rp5,97 triliun dan liabilitas jangka pendek jauh melampaui aset lancarnya.",
+  "title": "BTEL Q2 2026: Defisiensi Modal Rp5,96 Triliun, Laba Rp18 Miliar",
+  "deck": "Laporan interim Juni 2026: laba BTEL semester I capai Rp18,04 miliar, kas naik ke Rp3,15 miliar, tapi defisiensi modal masih Rp5,96 triliun dan liabilitas pendek jauh melebihi aset lancar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Desember 2026",
   "isoDate": "2026-12-12T20:08:39",
@@ -21946,18 +21986,19 @@ var ARTICLES = [
   "emiten": "BTEL",
   "tags": [
    "BTEL",
-   "defisiensi modal",
+   "Bakrie Telecom",
    "laporan keuangan interim",
-   "kelangsungan usaha"
+   "defisiensi modal"
   ],
   "body": [
-   "Bakrie Telecom Tbk (BTEL) menyampaikan laporan keuangan interim yang tidak diaudit untuk periode tiga bulan yang berakhir 31 Maret 2026. Perusahaan mencatat laba bersih Rp4,47 miliar pada kuartal pertama tahun ini, berbalik dari kondisi rugi bersih yang diatribusikan ke pemilik entitas induk pada periode sama tahun lalu. Dengan tambahan laba itu, defisiensi modal atau ekuitas negatif BTEL menyempit tipis menjadi Rp5,967 triliun per akhir Maret 2026, dari Rp5,972 triliun per akhir Desember 2025.",
-   "Meski ekuitas sedikit membaik, posisi likuiditas BTEL tetap tertekan. Kas dan setara kas perusahaan hanya Rp2,15 miliar, sementara liabilitas jangka pendek mencapai Rp824,69 miliar, jauh di atas total aset lancar yang cuma Rp53,88 miliar. Total aset BTEL secara keseluruhan tercatat Rp72,73 miliar, sedangkan total liabilitas mencapai Rp6,04 triliun, hampir seluruhnya berasal dari liabilitas jangka panjang Rp5,16 triliun yang penyelesaiannya mengacu pada skema Penundaan Kewajiban Pembayaran Utang (PKPU) yang dihomologasi pada 2014.",
-   "Angka-angka ini melanjutkan gambaran yang sudah diungkap auditor independen Heliantono & Rekan atas laporan keuangan tahunan 2025 BTEL, yang memberi opini wajar dengan pengecualian sekaligus meragukan kelangsungan usaha perusahaan. Pengecualian auditor saat itu muncul karena BTEL dinilai belum mengakui secara memadai liabilitas Pajak Penghasilan Pasal 26 atas bunga utang wesel senior kepada Bakrie Telecom Pte. Ltd., sehingga liabilitas dan beban pajak berpotensi tercatat lebih rendah dari semestinya. Laporan interim kuartal pertama ini sendiri tidak diaudit, sehingga tidak memuat opini auditor atau pembaruan atas status keraguan kelangsungan usaha tersebut.",
-   "Dari sisi anak usaha, struktur BTEL tidak berubah. PT Bakrie Connectivity, yang sudah tidak beroperasi, masih mencatat aset tersisa Rp37 juta, sementara PT Anugerah Andalan Investama, yang 99,8 persen sahamnya dimiliki BTEL, tetap aktif dengan aset Rp17,39 miliar."
+   "Bakrie Telecom Tbk (BTEL) menyampaikan laporan keuangan interim yang tidak diaudit untuk periode enam bulan yang berakhir 30 Juni 2026. Perusahaan mencatat laba bersih yang dapat diatribusikan kepada pemilik entitas induk sebesar Rp18,04 miliar untuk semester pertama tahun ini, naik dari Rp4,47 miliar yang tercatat pada laporan kuartal pertama. Secara konsolidasi, setelah memperhitungkan rugi yang menjadi bagian kepentingan non-pengendali sebesar Rp9,54 miliar, laba bersih total periode ini Rp8,50 miliar. Dengan tambahan laba itu, defisiensi modal atau ekuitas negatif BTEL menyempit lagi menjadi Rp5,96 triliun per akhir Juni 2026, dari Rp5,97 triliun per akhir Desember 2025 dan Rp5,967 triliun per akhir Maret 2026.",
+   "Kas dan setara kas BTEL naik menjadi Rp3,15 miliar per akhir Juni 2026, dari Rp2,15 miliar pada Maret 2026 dan Rp2,00 miliar pada akhir 2025. Aset lancar juga bertambah menjadi Rp60,08 miliar, dari Rp53,88 miliar pada Maret 2026. Namun liabilitas jangka pendek tetap jauh lebih besar, yaitu Rp824,36 miliar, sehingga likuiditas jangka pendek perusahaan masih tertekan. Total aset BTEL tercatat Rp78,42 miliar, sedangkan total liabilitas mencapai Rp6,04 triliun, hampir seluruhnya berasal dari liabilitas jangka panjang Rp5,22 triliun yang penyelesaiannya mengacu pada skema Penundaan Kewajiban Pembayaran Utang (PKPU) yang dihomologasi pada 2014.",
+   "Kenaikan laba ini bukan berasal dari pertumbuhan pendapatan, melainkan dari pemangkasan beban. Pendapatan usaha BTEL pada semester pertama 2026 justru turun menjadi Rp47,83 miliar, dari Rp60,47 miliar pada periode sama tahun lalu. Namun beban karyawan dipangkas tajam dari Rp14,26 miliar menjadi hanya Rp1,14 miliar, sehingga laba usaha tetap naik menjadi Rp10,21 miliar dari Rp8,95 miliar. Arus kas dari aktivitas operasi juga berbalik positif Rp1,24 miliar, dari sebelumnya minus Rp1,00 miliar pada semester pertama 2025.",
+   "Laporan keuangan tahunan 2025 BTEL yang diaudit Heliantono & Rekan memberi opini wajar dengan pengecualian sekaligus meragukan kelangsungan usaha perusahaan, karena BTEL dinilai belum mengakui secara memadai liabilitas Pajak Penghasilan Pasal 26 atas bunga utang wesel senior kepada Bakrie Telecom Pte. Ltd. Laporan interim semester pertama 2026 ini, seperti laporan kuartal pertama sebelumnya, tidak diaudit sehingga tidak memuat pembaruan atas opini maupun status keraguan kelangsungan usaha tersebut.",
+   "Struktur anak usaha BTEL tidak berubah. PT Bakrie Connectivity, yang sudah tidak beroperasi, masih mencatat aset tersisa Rp37 juta, sementara PT Anugerah Andalan Investama, yang 99,8 persen sahamnya dimiliki BTEL, tetap aktif dengan aset Rp17,39 miliar."
   ],
   "fotoAdegan": "A telecommunications tower with cables and antennas standing in an empty lot under a cloudy afternoon sky in Jakarta.",
-  "takeaway": "Laporan ini netral bagi pemegang saham BTEL: laba Rp4,47 miliar pada kuartal pertama 2026 memang nyata, tapi besarnya hanya sepersekian persen dari defisiensi modal Rp5,97 triliun, sehingga terlalu kecil untuk disebut perbaikan fundamental. Pos yang paling relevan dipantau adalah ekuitas, yang menunjukkan seberapa jauh total utang BTEL melampaui total asetnya, dan likuiditas jangka pendek, yang mengukur apakah perusahaan punya cukup uang tunai dan aset cair untuk membayar kewajiban yang jatuh tempo dalam setahun. Di laporan ini liabilitas jangka pendek Rp824,69 miliar masih jauh melampaui aset lancar Rp53,88 miliar, dengan kas di tangan cuma Rp2,15 miliar, sehingga kemampuan bayar jangka pendek BTEL tetap rawan seret. Yang perlu dipantau berikutnya adalah apakah tren laba kuartalan ini berlanjut pada laporan interim selanjutnya, serta apakah auditor independen kembali mempertahankan opini wajar dengan pengecualian dan keraguan atas kelangsungan usaha BTEL saat laporan keuangan tahunan 2026 diterbitkan nanti.",
+  "takeaway": "Laporan ini tetap netral bagi pemegang saham BTEL: laba semester pertama Rp18,04 miliar dan kenaikan kas ke Rp3,15 miliar nyata, tapi besarannya masih jauh lebih kecil dari defisiensi modal Rp5,96 triliun, apalagi laba itu datang dari pemangkasan beban karyawan, bukan dari pendapatan yang justru turun. Pos yang paling relevan dipantau adalah ekuitas, yang mengukur seberapa jauh total utang BTEL melampaui total asetnya, dan likuiditas jangka pendek, yaitu kemampuan membayar kewajiban yang jatuh tempo dalam setahun memakai kas dan aset cair; di laporan ini liabilitas jangka pendek Rp824,36 miliar masih jauh melampaui aset lancar Rp60,08 miliar dengan kas di tangan hanya Rp3,15 miliar. Arus kas operasi yang berbalik positif Rp1,24 miliar patut dicatat sebagai perbaikan kecil, tapi laba per saham yang naik ke Rp0,49 dari Rp0,01 tetap harus dibaca hati-hati karena berasal dari basis yang sangat kecil. Yang perlu dipantau berikutnya adalah apakah pemangkasan beban karyawan ini mencerminkan penciutan operasi yang berkelanjutan, serta apakah opini auditor independen pada laporan keuangan tahunan 2026 nanti masih mempertahankan pengecualian dan keraguan atas kelangsungan usaha BTEL.",
   "sentimen": "netral",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan",
@@ -21967,9 +22008,15 @@ var ARTICLES = [
     "ringkas": "Defisiensi modal BTEL menyempit tipis ke Rp5,97 triliun pada Maret 2026 setelah laba Rp4,47 miliar, likuiditas jangka pendek tetap tertekan.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-bfe6a188-1368-435d-a9c3-5ee1277b846f-1/FinancialStatement-2026-I-BTEL.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   },
+   {
+    "tanggal": "2026-12-29T23:58:51",
+    "ringkas": "Laba BTEL semester I 2026 naik jadi Rp18,04 miliar dan kas naik ke Rp3,15 miliar, tapi defisiensi modal masih Rp5,96 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-6abb8433-5061-47ec-b828-801a16ba80f0-1/FinancialStatement-2026-II-BTEL.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
    }
   ],
-  "diperbarui": "2026-12-28T20:58:40"
+  "diperbarui": "2026-12-29T23:58:51"
  },
  {
   "slug": "winr-didenda-ojk-rp650-juta-transaksi-afiliasi-tak-dilaporkan",

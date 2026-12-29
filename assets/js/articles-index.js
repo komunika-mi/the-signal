@@ -5,6 +5,166 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "admg-gjtl-25-56-saham-dikoreksi-jadi-afiliasi-pengendali",
+  "category": "Aksi Korporasi",
+  "title": "ADMG: GJTL 25,56% Saham Dikoreksi Jadi [Afiliasi] Pengendali",
+  "deck": "ADMG mengoreksi laporan bulanan pemegang saham: GJTL, pemilik 994,15 juta saham (25,56%), kini dinyatakan sebagai afiliasi pengendali perseroan, bukan non-afiliasi seperti tercatat sebelumnya.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADMG",
+   "GJTL",
+   "afiliasi pengendali",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ADMG_E023A_fb475d17-81cc-45bc-985a-02ffe1044e41-20261229190349.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-rupsu-ptpp-29-desember-restrukturisasi-utang-hasil-30-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPO-RUPSu PTPP 29 Desember: [Restrukturisasi] Utang, Hasil 30 Des",
+  "deck": "PTPP gelar rapat pemegang obligasi dan sukuk di tengah restrukturisasi keuangan, menjelang jatuh tempo bunga dan bagi hasil Rp17 miliar pada 2 Januari 2027. Hasil rapat diumumkan 30 Desember.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "restrukturisasi utang",
+   "obligasi",
+   "sukuk mudharabah"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PTPP_E019_cfa57313-cc4d-45d6-be21-d1393a0b086c-20261229182539.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "divestasi-ppre-atas-51-saham-lma-tuntas-nilai-rp1-615-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi PPRE atas 51% Saham LMA [Tuntas], Nilai Rp1,615 Triliun",
+  "deck": "PPRE menjual seluruh 51% saham PT Lancarjaya Mandiri Abadi ke PT Lancarjaya Investama Abadi seharga Rp1,615 triliun untuk mengurangi tekanan utang bank dan leasing.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPRE",
+   "divestasi",
+   "transaksi material",
+   "PT Lancarjaya Mandiri Abadi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PPRE_E019_60e16aaa-153a-43ad-a256-bd32b6b1d738-20261229181231.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-lion-konversi-utang-spj-rp60-m-jadi-saham",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi LION: [Konversi] Utang SPJ Rp60 M Jadi Saham",
+  "deck": "LION mengonversi Rp60 miliar piutang dari anak usaha SPJ menjadi saham, sisa Rp12,67 miliar dilunasi tunai pada 29 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LION",
+   "transaksi afiliasi",
+   "SPJ",
+   "konversi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_LION_E025A_42d442fb-d655-40ae-813f-8de031642aaf-20261229180051.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "soss-serangan-siber-ganggu-sistem-data-pelanggan-berisiko-bocor",
+  "category": "Aksi Korporasi",
+  "title": "SOSS: [Serangan Siber] Ganggu Sistem, Data Pelanggan Berisiko Bocor",
+  "deck": "SOSS melaporkan serangan siber yang mengganggu sebagian sistem internal sejak 28 Desember 2026, dengan potensi keamanan data pelanggan ikut terganggu.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOSS",
+   "serangan siber",
+   "keamanan data",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SOSS_E019_25a679a4-49a1-4dd2-a207-f51ddb980557-20261229175823.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "eral-suntik-modal-rp89-9-miliar-ke-ebr-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ERAL Suntik Modal Rp89,9 Miliar ke EBR, Transaksi [Afiliasi]",
+  "deck": "ERAL menyuntik modal Rp89,9 miliar ke anak usahanya, PT Era Busana Retailindo, pada 28 Desember 2026 untuk mempertahankan porsi kepemilikannya di perusahaan ritel fashion itu.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAL",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "Era Busana Retailindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAL_E019_537b45b2-5905-427a-b4e3-5c0f23ffe8d9-20261229175131.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "eral-suntik-modal-rp99-9-miliar-ke-egi-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ERAL Suntik Modal Rp99,9 Miliar ke EGI, [Transaksi] Afiliasi",
+  "deck": "ERAL menambah penyertaan modal Rp99,9 miliar ke anak usaha PT Era Gaya Indonesia agar porsi kepemilikannya tetap terjaga, dibiayai dari kas internal.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAL",
+   "transaksi afiliasi",
+   "EGI",
+   "penyertaan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAL_E019_4cac193d-1935-4a4f-b390-3c8577b28e24-20261229175107.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akuisisi-aspi-rp35-miliar-gmp-ambil-alih-51-18-saham",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi ASPI Rp35 Miliar: GMP Ambil Alih [51,18%] Saham",
+  "deck": "PT GMP Group Investama membeli seluruh 349,99 juta saham ASPI milik PT Andalan Sakti Inti seharga Rp100 per saham lewat crossing di Pasar Negosiasi BEI, 29 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASPI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ASPI_E019_fad90457-4c33-4be6-b847-5450a85a3e1b-20261229174554.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "itmg-ibp-jual-plts-rp33-6-miliar-ke-tcm-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ITMG: IBP Jual PLTS Rp33,6 Miliar ke TCM [Transaksi Afiliasi]",
+  "deck": "Anak usaha ITMG, ITM Bhinneka Power, menjual pembangkit surya 2,2 MWp senilai Rp33,6 miliar ke sesama anak usaha, Trubaindo Coal Mining.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ITMG",
+   "transaksi afiliasi",
+   "anak usaha",
+   "energi terbarukan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ITMG_E025A_6bc8db85-1743-4976-9dc4-af0b2f9cac27-20261229173044.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "spin-off-syariah-asrm-ojk-beri-izin-usaha-ke-pas-28-des",
+  "category": "Aksi Korporasi",
+  "title": "[Spin-off] Syariah ASRM: OJK Beri Izin Usaha ke PAS, 28 Des",
+  "deck": "OJK menerbitkan izin usaha asuransi umum syariah untuk PT Asuransi Ramayana Syariah, hasil pemisahan unit syariah ASRM, efektif 28 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASRM",
+   "OJK",
+   "asuransi syariah",
+   "spin-off"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ASRM_E019_53f23883-62ef-4493-94a6-b6b0bd15eb61-20261229172948.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru",
   "category": "Bisnis",
   "title": "KPPU [Pantau] Kenaikan Harga Cabai di Medan Jelang Tahun Baru",
@@ -4179,15 +4339,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-tgra-ekuitas-turun-47-8-imbas-impairment-aset",
   "category": "Aksi Korporasi",
-  "title": "Public Expose TGRA: Ekuitas Turun 47,8% Imbas [Impairment] Aset",
-  "deck": "Laporan Public Expose tahunan TGRA menunjukkan ekuitas turun 47,8% menjadi Rp26,86 miliar akibat impairment aset proyek Rp17,79 miliar, sementara rugi periode berjalan naik jadi Rp25,29 miliar.",
+  "title": "RUPSLB TGRA 11 Januari 2027: [Private Placement] Rp210 Miliar",
+  "deck": "RUPSLB TGRA dijadwalkan 11 Januari 2027 membahas private placement Rp10 per saham senilai Rp210 miliar untuk melunasi utang bank dan direksi perseroan.",
   "date": "21 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "TGRA",
-   "Public Expose",
-   "impairment aset",
-   "suspensi saham"
+   "private placement",
+   "RUPSLB",
+   "public expose"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TGRA_E003_44a6052b-1c1e-4685-b9b2-9a42c4d96d23-20261221175122.pdf",
   "sourceLabel": "IDX"
@@ -6350,170 +6510,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484265-kementerian-lh-ungkap-indonesia-lampaui-target-pengolahan-limbah-pcbs-2026"
- },
- {
-  "slug": "adcp-akui-keterbukaan-informasi-shl-keliru-transaksi-material",
-  "category": "Aksi Korporasi",
-  "title": "ADCP Akui Keterbukaan Informasi SHL Keliru: [Transaksi Material]",
-  "deck": "ADCP mengakui keterbukaan informasi 10 Desember soal pinjaman Rp173 miliar dari ADHI keliru: nilainya ternyata setara 47,31% dari ekuitas, sehingga tergolong transaksi material.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADCP",
-   "shareholder loan",
-   "CGIF",
-   "transaksi material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADCP_E023A_9cb9ba03-c9bf-45ee-93bb-67c46d759d69-20261217204421.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-material-emas-rp1-72-triliun-bangun-pabrik-cil-pani",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Material EMAS Rp1,72 Triliun: [Bangun] Pabrik CIL Pani",
-  "deck": "EMAS melalui anak usaha PIN meneken kontrak konstruksi fasilitas pengolahan CIL di Tambang Pani senilai Rp1,72 triliun, setara 26,59% ekuitas, efektif 16 Desember 2026.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EMAS",
-   "Transaksi Material",
-   "Tambang Emas Pani",
-   "CIL"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_EMAS_E025B_2fda9ca9-92aa-45b0-97dc-bcacfa3c2bf9-20261217203958.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-adcp-22-des-rugi-bersih-q3-naik-ke-rp68-33-miliar",
-  "category": "Aksi Korporasi",
-  "title": "[Public Expose] ADCP 22 Des: Rugi Bersih Q3 Naik ke Rp68,33 Miliar",
-  "deck": "Materi Public Expose ADCP ungkap rugi bersih kuartal III 2026 melonjak ke Rp68,33 miliar akibat beban bunga obligasi; ekuitas turun 16,4%. Paparan publik digelar daring 22 Desember 2026.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADCP",
-   "Public Expose",
-   "Laporan Keuangan",
-   "Adhi Commuter Properti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADCP_E003_e0adb836-9d83-4e96-b880-e8bd258ff9ef-20261217203731.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t",
-  "category": "Energi",
-  "title": "Bahlil ke Jepang Kebut Investasi [Blok Masela] Rp364 T",
-  "deck": "Bahlil Lahadalia menemui manajemen INPEX di Jepang untuk mengebut investasi Blok Masela Rp364 triliun, langkah yang dinilai pengamat efektif mengurai kebuntuan proyek migas ini.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t.jpg",
-  "imageV": "mxrjwuml",
-  "tags": [
-   "Blok Masela",
-   "Bahlil Lahadalia",
-   "INPEX",
-   "Investasi Migas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484246-menteri-bahlil-kebut-investasi-blok-masela-rp364-triliun"
- },
- {
-  "slug": "anggota-dpr-dorong-dana-khusus-kepulauan-untuk-maluku",
-  "category": "Makroekonomi",
-  "title": "Anggota DPR Dorong [Dana Khusus] Kepulauan untuk Maluku",
-  "deck": "Anggota Banggar DPR Mercy Barends mendesak kebijakan fiskal baru, termasuk Dana Khusus Kepulauan, agar manfaat ekonomi menjangkau pulau-pulau kecil Maluku.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/anggota-dpr-dorong-dana-khusus-kepulauan-untuk-maluku.jpg",
-  "imageV": "mxrjwvcz",
-  "tags": [
-   "Maluku",
-   "DPR",
-   "kebijakan fiskal",
-   "nelayan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484244-dpr-soroti-ketimpangan-ekonomi-di-wilayah-kepulauan-maluku"
- },
- {
-  "slug": "presiden-prabowo-pastikan-stok-pangan-aman-jelang-nataru",
-  "category": "Makroekonomi",
-  "title": "Presiden Prabowo Pastikan Stok Pangan Aman Jelang [Nataru]",
-  "deck": "Pemerintah mempercepat bantuan beras ke 33,2 juta keluarga dan menjaga cadangan Bulog 4,36 juta ton demi stabilitas harga pangan jelang Natal dan Tahun Baru.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/presiden-prabowo-pastikan-stok-pangan-aman-jelang-nataru.jpg",
-  "imageV": "mxrjwvry",
-  "tags": [
-   "nataru",
-   "bantuan beras",
-   "stok pangan",
-   "bulog"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484237-presiden-prabowo-pastikan-nataru-tenang-dan-aman"
- },
- {
-  "slug": "sdra-jual-piutang-pensiun-rp3-9-triliun-ke-bank-jateng",
-  "category": "Aksi Korporasi",
-  "title": "SDRA [Jual] Piutang Pensiun Rp3,9 Triliun ke Bank Jateng",
-  "deck": "SDRA menjual portofolio kredit pensiun senilai Rp3,9 triliun ke Bank Jateng, transaksi material 35,04% dari ekuitas tanpa perlu persetujuan RUPS.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SDRA",
-   "transaksi material",
-   "Bank Jateng",
-   "kredit pensiun"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_SDRA_E025B_d753f284-a179-4e18-89e8-453f869f79df-20261217183542.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pkb-usul-negara-kuasai-70-persen-komoditas-strategis",
-  "category": "Makroekonomi",
-  "title": "PKB Usul Negara Kuasai [70] Persen Komoditas Strategis",
-  "deck": "Fraksi PKB mendorong RUU baru yang mewajibkan negara menguasai 70 persen pengelolaan komoditas strategis, sisanya untuk swasta.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/pkb-usul-negara-kuasai-70-persen-komoditas-strategis.jpg",
-  "imageV": "mxrjwwg7",
-  "tags": [
-   "RUU Komoditas Strategis",
-   "PKB",
-   "DPR",
-   "Danantara"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484238-pkb-dorong-ruu-komoditas-strategis-negara-harus-kuasai-70-persen"
- },
- {
-  "slug": "investasi-us-3-4-miliar-masuk-g20-rupiah-diklaim-undervalued",
-  "category": "Makroekonomi",
-  "title": "Investasi US$3,4 Miliar Masuk G20, Rupiah Diklaim [Undervalued]",
-  "deck": "Presiden Prabowo Subianto amankan investasi US$3,4 miliar di sela G20 Miami, sementara pemerintah klaim rupiah di Rp18.400 masih di bawah nilai fundamentalnya.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/investasi-us-3-4-miliar-masuk-g20-rupiah-diklaim-undervalued.jpg",
-  "imageV": "mxrjwwvw",
-  "tags": [
-   "investasi",
-   "rupiah",
-   "hilirisasi",
-   "G20 Miami"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484234-pemerintah-percepat-hilirisasi-untuk-perkuat-fundamental-rupiah"
- },
- {
-  "slug": "eraa-cdh-masuk-erablue-kepemilikan-10-rampung-kuartal-i-2027",
-  "category": "Aksi Korporasi",
-  "title": "ERAA: CDH Masuk Erablue, [Kepemilikan] 10% Rampung Kuartal I 2027",
-  "deck": "CDH Investments ambil hingga 10% saham Erablue lewat penerbitan saham baru, modal Erablue naik jadi Rp805,56 miliar, transaksi ditarget rampung kuartal I 2027.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ERAA",
-   "Erablue",
-   "CDH Investments",
-   "investasi strategis"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ERAA_E019_acabc9b2-ca02-4b72-8ac3-c3bde36d5e61-20261217181815.pdf",
-  "sourceLabel": "IDX"
  }
 ];

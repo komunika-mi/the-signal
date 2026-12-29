@@ -3,6 +3,330 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "admg-gjtl-25-56-saham-dikoreksi-jadi-afiliasi-pengendali",
+  "category": "Aksi Korporasi",
+  "title": "ADMG: GJTL 25,56% Saham Dikoreksi Jadi [Afiliasi] Pengendali",
+  "deck": "ADMG mengoreksi laporan bulanan pemegang saham: GJTL, pemilik 994,15 juta saham (25,56%), kini dinyatakan sebagai afiliasi pengendali perseroan, bukan non-afiliasi seperti tercatat sebelumnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T19:03:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ADMG_E023A_fb475d17-81cc-45bc-985a-02ffe1044e41-20261229190349.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADMG",
+  "tags": [
+   "ADMG",
+   "GJTL",
+   "afiliasi pengendali",
+   "pemegang saham"
+  ],
+  "body": [
+   "Polychem Indonesia Tbk (ADMG) mengoreksi status PT Gajah Tunggal Tbk (GJTL) dalam Laporan Bulanan Registrasi Pemegang Efek (LBRPE) periode November 2026, menyusul permintaan penjelasan dari Bursa Efek Indonesia tertanggal 23 Desember 2026. Dalam laporan sebelumnya, GJTL yang memegang 994.150.000 saham atau 25,56 persen dari total saham ADMG dicatat bukan sebagai afiliasi dari pengendali perseroan. Perseroan kini menyatakan klasifikasi itu keliru dan mengakui GJTL sebagai pihak yang terafiliasi dengan pengendali ADMG.",
+   "Keterkaitan ini muncul karena Gautama Hartarto menjabat Presiden Direktur ADMG sekaligus Komisaris GJTL, serta Michelle Liem Mei Fung tercatat sebagai pemilik manfaat di kedua perusahaan melalui Provestment Limited, pemegang 49,51 persen saham ADMG. Perseroan juga mengakui ada perbedaan data pemilik manfaat antara laporannya dengan situs Direktorat Jenderal Administrasi Hukum Umum (Ditjen AHU), yang justru mencantumkan nama berbeda yaitu Julius Wahyu Kalaij, Willem Mathias Natigor Kalaij, dan Truli Natascha Wilhelmina Kalaij. ADMG menegaskan Michelle Liem Mei Fung tetap sebagai pemilik manfaat akhir yang sah dan berjanji mengirim surat resmi ke Ditjen AHU untuk meminta klarifikasi serta pembaruan data.",
+   "Selain soal afiliasi, Bursa juga mempertanyakan empat perbedaan lain antara LBRPE Oktober dan November 2026. Jumlah saham free float turun dari 520.349.783 menjadi 520.199.783 setelah 150.000 saham yang berstatus sita atau blokir sejak akhir September 2026 dikeluarkan dari perhitungan. Nama Johan Setiawan yang masih tercantum sebagai Komisaris dalam LBRPE Oktober ternyata keliru, sebab masa jabatannya sudah berakhir sejak RUPS 2 Juni 2026. Kepemilikan Provestment Limited yang sebelumnya ditulis bulat 50 persen dikoreksi menjadi 49,51 persen sesuai data KSEI per 30 November 2026, dan jumlah pemegang saham dengan single investor identification (SID) berkurang 45 orang, dari 4.096 menjadi 4.051, yang menurut perseroan disebabkan migrasi sistem pencatatan."
+  ],
+  "fotoAdegan": "Workers inspecting spools of synthetic polyester yarn on an industrial textile production line, overhead fluorescent lighting",
+  "takeaway": "Laporan ini condong negatif bagi ADMG: isinya pengakuan resmi bahwa perseroan salah mengklasifikasikan status afiliasi GJTL selama dua bulan laporan berturut-turut, ditambah empat kekeliruan lain pada periode yang sama, yang menunjukkan lemahnya kontrol internal atas pelaporan kepemilikan saham, meski belum ada dampak finansial langsung yang disebutkan dalam dokumen. Yang disentuh bukan laba atau arus kas, melainkan status afiliasi pengendali, yaitu penentuan apakah dua perusahaan dianggap satu kelompok karena pemilik atau pengurusnya sama; status ini penting karena begitu GJTL resmi diakui sebagai afiliasi pengendali, transaksi antara ADMG dan GJTL ke depan wajib melalui pengungkapan dan penilaian tambahan sesuai aturan transaksi afiliasi. Koreksi kecil pada jumlah saham free float dan jumlah pemegang saham dalam laporan ini lebih soal akurasi administrasi ketimbang fundamental usaha. Yang perlu dipantau selanjutnya adalah apakah laporan bulanan berikutnya sudah konsisten mencantumkan status afiliasi GJTL dan kepemilikan Provestment Limited sebesar 49,51 persen, serta hasil surat klarifikasi yang akan dikirim perseroan ke Ditjen AHU soal data pemilik manfaat yang berbeda dari catatan Michelle Liem Mei Fung.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupo-rupsu-ptpp-29-desember-restrukturisasi-utang-hasil-30-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPO-RUPSu PTPP 29 Desember: [Restrukturisasi] Utang, Hasil 30 Des",
+  "deck": "PTPP gelar rapat pemegang obligasi dan sukuk di tengah restrukturisasi keuangan, menjelang jatuh tempo bunga dan bagi hasil Rp17 miliar pada 2 Januari 2027. Hasil rapat diumumkan 30 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T18:25:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PTPP_E019_cfa57313-cc4d-45d6-be21-d1393a0b086c-20261229182539.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPP",
+  "tags": [
+   "PTPP",
+   "restrukturisasi utang",
+   "obligasi",
+   "sukuk mudharabah"
+  ],
+  "body": [
+   "PT PP (Persero) Tbk (PTPP) mengungkapkan bahwa perusahaan sedang menjalankan proses restrukturisasi keuangan sebagai bagian dari upaya penyehatan kondisi keuangan dan menjaga keberlangsungan usahanya. Keterbukaan ini disampaikan menjelang jatuh tempo dua kewajiban pembayaran pada 2 Januari 2027, yaitu bunga Obligasi Berkelanjutan III PTPP Tahap I Tahun 2021 Seri B sebesar Rp14,7875 miliar dan bagi hasil Sukuk Mudharabah Berkelanjutan I PTPP Tahap I Tahun 2021 Seri B sebesar Rp2,275 miliar, sehingga total kewajiban yang jatuh tempo sekitar Rp17,06 miliar.",
+   "Untuk menyelesaikan kewajiban tersebut, PTPP telah menggelar Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk (RUPSu) pada 29 Desember 2026. Hasil kedua rapat itu akan disampaikan ke publik pada 30 Desember 2026 melalui pengumuman resmi sesuai ketentuan yang berlaku. Perseroan menyatakan akan terus berkoordinasi dengan wali amanat, pihak yang mewakili kepentingan pemegang obligasi dan sukuk dalam perjanjian perwaliamanatan, untuk menempuh langkah penyelesaian lebih lanjut, termasuk kemungkinan menggelar ulang RUPO dan RUPSu bila diperlukan guna memperoleh keputusan dari para pemegang obligasi dan sukuk.",
+   "Perseroan menegaskan komitmennya menyelesaikan kewajiban kepada pemegang obligasi dan sukuk melalui mekanisme sesuai perjanjian perwaliamanatan dan keputusan RUPO atau RUPSu, sembari tetap memperhatikan proses restrukturisasi keuangan yang sedang berjalan. Surat keterbukaan ini ditandatangani oleh Joko Raharjo mewakili manajemen PTPP."
+  ],
+  "fotoAdegan": "Construction workers on a high-rise building site in Jakarta, tower cranes against an overcast sky, scaffolding in foreground",
+  "takeaway": "Laporan ini condong negatif bagi PTPP, sebab di balik judul resminya yang menyebut 'kesiapan pembayaran', isinya justru mengungkap bahwa pelunasan bunga obligasi dan bagi hasil sukuk yang jatuh tempo 2 Januari 2027 belum dipastikan berjalan normal dan sedang dirundingkan ulang lewat rapat pemegang obligasi serta sukuk. Yang tersentuh adalah arus kas, yakni kemampuan perusahaan membayar kewajiban jangka pendek dengan uang tunai yang tersedia, dan beban bunga, yakni biaya rutin yang harus dibayar atas utang obligasi dan sukuknya; keduanya jadi perhatian karena kebutuhan merestrukturisasi kewajiban yang nilainya relatif kecil, sekitar Rp17 miliar, bisa menandakan tekanan likuiditas yang lebih luas pada perusahaan konstruksi pelat merah ini. Yang perlu dipantau berikutnya adalah hasil RUPO dan RUPSu yang dijanjikan terbit 30 Desember 2026, serta apakah pembayaran benar terealisasi pada tanggal jatuh tempo 2 Januari 2027 atau justru disepakati untuk dijadwalkan ulang.",
+  "sentimen": "negatif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Kesiapan Perusahaan untuk Pembayaran Bunga Obligasi Berkelanjutan dan Bagi Hasil Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "RUPO dan RUPSu PTPP diselenggarakan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Hasil RUPO dan RUPSu diumumkan ke publik"
+   },
+   {
+    "tanggal": "2027-01-02",
+    "acara": "Jatuh tempo bunga obligasi dan bagi hasil sukuk"
+   }
+  ]
+ },
+ {
+  "slug": "divestasi-ppre-atas-51-saham-lma-tuntas-nilai-rp1-615-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi PPRE atas 51% Saham LMA [Tuntas], Nilai Rp1,615 Triliun",
+  "deck": "PPRE menjual seluruh 51% saham PT Lancarjaya Mandiri Abadi ke PT Lancarjaya Investama Abadi seharga Rp1,615 triliun untuk mengurangi tekanan utang bank dan leasing.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T18:12:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PPRE_E019_60e16aaa-153a-43ad-a256-bd32b6b1d738-20261229181231.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRE",
+  "tags": [
+   "PPRE",
+   "divestasi",
+   "transaksi material",
+   "PT Lancarjaya Mandiri Abadi"
+  ],
+  "body": [
+   "PT PP Presisi Tbk (PPRE) pada 29 Desember 2026 menjual seluruh kepemilikannya di PT Lancarjaya Mandiri Abadi (PT LMA), setara 51 persen saham, kepada PT Lancarjaya Investama Abadi (PT LIA). Transaksi ini dituangkan dalam Akta Pengambilalihan Nomor 17 tanggal 29 Desember 2026 yang ditandatangani kedua pihak, dengan nilai keseluruhan transaksi sebesar Rp1,615 triliun.",
+   "Perseroan menyatakan transaksi ini masuk kategori Transaksi Material sesuai Peraturan OJK No. 17/POJK.04/2020, sehingga sejumlah syarat sudah dipenuhi sebelum penjualan dieksekusi: penunjukan penilai independen untuk menentukan nilai wajar transaksi, keterbukaan informasi yang disampaikan bersamaan dengan pengumuman RUPS pada 18 Mei 2026, penyampaian dokumen pendukung termasuk kajian fairness opinion dan laporan proforma keuangan kepada OJK, serta persetujuan dari Rapat Umum Pemegang Saham Independen yang digelar 24 Juni 2026. PPRE juga menegaskan PT LIA bukan pihak terafiliasi dan transaksi ini bukan transaksi benturan kepentingan sesuai POJK No. 42/POJK.04/2020. Hasil pelaksanaan transaksi akan dilaporkan dalam laporan tahunan berjalan Perseroan.",
+   "Perseroan menjelaskan tujuan utama divestasi ini adalah mengurangi tekanan arus kas dan beban keuangan akibat pembayaran utang bank dan leasing, sekaligus menjaga kelancaran proyek yang sedang dan akan dikerjakan. Berdasarkan ringkasan laporan reviu Kantor Akuntan Publik Hertanto, Grace, Karunawan tertanggal 5 Mei 2026 atas posisi keuangan proforma per 31 Desember 2025, nilai aset dan ekuitas Perseroan memang mengalami penyesuaian akibat pelepasan saham ini. Namun, dana hasil penjualan yang dipakai melunasi sebagian pokok utang bank, menurut Perseroan, akan menurunkan beban bunga dan berpotensi menaikkan laba bersih."
+  ],
+  "fotoAdegan": "Workers inspecting heavy mining excavators and dump trucks at a dusty open-pit mine site in Kalimantan, overcast sky",
+  "takeaway": "Laporan ini condong positif bagi PPRE karena transaksi mendatangkan dana segar Rp1,615 triliun dari penjualan 51 persen saham di PT LMA, yang menurut perseroan dipakai melunasi sebagian pokok utang bank dan leasing. Pos yang tersentuh adalah aset dan ekuitas perseroan, yang menurut laporan reviu akuntan publik ikut turun karena asetnya dilepas, sementara beban bunga diperkirakan berkurang karena sebagian utang bank lunas, yang pada gilirannya bisa menaikkan laba bersih karena ongkos pinjaman jadi lebih ringan. Perlu dicatat, alasan transaksi ini sendiri, yakni mengurangi tekanan arus kas dan beban keuangan akibat cicilan utang bank dan leasing, menunjukkan bahwa perseroan memang sedang menghadapi tekanan likuiditas sebelum transaksi ini berjalan. Yang perlu dipantau selanjutnya adalah laporan tahunan berjalan Perseroan, karena di situlah PPRE berjanji melaporkan hasil pelaksanaan transaksi secara lebih rinci, termasuk dampak nyatanya pada arus kas dan utang.",
+  "sentimen": "positif",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pelaksanaan Divestasi Saham PTLancarjaya Mandiri Abadi (“PT LMA”)oleh Perseroan"
+ },
+ {
+  "slug": "transaksi-afiliasi-lion-konversi-utang-spj-rp60-m-jadi-saham",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi LION: [Konversi] Utang SPJ Rp60 M Jadi Saham",
+  "deck": "LION mengonversi Rp60 miliar piutang dari anak usaha SPJ menjadi saham, sisa Rp12,67 miliar dilunasi tunai pada 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T18:00:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_LION_E025A_42d442fb-d655-40ae-813f-8de031642aaf-20261229180051.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LION",
+  "tags": [
+   "LION",
+   "transaksi afiliasi",
+   "SPJ",
+   "konversi utang"
+  ],
+  "body": [
+   "Lion Metal Works Tbk (LION) menyampaikan keterbukaan informasi transaksi afiliasi dengan anak usahanya, PT Singa Purwakarta Jaya (SPJ), terkait penyelesaian dana talangan yang selama ini diberikan tanpa bunga dan tanpa jaminan. Per tanggal transaksi 23 Desember 2026, sisa outstanding pinjaman itu tercatat Rp72.674.543.171. Dari jumlah itu, Rp60 miliar dikonversi menjadi 60.000 lembar saham baru SPJ dengan nilai nominal Rp1 juta per lembar, sehingga modal ditempatkan dan disetor SPJ naik dari Rp60 miliar menjadi Rp120 miliar. Sisanya, Rp12.674.543.171, dibayar tunai pada 29 Desember 2026, tanggal yang sama dengan terbitnya dokumen ini.",
+   "Dana talangan ini awalnya diberikan LION kepada SPJ sebesar Rp35 miliar pada 22 November 2023, lalu diperbesar melalui amendemen perjanjian pada 29 Agustus 2025 menjadi total Rp85 miliar. Dengan pelunasan dan konversi ini, kedua perjanjian dana talangan tersebut dinyatakan berakhir dan tidak berlaku lagi. Setelah transaksi, kepemilikan LION di SPJ naik tipis dari 99,998% menjadi 99,999% atau 119.999 dari 120.000 saham, sementara pemegang saham minoritas SPJ, Ir. Nanik D. Tinawati, tetap memegang 1 lembar saham.",
+   "Nilai transaksi Rp60 miliar setara 12,71% dari ekuitas LION berdasarkan laporan keuangan audit 2025 sebesar Rp472.113.302.958, di bawah ambang 20% sehingga tidak masuk kategori transaksi material menurut POJK 17/2020. Karena SPJ adalah perusahaan terkendali yang sahamnya dimiliki LION di atas 99%, transaksi ini dikecualikan dari kewajiban memakai penilai independen (KJPP) sesuai POJK 42/2020, dan manajemen sendiri yang menyatakan transaksi ini wajar. Status afiliasi transaksi ini juga didasari kesamaan direksi, yaitu Tjoe Tjoe Peng/Lawer Supendi dan Ir. H. Krisant Sophiaan MSc yang menjabat direktur baik di LION maupun di SPJ."
+  ],
+  "fotoAdegan": "Workers fabricating steel office cabinets on an industrial factory floor, sparks from welding, warm morning light",
+  "takeaway": "Transaksi ini netral bagi pemegang saham LION, karena SPJ sudah dikonsolidasikan sebagai anak usaha yang dimiliki hampir 100%, sehingga mengubah piutang jadi modal setor hanya memindahkan pos di dalam neraca satu kelompok usaha, bukan membawa kas atau laba baru masuk ke grup. Yang tersentuh adalah piutang afiliasi dan investasi pada entitas anak: pinjaman tanpa bunga dan tanpa jaminan yang berisiko macet kini sebagian, Rp60 miliar, berubah jadi penyertaan modal di SPJ, dan sebagian lagi, Rp12,67 miliar, sudah diterima tunai, sehingga pada laporan keuangan induk saja risiko piutang itu berkurang. Hak suara LION di SPJ nyaris tidak berubah, dari 99,998% jadi 99,999%, sehingga tidak ada pergeseran kendali. Yang perlu dipantau berikutnya adalah kebutuhan dana SPJ ke depan, mengingat fasilitas dana talangan ini sudah membengkak dari Rp35 miliar saat diberikan pada 2023 menjadi Rp85 miliar lewat amendemen 2025, sebelum akhirnya dilunasi dan dikonversi pada akhir Desember 2026 ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "RUPSLB SPJ menyetujui konversi utang menjadi modal disetor"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pelunasan tunai sisa pinjaman Rp12,67 miliar oleh SPJ ke LION"
+   }
+  ]
+ },
+ {
+  "slug": "soss-serangan-siber-ganggu-sistem-data-pelanggan-berisiko-bocor",
+  "category": "Aksi Korporasi",
+  "title": "SOSS: [Serangan Siber] Ganggu Sistem, Data Pelanggan Berisiko Bocor",
+  "deck": "SOSS melaporkan serangan siber yang mengganggu sebagian sistem internal sejak 28 Desember 2026, dengan potensi keamanan data pelanggan ikut terganggu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:58:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SOSS_E019_25a679a4-49a1-4dd2-a207-f51ddb980557-20261229175823.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOSS",
+  "tags": [
+   "SOSS",
+   "serangan siber",
+   "keamanan data",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT ALSOK Indonesia Services Tbk (SOSS), perusahaan penyedia jasa alih daya untuk keamanan, kebersihan, sumber daya manusia, dan manajemen parkir, mengumumkan bahwa pada 28 Desember 2026 pihaknya mendeteksi anomali pada sebagian sistem internal. Perusahaan menyatakan anomali itu disebabkan oleh serangan siber dari pihak eksternal, dan ada kemungkinan keamanan informasi pelanggan ikut terganggu.",
+   "Sebagai respons, manajemen membentuk tim khusus penanganan insiden dan melibatkan tenaga ahli eksternal untuk menyelidiki cakupan dampak serangan, termasuk memastikan apakah ada data yang benar-benar bocor, sekaligus memulihkan sistem yang terdampak. Laporan ini disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia berdasarkan kewajiban keterbukaan Pasal 52 Peraturan OJK Nomor 45 Tahun 2024 dan Peraturan BEI Nomor I-E.",
+   "Dalam suratnya yang ditandatangani oleh Yoshinobu Nagao, manajemen menyatakan bahwa berdasarkan penilaian hingga tanggal surat, gangguan tersebut belum menimbulkan dampak material terhadap operasional perusahaan. Layanan kepada pelanggan disebut tetap berjalan normal, dan perusahaan menyampaikan permintaan maaf kepada seluruh pihak yang terdampak atas insiden ini sambil menegaskan bahwa penilaian dampak akan terus diperbarui seiring investigasi dan pemulihan berlangsung."
+  ],
+  "fotoAdegan": "Technician inspecting server racks in a dim data center corridor, blinking status lights, tangled cables, blurred monitors in the background",
+  "takeaway": "Laporan ini condong negatif bagi SOSS karena memuat potensi kebocoran data pelanggan akibat serangan siber, risiko reputasi yang cukup sensitif bagi perusahaan yang bisnis intinya justru jasa keamanan. Yang tersentuh dari insiden ini bukan angka laporan keuangan secara langsung, melainkan potensi beban biaya pemulihan sistem, kemungkinan klaim dari pelanggan jika data mereka benar bocor, dan reputasi bisnis yang bisa memengaruhi arus pendapatan jasa ke depan. Perusahaan sendiri menyatakan belum ada dampak material dan operasional tetap normal, tapi penilaian itu disampaikan saat investigasi masih berjalan sehingga bisa berubah. Yang perlu dipantau selanjutnya adalah hasil investigasi tim ahli eksternal soal cakupan data yang benar-benar terdampak, serta apakah muncul keterbukaan informasi susulan ke OJK dan BEI jika ditemukan dampak material baru.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Gangguan Sistem akibat Serangan Siber"
+ },
+ {
+  "slug": "eral-suntik-modal-rp89-9-miliar-ke-ebr-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ERAL Suntik Modal Rp89,9 Miliar ke EBR, Transaksi [Afiliasi]",
+  "deck": "ERAL menyuntik modal Rp89,9 miliar ke anak usahanya, PT Era Busana Retailindo, pada 28 Desember 2026 untuk mempertahankan porsi kepemilikannya di perusahaan ritel fashion itu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:51:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAL_E019_537b45b2-5905-427a-b4e3-5c0f23ffe8d9-20261229175131.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAL",
+  "tags": [
+   "ERAL",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "Era Busana Retailindo"
+  ],
+  "body": [
+   "PT Sinar Eka Selaras Tbk (ERAL) menambah penyertaan modal ke anak usahanya, PT Era Busana Retailindo (EBR), senilai Rp89,9 miliar. Transaksi ini tercatat dalam akta notaris Fandi Aryana, S.H., M.Kn. tertanggal 28 Desember 2026, yang menaikkan modal dasar EBR dari Rp150 juta menjadi Rp360 miliar dan modal ditempatkan serta disetor dari Rp100 juta menjadi Rp90 miliar. Dari penambahan 89.900 lembar saham baru EBR dengan nilai nominal Rp1 juta per lembar, seluruhnya diambil oleh ERAL menggunakan kas internal perusahaan.",
+   "Dengan setoran ini, porsi kepemilikan ERAL di EBR naik dari 99 persen (99 lembar saham) menjadi 99,999 persen (89.999 lembar saham dari total 90.000 lembar). Sebaliknya, porsi PT Erajaya Swasembada Tbk, pemegang saham lain di EBR sekaligus pengendali ERAL dengan kepemilikan 80 persen, tergerus dari 1 persen menjadi hanya 0,001 persen karena tidak ikut menambah modal. ERAL menyebut transaksi ini sebagai transaksi afiliasi yang wajib dilaporkan ke OJK sesuai Pasal 6 ayat 2 POJK 42/2020, karena EBR adalah perusahaan terafiliasi ERAL.",
+   "EBR merupakan perusahaan yang bergerak di bidang ritel pakaian dan kebutuhan fashion lainnya, didirikan pada Oktober 2025. Dalam keterbukaan informasi ini, ERAL menyatakan tidak ada dampak material terhadap kegiatan operasional, aspek hukum, maupun kondisi keuangan perusahaan akibat transaksi penyertaan modal tersebut."
+  ],
+  "fotoAdegan": "Store staff arranging folded clothing on shelves inside a busy fashion retail outlet in Indonesia, afternoon light",
+  "takeaway": "Transaksi ini netral bagi ERAL karena dana Rp89,9 miliar yang disetor cuma berpindah dari kas induk ke ekuitas anak usaha yang sahamnya hampir seluruhnya memang sudah dimiliki ERAL sendiri, jadi secara konsolidasi tidak ada nilai yang hilang atau bertambah dari luar grup. Yang tersentuh adalah pos kas dan ekuitas: kas ERAL berkurang Rp89,9 miliar tapi nilai penyertaannya di EBR naik dengan jumlah yang sama, sementara porsi pemegang saham lain di EBR, PT Erajaya Swasembada, tergerus dari 1 persen jadi 0,001 persen karena tidak ikut menambah modal. Erajaya sendiri adalah pengendali ERAL dengan kepemilikan 80 persen, jadi dilusi kecil ini terjadi antar pihak yang sama-sama berada dalam satu grup usaha, bukan pelepasan kepemilikan ke pihak luar. Yang perlu dipantau selanjutnya adalah untuk apa modal besar ini dipakai oleh EBR, misalnya ekspansi gerai ritel fashion atau sekadar penguatan struktur modal, karena dokumen keterbukaan ini tidak merinci rencana penggunaan dananya lebih lanjut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi Transaksi Afiliasi atas Penyertaan Modal pada Entitas Anak Usaha PT Era Busana Retailindo"
+ },
+ {
+  "slug": "eral-suntik-modal-rp99-9-miliar-ke-egi-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ERAL Suntik Modal Rp99,9 Miliar ke EGI, [Transaksi] Afiliasi",
+  "deck": "ERAL menambah penyertaan modal Rp99,9 miliar ke anak usaha PT Era Gaya Indonesia agar porsi kepemilikannya tetap terjaga, dibiayai dari kas internal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:51:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ERAL_E019_4cac193d-1935-4a4f-b390-3c8577b28e24-20261229175107.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAL",
+  "tags": [
+   "ERAL",
+   "transaksi afiliasi",
+   "EGI",
+   "penyertaan modal"
+  ],
+  "body": [
+   "PT Sinar Eka Selaras Tbk (ERAL) melaporkan transaksi afiliasi berupa penyertaan modal tambahan ke anak usahanya, PT Era Gaya Indonesia (EGI), senilai Rp99,9 miliar. Berdasarkan Akta Pernyataan Keputusan Para Pemegang Saham EGI No. 11 tanggal 28 Desember 2026 yang dibuat di hadapan notaris Fandi Aryana dan telah disahkan Kementerian Hukum pada tanggal yang sama, modal ditempatkan dan disetor EGI naik dari Rp263,8 miliar menjadi Rp363,7 miliar.",
+   "Kenaikan modal itu berasal dari penerbitan 1.998.000 lembar saham baru EGI dengan nilai nominal Rp50.000 per lembar, yang seluruhnya diambil oleh ERAL menggunakan kas internal perusahaan. Dengan setoran ini, porsi kepemilikan ERAL di EGI nyaris tidak berubah, dari 5.275.999 lembar atau 99,99998 persen sebelum transaksi menjadi 7.273.999 lembar atau 99,99999 persen setelah transaksi. Satu-satunya pemegang saham lain, Budiarto Halim, tetap memegang satu lembar saham simbolis baik sebelum maupun sesudah transaksi.",
+   "ERAL menyatakan transaksi ini semata-mata untuk mempertahankan kepemilikannya di EGI dan tidak membawa dampak material terhadap kegiatan operasional, hukum, maupun kondisi keuangan perseroan. EGI sendiri bergerak di bidang perdagangan eceran pakaian dan kebutuhan fashion lainnya di Indonesia. Pelaporan ini dilakukan ERAL untuk memenuhi Pasal 6 ayat 2 POJK No. 42/2020 tentang Transaksi Afiliasi, karena EGI merupakan perusahaan terafiliasi dengan kepemilikan langsung ERAL."
+  ],
+  "fotoAdegan": "Workers arranging clothing racks and folded apparel boxes inside a bright retail warehouse in Jakarta",
+  "takeaway": "Laporan ini netral bagi ERAL karena penyertaan modal ke EGI hanya memindahkan kas dari induk ke ekuitas anak usaha yang sahamnya memang sudah hampir seluruhnya dipegang ERAL, sehingga porsi kepemilikan efektif nyaris tidak bergeser dan pemegang saham minoritas tetap memegang satu lembar saham simbolis. Yang tersentuh di sini adalah kas internal ERAL yang berkurang Rp99,9 miliar dan ekuitas EGI yang bertambah dengan jumlah yang sama, bukan laba atau utang, sehingga secara konsolidasi tidak langsung mengubah kinerja operasional ERAL. Ini adalah penyertaan modal kedua yang diumumkan ERAL dalam pekan yang sama setelah suntikan Rp89,9 miliar ke anak usaha EBR, sehingga total kas yang dikeluarkan ERAL ke dua anak usaha dalam waktu berdekatan mencapai sekitar Rp189,8 miliar. Yang perlu dipantau adalah apakah pola suntikan modal beruntun ini berlanjut ke anak usaha lain ERAL dan bagaimana dampaknya terhadap posisi kas konsolidasi di laporan keuangan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi Transaksi Afiliasi atas Penyertaan Modal pada Entitas Anak Usaha Perseroan PT Era Gaya Indonesia"
+ },
+ {
+  "slug": "akuisisi-aspi-rp35-miliar-gmp-ambil-alih-51-18-saham",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi ASPI Rp35 Miliar: GMP Ambil Alih [51,18%] Saham",
+  "deck": "PT GMP Group Investama membeli seluruh 349,99 juta saham ASPI milik PT Andalan Sakti Inti seharga Rp100 per saham lewat crossing di Pasar Negosiasi BEI, 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:45:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ASPI_E019_fad90457-4c33-4be6-b847-5450a85a3e1b-20261229174554.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASPI",
+  "tags": [
+   "ASPI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "body": [
+   "PT Andalan Sakti Inti (ASI) melepas seluruh kepemilikannya di PT Andalan Sakti Primaindo Tbk (ASPI) kepada PT GMP Group Investama (GMP). Penjualan ini mencakup 349.995.000 saham atau 51,18 persen dari total saham ASPI yang beredar, yakni seluruh saham yang selama ini dipegang ASI di perusahaan real estat tersebut. Transaksi dilaksanakan lewat mekanisme crossing di Pasar Negosiasi Bursa Efek Indonesia pada 29 Desember 2026, dengan harga Rp100 per saham atau total Rp34,99 miliar, dan diselesaikan dengan skema T+1, yaitu sehari setelah transaksi berlangsung.",
+   "Transaksi ini merupakan kelanjutan dari rencana pengambilalihan yang negosiasinya sudah diumumkan sejak 10 Juli 2026. Dengan beralihnya mayoritas saham ini, GMP menjadi pengendali baru ASPI menggantikan ASI. Sesuai Peraturan OJK No.9/POJK.04/2018 tentang Pengambilalihan Perusahaan Terbuka, GMP berkewajiban melakukan penawaran tender wajib kepada pemegang saham publik ASPI lainnya menyusul perubahan pengendalian ini. Perseroan juga menyebut kreditor atau pihak berkepentingan yang keberatan atas rencana pengambilalihan dapat mengajukan keberatan tertulis dalam waktu 14 hari kalender sejak tanggal pengumuman.",
+   "Dalam laporannya ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia, manajemen ASPI yang diteken Direktur Utama Suwandi Notopradono menyatakan transaksi ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Construction workers surveying a housing development site with cranes and unfinished buildings, late afternoon light in Jakarta.",
+  "takeaway": "Laporan ini kami nilai netral bagi fundamental ASPI, sebab yang berpindah tangan adalah kepemilikan dan kendali perusahaan, bukan kondisi bisnisnya, dan perseroan sendiri menegaskan tidak ada dampak material terhadap operasional maupun keuangan. Yang tersentuh di sini adalah hak suara atau kendali perusahaan, bukan jumlah saham beredar atau ekuitas, karena ini jual beli antar pemegang saham lama dan baru, bukan penerbitan saham baru, sehingga laba per saham investor publik tidak otomatis terdilusi. Yang perlu dipantau berikutnya adalah pelaksanaan penawaran tender wajib oleh GMP kepada pemegang saham publik ASPI lainnya sesuai POJK 9/2018, karena dari situ pemegang saham minoritas akan tahu harga dan jangka waktu untuk memilih ikut menjual sahamnya atau tetap bertahan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material"
+ },
+ {
+  "slug": "itmg-ibp-jual-plts-rp33-6-miliar-ke-tcm-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ITMG: IBP Jual PLTS Rp33,6 Miliar ke TCM [Transaksi Afiliasi]",
+  "deck": "Anak usaha ITMG, ITM Bhinneka Power, menjual pembangkit surya 2,2 MWp senilai Rp33,6 miliar ke sesama anak usaha, Trubaindo Coal Mining.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:30:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ITMG_E025A_6bc8db85-1743-4976-9dc4-af0b2f9cac27-20261229173044.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ITMG",
+  "tags": [
+   "ITMG",
+   "transaksi afiliasi",
+   "anak usaha",
+   "energi terbarukan"
+  ],
+  "body": [
+   "PT Indo Tambangraya Megah Tbk (ITMG) melaporkan transaksi afiliasi antara dua anak usahanya. Pada 24 Desember 2026, PT ITM Bhinneka Power (IBP) menjual satu rangkaian pembangkit listrik tenaga surya berkapasitas 2,2 megawatt-peak yang terdiri dari 80 unit aset kepada PT Trubaindo Coal Mining (TCM) senilai Rp33,6 miliar, belum termasuk PPN. Pembangkit yang sudah beroperasi ini berlokasi di Camp Bunyut, Kecamatan Melak, Kabupaten Kutai Barat, Kalimantan Timur, dan dipakai untuk memasok listrik ke kegiatan operasional tambang batu bara TCM, menggantikan sebagian pemakaian solar diesel.",
+   "ITMG mengendalikan kedua pihak, dengan kepemilikan langsung 70 persen di IBP dan 99,99 persen di TCM, sehingga keduanya tergolong transaksi afiliasi meski tidak mengandung benturan kepentingan. Sejumlah nama menjabat di kedua perusahaan sekaligus, antara lain Niwat Boonyad sebagai Direktur Utama IBP dan Direktur ITMG, serta Fredi Chandra sebagai Komisaris Utama TCM dan Komisaris ITMG. Berdasarkan Perjanjian Jual Beli Aset No. 001/E-CTR/IBP/2026, TCM wajib membayar seluruh nilai transaksi sekaligus dari kas internalnya paling lambat 30 hari kalender sejak tanggal transaksi, yaitu pada atau sebelum 23 Januari 2027, sementara hak kepemilikan dan risiko atas aset sudah beralih sejak 24 Desember 2026.",
+   "Penilai independen KJPP Putri Anugrah & Rekan menetapkan nilai pasar aset per 30 September 2026 sebesar Rp33,6 miliar, setara US$1,87 juta memakai kurs tengah Bank Indonesia Rp17.998 per dolar AS, dan menyimpulkan nilai transaksi itu sejalan dengan hasil penilaian. Dalam laporan pendapat kewajaran terpisah tanggal 23 Desember 2026, penilai yang sama menyatakan transaksi ini wajar dan tidak berdampak signifikan terhadap kinerja keuangan konsolidasian ITMG. ITMG juga menegaskan transaksi ini tidak termasuk transaksi material menurut aturan OJK soal transaksi material dan perubahan kegiatan usaha."
+  ],
+  "fotoAdegan": "Solar panels arrayed on cleared ground beside heavy mining equipment at a tropical Kalimantan coal site, workers inspecting panels under overcast sky",
+  "takeaway": "Transaksi ini netral bagi ITMG karena sifatnya cuma memindahkan aset dari satu anak usaha, IBP, ke anak usaha lain, TCM, bukan transaksi dengan pihak luar grup, dan penilai independennya sendiri menyatakan tidak ada dampak signifikan ke kinerja keuangan gabungan ITMG. Yang tersentuh adalah arus kas TCM, yang harus mengeluarkan Rp33,6 miliar dari kas internalnya untuk membayar IBP, serta pos aset tetap di pembukuan kedua anak usaha, bukan ekuitas atau laba per saham ITMG di tingkat grup, karena nilainya kecil dibanding skala bisnis tambang batu bara Perseroan dan memang sudah dinyatakan tidak material. Yang perlu dipantau berikutnya adalah tenggat pembayaran TCM kepada IBP paling lambat 23 Januari 2027, karena itu menandai tuntasnya seluruh rangkaian transaksi ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-24",
+    "acara": "Serah terima aset PLTS dari IBP ke TCM efektif"
+   },
+   {
+    "tanggal": "2027-01-23",
+    "acara": "Tenggat akhir pembayaran TCM kepada IBP"
+   }
+  ]
+ },
+ {
+  "slug": "spin-off-syariah-asrm-ojk-beri-izin-usaha-ke-pas-28-des",
+  "category": "Aksi Korporasi",
+  "title": "[Spin-off] Syariah ASRM: OJK Beri Izin Usaha ke PAS, 28 Des",
+  "deck": "OJK menerbitkan izin usaha asuransi umum syariah untuk PT Asuransi Ramayana Syariah, hasil pemisahan unit syariah ASRM, efektif 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T17:29:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_ASRM_E019_53f23883-62ef-4493-94a6-b6b0bd15eb61-20261229172948.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASRM",
+  "tags": [
+   "ASRM",
+   "OJK",
+   "asuransi syariah",
+   "spin-off"
+  ],
+  "body": [
+   "Otoritas Jasa Keuangan menerbitkan Keputusan Anggota Dewan Komisioner Nomor KEP-127/D.05/2026 tertanggal 28 Desember 2026 yang memberikan izin usaha di bidang asuransi umum dengan prinsip syariah kepada PT Asuransi Ramayana Syariah (PAS). PAS adalah entitas baru yang dibentuk dari pemisahan Unit Usaha Syariah (UUS) milik Asuransi Ramayana Tbk (ASRM), sebagaimana diwajibkan Undang-Undang Nomor 40 Tahun 2014 tentang Perasuransian. Keterbukaan informasi ini disampaikan ASRM ke OJK dan Bursa Efek Indonesia pada 29 Desember 2026, ditandatangani oleh Direktur ASRM Andi Primadi.",
+   "Dengan izin ini, seluruh kegiatan usaha, operasional, kantor cabang, serta aset dan liabilitas yang selama ini tercatat di neraca UUS akan beralih karena hukum kepada PAS, paling lambat tiga bulan sejak izin usaha diberikan atau sekitar akhir Maret 2027. ASRM juga akan mengajukan permohonan persetujuan pengalihan seluruh portofolio kepesertaan syariah ke PAS paling lambat 10 hari kerja sejak 28 Desember 2026. Setelah pengalihan portofolio disetujui dan rampung, izin usaha UUS milik ASRM akan dicabut dan perseroan tidak lagi diperbolehkan menjalankan bisnis asuransi syariah. Sebagai konsekuensinya, ASRM berencana mengubah Anggaran Dasar dengan menghapus kegiatan usaha asuransi umum syariah berkode KBLI 65122.",
+   "ASRM menegaskan pemisahan ini tidak berdampak pada kondisi keuangan perseroan, karena penyertaan modal ke PAS bersumber dari modal ASRM sendiri, bukan dari pinjaman atau penerbitan saham baru. Keputusan OJK juga mencatat bahwa PAS telah berkomitmen memenuhi ketentuan ekuitas minimum bagi perusahaan asuransi syariah sesuai Pasal 56 POJK Nomor 23 Tahun 2023, secara bertahap paling lambat 31 Desember 2026 untuk tahap pertama dan 31 Desember 2028 untuk tahap kedua, sebagaimana dituangkan dalam Laporan Rencana Bisnis Pemisahan Unit Usaha Syariah Tahun 2026."
+  ],
+  "fotoAdegan": "Office employees sorting stacks of binders into separate shelves in a modest Jakarta insurance office, bright daylight",
+  "takeaway": "Laporan ini netral bagi ASRM karena sifatnya kepatuhan terhadap mandat Undang-Undang Perasuransian untuk memisahkan unit syariah, bukan transaksi yang menambah pendapatan atau mengubah struktur modal dari luar, dan perseroan sendiri menegaskan tidak ada dampak pada kondisi keuangannya. Pos yang tersentuh adalah ekuitas, karena penyertaan modal ke PAS diambil dari modal ASRM sendiri sehingga tidak menambah utang atau menerbitkan saham baru, sementara portofolio premi syariah yang selama ini tercatat di ASRM akan berpindah ke neraca PAS begitu pengalihan rampung. Yang perlu dipantau berikutnya adalah pengajuan persetujuan pengalihan portofolio yang jatuh tempo 10 hari kerja sejak 28 Desember 2026, batas akhir pengalihan penuh operasional UUS ke PAS sekitar akhir Maret 2027, serta tenggat pemenuhan modal minimum PAS pada 31 Desember 2026 dan 31 Desember 2028.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberian Izin Usaha Di Bidang Asuransi Umum Dengan Prinsip Syariah Kepada PT Asuransi Ramayana Syariah",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "OJK menerbitkan izin usaha asuransi umum syariah untuk PT Asuransi Ramayana Syariah"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Tenggat pemenuhan ekuitas minimum tahap pertama PT Asuransi Ramayana Syariah"
+   },
+   {
+    "tanggal": "2028-12-31",
+    "acara": "Tenggat pemenuhan ekuitas minimum tahap kedua PT Asuransi Ramayana Syariah"
+   }
+  ]
+ },
+ {
   "slug": "kppu-pantau-kenaikan-harga-cabai-di-medan-jelang-tahun-baru",
   "category": "Bisnis",
   "title": "KPPU [Pantau] Kenaikan Harga Cabai di Medan Jelang Tahun Baru",
@@ -8263,8 +8587,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-tgra-ekuitas-turun-47-8-imbas-impairment-aset",
   "category": "Aksi Korporasi",
-  "title": "Public Expose TGRA: Ekuitas Turun 47,8% Imbas [Impairment] Aset",
-  "deck": "Laporan Public Expose tahunan TGRA menunjukkan ekuitas turun 47,8% menjadi Rp26,86 miliar akibat impairment aset proyek Rp17,79 miliar, sementara rugi periode berjalan naik jadi Rp25,29 miliar.",
+  "title": "RUPSLB TGRA 11 Januari 2027: [Private Placement] Rp210 Miliar",
+  "deck": "RUPSLB TGRA dijadwalkan 11 Januari 2027 membahas private placement Rp10 per saham senilai Rp210 miliar untuk melunasi utang bank dan direksi perseroan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "21 Desember 2026",
   "isoDate": "2026-12-21T17:51:20",
@@ -8273,21 +8597,35 @@ var ARTICLES = [
   "emiten": "TGRA",
   "tags": [
    "TGRA",
-   "Public Expose",
-   "impairment aset",
-   "suspensi saham"
+   "private placement",
+   "RUPSLB",
+   "public expose"
   ],
   "body": [
-   "PT Terregra Asia Energy Tbk (TGRA) menyampaikan materi Public Expose Tahunan 2025 dan 2026 kepada Bursa Efek Indonesia, berisi kinerja keuangan konsolidasian berdasarkan laporan audited per 30 September 2026 yang mendapat opini wajar dari KAP Irwanto dan Rekan pada 3 November 2026. Total aset perseroan tercatat Rp188,57 miliar, turun 8,7 persen dari Rp206,45 miliar pada akhir 2025. Ekuitas, yaitu selisih antara aset dan utang yang menjadi hak pemegang saham, turun jauh lebih tajam, 47,8 persen dari Rp51,42 miliar menjadi Rp26,86 miliar. Penurunan ini terutama berasal dari penurunan nilai atau impairment aset dalam pembangunan senilai Rp17,79 miliar. Meski turun tajam, ekuitas masih positif, terdiri dari Rp17,85 miliar milik pemilik entitas induk dan Rp9,01 miliar milik pemegang saham nonpengendali.",
-   "Rugi periode berjalan perseroan naik menjadi Rp25,29 miliar pada sembilan bulan pertama 2026, dari Rp14,17 miliar pada periode yang sama tahun sebelumnya yang belum diaudit. Sebanyak Rp17,79 miliar atau 70,3 persen dari rugi tersebut berasal dari impairment aset yang sifatnya non-kas, artinya tidak melibatkan uang tunai yang benar-benar keluar dari kas perusahaan. Tanpa pos ini, rugi operasional dan keuangan sebenarnya turun 47 persen menjadi Rp7,50 miliar. Beban bunga dan keuangan lainnya juga turun 87,1 persen dari Rp710 juta menjadi Rp91 juta, dan biaya klaim bank garansi yang tahun lalu mencapai Rp8,29 miliar kini nihil. Rugi komprehensif tercatat Rp24,56 miliar dengan rugi per saham Rp9. Seluruh entitas anak pembangkit listrik perseroan masih dalam tahap pra-operasi sehingga pendapatan usaha masih nol.",
-   "Di sisi liabilitas, jumlah utang naik 4,3 persen menjadi Rp161,71 miliar, dengan 64,9 persen atau Rp105,02 miliar berupa utang kepada pihak berelasi non-usaha yang menjadi sumber pendanaan utama perseroan. Utang bank jangka pendek justru turun 3,4 persen menjadi Rp8,42 miliar. Arus kas dari kegiatan operasi masih negatif Rp6,16 miliar, namun tertutup oleh dana dari pihak berelasi sebesar Rp6,17 miliar sehingga kas perseroan naik 25,6 persen menjadi Rp152 juta.",
-   "Dalam materi yang sama, manajemen memaparkan peta jalan 2026-2027. Tahap pertama adalah private placement atau penerbitan saham baru tanpa hak memesan efek terlebih dahulu (PMTHMETD) pada Desember 2026, yang perlu mendapat persetujuan pemegang saham lewat RUPST 2025 dan RUPSLB 2026 untuk memperkuat modal kerja. Tahap berikutnya pada kuartal pertama 2027 adalah akuisisi pembangkit listrik mikrohidro yang sudah beroperasi, dengan tujuan agar grup segera memperoleh pendapatan usaha sekaligus memenuhi syarat pencabutan suspensi saham TGRA di Bursa Efek Indonesia. Setelah itu, perseroan berencana membangun tiga proyek prioritas dengan total kapasitas 29,8 megawatt, yaitu PLTM Sisira 9,8 megawatt yang groundbreaking ditargetkan kuartal pertama 2027, serta Batang Toru-3 dan Batang Toru-4 masing-masing 10 megawatt pada kuartal ketiga 2027. Perseroan juga menyiapkan rencana rights issue dan penerbitan green bond untuk pendanaan jangka panjang, dari total potensi kapasitas hidro 510,8 megawatt yang dimiliki di Sumatera Utara, Aceh, Sumatera Selatan, dan Kalimantan."
+   "Hasil sesi tanya jawab Public Expose Tahunan PT Terregra Asia Energy Tbk (TGRA) yang digelar 28 Desember 2026 dan dihadiri 11 investor di luar manajemen mengungkap rincian baru rencana private placement, yaitu penerbitan saham baru tanpa hak memesan efek terlebih dahulu. Manajemen menyebut Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pertama untuk menyetujui aksi ini dijadwalkan 11 Januari 2027. Harga pelaksanaan disepakati Rp10 per saham, jauh di bawah Rp27 per saham yaitu harga TGRA terakhir diperdagangkan sebelum disuspensi bursa. Dana yang akan diperoleh sebesar Rp210 miliar, menurut manajemen akan dipakai melunasi utang bank ke BCA dan utang kepada direksi perseroan, dengan sisanya mendanai pembangunan PLTM Sisira berkapasitas 9,8 megawatt yang diperkirakan menghasilkan pendapatan sekitar Rp84 miliar per tahun setelah beroperasi.",
+   "Manajemen juga menyebut akan ada RUPSLB kedua untuk membahas perubahan struktur perseroan, tanpa merinci jadwalnya. Soal pendapatan, manajemen menegaskan tidak menargetkan pendapatan pada 2026 karena masih dalam proses uji kelaikan dengan calon investor baru. Perseroan mengonfirmasi rencana mengakuisisi pembangkit listrik mikrohidro yang sudah beroperasi begitu private placement disetujui, agar grup segera memperoleh pendapatan usaha sekaligus memenuhi syarat pencabutan suspensi saham TGRA di bursa.",
+   "Laporan keuangan audited per 30 September 2026 yang menjadi dasar Public Expose ini menunjukkan ekuitas perseroan, yaitu selisih aset dan utang yang menjadi hak pemegang saham, turun 47,8 persen menjadi Rp26,86 miliar akibat impairment atau penurunan nilai aset proyek senilai Rp17,79 miliar. Rugi periode berjalan naik menjadi Rp25,29 miliar dari Rp14,17 miliar pada periode sama tahun sebelumnya, sementara seluruh entitas anak pembangkit listrik perseroan masih dalam tahap pra operasi sehingga pendapatan usaha masih nol. Total aset tercatat Rp188,57 miliar, dan utang kepada pihak berelasi non usaha senilai Rp105,02 miliar masih menjadi sumber pendanaan utama perseroan selain private placement yang direncanakan."
   ],
   "fotoAdegan": "River valley construction site with workers installing pipework for a small hydropower plant, misty forested hills, Sumatra region.",
-  "takeaway": "Laporan ini condong negatif bagi TGRA, sebab ekuitas pemegang saham anjlok hampir separuh akibat penurunan nilai aset proyek, sementara perseroan masih belum membukukan pendapatan usaha sama sekali dan sahamnya masih dalam suspensi di bursa. Yang tersentuh adalah ekuitas, yakni nilai bersih kekayaan perusahaan setelah dikurangi utang yang menjadi hak pemegang saham, dan rugi per saham, ukuran kerugian yang ditanggung tiap lembar saham; pelaku pasar mencermati keduanya karena penurunan ekuitas yang tajam bisa mengikis nilai buku perusahaan meski penyebab utamanya, impairment, tidak menyedot kas. Di sisi lain, beban bunga yang turun 87 persen dan hilangnya klaim bank garansi menunjukkan tekanan arus kas jangka pendek sedikit mereda. Yang perlu dipantau berikutnya adalah persetujuan pemegang saham atas private placement dalam RUPST 2025 dan RUPSLB 2026 yang dijadwalkan Desember 2026, serta realisasi akuisisi PLTM yang sudah beroperasi pada kuartal pertama 2027, karena perseroan sendiri menyebut akuisisi itu sebagai syarat untuk mencabut suspensi sahamnya.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan tanya jawab Public Expose ini condong netral bagi TGRA: ada sisi positif karena dana private placement Rp210 miliar akan langsung melunasi utang bank dan utang ke direksi sehingga mengurangi beban utang, tetapi harga pelaksanaan Rp10 per saham jauh di bawah Rp27 per saham terakhir sebelum suspensi membuat penerbitan ini berpotensi mendilusi kepemilikan pemegang saham lama secara signifikan, mengingat nilainya mencapai hampir delapan kali ekuitas perseroan saat ini yang cuma Rp26,86 miliar. Yang tersentuh adalah jumlah saham beredar, yang akan bertambah banyak karena nilai private placement jauh lebih besar dari ekuitas saat ini, serta utang bank dan utang berelasi yang akan berkurang; pelaku pasar mencermati rasio ini karena penambahan saham sebesar itu bisa menekan laba per saham ke depan sekalipun kondisi neraca membaik. Yang perlu dipantau berikutnya adalah RUPSLB pertama pada 11 Januari 2027 yang akan memutuskan persetujuan pemegang saham atas private placement ini, serta kepastian jadwal RUPSLB kedua untuk perubahan struktur perseroan dan progres akuisisi PLTM yang sudah beroperasi sebagai syarat pencabutan suspensi saham.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T19:08:55",
+    "ringkas": "RUPSLB TGRA 11 Januari 2027 ungkap rincian private placement Rp210 miliar, Rp10 per saham, untuk lunasi utang bank dan direksi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TGRA_E003_e509a9dd-441b-4269-af72-5edd3431a587-20261229190857.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-29T19:08:55",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-11",
+    "acara": "RUPSLB pertama TGRA membahas private placement"
+   }
+  ]
  },
  {
   "slug": "kontrak-pltmg-itma-rp315-3-miliar-menang-tender-10-tahun",

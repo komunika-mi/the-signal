@@ -3,6 +3,393 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pengurangan-modal-goto-musnahkan-32-19-miliar-saham-treasuri",
+  "category": "Aksi Korporasi",
+  "title": "Pengurangan Modal GOTO: [Musnahkan] 32,19 Miliar Saham Treasuri",
+  "deck": "GoTo menarik dan membatalkan 32,19 miliar saham treasuri, efektif 29 Desember 2026, memangkas total saham tercatat di bursa 2,70%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:33:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_GOTO_E019_ff6eb02a-0ee4-46b6-bae9-2218f22cb90c-20261229163324.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GOTO",
+  "tags": [
+   "GOTO",
+   "pengurangan modal",
+   "saham treasuri",
+   "GoTo Gojek Tokopedia"
+  ],
+  "body": [
+   "PT GoTo Gojek Tokopedia Tbk (GOTO) resmi melaksanakan pengurangan modal dengan menarik dan membatalkan 32.186.417.803 saham seri A treasuri, yaitu saham yang sebelumnya dibeli kembali perusahaan selama periode 12 Juni 2024 sampai 11 Juni 2025. Langkah ini sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa pada 14 Oktober 2026, lalu mendapat persetujuan perubahan anggaran dasar dari Kementerian Hukum dan HAM pada 15 Desember 2026, dan disetujui Bursa Efek Indonesia pada 22 Desember 2026.",
+   "Sebelum pengurangan modal, per 30 November 2026, total saham GOTO yang tercatat termasuk saham treasuri adalah 1.191.144.997.220 lembar, terdiri dari 1.058.723.188.817 saham seri A di luar treasuri, 50.571.730.000 saham seri B, dan 81.850.078.403 saham treasuri seri A. Setelah pembatalan, saham treasuri seri A tersisa 49.663.660.600 lembar, sehingga total saham GOTO yang tercatat di bursa menjadi 1.158.958.579.417 lembar yakni 1.108.386.849.417 saham seri A dan 50.571.730.000 saham seri B, turun 2,70% dari posisi sebelumnya. Modal disetor dan ditempatkan perusahaan ikut turun sejalan, dari Rp1.191.144.997.220 menjadi Rp1.158.958.579.417.",
+   "BEI mengumumkan perubahan pencatatan saham ini pada 28 Desember 2026 dan menetapkan 29 Desember 2026 sebagai tanggal efektif jumlah saham baru GOTO. Dalam surat keterbukaan yang ditandatangani Sekretaris Perusahaan Ayu Katarina, manajemen menyatakan transaksi ini tidak berdampak merugikan terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Motorcycle taxi drivers waiting for passengers along a busy Jakarta street at dusk, helmets resting on handles",
+  "takeaway": "Pengurangan modal ini condong positif bagi GoTo karena mengurangi jumlah saham beredar tanpa mengeluarkan uang sepeser pun, sebab saham yang dihapus adalah saham yang memang sudah dibeli kembali perusahaan setahun sebelumnya. Yang tersentuh adalah jumlah saham beredar dan laba per saham, yakni laba bersih dibagi jumlah saham yang ada. Kalau basis pembaginya mengecil 2,70% sementara laba bersih tidak berubah, laba per saham secara matematis naik, dan langkah ini juga menutup kemungkinan saham treasuri tadi dilepas lagi ke pasar di kemudian hari yang bisa menambah pasokan saham beredar. Modal disetor di neraca juga ikut turun sejalan, dari sekitar Rp1,19 triliun menjadi Rp1,16 triliun, tapi ini cuma pergeseran pencatatan akibat pembatalan saham, bukan tanda perusahaan kekurangan dana. Yang perlu dipantau selanjutnya adalah laporan keuangan kuartal setelah 29 Desember 2026, tanggal resmi efektifnya pengurangan modal ini, untuk melihat apakah penurunan jumlah saham benar tercermin pada laba per saham yang dilaporkan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengurangan Modal Perseroan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Tanggal efektif jumlah saham GOTO setelah pengurangan modal"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-oils-ambil-alih-lahan-gudang-rp16-15-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi OILS: [Ambil Alih] Lahan-Gudang Rp16,15 Miliar",
+  "deck": "OILS mengambil alih sewa lahan 14.150 m2 dan membeli gudang 8.016 m2 dari afiliasinya PT Mandalindo Tata Perkasa senilai total Rp16,15 miliar, dinyatakan wajar oleh penilai independen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:32:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_OILS_E025A_6faf461e-a2f9-49ec-8802-97704dfd0ebd-20261229163232.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OILS",
+  "tags": [
+   "OILS",
+   "transaksi afiliasi",
+   "Mojokerto",
+   "properti"
+  ],
+  "body": [
+   "PT Indo Oil Perkasa Tbk (OILS) mengambil alih hak sewa tanah seluas sekitar 14.150 meter persegi di Jalan Raya Perning KM.39, Desa Perning, Kecamatan Jetis, Kabupaten Mojokerto, Jawa Timur, dari PT Mandalindo Tata Perkasa (MTP). Nilai pengalihan sewa ini Rp6,887 miliar untuk sisa masa sewa 18,92 tahun, berlaku sampai 31 Mei 2045. Perseroan juga membeli bangunan gudang seluas sekitar 8.016 meter persegi yang berdiri di atas tanah tersebut senilai Rp9,2665 miliar, sehingga total nilai kedua transaksi mencapai Rp16,15 miliar. Transaksi diteken pada 29 Desember 2026 dan diaktakan oleh notaris Sitaresmi Puspadewi Subianto.",
+   "Transaksi ini tergolong transaksi afiliasi karena Yonathan Widakdo Sutanto, Direktur OILS yang juga memegang 3,82 persen saham Perseroan, merangkap jabatan Komisaris Utama di MTP dan memegang 20 persen saham MTP. Tanah yang disewa sebelumnya milik empat orang pribadi, yakni Tan Bun Tik, Ghandi Widagdo Sutanto, Johan Widakdo Liem, dan Yonathan Widakdo Sutanto sendiri, yang disewakan ke MTP sejak 1999. Tujuan transaksi, menurut dokumen, adalah menunjang kelancaran pengolahan produksi kopra dan penjualan minyak kelapa milik Perseroan.",
+   "Kantor Jasa Penilai Publik Benedictus Darmapuspita dan Rekan (BDR) ditunjuk sebagai penilai independen. BDR menyimpulkan nilai sewa pasar tanah sebesar Rp6,887 miliar dan nilai pasar gudang sebesar Rp9,2665 miliar, sejalan dengan harga yang disepakati dalam transaksi. Dalam pendapat kewajarannya, BDR menyatakan transaksi ini wajar dan tidak mengandung benturan kepentingan, karena tidak ditemukan perbedaan kepentingan ekonomis antara Perseroan dan pihak afiliasinya yang dapat merugikan Perseroan."
+  ],
+  "fotoAdegan": "Workers stacking copra sacks near a corrugated-metal warehouse on a rural industrial plot, East Java, overcast daylight",
+  "takeaway": "Transaksi ini condong netral bagi OILS, sebab dana belasan miliar rupiah yang mengalir ke pihak terafiliasi sudah dicocokkan dengan penilaian independen dan dinyatakan wajar tanpa benturan kepentingan, jadi bukan indikasi pengalihan nilai ke kerabat direksi. Yang tersentuh di sini adalah arus kas perseroan, karena OILS mengeluarkan dana untuk membayar sewa lahan dan membeli gudang yang sebelumnya hanya disewa lewat pihak afiliasi, bukan laba atau jumlah saham beredar. Sisi positifnya, Perseroan jadi langsung menguasai aset lahan dan gudang yang dipakai untuk penyimpanan dan pengolahan kopra, alih-alih terus bergantung pada sewa dari MTP yang dikendalikan kerabat direksinya. Yang perlu dipantau berikutnya adalah realisasi pencatatan transaksi ini dalam laporan keuangan Perseroan periode mendatang, karena analisis kuantitatif penilai independen masih berbasis proyeksi sebelum transaksi benar-benar dibukukan.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Penandatanganan perjanjian pengalihan sewa tanah dan pembelian gudang"
+   },
+   {
+    "tanggal": "2045-05-31",
+    "acara": "Berakhirnya masa sewa tanah yang diambil alih OILS"
+   }
+  ]
+ },
+ {
+  "slug": "trst-ubah-mata-uang-fungsional-ke-rupiah-mulai-29-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "TRST [Ubah] Mata Uang Fungsional ke Rupiah Mulai 29 Desember 2026",
+  "deck": "Trias Sentosa (TRST) mengganti mata uang fungsional laporan keuangannya dari dolar AS menjadi rupiah, efektif 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:30:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TRST_E019_d9f6a6d5-eaac-4863-9df3-703d12e3d9a4-20261229163003.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRST",
+  "tags": [
+   "TRST",
+   "Trias Sentosa",
+   "mata uang fungsional",
+   "laporan keuangan"
+  ],
+  "body": [
+   "Trias Sentosa Tbk (TRST) mengumumkan perubahan mata uang fungsional yang dipakai dalam penyusunan laporan keuangan konsolidasiannya, dari dolar Amerika Serikat (USD) menjadi rupiah (IDR). Sebelumnya perusahaan memakai dolar AS sebagai mata uang fungsional dan rupiah hanya sebagai mata uang pelaporan. Perubahan ini berlaku efektif sejak 29 Desember 2026 dan akan tercermin dalam laporan keuangan konsolidasian untuk tahun buku yang berakhir 31 Desember 2026.",
+   "Manajemen menjelaskan perubahan ini didasarkan pada evaluasi bahwa sebagian besar transaksi operasional perusahaan sudah dilakukan dalam rupiah, sehingga rupiah dinilai lebih mencerminkan lingkungan ekonomi utama tempat perusahaan beroperasi. Perusahaan menyebut proses ini tidak akan menyulitkan pencatatan karena sistem pembukuan operasionalnya sudah berjalan dalam dua mata uang sekaligus, yaitu rupiah dan dolar AS, sehingga perubahan bisa langsung diakomodasi. Perusahaan tidak merinci angka dampak kuantitatif dari perubahan tersebut terhadap pos-pos keuangan.",
+   "Dalam surat kepada Otoritas Jasa Keuangan yang ditandatangani Corporate Secretary Hans Chandra, perusahaan menyatakan tidak ada dampak negatif material atas perubahan ini terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha. Perusahaan menyebut perubahan tersebut justru diharapkan meningkatkan relevansi dan keandalan penyajian laporan keuangannya."
+  ],
+  "fotoAdegan": "Workers monitoring plastic film extrusion machinery on a factory production line, industrial lighting, Indonesia",
+  "takeaway": "Perubahan ini netral bagi fundamental TRST karena murni perubahan metode pencatatan akuntansi, bukan transaksi yang mendatangkan uang tunai atau mengubah bisnis inti perusahaan. Yang perlu diperhatikan adalah pos ekuitas dan laba rugi tahun berjalan, sebab saat mata uang fungsional berganti, selisih akibat pergerakan kurs dolar terhadap rupiah yang selama ini dicatat dengan cara lama bisa dihitung ulang, sehingga angka ekuitas dan laba di laporan tahun ini berisiko sulit dibandingkan apa adanya dengan laporan tahun-tahun sebelumnya. Yang perlu dipantau berikutnya adalah laporan keuangan konsolidasian untuk tahun buku yang berakhir 31 Desember 2026, karena itu akan jadi laporan pertama yang memakai rupiah sebagai mata uang fungsional dan akan memperlihatkan besaran penyesuaian yang sebenarnya terjadi.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Penggunaan Mata Uang Fungsional Laporan Keuangan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Perubahan mata uang fungsional ke rupiah berlaku efektif"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Akhir tahun buku, mulai tercermin di laporan keuangan konsolidasian"
+   }
+  ]
+ },
+ {
+  "slug": "coin-ubah-target-waktu-dana-ipo-molor-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "COIN Ubah Target Waktu Dana IPO, Molor ke [2027]",
+  "deck": "Indokripto Koin Semesta mengubah target realisasi dana IPO untuk modal kerja CFX dan ICC menjadi selambat-lambatnya tahun 2027, tanpa mengubah jumlah atau tujuan dana.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:24:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_COIN_E019_84033ddd-97fb-4ab5-ae73-995730214b01-20261229162433.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COIN",
+  "tags": [
+   "COIN",
+   "IPO",
+   "POJK 40/2025",
+   "Aset Kripto"
+  ],
+  "body": [
+   "PT Indokripto Koin Semesta Tbk (COIN) mengumumkan perubahan target waktu realisasi penggunaan dana hasil penawaran umum perdana saham. Target yang sebelumnya tercantum dalam prospektus dan laporan realisasi penggunaan dana diubah menjadi selambat-lambatnya sampai dengan tahun 2027. Perubahan ini disampaikan melalui keterbukaan informasi tertanggal 29 Desember 2026 sesuai ketentuan POJK 40/2025 tentang Penggunaan Dana Hasil Penawaran Umum.",
+   "Jumlah dan tujuan penggunaan dana tidak berubah. Dana tetap dialokasikan sebagai modal kerja PT Central Finansial X (CFX), mencakup infrastruktur teknologi, penyediaan likuiditas di bursa aset kripto, serta beban umum dan administrasi, dan sebagai modal kerja PT Kustodian Koin Indonesia (ICC), mencakup infrastruktur teknologi serta beban umum dan administrasi. Perseroan menyebut penundaan jadwal ini mempertimbangkan perkembangan kondisi pasar aset kripto serta kebutuhan pengembangan infrastruktur teknologi CFX secara bertahap, menyusul penguatan kerangka pengawasan aset kripto di bawah Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UU P2SK).",
+   "Perseroan menegaskan perubahan ini tidak berdampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya, dan akan dilaporkan secara berkala kepada OJK dan Bursa Efek Indonesia melalui Laporan Realisasi Penggunaan Dana (LRPD). Per tanggal keterbukaan informasi ini, pemegang saham utama Perseroan adalah PT Megah Perkasa Investindo sebesar 23,99 persen, PT Bahana Nusantara Indojaya 19,60 persen, Ir. H. Budi Mardiono 7,93 persen, dan PT Teknologi Anak Nusantara 5,10 persen, sementara sisanya 43,38 persen dipegang publik dengan kepemilikan di bawah 5 persen masing-masing."
+  ],
+  "fotoAdegan": "Technicians checking blinking server racks inside a modern data center control room, cables and monitors glowing blue at night",
+  "takeaway": "Laporan ini condong netral bagi COIN karena yang berubah hanya jadwal realisasi dana IPO, bukan jumlah dana maupun tujuan penggunaannya, sehingga belum mengubah kondisi keuangan perseroan saat ini. Pos yang tersentuh adalah arus kas, yaitu catatan keluar masuknya uang perusahaan: dana IPO yang belum terserap tetap mengendap sebagai kas dan belum berubah menjadi aset produktif seperti infrastruktur bursa atau sistem kustodian, sehingga pelaku pasar biasanya memperhatikan apakah penundaan semacam ini berulang. Yang perlu dipantau berikutnya adalah Laporan Realisasi Penggunaan Dana (LRPD) berikutnya yang wajib disampaikan Perseroan secara berkala ke OJK dan Bursa Efek Indonesia, untuk melihat apakah dana benar-benar terserap sebelum tenggat baru di 2027 atau justru mundur lagi.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi Perubahan Target Waktu Realisasi Penggunaan Dana Hasil Penawaran Umum Perdana Saham"
+ },
+ {
+  "slug": "humi-tambah-kapal-tanker-sinar-busan-target-armada-61-unit-2026",
+  "category": "Aksi Korporasi",
+  "title": "HUMI [Tambah] Kapal Tanker Sinar Busan, Target Armada 61 Unit 2026",
+  "deck": "HUMI menambah kapal oil & chemical tanker Sinar Busan lewat anak usaha MATRANS, membawa target armada ke 61 unit akhir 2026, naik 15,1 persen dari 53 unit di 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:10:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_HUMI_E019_aada87ee-4b98-49b8-bb60-5e15be66bcd4-20261229161011.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HUMI",
+  "tags": [
+   "HUMI",
+   "pelayaran",
+   "ekspansi armada",
+   "tanker"
+  ],
+  "body": [
+   "PT Humpuss Maritim Internasional Tbk (HUMI) menambah armadanya dengan membeli satu unit kapal oil and chemical tanker bernama Sinar Busan. Pembelian dilakukan melalui anak usaha PT Hutama Trans Kencana (MATRANS), yang merupakan anak usaha PT PCS Internasional. Kehadiran kapal baru ini disebut perusahaan akan memperbesar kapasitas HUMI Grup dalam melayani kebutuhan angkutan minyak dan bahan kimia.",
+   "Pembelian Sinar Busan merupakan bagian dari program penambahan armada yang ditargetkan HUMI sepanjang 2026, yaitu 10 kapal baru yang terdiri dari oil tanker, oil and chemical tanker, tug assist, self-propelled hopper barge, dan crane barge. Dengan tambahan ini, HUMI menargetkan total armada Grup mencapai 61 unit pada akhir 2026, naik 15,1 persen dari 53 unit pada 2025. Perusahaan mencatat bahwa jasa sewa kapal menyumbang 98,1 persen dari total pendapatan, dan penambahan armada ini menjadi pijakan untuk mengejar target pendapatan sekitar US$174 juta pada 2027.",
+   "Direktur Utama HUMI, Rudi Satwiko, mengatakan bergabungnya Sinar Busan setelah kapal Sinar Agra menunjukkan konsistensi perusahaan dalam menjalankan program penambahan armada. Ia menambahkan bahwa dengan kapasitas yang semakin besar, perusahaan siap melayani kebutuhan angkutan energi dan industri nasional secara aman dan andal."
+  ],
+  "fotoAdegan": "A large chemical tanker ship moored at a busy Indonesian port, deck crew working near pipelines, overcast afternoon sky.",
+  "takeaway": "Laporan ini condong positif bagi HUMI karena menambah kapasitas armada lewat pembelian kapal baru, sejalan dengan program ekspansi yang konsisten menuju target 61 unit kapal pada akhir 2026, meski nilai pembelian dan skema pendanaannya tidak diungkapkan dalam siaran pers ini. Pos yang tersentuh adalah kapasitas armada dan potensi pendapatan sewa kapal, yang menyumbang 98,1 persen dari total pendapatan HUMI, sehingga jumlah kapal yang dioperasikan berkaitan langsung dengan besar kecilnya pendapatan ke depan. Pelaku pasar biasanya mencermati kecepatan penambahan kapasitas semacam ini karena menyangkut apakah ekspansi dibiayai secara sehat tanpa membebani keuangan perusahaan, meski laporan ini tidak merinci dari mana dana pembelian berasal. Yang perlu dipantau selanjutnya adalah realisasi penuh target 10 kapal baru sepanjang 2026 dan pencapaian target pendapatan sekitar US$174 juta pada 2027, karena dokumen ini tidak mencantumkan tanggal pasti untuk keduanya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers - HUMI Kembali Tambah Kapal Oil & Chemical Tanker"
+ },
+ {
+  "slug": "humi-beli-kapal-tanker-rp129-6-miliar-sinar-busan-untuk-matrans",
+  "category": "Aksi Korporasi",
+  "title": "HUMI Beli Kapal Tanker Rp129,6 Miliar: [Sinar Busan] untuk MATRANS",
+  "deck": "HUMI lewat anak usaha MATRANS membeli kapal tanker Sinar Busan senilai Rp129,6 miliar dari PT Samudera Shipping Indonesia, dibiayai pinjaman bank dan kas internal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:09:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_HUMI_E019_bf0fedd6-dbf3-41bb-b5b9-da9f911c3523-20261229160938.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HUMI",
+  "tags": [
+   "HUMI",
+   "pembelian kapal",
+   "ekspansi armada",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Humpuss Maritim Internasional Tbk (HUMI) melalui entitas anak usahanya, PT Hutama Trans Kencana (MATRANS), membeli satu unit kapal oil tanker bernama Sinar Busan dari PT Samudera Shipping Indonesia. Nilai perolehan kapal tersebut sebesar Rp129.585.600.000, atau sekitar Rp129,6 miliar, dengan sumber dana berasal dari pinjaman bank dan kas internal perusahaan. Transaksi ini tercatat terjadi pada 29 Desember 2026.",
+   "MATRANS merupakan perusahaan terkendali HUMI dengan kepemilikan tidak langsung sebesar 99,9 persen melalui anak usaha lain, PT PCS Internasional (PCSI), yang sahamnya 99,99 persen dimiliki HUMI. Adapun penjual kapal, PT Samudera Shipping Indonesia, berdomisili di Jalan S. Parman, Jakarta Barat, dan perseroan menegaskan pihak itu bukan afiliasi dari HUMI.",
+   "Dalam keterbukaan informasi ke Otoritas Jasa Keuangan, HUMI menyatakan transaksi ini bukan transaksi afiliasi berdasarkan Peraturan OJK No. 42/2020, karena dilakukan antara dua perusahaan yang tidak dikategorikan berafiliasi menurut Undang-Undang Pasar Modal. Transaksi ini juga bukan transaksi material karena nilainya tidak melebihi 20 persen ekuitas perseroan berdasarkan laporan keuangan teraudit tahun buku 2025. Perseroan menyebut pembelian kapal ini ditujukan untuk pengembangan usaha anak perusahaan."
+  ],
+  "fotoAdegan": "A large oil tanker anchored near an Indonesian port at dawn, tugboats nearby, cargo cranes silhouetted in misty light",
+  "takeaway": "Laporan ini condong positif bagi HUMI, karena menambah aset produktif berupa kapal tanker untuk anak usahanya tanpa mengubah struktur kepemilikan atau menyentuh ambang transaksi material yang butuh persetujuan pemegang saham. Yang perlu diperhatikan adalah sisi pendanaannya: sebagian dibiayai pinjaman bank, artinya perseroan menambah utang yang nantinya membawa beban bunga tambahan, sementara sebagian lagi diambil dari kas internal sehingga dana tunai yang tersedia untuk keperluan lain ikut berkurang. Dokumen ini tidak menyebut tanggal serah terima kapal atau jadwal pembayaran utang, sehingga hal berikut yang layak dipantau adalah laporan keuangan kuartal mendatang untuk melihat dampak tambahan utang bank ini terhadap beban bunga serta kontribusi kapal baru terhadap pendapatan MATRANS.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Pembelian Kapal"
+ },
+ {
+  "slug": "rupslb-peha-4-februari-2027-dps-tutup-12-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PEHA 4 Februari 2027: [DPS] Tutup 12 Januari",
+  "deck": "Phapros menjadwalkan RUPSLB pada 4 Februari 2027 di Jakarta; pemegang saham yang berhak hadir ditentukan dari catatan kepemilikan per 12 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T16:09:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PEHA_E001_d8a98985-bfb7-448a-a3b5-0014bf7a92a0-20261229160934.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PEHA",
+  "tags": [
+   "PEHA",
+   "RUPSLB",
+   "Phapros",
+   "jadwal RUPS"
+  ],
+  "body": [
+   "PT Phapros Tbk (PEHA) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 4 Februari 2027, pukul 14.00 WIB di Jakarta. Lokasi persis belum diumumkan dan akan disampaikan menyusul. Agenda rapat belum dicantumkan dalam pengumuman ini.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau pemilik saham di sub rekening efek KSEI pada penutupan perdagangan 12 Januari 2027. Pemanggilan resmi, yang biasanya memuat agenda lengkap rapat, akan diterbitkan 13 Januari 2027 melalui situs Phapros, situs Bursa Efek Indonesia, dan platform eASY.KSEI. Perseroan membuka opsi pemberian kuasa kehadiran dan suara secara elektronik lewat eASY.KSEI atau lewat surat kuasa manual yang bisa diunduh di situs resmi perusahaan.",
+   "Sesuai aturan Otoritas Jasa Keuangan, pemegang saham yang menguasai minimal satu per dua puluh atau sekitar 5 persen dari total saham berhak suara dapat mengusulkan topik tambahan untuk dibahas di RUPSLB. Usulan itu harus diajukan tertulis kepada direksi paling lambat 6 Januari 2027, yaitu tujuh hari sebelum tanggal pemanggilan, disertai alasan dan bahan pendukung, serta tidak boleh bertentangan dengan anggaran dasar perusahaan."
+  ],
+  "fotoAdegan": "Rows of pharmaceutical production lines with workers in white coats inspecting packaged medicine boxes, bright sterile factory lighting",
+  "takeaway": "Pengumuman ini netral bagi fundamental Phapros karena isinya baru soal jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan apa pun yang memengaruhi kinerja perusahaan. Belum ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh langsung oleh pengumuman ini; yang perlu diperhatikan pemegang saham justru soal hak suara, yaitu memastikan saham sudah tercatat atas nama mereka sebelum penutupan perdagangan 12 Januari 2027 agar berhak hadir dan memberi suara di rapat. Yang perlu dipantau selanjutnya adalah pemanggilan resmi pada 13 Januari 2027, karena di situlah agenda lengkap RUPSLB baru akan diumumkan, sebelum rapat digelar pada 4 Februari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Batas usul agenda tambahan RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Penutupan Daftar Pemegang Saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+   },
+   {
+    "tanggal": "2027-02-04",
+    "acara": "Pelaksanaan RUPSLB di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "suspensi-fasw-berlanjut-free-float-malah-turun-ke-0-17",
+  "category": "Aksi Korporasi",
+  "title": "[Suspensi] FASW Berlanjut, Free Float Malah Turun ke 0,17%",
+  "deck": "Right issue FASW gagal tarik minat investor publik, free float turun dari 0,22% jadi 0,17%; perusahaan incar naik ke 5% pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T15:39:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_FASW_E019_ebdbbd00-5052-4618-90ae-e3ac626c2988-20261229153924.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FASW",
+  "tags": [
+   "FASW",
+   "suspensi saham",
+   "free float",
+   "right issue"
+  ],
+  "body": [
+   "Fajar Surya Wisesa Tbk (FASW) melaporkan perkembangan rencana pemulihan kondisi yang menyebabkan sahamnya disuspensi di Bursa Efek Indonesia. Perusahaan produsen kertas dan pulp ini sudah menjalankan rights issue, yaitu penawaran saham baru kepada pemegang saham lama, sebagai upaya menaikkan porsi saham yang beredar di publik atau free float. Namun hasilnya berbalik dari yang diharapkan. Minat investor publik untuk membeli saham baru tersebut sangat terbatas, sehingga free float FASW justru turun dari 0,22 persen menjadi 0,17 persen, jauh di bawah syarat minimum 15 persen yang ditetapkan bursa.",
+   "Karena rights issue pertama tidak membuahkan hasil, Corporate Secretary FASW, Marco Hardy, menyampaikan rencana baru yang akan mulai dijalankan Januari 2027 secara bertahap. Perusahaan dan pemegang saham utama akan menjajaki kembali opsi rights issue lanjutan dan atau divestasi saham oleh pemegang saham pengendali. Target tahap pertama adalah menaikkan free float dari sekitar 0,17 persen menjadi 5 persen, melalui perjanjian tertulis dengan pihak yang berminat, termasuk mitra strategis, dana investasi, dan investor ekuitas swasta, yang ditargetkan diteken sepanjang 2027. Setelah itu, perusahaan berencana melakukan transaksi tambahan agar bisa memenuhi syarat free float 15 persen secara penuh.",
+   "Perusahaan menyebut rencana ini sejalan dengan pemulihan laba bersihnya pada 2026, dan menyatakan tidak ada dampak terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha dari laporan ini. Laporan semacam ini wajib disampaikan setiap perusahaan yang sahamnya disuspensi karena free float, paling lambat akhir Juni dan akhir Desember, sesuai Peraturan Bursa Nomor I-N."
+  ],
+  "fotoAdegan": "Rows of stacked paper rolls in a large pulp and paper mill warehouse, forklift moving between aisles, industrial lighting",
+  "takeaway": "Laporan ini condong negatif bagi FASW karena upaya pemulihan yang sudah dijalankan, yaitu rights issue, justru gagal dan membuat porsi saham publik semakin kecil, dari 0,22 persen jadi 0,17 persen, sementara syarat minimum bursa adalah 15 persen. Yang tersentuh di sini adalah struktur kepemilikan saham beredar, yakni seberapa besar porsi saham yang benar benar bisa diperjualbelikan publik di luar pemegang saham pengendali. Ini penting karena bursa mewajibkan porsi minimum tersebut agar saham tetap likuid dan tidak mudah dikendalikan sepihak, dan kegagalan memenuhinya adalah alasan saham FASW disuspensi sejak awal. Yang perlu dipantau selanjutnya adalah realisasi rencana tahap kedua mulai Januari 2027, terutama apakah perusahaan benar benar menandatangani perjanjian dengan investor baru sepanjang tahun itu untuk mengerek free float ke 5 persen, sebelum mengejar target penuh 15 persen.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
+ {
+  "slug": "mesop-ssia-nihil-opsi-dikonversi-harga-di-bawah-strike",
+  "category": "Aksi Korporasi",
+  "title": "MESOP SSIA: [Nihil] Opsi Dikonversi, Harga di Bawah Strike",
+  "deck": "SSIA melaporkan nihil eksekusi opsi saham karyawan dan manajemen pada periode 1 November-11 Desember 2026, karena harga saham di bursa di bawah harga pelaksanaan opsi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T15:38:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SSIA_E019_705093f4-65cd-4481-8d26-32213d1c3e5a-20261229153858.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SSIA",
+  "tags": [
+   "SSIA",
+   "MESOP",
+   "opsi saham",
+   "Surya Semesta Internusa"
+  ],
+  "body": [
+   "PT Surya Semesta Internusa Tbk (SSIA) melaporkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia bahwa program opsi saham untuk manajemen dan karyawan (MESOP) Tahap I Periode I tidak terealisasi sama sekali. Selama masa pelaksanaan 30 hari bursa, dari 1 November hingga 11 Desember 2026, tidak ada satu pun hak opsi yang dikonversi menjadi saham. Dari seluruh hak opsi yang tersedia pada tahap ini, sisa yang belum dikonversi tercatat 82.341.865 saham.",
+   "Penyebabnya, menurut penjelasan perseroan, harga saham SSIA di bursa selama periode tersebut berada di bawah harga pelaksanaan (exercise price) yang ditetapkan dalam program MESOP. Dengan kata lain, pemegang opsi, yaitu jajaran manajemen dan karyawan yang berhak, tidak diuntungkan jika menebus opsi itu sekarang karena harga pelaksanaannya lebih mahal dari harga pasar saham. Akibatnya, jumlah saham SSIA yang beredar tetap di angka 4.705.249.440 saham, sama persis seperti sebelum periode pelaksanaan ini, karena tidak ada saham baru yang diterbitkan.",
+   "Program MESOP Tahap I ini berjalan berdasarkan persetujuan pra-pencatatan saham dari BEI yang terbit 8 Oktober 2026, mengacu pada aturan BEI soal tata cara program kepemilikan saham yang berlaku sejak 2 Maret 2020. Perseroan menyebut hak opsi yang belum dilaksanakan pada periode ini masih bisa dieksekusi pada periode pelaksanaan berikutnya, meski dokumen ini tidak mencantumkan tanggal pasti periode tersebut."
+  ],
+  "fotoAdegan": "Construction workers walking past steel scaffolding at an industrial park development site in Indonesia, late afternoon light.",
+  "takeaway": "Laporan ini netral bagi pemegang saham SSIA: nihilnya eksekusi opsi berarti tidak ada saham baru yang masuk pasar pada periode ini, jadi tidak ada tekanan dilusi mendadak, tapi itu juga menandakan harga saham masih di bawah harga pelaksanaan yang ditetapkan perseroan sendiri. Yang tersentuh di sini adalah jumlah saham beredar dan laba per saham: kalau opsi MESOP dieksekusi, perusahaan menerbitkan saham baru sehingga laba yang sama harus dibagi ke lebih banyak lembar saham dan laba per saham jadi lebih kecil, itu sebabnya pelaku pasar memperhatikan program semacam ini. Karena periode ini nihil eksekusi, risiko pembagian laba yang lebih kecil itu belum terjadi, tapi sisa 82,3 juta hak opsi yang belum dikonversi tetap menggantung sebagai potensi penambahan saham di masa depan. Yang perlu dipantau selanjutnya adalah periode pelaksanaan MESOP berikutnya, karena dokumen ini menyebut opsi yang belum dieksekusi bisa dicoba lagi pada periode berikutnya, namun tanggal pastinya belum diumumkan dalam laporan ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Hasil Pelaksanaan Program Management and Employee Stock Option (MESOP) Tahap I Periode I (Program MESOP I) PT Surya Semesta Internusa Tbk"
+ },
+ {
+  "slug": "ptpp-inbreng-dua-hotel-ke-hin-rp546-5-miliar-afiliasi-wajar",
+  "category": "Aksi Korporasi",
+  "title": "PTPP Inbreng Dua Hotel ke HIN Rp546,5 Miliar: [Afiliasi] Wajar",
+  "deck": "PTPP mengalihkan Hotel Prime Park Jakarta dan Lombok senilai Rp546,49 miliar ke PT Hotel Indonesia Natour melalui setoran aset, lalu sahamnya dibeli InJourney paling lambat 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T15:36:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PTPP_E025A_651519f8-573e-414e-8814-9d919d468ce1-20261229153657.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPP",
+  "tags": [
+   "PTPP",
+   "HIN",
+   "InJourney",
+   "Transaksi Afiliasi"
+  ],
+  "body": [
+   "PT PP (Persero) Tbk (PTPP) pada 28 Desember 2026 menyetorkan dua aset hotelnya, yaitu tanah, bangunan, serta perabotan Hotel Prime Park Jakarta dan Hotel Prime Park & Convention Lombok, sebagai modal ke PT Hotel Indonesia Natour (HIN). Nilai pengalihan aset itu sebesar Rp546.490.440.242, terdiri dari Rp176.683.040.242 untuk Hotel Prime Park Jakarta dan Rp369.807.400.000 untuk Hotel Prime Park Lombok. Sebagai gantinya, PTPP menerima 66.711 lembar saham baru Seri C HIN dengan harga Rp8.191.927,65 per lembar, yang selanjutnya wajib dibeli oleh PT Aviasi Pariwisata Indonesia atau InJourney, pemegang 99,99 persen saham HIN, dengan nilai yang sama.",
+   "Transaksi ini merupakan rangkaian dari program konsolidasi aset hotel BUMN di bawah InJourney Group, sesuai arahan PT Danantara Asset Management lewat surat 21 April 2026, yang juga melibatkan kelompok Waskita Karya dan Adhi Karya. Dasar hukumnya adalah Perjanjian Pengalihan Aset Bersyarat 26 Juni 2026 antara PTPP, HIN, dan InJourney, yang ditindaklanjuti dengan Berita Acara Kesepakatan bernomor 365/EXT/PP/DSH/2026 yang sudah diteken pada 23 Desember 2026. Dokumen menyebut pembelian saham oleh InJourney itu harus rampung paling lambat 31 Desember 2026. PTPP dan HIN digolongkan berafiliasi karena sama-sama dikendalikan Pemerintah Republik Indonesia selaku pemegang saham Seri A Dwiwarna, meski tidak ada rangkap jabatan direksi atau komisaris di antara keduanya.",
+   "Penilai independen KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai Danar Wihandoyo, menyimpulkan transaksi ini wajar. Selisih nilai pengalihan dengan nilai pasar hasil penilaian hanya 0,65 persen, jauh di bawah batas toleransi 7,5 persen menurut aturan OJK. Nilai transaksi juga setara 12,49 persen dari ekuitas PTPP per 30 Juni 2026 yang sebesar Rp4,37 triliun, sehingga belum masuk kategori transaksi material yang membutuhkan persetujuan RUPS. Dari sisi neraca, aset PTPP turun Rp56,32 miliar atau 0,13 persen, liabilitas turun Rp19,77 miliar atau 0,05 persen, dan ekuitas turun Rp36,54 miliar atau 0,84 persen, tanpa dampak ke laporan laba rugi. Proyeksi tahun 2027 memperkirakan kas perseroan bertambah Rp546,49 miliar setelah transaksi lanjutan tuntas, yang memperbaiki rasio lancar dari 1,57 kali menjadi 1,62 kali dan rasio kas dari 0,17 kali menjadi 0,22 kali."
+  ],
+  "fotoAdegan": "Housekeeping staff arranging poolside lounge chairs at a tropical resort hotel in Lombok during early morning light",
+  "takeaway": "Transaksi ini cenderung positif bagi PTPP, karena perseroan melepas aset hotel yang berat di biaya perawatan dengan harga yang dinilai wajar oleh penilai independen, dan berpeluang mendapat kas segar ratusan miliar rupiah begitu InJourney merampungkan pembelian sahamnya. Yang tersentuh adalah ekuitas, yaitu nilai kekayaan bersih milik pemegang saham, yang turun tipis 0,84 persen karena nilai dua hotel itu kini dicatat sebagai saham HIN dan bukan lagi sebagai tanah dan bangunan, sementara proyeksi 2027 menunjukkan kas perseroan bertambah Rp546,49 miliar dan rasio lancar, yakni perbandingan aset yang mudah dicairkan dengan utang jangka pendek, membaik dari 1,57 kali menjadi 1,62 kali. Yang perlu dipantau adalah tenggat penyelesaian pembelian saham oleh InJourney, yang menurut dokumen ini paling lambat jatuh pada 31 Desember 2026, hanya dua hari dari sekarang, karena kas bagi PTPP baru benar-benar cair setelah transaksi lanjutan itu tuntas.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Tenggat penyelesaian pembelian saham HIN oleh InJourney"
+   }
+  ]
+ },
+ {
+  "slug": "wico-jawab-bursa-kas-anjlok-75-7-utang-usaha-naik-197",
+  "category": "Aksi Korporasi",
+  "title": "WICO Jawab Bursa: Kas [Anjlok] 75,7%, Utang Usaha Naik 197%",
+  "deck": "Wicaksana Overseas International (WICO) menjelaskan ke Bursa penurunan kas, lonjakan piutang dan utang usaha, serta pembayaran pinjaman ke pemegang saham DKSH Holding AG.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T15:29:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_WICO_E023A_320a45d4-7f2c-48d9-affc-4c417b269d5b-20261229152936.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WICO",
+  "tags": [
+   "WICO",
+   "likuiditas",
+   "utang usaha",
+   "DKSH Holding AG"
+  ],
+  "body": [
+   "PT Wicaksana Overseas International Tbk (WICO) menjawab surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15966/BEI.PP3/12-2026 terkait laporan keuangan per 30 September 2026. Perseroan menjelaskan kas dan bank turun 75,70 persen atau Rp12,07 miliar, dari Rp15,94 miliar per 31 Desember 2025 menjadi Rp3,87 miliar per 30 September 2026. Penurunan ini terutama disebabkan pembayaran bunga pinjaman pemegang saham sebesar Rp11,61 miliar dan pembayaran sebagian pokok pinjaman kepada DKSH Holding AG senilai Rp7,74 miliar.",
+   "Per 30 September 2026, liabilitas jangka pendek WICO mencapai Rp146,73 miliar, jauh di atas kas Rp3,87 miliar, piutang usaha neto Rp54,35 miliar, dan persediaan neto Rp53,08 miliar. Untuk menutup kewajiban ini, Perseroan mengandalkan arus kas operasional, penjadwalan ulang pembayaran cicilan utang usaha kepada Grunenthal GmbH dan Celgene Logistics Sarl yang sudah berjalan sejak November 2026, serta surat dukungan keuangan dari DKSH Holding AG tertanggal 25 Maret 2026. WICO juga melampirkan proyeksi arus kas 2027 yang mencantumkan rencana penjualan aset di Bandung.",
+   "Piutang usaha neto naik 85,28 persen menjadi Rp54,35 miliar, didominasi tagihan ke PT Enseval Putera Megatrading Tbk sebesar Rp31,5 miliar, yang sudah dibayar sebagian Rp10,5 miliar pada November 2026. Di sisi lain, utang usaha melonjak 196,94 persen menjadi Rp95,56 miliar, dengan utang yang telat dibayar lebih dari 60 hari melompat dari Rp11,69 miliar menjadi Rp75,72 miliar, padahal jangka kredit dari pemasok 90 sampai 120 hari. Tiga pemasok terbesar adalah AB Food & Beverages (Thailand) Ltd (38,2 persen), Bristol Myers (33,3 persen), dan Grunenthal GmbH (13,5 persen).",
+   "Soal pinjaman pemegang saham, saldo utang ke DKSH Holding AG turun menjadi Rp251,01 miliar setelah pembayaran sebagian pokok Rp7,74 miliar. Pinjaman ini mengacu pada Senior Loan Agreement 9 April 2025 dengan bunga rata-rata 6,8 persen per tahun, jatuh tempo 9 April 2028, dan mensyaratkan cakupan agunan minimum 150 persen meski nilai agunan saat ini di bawah saldo pinjaman. WICO menyebut tidak ada konsekuensi atas hal itu karena DKSH memahami kondisi Perseroan yang masih merugi. Di sisi pajak, WICO telah mengajukan keberatan atas Surat Ketetapan Pajak tahun 2023 pada Desember 2026 dan tengah menjalani pemeriksaan pajak tahun 2024."
+  ],
+  "fotoAdegan": "Warehouse staff stacking pharmaceutical cartons onto pallets inside a dim distribution warehouse, forklift nearby",
+  "takeaway": "Laporan ini condong negatif karena mengonfirmasi tekanan likuiditas yang nyata: kas perusahaan anjlok 75,7 persen dalam sembilan bulan, sementara utang usaha yang telat dibayar lebih dari 60 hari melonjak dari Rp11,69 miliar menjadi Rp75,72 miliar, jauh melewati jangka kredit 90 sampai 120 hari dari pemasok. Yang tersentuh adalah arus kas operasional, yaitu uang tunai yang keluar masuk dari kegiatan bisnis sehari-hari, karena kas yang menipis membuat WICO bergantung pada penjadwalan ulang utang ke dua pemasok dan surat dukungan keuangan dari pemegang saham utamanya, DKSH Holding AG, bukan dari kas sendiri. Beban bunga pinjaman pemegang saham yang mencapai Rp11,61 miliar dalam sembilan bulan juga ikut menggerus kas, menandakan beban utang ke DKSH masih berat meski pokoknya sedikit berkurang. Yang perlu dipantau berikutnya adalah rampungnya rekonsiliasi piutang dan utang dengan AB Food & Beverages (Thailand) Ltd dan PT Enseval Putera Megatrading Tbk yang ditargetkan selesai akhir kuartal pertama 2027, serta hasil keberatan pajak tahun 2023 yang baru diajukan WICO pada Desember 2026.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2028-04-09",
+    "acara": "Jatuh tempo pinjaman pemegang saham dari DKSH Holding AG"
+   }
+  ]
+ },
+ {
+  "slug": "meri-jawab-bursa-rugi-bersih-bayangi-kas-rp44-42-miliar",
+  "category": "Aksi Korporasi",
+  "title": "MERI Jawab Bursa: [Rugi Bersih] Bayangi Kas Rp44,42 Miliar",
+  "deck": "MERI menjelaskan ke BEI bahwa beban yang naik lebih cepat dari pendapatan membuat perseroan rugi bersih, sementara utang ke yayasan terkait pendiri melonjak ke Rp818,76 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 Desember 2026",
+  "isoDate": "2026-12-29T15:13:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MERI_E023A_c2ee6519-12de-4961-885e-072f047608f5-20261229151344.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MERI",
+  "tags": [
+   "MERI",
+   "rugi bersih",
+   "dana IPO",
+   "pihak berelasi"
+  ],
+  "body": [
+   "PT Merry Riana Edukasi Tbk (MERI) menyampaikan jawaban resmi atas permintaan penjelasan Bursa Efek Indonesia melalui surat bernomor S-16069/BEI.PP1/12-2026 yang diterima 23 Desember 2026. Salah satu poin utama yang diungkap Direktur Utama Sri Muliati adalah bahwa antara periode 30 September 2025 dan 30 September 2026, kenaikan beban pokok pendapatan dan beban operasional melampaui kenaikan pendapatan, sehingga perseroan membukukan rugi bersih di tingkat bottom line. Manajemen menyebut rencana ke depan berupa ekspansi lokasi Learning Center, kerja sama dengan sekolah, penguatan merek, serta digitalisasi proses bisnis untuk menekan biaya.",
+   "Soal dana hasil IPO, perseroan menegaskan seluruh dana setelah dikurangi biaya emisi telah terealisasi sesuai Laporan Realisasi Penggunaan Dana per 31 Desember 2025 dan 30 Juni 2026, yakni disetorkan sebagai modal ke entitas anak PT Merry Riana Edukasi Delapan dan PT Merry Riana Akademi Tujuh berdasarkan Akta Notaris Rudy Siswanto nomor 04 dan nomor 03. Namun Bursa mempertanyakan mengapa kas dan setara kas konsolidasian justru naik Rp30,98 miliar menjadi Rp44,42 miliar per akhir 2025, dan kini menyumbang 70,39% dari total aset per 30 September 2026. Perseroan menjawab bahwa sebagian dana memang masih mengendap sebagai kas di level entitas anak, dan deposito berjangka ikut melonjak dari Rp8,75 miliar menjadi Rp33 miliar, sebagian besar berasal dari dana IPO tersebut.",
+   "Bursa juga menyoroti lonjakan utang usaha sebesar 150,80% dari Rp509,66 juta menjadi Rp1,28 miliar, di mana 64,05% atau Rp818,76 juta merupakan utang kepada pihak berelasi, Yayasan Merry Riana Indonesia, naik dari Rp317,56 juta di akhir 2025. Perseroan menjelaskan utang ini seluruhnya berupa bagi hasil (profit sharing) sebesar 25% dari laba bersih acara Life Camp dan Billionaire Camp yang menghadirkan Merry Riana sebagai pembicara. Perjanjian ini merupakan adendum dari kontrak yang sejak 22 Desember 2023 awalnya hanya melibatkan Merry Riana secara pribadi, dan perseroan menyatakan transaksi ini tidak wajib diumumkan ke publik karena termasuk transaksi berkelanjutan yang sudah ada sebelum IPO dan tercantum dalam prospektus.",
+   "Selain itu, biaya dibayar di muka untuk kemitraan naik dari Rp4,98 miliar menjadi Rp7,09 miliar seiring kewajiban bagi hasil 22%-30% dari pendapatan kepada mitra pemilik lokasi usaha, dan uang muka sewa melonjak dari Rp610 juta menjadi Rp2,30 miliar untuk lokasi baru di BSD, Kelapa Gading, dan Sawah Besar. Aset hak guna juga naik 46,72% menjadi Rp2,88 miliar untuk ekspansi lokasi Merry Riana Learning Centre di BSD, Kalimalang, dan Surabaya, didanai dari alokasi dana IPO ke PT Merry Riana Edukasi Delapan. Perseroan menyatakan tidak ada informasi material lain yang belum diungkapkan ke publik."
+  ],
+  "fotoAdegan": "Rows of empty chairs facing a small stage in a modern training hall, soft morning light through windows",
+  "takeaway": "Laporan ini condong negatif bagi MERI, karena perseroan sendiri mengonfirmasi kinerjanya berbalik rugi bersih dan utang kepada pihak terkait pendiri melonjak tajam, sementara dana IPO yang disebut sudah terealisasi penuh justru sebagian masih mengendap sebagai kas dan deposito. Rugi bersih berarti uang yang keluar untuk menjalankan bisnis sudah melebihi uang yang masuk dari penjualan, sehingga modal perseroan bisa tergerus jika tren ini berlanjut, dan pelaku pasar biasanya mencermati pos ini karena berkaitan langsung dengan nilai buku pemegang saham. Yang juga perlu diawasi adalah membesarnya utang ke Yayasan Merry Riana Indonesia, karena menyangkut pihak yang terafiliasi dengan pendiri meski perseroan menyatakan transaksinya dikecualikan dari kewajiban lapor ke publik. Ke depan, perlu dicermati apakah laporan keuangan periode berikutnya menunjukkan perseroan kembali mencetak laba lewat ekspansi lokasi dan program baru yang dijanjikan, serta apakah nilai bagi hasil ke yayasan tersebut terus membesar seiring frekuensi acara yang menghadirkan Merry Riana sebagai pembicara.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "syarat-kredit-padat-karya-dilonggarkan-plafon-naik-jadi-rp2-m",
   "category": "Perbankan",
   "title": "Syarat Kredit Padat Karya [Dilonggarkan], Plafon Naik jadi Rp2 M",
@@ -18728,8 +19115,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-netv-20-januari-2027-dps-per-28-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB NETV 20 Januari 2027: [DPS] per 28 Desember 2026",
-  "deck": "MDTV Media Technologies (NETV) menjadwalkan RUPSLB 20 Januari 2027 di Jakarta Selatan. Pemegang saham per 28 Desember 2026 yang berhak hadir dan mengusulkan agenda.",
+  "title": "RUPSLB NETV 20 Januari 2027: [Agenda] Ubah Susunan Pengurus Perseroan",
+  "deck": "NETV merilis pemanggilan resmi RUPSLB 20 Januari 2027. Agenda tunggal rapat adalah perubahan susunan direksi dan/atau komisaris, tanpa merinci nama yang diusulkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T18:39:09",
@@ -18739,37 +19126,43 @@ var ARTICLES = [
   "tags": [
    "NETV",
    "RUPSLB",
-   "MDTV Media Technologies",
-   "pasar modal"
+   "pergantian direksi",
+   "tata kelola perusahaan"
   ],
   "body": [
-   "PT MDTV Media Technologies Tbk (NETV) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa Tahun 2027 pada 20 Januari 2027 pukul 14.00 WIB, bertempat di MD Place, Jalan Setiabudi Selatan No. 7, Jakarta Selatan. Rapat ini akan digelar melalui sarana elektronik eASY.KSEI dengan fasilitas e-proxy dan e-voting, mengacu pada POJK No. 15/2020 dan POJK No. 16/2020 tentang penyelenggaraan RUPS perusahaan terbuka secara elektronik.",
-   "Perseroan menetapkan 28 Desember 2026 pukul 16.00 WIB sebagai batas Daftar Pemegang Saham, yaitu pemegang saham yang namanya tercatat di daftar tersebut serta pemilik saham di sub-rekening efek KSEI pada penutupan perdagangan BEI tanggal itu yang berhak hadir atau diwakili dalam rapat. Pemanggilan resmi RUPSLB, yang akan memuat agenda rapat beserta prosedur pemberian kuasa, dijadwalkan terbit 29 Desember 2026 di situs BEI, platform eASY.KSEI, dan situs resmi perseroan.",
-   "Dokumen ini juga menyebutkan bahwa pemegang saham yang memiliki 1/20 atau lebih dari total saham dengan hak suara sah dapat mengajukan usulan mata acara rapat kepada direksi, dengan batas waktu paling lambat 7 hari kalender sebelum tanggal pemanggilan, yakni 22 Desember 2026. Pengumuman ini belum memuat agenda substantif RUPSLB itu sendiri."
+   "PT MDTV Media Technologies Tbk (NETV) akhirnya mengungkap agenda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar 20 Januari 2027, setelah dua pekan lalu baru mengumumkan jadwalnya saja. Pemanggilan resmi yang terbit 29 Desember 2026 menyebutkan rapat ini hanya membahas satu agenda, yaitu perubahan susunan pengurus perseroan, yang mencakup kemungkinan pergantian anggota direksi dan/atau dewan komisaris. Dokumen ini tidak menyebutkan nama-nama yang akan diganti atau diangkat.",
+   "Perseroan menjelaskan agenda ini ditempuh untuk memenuhi Pasal 94 Undang-Undang No. 40 Tahun 2007 tentang Perseroan Terbatas serta anggaran dasar perseroan, yang mengatur bahwa anggota direksi dan komisaris diangkat oleh rapat umum pemegang saham. Bahan terkait agenda ini dijanjikan tersedia di situs resmi NETV sejak tanggal pemanggilan hingga rapat berlangsung, sehingga rincian nama calon pengurus kemungkinan baru akan terungkap lewat bahan tersebut atau saat rapat digelar.",
+   "Jadwal pokok rapat tidak berubah dari pengumuman sebelumnya: RUPSLB digelar Rabu, 20 Januari 2027 pukul 14.00 WIB di MD Place, Jalan Setiabudi Selatan No. 7, Jakarta Selatan, secara hybrid dengan fasilitas elektronik eASY.KSEI untuk e-proxy dan e-voting. Pemegang saham yang berhak hadir adalah yang namanya tercatat di Daftar Pemegang Saham per Senin, 28 Desember 2026 pukul 16.00 WIB, baik yang tercatat di biro administrasi efek PT Adimitra Jasa Korpora maupun di sub-rekening efek KSEI.",
+   "Dokumen baru ini menambahkan tenggat teknis pemberian kuasa bagi pemegang saham yang tidak hadir langsung. Surat kuasa konvensional yang sudah ditandatangani wajib diterima PT Adimitra Jasa Korpora selaku biro administrasi efek NETV paling lambat Rabu, 13 Januari 2027 pukul 15.00 WIB, sementara kuasa elektronik atau e-proxy lewat eASY.KSEI dibuka hingga Selasa, 19 Januari 2027 pukul 12.00 WIB, satu hari kerja sebelum rapat."
   ],
   "fotoAdegan": "Technicians working at a television broadcast control desk with blurred monitor screens, soft studio lighting, Jakarta",
-  "takeaway": "Pengumuman ini sendiri netral karena baru memuat jadwal dan syarat partisipasi, belum ada agenda atau keputusan korporasi yang bisa dinilai dampaknya ke bisnis NETV. Yang disentuh di sini adalah hak suara pemegang saham, yaitu siapa yang berhak ikut memutuskan dalam rapat ditentukan oleh posisi kepemilikan saham pada 28 Desember 2026, bukan oleh kinerja keuangan perseroan. Yang perlu dipantau adalah pemanggilan resmi pada 29 Desember 2026, karena di situlah agenda sesungguhnya RUPSLB baru akan diumumkan, sementara batas pemegang saham mengusulkan agenda sendiri jatuh pada 22 Desember 2026 dan rapatnya sendiri berlangsung 20 Januari 2027.",
+  "takeaway": "Pemanggilan ini condong netral bagi NETV karena pergantian susunan pengurus adalah mekanisme tata kelola rutin yang memang diwajibkan undang-undang, bukan sinyal masalah keuangan, dan dokumen ini tidak memuat angka atau nama yang bisa dibaca sebagai pernyataan sikap tertentu. Yang tersentuh di sini adalah struktur kepengurusan, yaitu siapa yang duduk di direksi dan dewan komisaris, yang menentukan arah strategi dan pengawasan perusahaan ke depan, bukan ekuitas atau arus kas perseroan saat ini. Pelaku pasar perlu mencermati siapa sebenarnya yang diusulkan masuk atau keluar dari jajaran pengurus, karena hal itu baru akan terungkap lewat bahan rapat di situs resmi NETV atau saat RUPSLB berlangsung. Yang perlu dipantau berikutnya adalah tenggat kuasa konvensional pada 13 Januari 2027, tenggat e-proxy pada 19 Januari 2027, dan pelaksanaan RUPSLB itu sendiri pada 20 Januari 2027.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-22",
-    "acara": "Batas usul mata acara RUPSLB oleh pemegang saham"
+    "tanggal": "2027-01-13",
+    "acara": "Batas penerimaan surat kuasa konvensional oleh BAE"
    },
    {
-    "tanggal": "2026-12-28",
-    "acara": "Cut-off Daftar Pemegang Saham yang berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-29",
-    "acara": "Pemanggilan resmi RUPSLB beserta agenda"
+    "tanggal": "2027-01-19",
+    "acara": "Batas pemberian e-proxy elektronik via eASY.KSEI"
    },
    {
     "tanggal": "2027-01-20",
-    "acara": "Pelaksanaan RUPSLB di MD Place, Jakarta Selatan"
+    "acara": "Pelaksanaan RUPSLB NETV di MD Place, Jakarta Selatan"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-29T15:36:41",
+    "ringkas": "Pemanggilan resmi RUPSLB NETV mengungkap agenda tunggal: perubahan susunan direksi dan/atau komisaris, rapat digelar 20 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_NETV_E002_2061068e-befb-4bc6-a7b3-802e158f788c-20261229153643.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-29T15:36:41"
  },
  {
   "slug": "atla-komisaris-rudi-sutantra-jual-30-juta-saham-suara-37-62",

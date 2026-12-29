@@ -5,6 +5,198 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pengurangan-modal-goto-musnahkan-32-19-miliar-saham-treasuri",
+  "category": "Aksi Korporasi",
+  "title": "Pengurangan Modal GOTO: [Musnahkan] 32,19 Miliar Saham Treasuri",
+  "deck": "GoTo menarik dan membatalkan 32,19 miliar saham treasuri, efektif 29 Desember 2026, memangkas total saham tercatat di bursa 2,70%.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GOTO",
+   "pengurangan modal",
+   "saham treasuri",
+   "GoTo Gojek Tokopedia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_GOTO_E019_ff6eb02a-0ee4-46b6-bae9-2218f22cb90c-20261229163324.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-oils-ambil-alih-lahan-gudang-rp16-15-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi OILS: [Ambil Alih] Lahan-Gudang Rp16,15 Miliar",
+  "deck": "OILS mengambil alih sewa lahan 14.150 m2 dan membeli gudang 8.016 m2 dari afiliasinya PT Mandalindo Tata Perkasa senilai total Rp16,15 miliar, dinyatakan wajar oleh penilai independen.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OILS",
+   "transaksi afiliasi",
+   "Mojokerto",
+   "properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_OILS_E025A_6faf461e-a2f9-49ec-8802-97704dfd0ebd-20261229163232.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "trst-ubah-mata-uang-fungsional-ke-rupiah-mulai-29-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "TRST [Ubah] Mata Uang Fungsional ke Rupiah Mulai 29 Desember 2026",
+  "deck": "Trias Sentosa (TRST) mengganti mata uang fungsional laporan keuangannya dari dolar AS menjadi rupiah, efektif 29 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRST",
+   "Trias Sentosa",
+   "mata uang fungsional",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TRST_E019_d9f6a6d5-eaac-4863-9df3-703d12e3d9a4-20261229163003.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "coin-ubah-target-waktu-dana-ipo-molor-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "COIN Ubah Target Waktu Dana IPO, Molor ke [2027]",
+  "deck": "Indokripto Koin Semesta mengubah target realisasi dana IPO untuk modal kerja CFX dan ICC menjadi selambat-lambatnya tahun 2027, tanpa mengubah jumlah atau tujuan dana.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COIN",
+   "IPO",
+   "POJK 40/2025",
+   "Aset Kripto"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_COIN_E019_84033ddd-97fb-4ab5-ae73-995730214b01-20261229162433.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "humi-tambah-kapal-tanker-sinar-busan-target-armada-61-unit-2026",
+  "category": "Aksi Korporasi",
+  "title": "HUMI [Tambah] Kapal Tanker Sinar Busan, Target Armada 61 Unit 2026",
+  "deck": "HUMI menambah kapal oil & chemical tanker Sinar Busan lewat anak usaha MATRANS, membawa target armada ke 61 unit akhir 2026, naik 15,1 persen dari 53 unit di 2025.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HUMI",
+   "pelayaran",
+   "ekspansi armada",
+   "tanker"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_HUMI_E019_aada87ee-4b98-49b8-bb60-5e15be66bcd4-20261229161011.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "humi-beli-kapal-tanker-rp129-6-miliar-sinar-busan-untuk-matrans",
+  "category": "Aksi Korporasi",
+  "title": "HUMI Beli Kapal Tanker Rp129,6 Miliar: [Sinar Busan] untuk MATRANS",
+  "deck": "HUMI lewat anak usaha MATRANS membeli kapal tanker Sinar Busan senilai Rp129,6 miliar dari PT Samudera Shipping Indonesia, dibiayai pinjaman bank dan kas internal.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HUMI",
+   "pembelian kapal",
+   "ekspansi armada",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_HUMI_E019_bf0fedd6-dbf3-41bb-b5b9-da9f911c3523-20261229160938.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-peha-4-februari-2027-dps-tutup-12-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PEHA 4 Februari 2027: [DPS] Tutup 12 Januari",
+  "deck": "Phapros menjadwalkan RUPSLB pada 4 Februari 2027 di Jakarta; pemegang saham yang berhak hadir ditentukan dari catatan kepemilikan per 12 Januari 2027.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PEHA",
+   "RUPSLB",
+   "Phapros",
+   "jadwal RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PEHA_E001_d8a98985-bfb7-448a-a3b5-0014bf7a92a0-20261229160934.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-fasw-berlanjut-free-float-malah-turun-ke-0-17",
+  "category": "Aksi Korporasi",
+  "title": "[Suspensi] FASW Berlanjut, Free Float Malah Turun ke 0,17%",
+  "deck": "Right issue FASW gagal tarik minat investor publik, free float turun dari 0,22% jadi 0,17%; perusahaan incar naik ke 5% pada 2027.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FASW",
+   "suspensi saham",
+   "free float",
+   "right issue"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_FASW_E019_ebdbbd00-5052-4618-90ae-e3ac626c2988-20261229153924.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mesop-ssia-nihil-opsi-dikonversi-harga-di-bawah-strike",
+  "category": "Aksi Korporasi",
+  "title": "MESOP SSIA: [Nihil] Opsi Dikonversi, Harga di Bawah Strike",
+  "deck": "SSIA melaporkan nihil eksekusi opsi saham karyawan dan manajemen pada periode 1 November-11 Desember 2026, karena harga saham di bursa di bawah harga pelaksanaan opsi.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SSIA",
+   "MESOP",
+   "opsi saham",
+   "Surya Semesta Internusa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_SSIA_E019_705093f4-65cd-4481-8d26-32213d1c3e5a-20261229153858.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ptpp-inbreng-dua-hotel-ke-hin-rp546-5-miliar-afiliasi-wajar",
+  "category": "Aksi Korporasi",
+  "title": "PTPP Inbreng Dua Hotel ke HIN Rp546,5 Miliar: [Afiliasi] Wajar",
+  "deck": "PTPP mengalihkan Hotel Prime Park Jakarta dan Lombok senilai Rp546,49 miliar ke PT Hotel Indonesia Natour melalui setoran aset, lalu sahamnya dibeli InJourney paling lambat 31 Desember 2026.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "HIN",
+   "InJourney",
+   "Transaksi Afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_PTPP_E025A_651519f8-573e-414e-8814-9d919d468ce1-20261229153657.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wico-jawab-bursa-kas-anjlok-75-7-utang-usaha-naik-197",
+  "category": "Aksi Korporasi",
+  "title": "WICO Jawab Bursa: Kas [Anjlok] 75,7%, Utang Usaha Naik 197%",
+  "deck": "Wicaksana Overseas International (WICO) menjelaskan ke Bursa penurunan kas, lonjakan piutang dan utang usaha, serta pembayaran pinjaman ke pemegang saham DKSH Holding AG.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WICO",
+   "likuiditas",
+   "utang usaha",
+   "DKSH Holding AG"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_WICO_E023A_320a45d4-7f2c-48d9-affc-4c417b269d5b-20261229152936.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "meri-jawab-bursa-rugi-bersih-bayangi-kas-rp44-42-miliar",
+  "category": "Aksi Korporasi",
+  "title": "MERI Jawab Bursa: [Rugi Bersih] Bayangi Kas Rp44,42 Miliar",
+  "deck": "MERI menjelaskan ke BEI bahwa beban yang naik lebih cepat dari pendapatan membuat perseroan rugi bersih, sementara utang ke yayasan terkait pendiri melonjak ke Rp818,76 juta.",
+  "date": "29 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MERI",
+   "rugi bersih",
+   "dana IPO",
+   "pihak berelasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_MERI_E023A_c2ee6519-12de-4961-885e-072f047608f5-20261229151344.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "syarat-kredit-padat-karya-dilonggarkan-plafon-naik-jadi-rp2-m",
   "category": "Perbankan",
   "title": "Syarat Kredit Padat Karya [Dilonggarkan], Plafon Naik jadi Rp2 M",
@@ -6318,198 +6510,6 @@ var ARTICLES = [
    "Smart Agriculture"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_CSIS_E019_7bf4b85c-55af-4c60-8462-1448ca58d631-20261217173017.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-tunda-sidang-dugaan-kongkalikong-tender-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
-  "deck": "KPPU menunda pemeriksaan dua terlapor kasus dugaan persekongkolan tender revitalisasi Pasar Ciparay dan menjadwalkan ulang sidang pada 7 Januari 2027.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
-  "tags": [
-   "KPPU",
-   "Pasar Ciparay",
-   "persaingan usaha",
-   "Kabupaten Bandung"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-tunda-pemeriksaan-dua-terlapor-dalam-perkara-pasar-ciparay",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "mknt-keluar-pemantauan-khusus-bursa-mulai-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "MKNT Keluar [Pemantauan Khusus] Bursa Mulai 18 Desember",
-  "deck": "BEI mencabut status pemantauan khusus saham MKNT karena ekuitasnya dinilai tak lagi negatif, efektif 18 Desember 2026, dan papan pencatatan kembali ke Papan Pengembangan.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKNT",
-   "Pemantauan Khusus",
-   "BEI",
-   "Papan Pencatatan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MKNT_B031_2634c87b-a405-4b69-8ca9-77191ea1c989-20261217165121.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lapd-ekuitas-minus-rp2-68-miliar-auditor-ragukan-usaha",
-  "category": "Aksi Korporasi",
-  "title": "LAPD: Ekuitas Minus Rp2,68 Miliar, Auditor [Ragukan] Usaha",
-  "deck": "Ekuitas LAPD minus Rp2,68 miliar dan auditor menandai ketidakpastian kelangsungan usaha, setelah total aset turun 29,79% jadi Rp99,47 miliar pada Juni 2026.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LAPD",
-   "Laporan Keuangan",
-   "Kelangsungan Usaha",
-   "PMHMETD II"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-b55d5876-a2a4-49a9-aaef-58f042a35d3f-1/FinancialStatement-2026-II-LAPD.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
-  "category": "Aksi Korporasi",
-  "title": "UNVR: Presiden Direktur Benjie Go Yap [Mundur], RUPSLB 29 Januari",
-  "deck": "Presiden Direktur Benjie Go Yap dan Direktur Alejandro Meinardo Jr Santos Concha mundur, efektif setelah RUPSLB 29 Januari 2027 menyetujuinya.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNVR",
-   "Unilever Indonesia",
-   "Direksi",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_UNVR_E019_8c9a2f86-2ad5-4b8d-aae1-aa00e68d706b-20261217162338.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dr-rights-issue-ptro-168-juta-saham-waran-disesuaikan",
-  "category": "Aksi Korporasi",
-  "title": "DR: [Rights Issue] PTRO 168 Juta Saham, Waran Disesuaikan",
-  "deck": "RHB Sekuritas (DR) menyesuaikan rasio dan harga pelaksanaan waran terstruktur PTRO, menyusul rencana rights issue Petrosea senilai maksimal 168,1 juta saham baru.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "PTRO",
-   "rights issue",
-   "waran terstruktur"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DR_E019_994eb292-51a3-4619-a042-5cb2d139c269-20261217162143.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dooh-public-expose-22-des-right-issue-154-78-m-saham-dilusi-95",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose DOOH 22 Des: Pinjaman SII [Wajar], Bisa Konversi",
-  "deck": "Public expose DOOH 22 Desember mengungkap pinjaman Rp5 triliun dari SII dinyatakan wajar dan bisa dilunasi lewat konversi saham dalam rights issue, bukan hanya tunai.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOOH",
-   "Right Issue",
-   "Public Expose",
-   "Pinjaman Afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E003_ef64d512-197a-488d-9da0-3a5d32b18481-20261217161238.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pkpu-dan-pailit-poly-8-permohonan-ditolak-kasasi-ke-ma",
-  "category": "Aksi Korporasi",
-  "title": "[PKPU] dan Pailit POLY: 8 Permohonan Ditolak, Kasasi ke MA",
-  "deck": "POLY menghadapi 7 permohonan PKPU dan 1 permohonan pailit sejak akhir 2025, seluruhnya ditolak Pengadilan Niaga. Kasasi atas penolakan pailit kini berjalan di Mahkamah Agung.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POLY",
-   "PKPU",
-   "pailit",
-   "Asia Pacific Fibers"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_POLY_E019_288acb76-d9a5-4be1-95b4-d12b3495f856-20261217160901.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bukk-setor-modal-rp73-2-miliar-ke-bms-kepemilikan-tetap-30",
-  "category": "Aksi Korporasi",
-  "title": "BUKK Setor Modal Rp73,2 Miliar ke BMS, [Kepemilikan] Tetap 30%",
-  "deck": "Bukaka menyuntik Rp73,2 miliar ke asosiasinya PT Bumi Mineral Sulawesi agar kepemilikan 30% tidak berubah saat modal BMS ditambah Rp244 miliar.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUKK",
-   "transaksi afiliasi",
-   "BMS",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUKK_E019_ba954095-07a1-422f-b771-5e61ad2c349c-20261217160541.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bukk-setor-modal-rp118-75-miliar-ke-bkkms-kepemilikan-tetap-47-5",
-  "category": "Aksi Korporasi",
-  "title": "BUKK [Setor Modal] Rp118,75 Miliar ke BKKMS, Kepemilikan Tetap 47,5%",
-  "deck": "Bukaka menambah penyertaan modal Rp118,75 miliar ke afiliasinya BKKMS, kepemilikan tetap di 47,50% tanpa perubahan hak suara.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUKK",
-   "BKKMS",
-   "Transaksi Afiliasi",
-   "Penambahan Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUKK_E019_83ff76f7-8f72-4678-9170-ad3b3d11ff97-20261217160512.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "direksi-dr-berganti-17-desember-presiden-direktur-thomas-nugroho",
-  "category": "Aksi Korporasi",
-  "title": "Direksi DR Berganti 17 Desember: [Presiden Direktur] Thomas Nugroho",
-  "deck": "Pemegang saham PT RHB Sekuritas Indonesia (DR) menetapkan susunan direksi baru, dipimpin Presiden Direktur Thomas Nugroho bersama enam direktur lain.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "RHB Sekuritas Indonesia",
-   "pergantian direksi",
-   "waran terstruktur"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DR_E019_17852890-454d-4333-a092-8a1a76211345-20261217152051.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dooh-terima-pinjaman-sii-rp1-88-triliun-danai-akuisisi",
-  "category": "Aksi Korporasi",
-  "title": "DOOH Terima Pinjaman SII Rp1,88 Triliun: [Danai] Akuisisi",
-  "deck": "SII, pemegang saham pengendali DOOH, meminjamkan Rp1,88 triliun berbunga 7,5 persen per tahun untuk mendanai akuisisi saham PT Sinergi Inti Andalan Prima Tbk oleh anak usaha DOOH.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOOH",
-   "pinjaman pemegang saham",
-   "akuisisi",
-   "utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E019_ad7f236a-ff56-4250-9d63-065ec523b09a-20261217152050.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-keuangan-dooh-kuartal-iii-2026-liabilitas-turun-56-64",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan DOOH Kuartal III 2026: [Liabilitas] Turun 56,64%",
-  "deck": "Liabilitas DOOH turun 56,64 persen jadi Rp42,29 miliar usai pelunasan utang berelasi dan pelepasan anak usaha, sementara laba inti masih tertekan dan ditopang pendapatan non-rutin Rp79 miliar.",
-  "date": "17 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOOH",
-   "laporan keuangan",
-   "liabilitas",
-   "opini audit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-e73fdfb4-d675-45a6-a2a6-6388c0bd219f-1/FinancialStatement-2026-III-DOOH.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "umCvbfSuQGw",
+  "title": "Lahan Bekas Rob Disulap Jadi Sawah Produktif dengan Teknologi Biosalin",
+  "category": "Industri",
+  "program": "Kabar Jawa Tengah",
+  "summary": "Petani di Pekalongan, Jawa Tengah, kembali memanfaatkan lahan bekas rob berkadar garam tinggi untuk bertani padi berkat penerapan teknologi biosalin.",
+  "takeaway": "Inovasi ini relevan bagi pembaca ekonomi karena menunjukkan jalan keluar bagi produktivitas pertanian dan penghidupan petani pesisir yang terdampak rob.",
+  "terbit": "2026-12-30T16:03:23+00:00"
+ },
+ {
   "id": "ehm61finRhA",
   "title": "Cadangan BBM Tinggal 9 Hari, Bahlil Ungkap Kapal Impor Dibelokkan",
   "category": "Energi",

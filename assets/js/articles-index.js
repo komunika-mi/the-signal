@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "den-setujui-ruen-2026-2035-kaji-bioetanol-e50-di-papua",
+  "category": "Energi",
+  "title": "DEN Setujui RUEN 2026-2035, Kaji Bioetanol [E50] di Papua",
+  "deck": "Dewan Energi Nasional menyetujui peta energi sepuluh tahun berisi 617 kegiatan, sekaligus menjajaki tebu, singkong, dan sagu Papua sebagai bahan baku bioetanol campuran 50 persen.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/den-setujui-ruen-2026-2035-kaji-bioetanol-e50-di-papua.jpg",
+  "imageV": "myagcr90",
+  "tags": [
+   "RUEN 2026-2035",
+   "Bioetanol E50",
+   "PLTS",
+   "Papua"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/den-setujui-ruen-2026-2035-perkuat-pasokan-energi-bagi-masyarakat-dan-siapkan-kajian-bioetanol-e50",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "transaksi-afiliasi-toba-jaminan-plta-wado-us-8-82-juta",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi TOBA: [Jaminan] PLTA Wado US$8,82 Juta",
@@ -179,6 +197,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WIKA_E025B_0436b17f-3aaa-4fc7-ae69-a67a143fabe6-20261230223627.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kolaborasi-undip-petani-keerom-panen-15-6-ton-jagung",
+  "category": "UMKM",
+  "title": "Kolaborasi Undip-Petani Keerom Panen [15,6] Ton Jagung",
+  "deck": "Tim mahasiswa Undip dan petani transmigran di Distrik Senggi, Keerom, Papua, memanen 15,6 ton jagung manis dari lahan percontohan yang mulai ditanam September 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/kolaborasi-undip-petani-keerom-panen-15-6-ton-jagung.jpg",
+  "imageV": "myagcro6",
+  "tags": [
+   "papua",
+   "jagung",
+   "undip",
+   "transmigrasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486263-kolaborasi-petani-keerom-dan-tim-undip-sukses-panen-156-ton-jagung-manis"
  },
  {
   "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
@@ -6466,40 +6501,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484721-wamenkeu-ungkap-keunggulan-bri-yang-menjangkau-hingga-pelosok-negeri"
- },
- {
-  "slug": "pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan",
-  "category": "Makroekonomi",
-  "title": "Pantauan Nataru: Harga Bapok Medan [Stabil], Ayam di Bawah Acuan",
-  "deck": "Wamendag Dyah Roro Esti memantau Pasar Sukaramai Medan jelang Nataru; harga bapok secara umum stabil, ayam dan bawang merah bahkan di bawah harga acuan.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan.jpg",
-  "imageV": "mxum7y6x",
-  "tags": [
-   "Harga Bapok",
-   "Nataru 2026",
-   "Kota Medan",
-   "Epic Sale"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/jelang-nataru-harga-dan-stok-bapok-kota-medan-terkendali",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "baterai-nikel-bisa-hemat-subsidi-solar-rp5-4-triliun",
-  "category": "Energi",
-  "title": "Baterai Nikel Bisa Hemat Subsidi [Solar] Rp5,4 Triliun",
-  "deck": "Baterai nikel nasional berpotensi mengelektrifikasi kapal nelayan dan menghemat subsidi solar hingga Rp5,4 triliun per tahun, memperluas pasar industri baterai di luar kendaraan listrik.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/baterai-nikel-bisa-hemat-subsidi-solar-rp5-4-triliun.jpg",
-  "imageV": "mxum7yvw",
-  "tags": [
-   "baterai",
-   "nikel",
-   "subsidi solar",
-   "kapal nelayan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484611-berkembangnya-industri-baterai-nasional-buka-peluang-elektrifikasi-kapal-nelayan"
  }
 ];

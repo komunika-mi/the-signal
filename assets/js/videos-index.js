@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "umCvbfSuQGw",
+  "title": "Lahan Bekas Rob Disulap Jadi Sawah Produktif dengan Teknologi Biosalin",
+  "category": "Industri",
+  "program": "Kabar Jawa Tengah",
+  "summary": "Petani di Pekalongan, Jawa Tengah, kembali memanfaatkan lahan bekas rob berkadar garam tinggi untuk bertani padi berkat penerapan teknologi biosalin.",
+  "takeaway": "Inovasi ini relevan bagi pembaca ekonomi karena menunjukkan jalan keluar bagi produktivitas pertanian dan penghidupan petani pesisir yang terdampak rob."
+ },
+ {
   "id": "ehm61finRhA",
   "title": "Cadangan BBM Tinggal 9 Hari, Bahlil Ungkap Kapal Impor Dibelokkan",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Wakil Menteri Perdagangan memastikan harga bahan pokok tetap terkendali menjelang Natal dan tahun baru sebagai bagian dari upaya pemerintah menjaga stabilitas pasokan.",
   "takeaway": "Relevan bagi pembaca ekonomi karena stabilitas harga bahan pokok menjadi indikator daya beli masyarakat dan tekanan inflasi menjelang akhir tahun."
- },
- {
-  "id": "uCmoNggl8FI",
-  "title": "Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Nataru",
-  "category": "Energi",
-  "program": "Kabar Siang",
-  "summary": "Presiden Prabowo Subianto bersama Wakil Presiden Andi Amran Sulaiman dan sejumlah menteri membahas kesiapan pasokan energi nasional menjelang libur Natal dan Tahun Baru di Hambalang, Bogor.",
-  "takeaway": "Kesiapan pasokan energi selama libur panjang layak disimak karena menyangkut kelancaran distribusi BBM dan listrik yang berdampak pada aktivitas ekonomi masyarakat."
  }
 ];

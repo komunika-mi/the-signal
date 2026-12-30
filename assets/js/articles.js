@@ -3,6 +3,35 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "den-setujui-ruen-2026-2035-kaji-bioetanol-e50-di-papua",
+  "category": "Energi",
+  "title": "DEN Setujui RUEN 2026-2035, Kaji Bioetanol [E50] di Papua",
+  "deck": "Dewan Energi Nasional menyetujui peta energi sepuluh tahun berisi 617 kegiatan, sekaligus menjajaki tebu, singkong, dan sagu Papua sebagai bahan baku bioetanol campuran 50 persen.",
+  "image": "assets/img/den-setujui-ruen-2026-2035-kaji-bioetanol-e50-di-papua.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-30T18:07:58.327Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/den-setujui-ruen-2026-2035-perkuat-pasokan-energi-bagi-masyarakat-dan-siapkan-kajian-bioetanol-e50",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "RUEN 2026-2035",
+   "Bioetanol E50",
+   "PLTS",
+   "Papua"
+  ],
+  "body": [
+   "Dewan Energi Nasional (DEN) menyetujui Rencana Umum Energi Nasional (RUEN) 2026-2035 yang memuat 617 kegiatan lintas sektor, dengan target utama memastikan energi tersedia bagi masyarakat dengan harga terjangkau dan pasokan terjamin. Bersamaan dengan itu, DEN mulai menjajaki sejumlah komoditas pertanian di Papua yang bisa diolah menjadi bahan baku bioetanol E50, bahan bakar campuran bensin dengan 50 persen etanol.",
+   "Keputusan ini diambil dalam Sidang Anggota DEN di Kantor Kementerian ESDM, Jakarta, Rabu (30/12), yang dipimpin Ketua Harian DEN Bahlil Lahadalia, yang juga menjabat Menteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri ESDM. RUEN nantinya akan dituangkan dalam Peraturan Presiden agar mengikat seluruh kementerian dan lembaga, namun izin dari Presiden Prabowo Subianto untuk mulai menyusun aturan itu baru ditargetkan terbit awal 2027.",
+   "Soal bioetanol, sidang membahas optimalisasi tebu, singkong, dan sagu sebagai bahan baku, dan DEN sepakat membentuk tim yang akan diterjunkan ke Papua untuk mengkaji potensi wilayah tersebut. Kajian pemanfaatan E50 diusulkan dipimpin bersama oleh Menteri Pendidikan Tinggi, Sains, dan Teknologi Brian Yuliarto dan Menteri PPN/Kepala Bappenas Rachmat Pambudy, dengan hasil akhir berupa rekomendasi kebijakan untuk Presiden Prabowo Subianto.",
+   "Di bidang energi bersih, dari target 100 gigawatt-peak (GWp) Pembangkit Listrik Tenaga Surya (PLTS), baru 5,3 GWp yang berada dalam berbagai tahap, mulai dari kesiapan tender, konstruksi, hingga peresmian. Indonesia sendiri memiliki 34 pabrik modul surya dengan kapasitas produksi 11 gigawatt per tahun yang menurut DEN belum terserap optimal. DEN juga memproyeksikan Indeks Ketahanan Energi Nasional 2026 naik ke 7,35 dari 7,13 pada 2025, sementara Indeks Kemandirian Energi tercatat 6,33 hingga triwulan III 2026.",
+   "Terkait subsidi energi, DEN mendorong pembenahan data penerima, digitalisasi distribusi, dan penyelarasan dengan program bantuan sosial agar subsidi lebih tepat sasaran. Pemerintah sendiri belum mengambil keputusan resmi mengenai perubahan skema subsidi energi tersebut."
+  ],
+  "fotoAdegan": "Farmers harvesting cassava and sugarcane in a lush green tropical field under an overcast sky in Indonesia",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-den-setujui-ruen-2026-2035-perkuat-pasokan-energi-bagi-masyarakat-dan-siapkan-kajian-bioetanol-e50-o5kddmb.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah di sini adalah DEN menyetujui draf rencana energi sepuluh tahun berisi 617 program, tapi ini baru persetujuan internal, belum aturan yang mengikat. Dokumen itu baru berkekuatan hukum setelah diterbitkan sebagai Peraturan Presiden, dan izin untuk mulai menyusun aturan itu saja ditargetkan baru keluar awal 2027. Yang langsung terdampak adalah Papua, karena DEN membentuk tim khusus untuk menjajaki tebu, singkong, dan sagu di sana sebagai bahan baku bioetanol, meski ini juga baru tahap penjajakan, bukan keputusan investasi. Arahnya terlihat menuju penguatan pasokan energi dari dalam negeri secara bertahap, dan yang akan memastikan arah itu benar adalah apakah Perpres RUEN memang terbit awal 2027 serta apakah tim kajian Papua menghasilkan rekomendasi konkret setelahnya.",
+  "imageV": "myagcr90"
+ },
+ {
   "slug": "transaksi-afiliasi-toba-jaminan-plta-wado-us-8-82-juta",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi TOBA: [Jaminan] PLTA Wado US$8,82 Juta",
@@ -326,7 +355,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target: pemerintah mematok investasi Rp100 triliun di KEK Gresik sampai 2029, dengan mengandalkan proyeksi Rp88,49 triliun dari 2027 sampai 2029 ditambah realisasi Rp7,72 triliun yang sudah masuk sepanjang Januari sampai September 2026. Yang kena dampak langsung adalah tiga investor asal Tiongkok, yaitu Xinyi Group, STL, dan GEABH Joint Technology, serta pekerja dan pelaku usaha di Gresik yang diharapkan ikut terserap dalam rantai pasoknya. Yang perlu dicermati, realisasi sembilan bulan pertama 2026 hanya Rp7,72 triliun, sementara proyeksi tahun 2027 saja melonjak ke Rp27,17 triliun, hampir tiga kali lipat dari laju tahun ini. Artinya target Rp100 triliun masih bertumpu pada asumsi percepatan tajam yang belum terbukti, dan yang akan menunjukkan apakah lompatan itu nyata adalah angka realisasi investasi KEK Gresik yang dilaporkan sepanjang 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "wika-divestasi-saham-spi-rp207-miliar-ke-hin-restrukturisasi",
@@ -355,6 +384,33 @@ var ARTICLES = [
   "sentimen": "positif",
   "peristiwa": "transaksi",
   "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "kolaborasi-undip-petani-keerom-panen-15-6-ton-jagung",
+  "category": "UMKM",
+  "title": "Kolaborasi Undip-Petani Keerom Panen [15,6] Ton Jagung",
+  "deck": "Tim mahasiswa Undip dan petani transmigran di Distrik Senggi, Keerom, Papua, memanen 15,6 ton jagung manis dari lahan percontohan yang mulai ditanam September 2026.",
+  "image": "assets/img/kolaborasi-undip-petani-keerom-panen-15-6-ton-jagung.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T22:17:40+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486263-kolaborasi-petani-keerom-dan-tim-undip-sukses-panen-156-ton-jagung-manis",
+  "tags": [
+   "papua",
+   "jagung",
+   "undip",
+   "transmigrasi"
+  ],
+  "body": [
+   "Panen jagung manis seberat 15,6 ton berhasil dilakukan di Distrik Senggi, Kabupaten Keerom, Papua, hasil kerja sama Tim Ekspedisi Patriot (TEP) Universitas Diponegoro dengan petani transmigran setempat. Penanaman dimulai dari lahan percontohan sejak September 2026, dan hasilnya menjadi penanda bahwa program pendampingan pertanian di kawasan transmigrasi bisa membuahkan panen dalam skala yang cukup besar bagi komunitas kecil.",
+   "Ketua Kelompok Tani Satu Hati, Sibur Widianto, mengatakan hasil panen kali ini memuaskan dengan ukuran buah jagung yang besar, dan menyebutnya sebagai pengalaman pertama bagi kelompoknya. Meski masa penugasan tim mahasiswa resmi berakhir pertengahan Desember 2026, Ketua Tim 5 TEP Undip, Didik Wisnu Widjajanto, menyatakan timnya tetap mengirimkan dua kilogram benih jagung pakan dan dua sachet benih jagung manis agar penanaman bisa berlanjut.",
+   "Benih tambahan itu disiapkan untuk lahan seluas 1.500 meter persegi, dengan rincian 1.000 meter persegi untuk jagung pakan dan 500 meter persegi untuk jagung manis, jauh lebih kecil dibanding skala demplot awal yang menghasilkan 15,6 ton. Program ini merupakan bagian dari upaya penguatan ketahanan pangan di kawasan transmigrasi yang digagas Kementerian Transmigrasi.",
+   "Menteri Transmigrasi M. Iftitah Sulaiman menegaskan pembangunan kawasan transmigrasi perlu diawali dengan kehadiran sumber daya manusia unggul yang mendampingi masyarakat agar warga menjadi pelaku utama pembangunan. Menteri Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan, Agus Harimurti Yudhoyono, menambahkan bahwa pembangunan transmigrasi tidak bisa dipisahkan dari penguatan infrastruktur dasar yang berdampak pada ketahanan pangan, energi, dan air."
+  ],
+  "fotoAdegan": "Farmers loading freshly harvested corn cobs into sacks at the edge of a tropical field, forested hills in the distance, late afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/30/6b350ee3b7b4d-dukung-ketahanan-pangan-di-papua-tim-undip-dan-petani-keerom-panen-belasan-ton-jagung_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan kebijakan nasional, melainkan hasil satu proyek percontohan: petani transmigran di Distrik Senggi berhasil memanen 15,6 ton jagung manis dari lahan yang didampingi tim mahasiswa sejak September 2026. Yang terdampak langsung adalah Kelompok Tani Satu Hati dan warga transmigran di Keerom, yang untuk pertama kalinya mencoba budi daya jagung dalam skala ini. Hal yang patut dicermati muncul setelah masa tugas tim mahasiswa berakhir pertengahan Desember, karena bantuan yang tersisa cuma dua kilogram benih jagung pakan dan dua sachet benih jagung manis untuk lahan 1.500 meter persegi, jauh lebih sempit dari demplot awal. Pola ini mengarah ke pertanyaan soal keberlanjutan, yaitu apakah petani bisa mengulang hasil panen besar tanpa pendampingan langsung dari luar. Yang akan menjawabnya adalah hasil panen berikutnya dari lahan 1.500 meter persegi itu, karena itu menjadi ujian pertama program berjalan sendiri tanpa tim pendamping.",
+  "imageV": "myagcro6"
  },
  {
   "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
@@ -1517,7 +1573,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan baru yang langsung mengikat, melainkan posisi tawar pemerintah: menjanjikan verifikasi ketat ke mana chip Nvidia benar-benar dipakai, sebagai syarat agar Indonesia tidak kena pembatasan ekspor Amerika Serikat yang menyasar pengiriman ulang chip ke negara lain. Yang kena dampak langsung adalah investor pusat data seperti proyek Kabil, Batam senilai US$4,5 miliar, dan perusahaan teknologi global seperti Amazon Web Services yang tengah mengajukan rencana memasukkan unit prosesor grafis bekas pakai ke Indonesia. Arahnya terlihat menuju pengawasan yang makin formal lewat aturan Strategic Trade Management, bukan pembatasan akses chip, sebab pemerintah justru ingin memperbesar kapasitas pusat data dari 800 megawatt sekarang menuju tambahan 1,3 gigawatt. Yang akan memastikan arah ini adalah kapan aturan Strategic Trade Management itu rampung dan apakah rencana GPU bekas pakai AWS disetujui, karena dari situ terlihat seberapa ketat verifikasi itu benar-benar dijalankan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",

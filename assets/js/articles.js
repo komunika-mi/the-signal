@@ -3,6 +3,250 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",
+  "category": "Aksi Korporasi",
+  "title": "MBSS Semester I 2026: [Laba Bersih] Turun 13% jadi Rp177 Miliar",
+  "deck": "Laba bersih MBSS semester I 2026 turun 13% jadi Rp177,1 miliar meski laba kotor anjlok 48% akibat beban pajak baru dan margin usaha tergerus.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T15:18:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a4322463-ae8d-48ca-ae7c-04659c3d6e9a-1/FinancialStatement-2026-II-MBSS.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MBSS",
+  "tags": [
+   "MBSS",
+   "laporan keuangan interim",
+   "laba bersih",
+   "utang bank"
+  ],
+  "body": [
+   "PT Mitrabahtera Segara Sejati Tbk (MBSS) menyampaikan laporan keuangan konsolidasian interim yang telah diaudit untuk periode enam bulan yang berakhir 30 Juni 2026. Pendapatan perusahaan tercatat Rp404,4 miliar, turun 15,6 persen dibanding Rp479,3 miliar pada periode yang sama tahun 2025. Laba kotor turun jauh lebih tajam, dari Rp184,4 miliar menjadi Rp95,9 miliar atau anjlok 48 persen, karena beban langsung operasional, seperti bahan bakar dan biaya operasional kapal, justru naik dari Rp294,8 miliar menjadi Rp308,6 miliar di tengah pendapatan yang menyusut.",
+   "Meski laba usaha inti tergerus, laba bersih MBSS hanya turun 13 persen, dari Rp203,6 miliar menjadi Rp177,1 miliar, karena ditopang keuntungan selisih kurs Rp83,7 miliar (tahun lalu perusahaan justru rugi kurs Rp35,6 miliar) dan pendapatan bunga yang naik jadi Rp69,9 miliar. Laba per saham dasar turun dari Rp115,97 menjadi Rp101,34. Perusahaan juga mencatat beban pajak penghasilan Rp30,4 miliar pada semester ini, setelah tahun lalu tidak ada beban pajak penghasilan sama sekali, yang ikut menekan laba bersih walau laba sebelum pajak sebenarnya naik tipis dari Rp203,6 miliar menjadi Rp207,5 miliar.",
+   "Dari sisi neraca, kas dan setara kas MBSS naik dari Rp1,79 triliun menjadi Rp2,14 triliun, dan total ekuitas bertambah dari Rp3,92 triliun menjadi Rp4,10 triliun. Namun total liabilitas melonjak 62 persen, dari Rp407 miliar menjadi Rp659 miliar, didorong utang bank jangka panjang yang naik dari Rp128,4 miliar menjadi Rp358,3 miliar setelah perusahaan menarik pinjaman bank baru senilai Rp360 miliar pada semester ini. Dana itu sejalan dengan belanja aset tetap yang melonjak dari Rp21,5 miliar menjadi Rp372,8 miliar, mengindikasikan investasi penambahan kapal dan peralatan. Laporan ini diaudit oleh KAP Mulyamin Sensi dan Suryanto dengan opini wajar tanpa modifikasian, menggantikan auditor tahun sebelumnya, KAP Tanubrata, Sutanto, Fahmi, Bambang, dan Rekan. Surat pernyataan direksi ditandatangani Direktur Utama Sugeng Pangraksa dan Direktur Meita Liliasari pada 3 Desember 2026."
+  ],
+  "fotoAdegan": "Workers inspecting mooring lines on a coal transport barge at a busy Indonesian river port, overcast morning light",
+  "takeaway": "Laporan ini condong netral: kinerja inti pelayaran melemah, tapi posisi keuangan justru menguat berkat suntikan utang baru. Ekuitas, yaitu kekayaan bersih yang jadi hak pemegang saham setelah dikurangi semua utang, naik dari Rp3,92 triliun jadi Rp4,10 triliun, sementara laba per saham, porsi laba yang jadi jatah tiap lembar saham, malah turun dari Rp115,97 jadi Rp101,34 karena laba bersih yang menyusut dibagi ke jumlah saham yang sama. Arus kas dari aktivitas pendanaan berbalik jadi positif Rp278,9 miliar, didorong pinjaman bank baru Rp360 miliar yang dipakai membiayai pembelian kapal dan peralatan senilai Rp372,8 miliar, artinya beban bunga ke depan berpotensi naik meski kas perusahaan saat ini masih tebal. Yang perlu dipantau pemegang saham adalah apakah investasi armada baru ini bisa mendongkrak pendapatan pada semester berikutnya, mengingat pendapatan dan laba kotor semester ini justru menyusut di tengah kenaikan beban operasional langsung.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
+  "slug": "suspensi-swat-denda-rp875-9-juta-lunas-laporan-keuangan-rampung",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi SWAT: Denda Rp875,9 Juta [Lunas], Laporan Keuangan Rampung",
+  "deck": "SWAT melaporkan ke BEI bahwa seluruh laporan keuangan yang tertunggak sudah disampaikan dan denda administratif Rp875,9 juta sudah dilunasi pada 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T15:12:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SWAT_E019_02546086-453b-41df-afa5-eab377df12f0-20261230151249.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SWAT",
+  "tags": [
+   "SWAT",
+   "suspensi",
+   "BEI",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Sriwahana Adityakarta Tbk (SWAT) menyampaikan laporan perkembangan pemulihan kondisi penyebab suspensi sahamnya di Bursa Efek Indonesia untuk periode Desember 2026. Suspensi perdagangan saham SWAT di Pasar Reguler dan Pasar Tunai sebelumnya dipicu oleh keterlambatan penyampaian lima laporan keuangan berkala, yaitu laporan interim per 31 Maret 2025, 30 Juni 2025, 30 September 2025, laporan auditan per 31 Desember 2025, dan laporan interim per 31 Maret 2026. Selain itu, perusahaan juga terlambat menanggapi permintaan penjelasan dari bursa, terlambat menggelar Public Expose Tahunan 2025, dan belum melunasi denda administratif atas keterlambatan pelaporan tersebut.",
+   "Dalam laporan ini, SWAT menyatakan kelima laporan keuangan yang tertunggak itu sudah disampaikan melalui sistem IDXNet, masing masing pada 24 Juli 2026, 24 Juli 2026, 25 Juli 2026, 9 September 2026, dan 30 Oktober 2026. Perusahaan menyebut keterlambatan tersebut terjadi karena pergantian personel sumber daya manusia dan proses serah terima pekerjaan yang kurang berjalan baik, dan sebagai tindak lanjut perusahaan menyusun daftar periksa serta audit dokumen dan data. Untuk kewajiban denda, SWAT telah melunasi seluruh denda dan sanksi sebesar Rp875.935.484 pada 29 Desember 2026, namun perusahaan mengakui pembayaran sekaligus ini membuat arus kas operasionalnya mengalami tekanan likuiditas.",
+   "Di sisi tata kelola, SWAT menyebut telah melakukan evaluasi internal terhadap fungsi corporate secretary dan divisi akuntansi agar pelaporan ke depan lebih tepat waktu, dengan pengawasan berkelanjutan dari Direksi dan Komite Audit. Perusahaan juga menyinggung adanya dinamika hukum yang melibatkan pihak terkait perseroan yang sudah diketahui publik, tanpa merinci lebih lanjut, dan menegaskan kegiatan operasional inti tetap berjalan."
+  ],
+  "fotoAdegan": "Workers stacking rolls of recycled corrugated cardboard in a paper mill warehouse, forklift nearby, dim industrial lighting",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham SWAT karena dua dari tiga penyebab suspensi sudah dibereskan, yaitu seluruh laporan keuangan yang tertunggak akhirnya disampaikan dan denda ke bursa sudah dibayar lunas. Pos yang tersentuh di sini adalah arus kas, yakni aliran uang masuk dan keluar perusahaan sehari hari, karena dokumen ini menyebut pembayaran denda Rp875,9 juta sekaligus justru membuat kas operasional tertekan, tanda likuiditas perusahaan sedang tipis. Kepatuhan pelaporan keuangan juga penting bagi investor karena itu dasar mereka menilai kondisi dan kinerja perusahaan, dan keterlambatan bertahun tahun sebelumnya sempat membuat informasi itu gelap bagi pasar. Yang perlu dipantau berikutnya adalah keputusan Bursa Efek Indonesia soal pencabutan suspensi saham SWAT setelah syarat syarat pemulihan ini dipenuhi, serta kejelasan soal dinamika hukum yang disinggung perusahaan namun tidak dirinci dalam surat ini.",
+  "sentimen": "positif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
+ {
+  "slug": "public-expose-msja-produk-baru-sap-sheet-topang-ekspansi",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MSJA: [Produk Baru] SAP Sheet Topang Ekspansi",
+  "deck": "MSJA memaparkan empat sektor penggerak permintaan dan dua produk baru, SAP Sheet dan Air-through Nonwoven, dalam public expose tahunan 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T14:58:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MSJA_E003_7c1757cc-4fb9-4ae1-9e0c-370e40e6c142-20261230145802.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MSJA",
+  "tags": [
+   "MSJA",
+   "Public Expose",
+   "Non-woven",
+   "Ekspansi Ekspor"
+  ],
+  "body": [
+   "PT Multi Spunindo Jaya Tbk (MSJA) menggelar Public Expose Tahunan 2026 secara daring pada Rabu, 30 Desember 2026, pukul 10.00 hingga 11.15 WIB. Perseroan diwakili oleh Direktur Utama Sasongko Basuki dan Corporate Secretary Kent Kurniawan Handi. Acara ini dihadiri 10 peserta dari luar manajemen, terdiri dari 5 orang media dan 5 orang publik. Materi yang dipaparkan mencakup kinerja keuangan dan operasional, rasio keuangan, laporan sisa dana hasil penawaran umum, prospek pasar non-woven global dan domestik, serta strategi perusahaan untuk 2026.",
+   "Dalam sesi tanya jawab, Sasongko Basuki menyebut empat sektor yang diproyeksikan menjadi pendorong utama permintaan produk MSJA ke depan: hygiene (kesehatan dan kebersihan), agribisnis, filtrasi, serta konstruksi dan infrastruktur. Untuk menghadapi ketidakpastian pasokan bahan baku akibat gangguan rantai pasok global, terutama dari Timur Tengah, perusahaan memperbanyak jumlah pemasok dan mengalihkan sebagian pasokan ke Asia serta pemasok domestik, sambil menjaga stok penyangga agar produksi tidak terganggu. Sebagai strategi diversifikasi produk, MSJA pada tahun ini meluncurkan dua produk baru, SAP Sheet atau lembaran polimer penyerap super dan Air-through Nonwoven, bahan lembut yang menjadi pasangan utama SAP Sheet untuk produk hygiene premium.",
+   "Untuk ekspansi pasar, MSJA berencana menambah penetrasi ke pasar domestik dan internasional baru, serta mempercepat penjualan ekspor ke negara dengan pangsa pasar yang masih kecil namun pertumbuhan permintaannya tinggi, yaitu Amerika Serikat, India, dan kawasan Timur Tengah. Corporate Secretary Kent Kurniawan Handi juga memaparkan komitmen pengembangan sumber daya manusia melalui MSJA Academy, lembaga pendidikan internal perusahaan yang mewajibkan karyawan menyelesaikan program pelatihan tertentu sebelum naik jenjang karier."
+  ],
+  "fotoAdegan": "Factory workers inspecting large rolls of white nonwoven fabric on an industrial production line, humming machinery in the background.",
+  "takeaway": "Laporan ini netral bagi MSJA karena isinya seputar paparan strategi dan sesi tanya jawab, bukan angka keuangan baru yang mengubah posisi perusahaan. Tidak ada perubahan pada pos-pos seperti modal pemegang saham, arus kas, atau laba per saham yang diumumkan di sini, yang disampaikan baru rencana jangka menengah seperti produk baru SAP Sheet dan Air-through Nonwoven serta target ekspor ke Amerika Serikat, India, dan Timur Tengah. Rencana semacam ini baru punya dampak terukur kalau sudah tercermin dalam kontribusi nyata terhadap pendapatan, sehingga pelaku pasar biasanya menunggu angka konkret dulu sebelum menilainya sebagai sinyal pertumbuhan. Yang perlu dipantau berikutnya adalah laporan keuangan kuartal mendatang untuk melihat apakah diversifikasi pemasok dan ekspansi ekspor ini benar-benar terealisasi, termasuk rincian sisa dana hasil penawaran umum yang disinggung dalam presentasi namun belum dirinci angkanya di laporan ini.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+ },
+ {
+  "slug": "pemulihan-suspensi-wsbp-konversi-utang-rp1-56-triliun-capai-91",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi WSBP: Konversi Utang Rp1,56 Triliun [Capai] 91%",
+  "deck": "WSBP melaporkan progres pemulihan penyebab suspensi: konversi utang ke saham mencapai 91% atau Rp1,56 triliun dari target Rp1,72 triliun, sisanya menyusul lewat penerbitan saham baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T14:41:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WSBP_E019_892a168a-87a1-4987-8fcc-b0d8a8b49a73-20261230144130.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSBP",
+  "tags": [
+   "WSBP",
+   "suspensi",
+   "konversi utang",
+   "restrukturisasi"
+  ],
+  "body": [
+   "PT Waskita Beton Precast Tbk (WSBP) melaporkan ke Bursa Efek Indonesia perkembangan realisasi rencana pemulihan penyebab suspensi sahamnya untuk periode Desember 2026. Laporan yang ditandatangani Direktur Keuangan, HCM, dan Manajemen Risiko Koento Wahyudiat ini merujuk pada rencana pemulihan yang sebelumnya disampaikan WSBP ke bursa pada 24 September 2026. Untuk pos konversi utang menjadi ekuitas, hingga 27 Desember 2026 perseroan telah mengonversi utang senilai Rp1,56 triliun menjadi 30,65 miliar saham baru, dari total rencana konversi Rp1,72 triliun yang disetujui RUPSLB 23 Oktober 2026. Progres pos ini tercatat 91 persen. Sisa tagihan Rp161,54 miliar akan dikonversi lewat penerbitan saham baru tanpa hak memesan efek terlebih dahulu, setelah tagihan dari kreditur dagang (pemasok dan mitra bisnis WSBP) selesai diverifikasi.",
+   "Pos kedua adalah konversi obligasi wajib konversi (surat utang yang menurut perjanjian memang harus berubah jadi saham) seri I dan II tahun 2023 senilai total Rp1,85 triliun. Obligasi ini diterbitkan 12 Desember 2023 dan menurut perjanjian perdamaian serta perjanjian perwaliamanatannya, baru akan dikonversi menjadi saham seri C WSBP pada 12 Desember 2033. Progres pos ini dicatat 50 persen.",
+   "Pos ketiga, pemulihan piutang usaha dan persediaan yang sudah dicadangkan sebagai kerugian dalam pembukuan perusahaan, baru mencapai progres 1 persen dari target penyelesaian tahun 2027. Untuk piutang yang masih berjalan, WSBP berkoordinasi langsung dengan pelanggan. Untuk piutang yang sudah jatuh tempo, perseroan mengirim surat notifikasi hingga surat peringatan, serta menjalin pendampingan penagihan dengan Kejaksaan Negeri Jakarta Timur khusus untuk piutang macet, ditambah upaya hukum dan nonhukum lain. Untuk persediaan, WSBP menawarkan barang jadi ke calon pelanggan dan memanfaatkan bahan baku serta suku cadang untuk proyek yang sedang berjalan."
+  ],
+  "fotoAdegan": "Workers walking between rows of large precast concrete beams stacked in an open industrial yard, overcast daylight",
+  "takeaway": "Laporan ini netral: progres konversi utang ke saham yang sudah 91 persen memang memperbaiki struktur keuangan WSBP, tapi upaya menagih piutang macet baru jalan 1 persen, jauh dari target 2027, sehingga belum bisa disebut pemulihan yang meyakinkan secara menyeluruh. Dua pos kinerja yang tersentuh adalah ekuitas dan jumlah saham beredar: mengubah utang jadi saham mengurangi beban utang dan menambah modal perusahaan, tapi 30,65 miliar saham baru yang sudah terbit plus rencana saham seri C pada 2033 berarti basis saham WSBP melebar sangat besar, sehingga laba per saham ke depan akan terbagi ke jumlah saham yang jauh lebih banyak. Yang perlu dipantau berikutnya adalah proses verifikasi tagihan kreditur dagang yang menentukan kapan sisa Rp161,54 miliar dikonversi lewat penerbitan saham baru, serta apakah progres penagihan piutang macet bisa dipercepat sebelum tenggat 2027, karena pos inilah yang paling tertinggal dari seluruh rencana pemulihan.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi",
+  "jadwal": [
+   {
+    "tanggal": "2033-12-12",
+    "acara": "Konversi obligasi wajib konversi WSBP menjadi saham seri C"
+   }
+  ]
+ },
+ {
+  "slug": "ecii-jawab-uma-bursa-treasuri-dilepas-s-d-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "ECII Jawab UMA Bursa: [Treasuri] Dilepas s.d. Maret 2027",
+  "deck": "ECII pastikan tak ada info material baru soal volatilitas sahamnya, tapi akan melepas saham treasuri pada 30 Desember 2026 hingga 31 Maret 2027 untuk memenuhi syarat free float minimum.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T14:34:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ECII_E023A_1cbb03fb-ddc9-4872-8dc6-3b8fe53f4e6c-20261230143420.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ECII",
+  "tags": [
+   "ECII",
+   "saham treasuri",
+   "free float",
+   "UMA Bursa"
+  ],
+  "body": [
+   "PT Electronic City Indonesia Tbk. (ECII) menjawab surat Bursa Efek Indonesia Nomor S-16079/BEI.PP2/12-2026 tanggal 28 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efek perseroan. Dalam jawaban tertanggal 30 Desember 2026 itu, ECII menegaskan tidak memiliki informasi atau fakta material yang belum diungkapkan sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E, dan tidak mengetahui adanya aktivitas pemegang saham tertentu sesuai POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan Saham.",
+   "Satu rencana konkret yang disebutkan dalam jawaban adalah pengalihan seluruh atau sebagian saham hasil pembelian kembali atau saham treasuri, baik melalui Bursa Efek Indonesia maupun di luar bursa, sebagai upaya memenuhi batas minimum free float atau porsi saham yang beredar bebas di pasar. Periode pelaksanaannya dijadwalkan mulai 30 Desember 2026 sampai 31 Maret 2027. Perseroan menyebut rencana ini sebenarnya sudah lebih dulu disampaikan lewat Keterbukaan Informasi sebelumnya, bukan informasi baru.",
+   "ECII juga menyatakan telah berkoordinasi dan meminta konfirmasi kepada pemegang saham utama, dan sampai saat ini belum ada rencana dari pemegang saham utama terkait kepemilikan sahamnya yang berpotensi memengaruhi harga saham. Jika di kemudian hari ada rencana strategis dari pemegang saham utama, perseroan berjanji akan menyampaikannya lewat keterbukaan informasi sesuai aturan yang berlaku. Surat ini ditandatangani atas nama PT Electronic City Indonesia Tbk. oleh Wiradi."
+  ],
+  "fotoAdegan": "Customers browsing rows of refrigerators and televisions inside a bright electronics retail store aisle",
+  "takeaway": "Penjelasan ini condong netral: ECII hanya menegaskan tak ada kabar tersembunyi di balik gejolak harga sahamnya, dan rencana pelepasan saham treasuri yang disebut sebenarnya sudah diumumkan lebih dulu, bukan temuan baru. Yang tersentuh adalah porsi saham beredar bebas di pasar alias free float, serta berpotensi laba per saham, yaitu laba bersih dibagi jumlah saham yang dihitung beredar, karena begitu saham simpanan milik perusahaan itu dilepas kembali ke pasar, jumlah saham yang diperdagangkan bertambah. Di sisi lain, penjualan saham treasuri biasanya mendatangkan dana tunai masuk ke kas perusahaan karena dijual dengan harga pasar, jadi dampaknya tidak sepenuhnya negatif. Yang perlu dipantau berikutnya adalah pelaksanaan nyata pelepasan saham treasuri ini sepanjang 30 Desember 2026 hingga 31 Maret 2027, termasuk berapa banyak yang benar-benar dilepas dan dengan cara apa, karena baru dari situ dampaknya ke pasokan saham di pasar bisa terlihat jelas.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Mulai periode pelepasan saham treasuri ECII"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Batas akhir periode pelepasan saham treasuri ECII"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-flmc-28-desember-pmthmetd-78-1-juta-saham-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB FLMC 28 Desember: [PMTHMETD] 78,1 Juta Saham Disetujui",
+  "deck": "Pemegang saham FLMC menyetujui penerbitan 78,125 juta saham baru ke PT Futura Living Investama senilai Rp7,81 miliar untuk memperkuat posisi keuangan perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T14:13:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_FLMC_E013_e5e1a406-591e-48cb-badb-d22a42c3a824-20261230141325.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FLMC",
+  "tags": [
+   "FLMC",
+   "RUPSLB",
+   "PMTHMETD",
+   "private placement"
+  ],
+  "body": [
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) menggelar Rapat Umum Pemegang Saham Luar Biasa pada 28 Desember 2026 yang dihadiri pemegang saham yang mewakili 560.276.100 saham, atau 71,72 persen dari total 781.250.000 saham perseroan dengan hak suara sah. Seluruh agenda disetujui bulat tanpa suara menolak atau abstain. Agenda utama adalah persetujuan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) sebanyak 78.125.000 saham baru dengan nilai nominal Rp80 per saham, yang diterbitkan pada harga Rp100 per saham kepada PT Futura Living Investama. Total dana yang masuk dari penerbitan ini sebesar Rp7,8125 miliar, dan menurut dokumen RUPS, transaksi ini ditujukan untuk memperbaiki posisi keuangan perseroan.",
+   "Dari dana tersebut, Rp6,25 miliar akan dicatat sebagai tambahan modal ditempatkan dan disetor, sementara sisanya sebesar Rp1,5625 miliar menjadi agio saham atau tambahan modal disetor. Rapat juga menyetujui perubahan Pasal 4 Ayat 2 Anggaran Dasar, yang menaikkan modal ditempatkan dan disetor perseroan menjadi 859.375.000 saham atau senilai Rp68,75 miliar setelah PMTHMETD rampung disetor penuh. Agenda ketiga memberi kuasa kepada Direksi, dengan hak substitusi, untuk menuangkan keputusan ini dalam akta notaris, memberitahukan perubahan Anggaran Dasar ke Kementerian Hukum, serta mengurus pelaksanaannya ke OJK, Bursa Efek Indonesia, dan KSEI.",
+   "Dasar penetapan harga pelaksanaan PMTHMETD dibacakan dalam rapat berdasarkan resume Laporan Penilaian Saham dari Kantor Jasa Penilai Publik Areyanti, Zainab dan Rekan tertanggal 9 Desember 2026. Rapat dipimpin oleh Komisaris Independen Donny Hartanto, dengan pembahasan agenda disampaikan oleh Direktur Andre Rajasa, dan tidak ada pemegang saham yang mengajukan pertanyaan pada sesi tanya jawab untuk ketiga agenda tersebut. Berita acara rapat dituangkan dalam akta notaris Nomor 11 tanggal 28 Desember 2026 yang salinannya masih dalam proses penyelesaian di kantor notaris Mayasari Soegiharto."
+  ],
+  "fotoAdegan": "Factory workers inspecting large rolls of white nonwoven fabric on an industrial production line, bright overhead lighting",
+  "takeaway": "Laporan ini netral bagi fundamental FLMC: dana segar Rp7,81 miliar memang memperkuat kas dan modal perseroan, tapi penerbitan 78,125 juta saham baru tanpa hak memesan efek terlebih dahulu menambah jumlah saham beredar sekitar 9 persen, sehingga pemegang saham lama tidak diberi kesempatan mempertahankan porsi kepemilikannya. Yang tersentuh adalah modal disetor dan laba per saham, modal disetor naik dari Rp62,5 miliar menjadi Rp68,75 miliar yang menambah bantalan keuangan perseroan, tapi begitu saham baru ini resmi tercatat, laba perseroan akan dibagi ke lebih banyak lembar saham sehingga laba per saham cenderung terdilusi. Dokumen RUPS menyebut tujuan transaksi hanya sebagai 'perbaikan posisi keuangan' tanpa merinci dipakai untuk apa, sehingga belum jelas apakah dana ini untuk melunasi utang, menambah modal kerja, atau kebutuhan lain. Yang perlu dipantau berikutnya adalah penyelesaian akta notaris Nomor 11 tanggal 28 Desember 2026, pemberitahuan perubahan Anggaran Dasar ke Kementerian Hukum, dan realisasi penyetoran dana dari PT Futura Living Investama yang akan menentukan kapan modal baru ini resmi berlaku.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Ringkasan Risalah RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "RUPSLB FLMC menyetujui PMTHMETD 78,125 juta saham"
+   }
+  ]
+ },
+ {
+  "slug": "kija-divestasi-saham-lng-rp146-28-miliar-untung-rp22-76-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KIJA Divestasi Saham LNG Rp146,28 Miliar: [Untung] Rp22,76 Miliar",
+  "deck": "Jababeka Infrastruktur, anak usaha KIJA, menjual 59,99% saham PT Likuid Nusantara Gas senilai Rp87,8 miliar, bagian dari transaksi Rp146,28 miliar yang diperkirakan membukukan laba Rp22,76 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T13:33:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KIJA_E019_c4d48e54-4f50-423f-96d4-73fe1b94e186-20261230133400.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KIJA",
+  "tags": [
+   "KIJA",
+   "divestasi",
+   "Likuid Nusantara Gas",
+   "Jababeka Infrastruktur"
+  ],
+  "body": [
+   "PT Jababeka Infrastruktur (JI), anak usaha Kawasan Industri Jababeka Tbk (KIJA), pada 30 Desember 2026 menandatangani Perjanjian Jual Beli Saham Bersyarat (CSPA) bersama PT Fortius Development Asia dan beberapa pemegang saham lain, dengan PT Blue Energi Indonesia (BEI) sebagai pembeli dan PT Likuid Nusantara Gas (LNG) sebagai perusahaan yang sahamnya dijual. Berdasarkan perjanjian itu, JI akan melepas 1.144 saham Seri B miliknya, setara 59,99% dari modal ditempatkan dan disetor LNG, dengan nilai Rp87.799.140.000. Nilai keseluruhan transaksi atas seluruh saham LNG yang dijual oleh JI, FDA, dan pemegang saham lain disepakati sebesar Rp146.280.735.000, yang akan dibayarkan bertahap sesuai ketentuan CSPA.",
+   "Setelah transaksi rampung, JI tidak lagi memegang saham LNG. BEI akan menjadi pemegang 99,95% saham LNG, sedangkan sisa 0,05% dimiliki Wira Rahardja. KIJA menyebut JI akan membukukan laba atas penjualan investasi sekitar Rp22.762.740.000 begitu transaksi selesai. Perseroan menegaskan nilai transaksi hanya sekitar 1,80% dari total ekuitas konsolidasian per 31 Desember 2025, sehingga tidak memenuhi ambang batas 20% yang membuatnya digolongkan Transaksi Material menurut POJK 17/2020. BEI juga dinilai bukan pihak terafiliasi dengan KIJA, pemegang saham utama, maupun pengendali, sehingga transaksi ini bukan Transaksi Afiliasi maupun transaksi dengan Benturan Kepentingan menurut POJK 42/2020.",
+   "Pelaksanaan transaksi masih bergantung pada pemenuhan sejumlah persyaratan pendahuluan dalam CSPA, termasuk perolehan persetujuan korporasi yang diperlukan. Penyelesaian transaksi, yakni pengalihan saham dari JI ke BEI, baru akan berlangsung setelah seluruh syarat itu terpenuhi. Manajemen menyebut langkah ini sebagai bagian dari optimalisasi portofolio investasi dan pengelolaan aset JI, dan menilai transaksi tidak akan berdampak negatif material terhadap operasional maupun kelangsungan usaha KIJA."
+  ],
+  "fotoAdegan": "Gas distribution pipelines and metering equipment along a fenced lot inside a large industrial estate, overcast afternoon light",
+  "takeaway": "Laporan ini condong positif bagi KIJA karena pelepasan saham LNG oleh anak usahanya diperkirakan langsung menghasilkan laba sekali jadi sekitar Rp22,76 miliar, tanpa ada indikasi dampak buruk terhadap bisnis inti properti kawasan industrinya. Pos yang tersentuh adalah laba bersih periode berjalan: keuntungan dari penjualan investasi ini akan masuk ke laporan laba rugi konsolidasian KIJA sebagai pendapatan di luar usaha pokok, bukan dari penyewaan lahan atau penjualan properti seperti biasanya. Karena nilainya cuma 1,80% dari total ekuitas Perseroan, pengaruhnya terhadap kondisi keuangan KIJA secara keseluruhan tetap terbatas, jadi ini lebih tepat dibaca sebagai bersih-bersih portofolio ketimbang perubahan arah bisnis. Yang perlu dipantau berikutnya adalah pemenuhan syarat pendahuluan dalam perjanjian, termasuk persetujuan korporasi yang disebut dalam dokumen, karena penyelesaian transaksi dan pembayaran bertahap baru berjalan setelah syarat itu rampung dan KIJA belum menyebut tanggal pastinya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Mengenai Penandatanganan Perjanjian Jual Beli Bersyarat atas Saham PT Likuid Nusantara Gas"
+ },
+ {
+  "slug": "mtsm-progres-pemulihan-suspensi-rendah-molor-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "MTSM: [Progres] Pemulihan Suspensi Rendah, Molor ke 2027",
+  "deck": "Metro Realty (MTSM) melaporkan ke BEI bahwa realisasi rencana pemulihan penyebab suspensi sahamnya masih rendah, dengan sejumlah target yang semula dikejar 2026 kini mundur ke Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T13:32:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MTSM_E019_e90ec471-2c0c-4b06-9db1-9808cfcfff7f-20261230133235.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTSM",
+  "tags": [
+   "MTSM",
+   "suspensi",
+   "free float",
+   "rencana pemulihan"
+  ],
+  "body": [
+   "Metro Realty Tbk (MTSM) melaporkan ke Bursa Efek Indonesia bahwa realisasi rencana pemulihan atas kondisi yang menyebabkan sahamnya disuspensi masih berjalan lambat. Dari tujuh item rencana yang dilaporkan untuk periode Juni dan Desember 2026, mayoritas baru mencapai persentase realisasi berkisar 2 hingga 11 persen, sementara dua agenda yang semula ditargetkan rampung pada Juli dan Desember 2026 kini mundur dengan target baru Januari 2027.",
+   "Laporan bernomor 502/MR-DIR/CORSEC/XII/2026 ini bertanggal 30 Desember 2026 dan ditandatangani Presiden Direktur Rose Merry Maruli. Surat ini menjadi jawaban atas surat BEI Nomor S-16108/BEI.PLP/12-2026 tanggal 23 Desember 2026, yang diterima MTSM melalui sistem pelaporan elektronik SPEIDX.Net pada 28 Desember 2026, berisi permintaan penyampaian keterbukaan informasi mengenai perkembangan realisasi rencana pemulihan kondisi penyebab suspensi saham perseroan.",
+   "Dalam lampiran keterbukaan informasi yang ditandatangani Yuanita Fajarwati atas nama perseroan, MTSM menyebut tengah mengupayakan pemenuhan ketentuan free float dengan melakukan divestasi saham PT PMA kepada publik. Perseroan menegaskan masih terus berusaha memenuhi ketentuan peraturan perundang-undangan pasar modal dari Bursa maupun OJK, namun mengakui tengah berjuang mempertahankan statusnya sebagai perusahaan publik, serta berharap dapat kembali ke papan bursa dan lepas dari status suspensi pada 2027."
+  ],
+  "fotoAdegan": "Exterior of an aging multistory office building in central Jakarta, pedestrians walking past at dusk, muted city light.",
+  "takeaway": "Laporan ini condong negatif bagi MTSM, karena data yang disampaikan sendiri menunjukkan realisasi rencana pemulihan masih sangat lambat, mayoritas item baru mencapai kisaran 2 sampai 11 persen, dan dua target yang semula dikejar pada 2026 kini mundur ke Januari 2027. Yang tersentuh di sini adalah status MTSM sebagai perusahaan tercatat di bursa: sahamnya sudah disuspensi, dan rencana pemulihan ini adalah syarat yang harus dipenuhi agar bisa diperdagangkan lagi, termasuk memenuhi batas minimal saham yang beredar di publik atau dikenal sebagai free float, yaitu porsi saham yang tidak dikuasai pemilik mayoritas sehingga tersedia untuk diperjualbelikan investor umum. Yang perlu dipantau selanjutnya adalah dua target baru yang jatuh pada Januari 2027, serta pengakuan perusahaan bahwa mereka masih berjuang mempertahankan status sebagai perusahaan publik, sebuah sinyal bahwa risiko lepas dari papan bursa belum sepenuhnya hilang.",
+  "sentimen": "negatif",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya MTSM mengupayakan memenuhi ketentuan free float, dengan melakukan Divestasi saham PT PMA kepada publik. Surat ini Jawaban atas S-16108?BEI.PLP/12-2026 tanggal 23 "
+ },
+ {
   "slug": "as-patok-tarif-tambahan-ri-maksimal-18-persen",
   "category": "Global",
   "title": "AS Patok Tarif Tambahan RI Maksimal [18] Persen",
@@ -6673,8 +6917,8 @@ var ARTICLES = [
  {
   "slug": "smru-ekuitas-negatif-rp44-8-miliar-per-kuartal-iii-2026",
   "category": "Aksi Korporasi",
-  "title": "SMRU: [Ekuitas Negatif] Rp44,8 Miliar per Kuartal III 2026",
-  "deck": "Materi paparan publik SMRU 30 Desember 2026 menyebut ekuitas negatif Rp44,8 miliar di kuartal III 2026, setelah kontrak tambang terhenti sejak September 2025 belum tergantikan dan pendapatan anjlok.",
+  "title": "Paparan Publik SMRU: [Kontrak] Tambang Pengganti Masih Nihil ke 2027",
+  "deck": "Public expose SMRU 28 Desember mengungkap manajemen belum dapat kontrak tambang pengganti dan memperkirakan kendala serupa masih berlanjut ke 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Desember 2026",
   "isoDate": "2026-12-23T13:29:36",
@@ -6683,21 +6927,30 @@ var ARTICLES = [
   "emiten": "SMRU",
   "tags": [
    "SMRU",
-   "ekuitas negatif",
-   "public expose",
-   "pertambangan"
+   "Paparan Publik",
+   "Ekuitas Negatif",
+   "Tambang Batu Bara"
   ],
   "body": [
-   "SMR Utama Tbk (SMRU) menyampaikan materi paparan publik tahunan 2026 yang akan digelar pada 30 Desember 2026, merujuk pada surat sebelumnya tertanggal 10 Desember 2026. Materi tersebut memuat data keuangan yang menunjukkan ekuitas perseroan sudah berubah menjadi negatif Rp44,83 miliar pada kuartal III 2026, memburuk dari posisi negatif Rp20,35 miliar pada kuartal III 2025 dan masih positif Rp19,34 miliar pada akhir 2025. Total aset perseroan juga menyusut, dari Rp702,63 miliar di akhir 2025 menjadi Rp613,18 miliar pada kuartal III 2026.",
-   "Penyebab utamanya adalah terhentinya operasional penambangan di area kerja pelanggan PT Manggala Usaha Manunggal di site Tanjung Enim sejak 20 September 2025, sebagaimana sudah diumumkan perseroan lewat keterbukaan informasi tertanggal 12 Januari 2026. Sampai materi ini diterbitkan, entitas anak perseroan belum juga mendapatkan kontrak kerja pengganti. Perseroan menyebut dua kendala utama: banyak rencana kerja dan anggaran biaya (RKAB) tambang pelanggan yang belum disetujui pemerintah, atau jika disetujui nilai produksinya jauh dipangkas dari pengajuan awal, serta alat berat milik entitas anak yang usianya sudah di atas 10 tahun.",
-   "Dampaknya terlihat jelas pada kinerja kuartal III 2026, dengan pendapatan yang anjlok menjadi hanya Rp825 juta dari sekitar Rp59,8 miliar pada periode pembanding. Pada kuartal yang sama, perseroan membukukan rugi kotor Rp27,36 miliar, rugi sebelum dan sesudah pajak masing-masing Rp45,72 miliar, serta EBITDA negatif Rp23,91 miliar, yang berarti kegiatan usaha inti perseroan pun masih merugi sebelum memperhitungkan bunga dan pajak.",
-   "Berdasarkan struktur kelompok usaha per 30 November 2026, saham SMRU dipegang 52,3 persen oleh PT Trada Alam Minera Tbk dan 47,7 persen oleh publik. SMRU sendiri menguasai sejumlah anak usaha tambang, antara lain Adikarsa Alam Resources (99,91 persen), Ricobana (99,99 persen), Ricobana Abadi (99,99 persen), Troposfir Pancar Sejati (98,72 persen), dan Troposfir Mega Raya (99,97 persen). Perseroan tercatat di bursa sejak 2011, namun sahamnya telah disuspensi sejak 2020."
+   "PT SMR Utama Tbk (SMRU) melaporkan hasil pelaksanaan paparan publik tahunan 2026 yang digelar lewat webinar pada Senin, 28 Desember 2026, dihadiri empat peserta dari kalangan investor di luar manajemen dan karyawan perseroan. Dalam sesi tanya jawab, manajemen mengakui entitas anak perseroan belum juga mendapatkan kontrak penambangan pengganti setelah operasional di site Tanjung Enim terhenti sejak September 2025, dan menyebut tantangan serupa diperkirakan masih berlanjut hingga tahun 2027.",
+   "Sekretaris Perusahaan Arief Novaldi menjelaskan, tahun 2026 menjadi periode sulit bagi industri pertambangan batu bara karena banyak rencana kerja dan anggaran biaya (RKAB) tambang yang tertunda persetujuannya, atau jika disetujui kuota produksinya dipangkas jauh dari pengajuan awal, sehingga membuat pemilik tambang bersikap menunggu. Biaya operasional juga naik akibat kenaikan harga solar, ditambah sejumlah aturan baru yang harus dihadapi pelaku usaha tambang, antara lain ketentuan devisa hasil ekspor, perubahan aturan RKAB, kewajiban biodiesel B50, aturan kawasan hutan, kebijakan ekspor satu pintu lewat PT Danantara Sumberdaya Indonesia, serta rencana pembentukan Bursa Mineral dan Komoditas Strategis. Entitas anak perseroan disebut akan terus berupaya memperoleh kontrak baru dan kembali menjalankan operasional penambangan.",
+   "Terhentinya kontrak di Tanjung Enim inilah yang membuat ekuitas perseroan berbalik menjadi negatif Rp44,83 miliar pada kuartal III 2026, memburuk dari negatif Rp20,35 miliar setahun sebelumnya dan masih positif Rp19,34 miliar di akhir 2025. Total aset ikut menyusut dari Rp702,63 miliar di akhir 2025 menjadi Rp613,18 miliar pada kuartal III 2026, sementara pendapatan kuartal III 2026 anjlok menjadi hanya Rp825 juta dari sekitar Rp59,8 miliar pada periode pembanding, dengan rugi bersih Rp45,72 miliar dan EBITDA negatif Rp23,91 miliar pada periode yang sama.",
+   "Berdasarkan struktur kelompok usaha per 30 November 2026, saham SMRU dipegang 52,3 persen oleh PT Trada Alam Minera Tbk dan 47,7 persen oleh publik. Perseroan tercatat di bursa sejak 2011, namun sahamnya telah disuspensi sejak 2020."
   ],
   "fotoAdegan": "Rows of idle excavators and dump trucks parked on a dusty brown coal mine bench under overcast sky, no workers in sight",
-  "takeaway": "Materi ini condong negatif bagi pemegang saham karena ekuitas perseroan sudah berbalik menjadi minus dan terus memburuk, sementara sumber pendapatan utamanya belum juga tergantikan lebih dari setahun setelah kontrak tambangnya terhenti. Yang tersentuh adalah ekuitas, yaitu selisih antara seluruh aset perusahaan dengan utangnya, dan EBITDA, ukuran laba dari kegiatan usaha inti sebelum dipotong bunga, pajak, serta penyusutan; begitu ekuitas sudah minus berarti utang perseroan sudah melebihi semua yang dimilikinya, dan EBITDA negatif menandakan kegiatan usaha pokoknya sendiri belum menghasilkan uang. Yang perlu dipantau berikutnya adalah pelaksanaan paparan publik pada 30 Desember 2026, saat manajemen kemungkinan akan ditanya soal rencana mengatasi ekuitas negatif ini serta kelanjutan pengajuan RKAB anak usaha yang sampai sekarang belum disetujui pemerintah.",
+  "takeaway": "Laporan hasil paparan publik ini tetap condong negatif bagi pemegang saham, sebab manajemen sendiri mengakui belum mendapat kontrak tambang pengganti dan memperkirakan tekanan serupa berlanjut ke tahun 2027, padahal ekuitas perseroan sudah telanjur minus sejak kuartal III 2026. Yang tersentuh adalah ekuitas, selisih antara aset dan utang perusahaan yang kini sudah berbalik minus, serta kinerja usaha inti yang tecermin dari EBITDA negatif, artinya kegiatan penambangan itu sendiri belum menghasilkan uang sebelum dihitung bunga, pajak, dan penyusutan. Penjelasan manajemen soal rumitnya persetujuan RKAB, kenaikan biaya solar, dan sederet aturan baru di sektor tambang menunjukkan pemulihan kemungkinan tidak datang cepat. Yang perlu dipantau berikutnya adalah apakah entitas anak perseroan akhirnya mendapat persetujuan RKAB dengan kuota memadai serta kontrak kerja baru pada 2027, karena sampai laporan ini terbit belum ada kepastian soal itu.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T15:06:12",
+    "ringkas": "Paparan Publik 28 Desember: manajemen SMRU akui kontrak pengganti belum didapat, tantangan diperkirakan berlanjut ke 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SMRU_E003_4aca1830-da96-4ab0-839e-adac24bbd20b-20261230150613.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-30T15:06:12"
  },
  {
   "slug": "uma-rsgk-18-desember-penjelasan-tak-ada-info-material",
@@ -16352,8 +16605,8 @@ var ARTICLES = [
  {
   "slug": "rupo-inet-14-januari-2027-penggantian-wali-amanat-obligasi",
   "category": "Aksi Korporasi",
-  "title": "RUPO INET 14 Januari 2027: [Penggantian] Wali Amanat Obligasi",
-  "deck": "Wali Amanat Obligasi I INET, PT Bank KB Indonesia Tbk, menggelar RUPO 14 Januari 2027 di Jakarta dengan agenda penggantian Wali Amanat, atas permintaan INET.",
+  "title": "RUPO INET 14 Januari 2027: [Wali Amanat] Diganti ke CIMB Niaga",
+  "deck": "Pemanggilan resmi RUPO INET terbit di Harian Kontan 30 Desember 2026: agenda mengganti Wali Amanat dari Bank KB Indonesia menjadi Bank CIMB Niaga, RUPO digelar 14 Januari 2027 di Jakarta.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T17:35:16",
@@ -16363,29 +16616,39 @@ var ARTICLES = [
   "tags": [
    "INET",
    "RUPO",
-   "Obligasi",
-   "Wali Amanat"
+   "Wali Amanat",
+   "Obligasi"
   ],
   "body": [
-   "PT Bank KB Indonesia Tbk, selaku Wali Amanat Obligasi I Sinergi Inti Andalan Prima Tahun 2026, mengumumkan rencana Rapat Umum Pemegang Obligasi (RUPO) untuk seluruh seri obligasi tersebut. Rapat ini digelar atas permintaan PT Sinergi Inti Andalan Prima Tbk (INET) melalui surat Nomor 223/INET/CEO/XII/2026 tanggal 7 Desember 2026, dengan satu-satunya mata acara yakni penggantian Wali Amanat. RUPO dijadwalkan berlangsung secara fisik di Jakarta pada Kamis, 14 Januari 2027.",
-   "Sesuai Perjanjian Perwaliamanatan Obligasi I Sinergi Inti Andalan Prima Tahun 2025 Nomor 2.886 tanggal 28 Oktober 2025, yang terakhir diubah melalui Addendum V tanggal 28 Januari 2026, pemanggilan resmi RUPO akan dimuat di satu surat kabar harian berperedaran nasional pada Rabu, 30 Desember 2026. Pemegang obligasi yang berhak hadir atau diwakili wajib memegang Konfirmasi Tertulis Untuk RUPO (KTUR) dan namanya tercatat dalam Daftar Pemegang Rekening KSEI selambatnya empat hari kerja sebelum tanggal pelaksanaan RUPO.",
-   "Dalam keterbukaan ini, INET menegaskan bahwa RUPO belum berlangsung dan belum menghasilkan keputusan apa pun. Pelaksanaan penggantian Wali Amanat beserta akibat hukumnya baru akan bergantung pada hasil pemungutan suara di RUPO serta pemenuhan ketentuan dalam Perjanjian Perwaliamanatan. Surat kepada Bursa Efek Indonesia ditandatangani oleh Muhammad Arif selaku Direktur Utama INET."
+   "Pemanggilan resmi Rapat Umum Pemegang Obligasi (RUPO) I Sinergi Inti Andalan Prima Tahun 2026 telah terbit di Harian Kontan edisi 30 Desember 2026, halaman 7. Pemanggilan ini mengungkap nama calon pengganti Wali Amanat yang sebelumnya belum disebutkan: PT Bank KB Indonesia Tbk akan digantikan oleh PT Bank CIMB Niaga Tbk, jika disetujui dalam RUPO.",
+   "RUPO akan digelar Kamis, 14 Januari 2027 pukul 14.00 WIB di Financial Hall Jakarta, Graha CIMB Niaga Sudirman Lantai 2, Jalan Jenderal Sudirman Kav. 58, Jakarta Selatan. Selain persetujuan penggantian Wali Amanat, agenda kedua adalah pendelegasian kewenangan kepada Wali Amanat pengganti untuk mengubah Perjanjian Perwaliamanatan dan mengambil tindakan yang diperlukan terkait perubahan itu.",
+   "Seperti diberitakan sebelumnya, RUPO ini digelar atas permintaan PT Sinergi Inti Andalan Prima Tbk (INET) melalui surat Nomor 223/INET/CEO/XII/2026 tanggal 7 Desember 2026. INET menegaskan penggantian Wali Amanat beserta akibat hukumnya baru berlaku efektif sejak RUPO ditutup, dan hasilnya bergantung pada pemungutan suara dalam rapat tersebut.",
+   "Pemegang obligasi yang berhak hadir dan memiliki hak suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Rekening KSEI empat hari kerja sebelum RUPO, dan wajib membawa Konfirmasi Tertulis Untuk RUPO (KTUR). RUPO sah bila dihadiri pemegang obligasi yang mewakili paling sedikit tiga perempat dari jumlah obligasi yang belum dilunasi, dan keputusan sah jika disetujui paling sedikit tiga perempat dari obligasi yang hadir. Jika kuorum ini tidak tercapai, RUPO kedua wajib digelar 14 sampai 21 hari kalender setelahnya."
   ],
   "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's business district, street level, late afternoon light",
-  "takeaway": "Laporan ini netral bagi INET karena sifatnya baru pengumuman rencana rapat, belum ada keputusan, dan perusahaan sendiri menegaskan dampaknya baru jelas setelah RUPO digelar. Wali Amanat adalah pihak yang mewakili kepentingan seluruh pemegang obligasi, termasuk memantau apakah emiten mematuhi syarat dalam perjanjian utang, sehingga pergantian pihak ini menyangkut tata kelola surat utang, bukan langsung ke ekuitas, arus kas, atau laba perusahaan. Yang perlu dipantau pembaca adalah pemanggilan resmi RUPO di surat kabar pada 30 Desember 2026 dan pelaksanaan RUPO itu sendiri pada 14 Januari 2027, karena baru di situ akan terlihat apakah penggantian Wali Amanat benar disetujui pemegang obligasi dan apa alasan di baliknya.",
+  "takeaway": "Laporan ini netral bagi INET karena sifatnya prosedural, yaitu pemanggilan resmi yang menegaskan jadwal RUPO yang sudah diumumkan sebelumnya, meski kini ada tambahan fakta penting berupa nama calon pengganti Wali Amanat, PT Bank CIMB Niaga Tbk. Yang tersentuh di sini adalah tata kelola surat utang Obligasi I INET, bukan ekuitas, arus kas, atau laba perusahaan. Wali Amanat sendiri adalah pihak yang mewakili kepentingan pemegang obligasi dan memantau kepatuhan emiten terhadap perjanjian utang, sehingga pergantian ini soal siapa yang mengawasi, bukan soal uang yang masuk atau keluar dari kas INET. Keputusan baru sah mengikat bila RUPO 14 Januari 2027 dihadiri pemegang obligasi yang mewakili minimal tiga perempat dari obligasi yang belum dilunasi dan disetujui oleh minimal tiga perempat dari yang hadir, jadi hasil akhirnya baru terlihat setelah rapat itu ditutup.",
   "sentimen": "netral",
   "peristiwa": "rupo",
   "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Pengumuman Rapat Umum Pemegang Obligasi (RUPO) Obligasi I Sinergi Inti Andalan Prima Tahun 2026",
   "jadwal": [
    {
     "tanggal": "2026-12-30",
-    "acara": "Pemanggilan RUPO diumumkan di surat kabar nasional"
+    "acara": "Pemanggilan resmi RUPO diterbitkan di Harian Kontan"
    },
    {
     "tanggal": "2027-01-14",
-    "acara": "Pelaksanaan RUPO dengan agenda penggantian Wali Amanat"
+    "acara": "Pelaksanaan RUPO, agenda penggantian Wali Amanat ke CIMB Niaga"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T13:22:35",
+    "ringkas": "Pemanggilan resmi RUPO INET terbit, mengungkap calon pengganti Wali Amanat: PT Bank CIMB Niaga Tbk.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_INET_E019_8dea0ec1-a141-450c-b796-e657a5b8f159-20261230132237.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pemanggilan Rapat Umum Pemegang Obligasi I Sinergi Inti Andalan Prima Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-30T13:22:35"
  },
  {
   "slug": "hbat-jawab-bursa-penjualan-turun-12-49-arus-kas-minus-rp3-33-m",
@@ -18771,8 +19034,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-trin-digelar-21-januari-2027-pendaftaran-tutup-29-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TRIN Digelar 21 Januari 2027: [Pendaftaran] Tutup 29 Desember",
-  "deck": "TRIN menjadwalkan RUPSLB pada 21 Januari 2027, dengan pemegang saham yang berhak hadir dicatat per 29 Desember 2026 dan pemanggilan resmi 30 Desember 2026.",
+  "title": "RUPSLB TRIN 21 Januari: [Agenda] Rombak Direksi-Komisaris, KBLI",
+  "deck": "Pemanggilan resmi RUPSLB TRIN terbit 30 Desember, mengungkap agenda rapat 21 Januari 2027: perombakan direksi-komisaris dan penyesuaian pasal anggaran dasar mengikuti KBLI 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T17:07:11",
@@ -18782,24 +19045,21 @@ var ARTICLES = [
   "tags": [
    "TRIN",
    "RUPSLB",
-   "Pasar Modal",
-   "Properti"
+   "Direksi dan Komisaris",
+   "KBLI 2025"
   ],
   "body": [
-   "PT Perintis Triniti Properti Tbk (TRIN) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 21 Januari 2027 pukul 10.00 WIB, bertempat di Alam Sutera, Tangerang Selatan. Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada Selasa, 29 Desember 2026 hingga pukul 16.00 WIB, atau pemilik saldo rekening efek di Penitipan Kolektif KSEI pada penutupan perdagangan di bursa pada tanggal yang sama. Surat pemanggilan resmi yang memuat agenda rapat akan diumumkan sehari setelahnya, pada 30 Desember 2026.",
-   "Perseroan membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat, dengan syarat usulan tersebut sesuai Pasal 10 ayat (7) Anggaran Dasar Perseroan serta Pasal 16 POJK 15/2020, dan harus disampaikan paling lambat Kamis, 17 Desember 2026, yaitu tujuh hari kalender sebelum tanggal pemanggilan. Rapat akan diselenggarakan melalui sarana Easy KSEI dengan fasilitas e-Proxy dan e-Voting, sehingga pemegang saham dapat memberikan kuasa kehadiran dan suara secara elektronik, baik melalui aplikasi eASY.KSEI maupun surat kuasa elektronik. Formulir kuasa dan fasilitas e-Proxy tersedia sejak tanggal pemanggilan sampai satu hari kalender sebelum rapat digelar.",
-   "Dokumen pengumuman ini ditandatangani oleh Direksi Perseroan dan belum memuat rincian mata acara RUPSLB. Agenda lengkap baru akan diungkapkan bersamaan dengan surat pemanggilan resmi pada 30 Desember 2026."
+   "Pemanggilan resmi RUPSLB TRIN diterbitkan pada 30 Desember 2026, memuat dua agenda yang sebelumnya belum diungkapkan: perubahan susunan direksi dan/atau dewan komisaris, serta persetujuan penyesuaian Pasal 3 Anggaran Dasar Perseroan mengenai maksud, tujuan, dan kegiatan usaha agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 yang diterbitkan Badan Pusat Statistik.",
+   "Dokumen ini tidak merinci nama calon direksi atau komisaris yang akan diganti, maupun bidang usaha baru yang hendak ditambahkan dalam anggaran dasar. Kedua agenda itu baru akan diputuskan lewat pemungutan suara dalam rapat.",
+   "RUPSLB tetap dijadwalkan pada Kamis, 21 Januari 2027 pukul 10.00 WIB di Alam Sutera, Tangerang Selatan. Pemegang saham yang berhak hadir dan bersuara adalah yang namanya tercatat dalam Daftar Pemegang Saham per Selasa, 29 Desember 2026 pukul 16.00 WIB, atau pemilik saldo rekening efek di KSEI pada penutupan perdagangan bursa di tanggal yang sama. Rapat digelar secara elektronik melalui sistem Easy KSEI dengan fasilitas e-proxy dan e-voting, sehingga pemegang saham bisa memberi kuasa dan menyalurkan suara lewat aplikasi eASY.KSEI tanpa perlu hadir fisik.",
+   "Bagi pemegang saham yang memilih hadir secara fisik, Perseroan mewajibkan pengisian daftar hadir dengan menunjukkan KTP asli atau tanda pengenal lain. Anggota direksi, dewan komisaris, maupun karyawan Perseroan tidak diperbolehkan bertindak sebagai kuasa pemegang saham dalam rapat ini."
   ],
   "fotoAdegan": "Modern mid-rise office building exterior with glass facade in a suburban Tangerang business park, daytime",
-  "takeaway": "Pengumuman ini netral bagi TRIN karena isinya murni jadwal administratif, belum ada agenda atau keputusan korporasi yang diungkapkan sehingga dampaknya terhadap fundamental perusahaan belum bisa dinilai. RUPSLB nantinya berpotensi membahas hal-hal yang menyentuh struktur modal atau susunan pengurus, seperti perubahan jumlah saham beredar atau pengangkatan direksi dan komisaris, yang pada gilirannya memengaruhi hak suara pemegang saham, karena itu posisi kepemilikan pada tanggal pencatatan menjadi penentu siapa yang berhak bersuara. Yang perlu dipantau selanjutnya adalah surat pemanggilan resmi pada 30 Desember 2026, yang akan memuat agenda rinci rapat, serta pelaksanaan RUPSLB itu sendiri pada 21 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi TRIN karena agendanya bersifat prosedural, belum memuat angka atau keputusan konkret yang mengubah kondisi keuangan perusahaan. Pos yang berpotensi tersentuh adalah tata kelola, yakni susunan direksi dan dewan komisaris yang menentukan arah strategis perusahaan, sementara agenda penyesuaian Pasal 3 Anggaran Dasar sekadar menyelaraskan kode klasifikasi usaha dengan aturan KBLI 2025 dari Badan Pusat Statistik, bukan perubahan lini bisnis. Belum ada dampak pada ekuitas, arus kas, jumlah saham beredar, atau laba per saham yang diungkapkan dalam dokumen ini. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 21 Januari 2027, khususnya nama-nama yang diangkat atau diberhentikan dari jajaran direksi dan komisaris, serta disetujui atau tidaknya perubahan Pasal 3 Anggaran Dasar.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
-   {
-    "tanggal": "2026-12-17",
-    "acara": "Batas akhir usulan mata acara dari pemegang saham"
-   },
    {
     "tanggal": "2026-12-29",
     "acara": "Tanggal DPS, batas pencatatan pemegang saham berhak hadir"
@@ -18812,7 +19072,16 @@ var ARTICLES = [
     "tanggal": "2027-01-21",
     "acara": "Pelaksanaan RUPSLB di Alam Sutera, Tangerang Selatan"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T13:17:51",
+    "ringkas": "Pemanggilan resmi RUPSLB TRIN ungkap agenda 21 Januari 2027: perombakan direksi-komisaris dan penyesuaian Pasal 3 Anggaran Dasar sesuai KBLI 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TRIN_E002_e3f001c3-e09b-4281-8208-225cc0ccf0c8-20261230131752.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-30T13:17:51"
  },
  {
   "slug": "ratu-teken-jasa-konsultasi-ke-pjuc-rp1-2-m-wajar",
@@ -85028,8 +85297,8 @@ var ARTICLES = [
  {
   "slug": "yelo-panggil-rupslb-kedua-modal-dasar-naik-ke-rp765-miliar",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB Kedua YELO [Gagal Kuorum], RUPSLB Ketiga Tunggu OJK",
-  "deck": "RUPSLB kedua YELO pada 10 November 2026 kembali gagal kuorum, hanya dihadiri 36,943 persen saham berhak suara. RUPSLB ketiga menanti penetapan kuorum oleh OJK.",
+  "title": "RUPSLB Ketiga YELO 6 Januari 2027: [Kuorum] Ditetapkan OJK",
+  "deck": "OJK menetapkan kuorum RUPSLB Ketiga YELO pada 3 Desember 2026, sehingga Direksi memanggil pemegang saham untuk rapat soal kenaikan modal dasar dan penyesuaian KBLI pada 6 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 November 2026",
   "isoDate": "2026-11-03T19:14:47",
@@ -85043,13 +85312,13 @@ var ARTICLES = [
    "OJK"
   ],
   "body": [
-   "RUPSLB kedua PT Yelooo Integra Datanet Tbk (YELO) yang digelar Selasa, 10 November 2026, kembali gagal mengambil keputusan karena tidak memenuhi kuorum. Rapat hanya dihadiri pemegang saham yang mewakili 706.647.374 saham, atau 36,943 persen dari total 1.912.774.405 saham berhak suara yang diterbitkan Perseroan, jauh dari ambang kuorum yang disyaratkan Pasal 22 ayat 3 huruf c Anggaran Dasar dan Pasal 42 huruf c POJK Nomor 15/POJK.04/2020.",
-   "Dengan kegagalan ini, Perseroan akan menggelar RUPSLB ketiga. Berbeda dari rapat kedua, syarat kuorum kehadiran dan kuorum pengambilan keputusan untuk RUPSLB ketiga ini tidak lagi mengikuti Anggaran Dasar, melainkan ditetapkan oleh Otoritas Jasa Keuangan (OJK) atas permohonan Perseroan. YELO wajib mengajukan permohonan itu ke OJK paling lambat 14 hari setelah RUPSLB kedua dilangsungkan, dan pemanggilan serta pelaksanaan RUPSLB ketiga baru akan dilakukan setelah ada penetapan dari OJK.",
-   "Agenda RUPSLB kedua ini sama dengan RUPSLB pertama yang juga gagal kuorum pada 26 Oktober 2026, yakni persetujuan perubahan Pasal 4 Anggaran Dasar untuk menaikkan modal dasar Perseroan dari Rp275,2 miliar yang terbagi atas 2.752.000.000 saham, menjadi Rp765,1 miliar yang terbagi atas 7.651.097.620 saham. Karena RUPSLB kedua juga tidak mengambil keputusan, pagar maksimum saham yang boleh diterbitkan Perseroan ini belum berubah dan masih menunggu RUPSLB ketiga.",
-   "Rencana penambahan pagar modal dasar ini muncul di tengah kinerja YELO yang tertekan, dengan rugi Rp643 juta dan pendapatan yang turun 41 persen pada kuartal III 2026, sehingga ruang modal yang lebih besar ini diperkirakan disiapkan untuk mencari dana segar lewat penerbitan saham baru di kemudian hari."
+   "Otoritas Jasa Keuangan (OJK) menetapkan sendiri syarat kuorum kehadiran dan kuorum pengambilan keputusan untuk Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Ketiga PT Yelooo Integra Datanet Tbk (YELO), melalui surat No. S-118/PM.2/2026 tanggal 3 Desember 2026. Dengan persetujuan itu, Direksi YELO resmi memanggil pemegang saham untuk menghadiri RUPSLB Ketiga pada Rabu, 6 Januari 2027, pukul 14.00 WIB, di Axa Tower, Jakarta Selatan.",
+   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan per penutupan perdagangan Selasa, 29 Desember 2026. Pemanggilan resmi diterbitkan pada 30 Desember 2026, dan rapat bisa digelar melalui kehadiran fisik maupun elektronik lewat aplikasi eASY.KSEI.",
+   "RUPSLB Ketiga ini sekaligus menggabungkan dua agenda yang sebelumnya gagal disahkan karena rapatnya tidak memenuhi kuorum. Pertama, persetujuan perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) sesuai aturan Badan Pusat Statistik, yang gagal kuorum pada RUPSLB kedua 17 September 2026. Kedua, persetujuan perubahan Pasal 4 Anggaran Dasar untuk menaikkan modal dasar Perseroan dari Rp275,2 miliar (2.752.000.000 saham) menjadi Rp765,1 miliar (7.651.097.620 saham), yang gagal kuorum pada RUPSLB kedua 10 November 2026 dengan kehadiran hanya 36,943 persen saham berhak suara.",
+   "Agenda kenaikan modal dasar ini sebelumnya juga gagal disahkan pada RUPSLB pertama 26 Oktober 2026, dan rencana ini muncul di tengah kinerja YELO yang tertekan, dengan rugi Rp643 juta dan pendapatan yang turun 41 persen pada kuartal III 2026. Berbeda dari dua rapat sebelumnya, syarat kuorum RUPSLB Ketiga ini tidak lagi mengikuti Anggaran Dasar Perseroan, melainkan ditetapkan langsung oleh OJK, sehingga minimnya kehadiran pemegang saham yang sempat dua kali menggagalkan rapat tidak lagi otomatis menjadi penghalang."
   ],
   "fotoAdegan": "Modern glass office high-rise exterior in Jakarta's business district, street-level view, midday light reflecting off windows",
-  "takeaway": "Kami menilai hasil RUPSLB kedua ini netral bagi YELO, sebab yang gagal hanyalah syarat kehadiran rapat, bukan keputusan bisnis yang langsung merugikan atau menguntungkan pemegang saham. Yang tersentuh tetap pos jumlah saham beredar, karena agenda menaikkan pagar modal dasar dari 2,75 miliar menjadi 7,65 miliar lembar saham belum juga disahkan, dan kalau nanti disahkan lalu dipakai untuk menerbitkan saham baru, keuntungan perusahaan akan dibagi ke lebih banyak lembar sehingga laba per saham pemegang saham lama bisa mengecil. Dua kali gagal kuorum, pada 26 Oktober dan 10 November 2026, dengan kehadiran yang sama rendahnya di angka 36,9 persen, menunjukkan minat pemegang saham untuk datang atau memberi kuasa masih tipis. Yang perlu dipantau berikutnya adalah permohonan YELO ke OJK agar OJK menetapkan sendiri syarat kuorum RUPSLB ketiga, yang menurut dokumen ini harus diajukan paling lambat 14 hari setelah 10 November 2026, serta pemanggilan RUPSLB ketiga begitu OJK memberi penetapannya.",
+  "takeaway": "Kami menilai pemanggilan RUPSLB Ketiga ini netral bagi YELO, sebab yang baru diselesaikan hanyalah hambatan prosedural rapat lewat penetapan kuorum oleh OJK, bukan keputusan bisnis yang langsung menambah atau mengurangi nilai bagi pemegang saham. Pos yang tetap tersentuh adalah jumlah saham beredar, karena salah satu agenda RUPSLB Ketiga adalah menaikkan pagar modal dasar dari 2,75 miliar menjadi 7,65 miliar lembar saham, ruang yang kalau nanti benar dipakai untuk menerbitkan saham baru bisa membuat keuntungan perusahaan terbagi ke lebih banyak lembar sehingga laba per saham pemegang saham lama mengecil. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB Ketiga pada 6 Januari 2027, sebab dengan kuorum yang kini ditetapkan OJK sendiri, rapat ini punya peluang jauh lebih besar untuk akhirnya mengambil keputusan dibanding dua kali percobaan sebelumnya yang gagal karena kehadiran hanya 36,9 persen.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -85057,10 +85326,34 @@ var ARTICLES = [
     "ringkas": "RUPSLB kedua YELO 10 November 2026 kembali gagal kuorum (36,943% kehadiran), RUPSLB ketiga menanti penetapan kuorum oleh OJK.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/bcaed11cc5_1290be61a5.pdf",
     "judulIdx": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-30T15:20:52",
+    "ringkas": "OJK menetapkan kuorum RUPSLB Ketiga YELO, pemanggilan resmi terbit untuk rapat 6 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_YELO_E001_1addadd2-4b6e-4bab-8728-e141025b5a75-20261230152054.pdf",
+    "judulIdx": "Pengumuman RUPS"
    }
   ],
-  "diperbarui": "2026-11-12T13:12:32",
-  "peristiwa": "rups"
+  "diperbarui": "2026-12-30T15:20:52",
+  "peristiwa": "rups",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "OJK menetapkan kuorum RUPSLB Ketiga YELO"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Batas Daftar Pemegang Saham berhak hadir RUPSLB Ketiga"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal pemanggilan RUPSLB Ketiga"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Pelaksanaan RUPSLB Ketiga YELO"
+   }
+  ]
  },
  {
   "slug": "foru-tanggapi-bursa-ungkap-rencana-transaksi-afiliasi",
@@ -152588,8 +152881,8 @@ var ARTICLES = [
  {
   "slug": "gsmf-tunda-jadwal-pmthmetd-tahap-ii-ke-kuartal-iv-2026",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD Tahap II GSMF 29 Desember: [Rampung] EGIL Kuasai 71,16%",
-  "deck": "GSMF merampungkan PMTHMETD Tahap II pada 29 Desember 2026: 193,2 juta saham baru terbit, kepemilikan EGIL naik ke 71,16%, total saham jadi 15,65 miliar lembar.",
+  "title": "PMTHMETD GSMF Tahap II [Rampung]: Dana Rp150,21 Miliar, EGIL 71,16%",
+  "deck": "GSMF mengoreksi hasil PMTHMETD Tahap II: dana riil Rp150,21 miliar dari dua tahap (Rp19,54 miliar Tahap II, Rp130,68 miliar Tahap I), kepemilikan EGIL tetap naik ke 71,16%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "22 September 2026",
   "isoDate": "2026-09-22T18:18:03",
@@ -152599,16 +152892,17 @@ var ARTICLES = [
   "tags": [
    "GSMF",
    "PMTHMETD",
-   "penambahan modal",
+   "Penambahan Modal",
    "EGIL"
   ],
   "body": [
-   "Equity Development Investment Tbk (GSMF) resmi merampungkan pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II pada 29 Desember 2026, dengan menerbitkan 193.226.100 saham baru seharga Rp100 per saham. Seluruh saham baru itu diserap oleh pemegang saham pengendali, Equity Global International Limited (EGIL), yang kepemilikannya kini naik menjadi 71,16 persen dari sebelumnya 68,28 persen saat RUPSLB menyetujui rencana ini. Bursa Efek Indonesia telah menyetujui pencatatan saham tambahan ini pada 21 Desember 2026, dan setelah penerbitan, total saham GSMF yang tercatat di bursa menjadi 15.650.040.905 lembar, naik dari 15.456.814.805 saham sebelumnya.",
-   "PMTHMETD Tahap II ini adalah tahap kedua dari rencana penambahan modal yang disetujui RUPSLB Independen pada 15 Juni 2026, dengan total nilai penyetoran modal Rp150 miliar yang dibagi dua tahap. Tahap I sudah selesai pada 25 Juni 2026, sehingga gabungan saham baru dari kedua tahap PMTHMETD mencapai 1.419.641.200 saham, setara 9,98 persen dari 14.230.399.705 saham yang beredar sebelum seluruh aksi ini dimulai. Dana dari Setoran Modal II senilai paling banyak Rp20 miliar seluruhnya berasal dari EGIL, bukan investor baru, dan menurut perseroan ditujukan untuk mempercepat pengembangan bisnis serta memperkuat struktur permodalan perseroan dan entitas anak.",
-   "Jadwal pelaksanaan Tahap II sempat ditunda dari rencana semula akhir September 2026 menjadi kuartal IV 2026, lalu dipastikan jatuh pada 29 Desember 2026 sebagaimana diumumkan GSMF pada 18 Desember 2026, dan kini terealisasi tepat sesuai jadwal tersebut. Biaya pencatatan saham tambahan yang dibayarkan perseroan ke Bursa Efek Indonesia tercatat Rp14.430.000. Akibat keseluruhan proses PMTHMETD ini, pemegang saham selain EGIL mengalami dilusi kepemilikan kumulatif hingga 9,07 persen dibanding posisi sebelum aksi korporasi ini berjalan."
+   "Equity Development Investment Tbk (GSMF) menerbitkan dokumen koreksi atas pengumuman hasil pelaksanaan Penambahan Modal Tanpa HMETD (PMTHMETD) Tahap II yang rampung pada 29 Desember 2026. Dokumen ini merinci dana yang benar-benar diterima perseroan: Rp19.535.800.000 dari Setoran Modal Tahap II dan Rp130.677.392.800 dari Tahap I, sehingga total dana dari kedua tahap PMTHMETD mencapai Rp150.213.192.800. Seluruh dana Tahap II tetap berasal dari pemegang saham pengendali, Equity Global International Limited (EGIL), yang kepemilikannya naik menjadi 71,16 persen dari sebelumnya 68,28 persen.",
+   "Pada Tahap II, GSMF menerbitkan 193.226.100 saham baru seharga Rp100 per saham, setara 1,36 persen dari 14.230.399.705 saham yang beredar sebelum PMTHMETD. Digabung dengan 1.226.415.100 saham dari Tahap I, total saham baru dari kedua tahap mencapai 1.419.641.200 saham atau 9,98 persen, tidak melebihi batas maksimal 1.423.039.900 saham yang disetujui RUPSLB Independen pada 15 Juni 2026. Setelah penambahan ini, total saham GSMF yang tercatat di bursa menjadi 15.650.040.905 lembar.",
+   "Dokumen koreksi ini juga merinci dilusi per tahap: pelaksanaan Tahap I menyebabkan dilusi kepemilikan bagi pemegang saham selain EGIL paling banyak 7,93 persen, dan setelah Tahap II, dilusi kumulatif bagi pemegang saham selain EGIL menjadi paling banyak 9,07 persen, sebagaimana juga sudah diumumkan sebelumnya.",
+   "Harga pelaksanaan Rp100 per saham itu setara dengan nilai nominal saham GSMF dan lebih tinggi dari rata-rata harga penutupan saham perseroan selama 25 hari bursa sebelum pengajuan permohonan. Sesuai jadwal, Bursa Efek Indonesia menyetujui pencatatan saham tambahan pada 21 Desember 2026, GSMF membayar biaya pencatatan pada 23 Desember 2026, penambahan modal dan pencatatan saham baru terlaksana pada 29 Desember 2026, dan pengumuman pencatatan saham tambahan disampaikan pada 30 Desember 2026. Perseroan menyatakan seluruh dana PMTHMETD akan digunakan untuk mempercepat pengembangan bisnis, memperkuat struktur permodalan, serta mendukung kelancaran usaha perseroan dan entitas anak."
   ],
   "fotoAdegan": "Wide view of glass office towers in Jakarta's financial district under a golden late afternoon sky, street traffic below",
-  "takeaway": "Laporan ini netral bagi GSMF karena hanya merampungkan tahap akhir dari rencana yang sudah disetujui sejak Juni 2026, tanpa perubahan nilai penyetoran maupun sumber dana, yang tetap berasal dari komitmen pengendali EGIL dan bukan investor baru. Yang tersentuh adalah ekuitas perseroan, yang bertambah sekitar Rp20 miliar dana segar tanpa menambah utang, serta jumlah saham beredar yang naik jadi 15,65 miliar lembar sehingga laba per saham pemegang lama berpotensi terdilusi hingga 9,07 persen, sementara kepemilikan pengendali EGIL naik dari 68,28 persen menjadi 71,16 persen. Dengan seluruh proses PMTHMETD kini rampung dan saham baru sudah tercatat di BEI, hal yang perlu dicermati pemegang saham berikutnya adalah bagaimana dana Rp150 miliar dari dua tahap penambahan modal ini benar-benar tercermin dalam laporan keuangan dan rencana ekspansi bisnis perseroan ke depan.",
+  "takeaway": "Dokumen koreksi ini netral bagi GSMF, karena hanya memperjelas angka dana yang sudah benar-benar diterima tanpa mengubah substansi aksi korporasi yang sejak awal disetujui RUPSLB Juni 2026, yakni penyetoran oleh pengendali, bukan investor baru. Yang tersentuh adalah ekuitas perseroan, yang kini tercatat bertambah Rp150,21 miliar dari dua tahap PMTHMETD tanpa tambahan utang, serta jumlah saham beredar yang naik menjadi 15,65 miliar lembar sehingga laba per saham pemegang lama berpotensi terdilusi hingga 9,07 persen, sementara kepemilikan pengendali EGIL naik dari 68,28 persen menjadi 71,16 persen. Yang perlu dipantau pemegang saham selanjutnya adalah apakah dana Rp150,21 miliar itu benar-benar terealisasi sebagai pengembangan bisnis dan penguatan struktur permodalan sebagaimana dijanjikan, yang baru akan terlihat pada laporan keuangan GSMF periode berikutnya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -152622,17 +152916,23 @@ var ARTICLES = [
     "ringkas": "PMTHMETD Tahap II GSMF rampung 29 Desember: 193,2 juta saham baru terbit, kepemilikan EGIL naik ke 71,16%, total saham jadi 15,65 miliar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GSMF_E008_17243e71-3d01-44e1-8518-0f43166e0227-20261230114633.pdf",
     "judulIdx": "Hasil Pelaksanaan Penambahan Modal Tanpa HMETD"
+   },
+   {
+    "tanggal": "2026-12-30T13:52:32",
+    "ringkas": "Dokumen koreksi GSMF merinci dana riil PMTHMETD: Rp19,54 miliar Tahap II dan Rp130,68 miliar Tahap I, total Rp150,21 miliar, dengan dilusi Tahap I 7,93%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GSMF_E008_2ab5694d-adf3-4b5a-9c06-0dae7516a4e1-20261230135234.pdf",
+    "judulIdx": "Hasil Pelaksanaan Penambahan Modal Tanpa HMETD (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-30T11:46:31",
+  "diperbarui": "2026-12-30T13:52:32",
   "jadwal": [
    {
     "tanggal": "2026-12-29",
-    "acara": "Penerbitan dan pencatatan saham baru PMTHMETD Tahap II di BEI"
+    "acara": "Penambahan modal dan pencatatan saham tambahan PMTHMETD Tahap II"
    },
    {
     "tanggal": "2026-12-30",
-    "acara": "Pengumuman hasil pelaksanaan PMTHMETD Tahap II"
+    "acara": "Pengumuman pencatatan saham tambahan PMTHMETD Tahap II"
    }
   ],
   "peristiwa": "right-issue"

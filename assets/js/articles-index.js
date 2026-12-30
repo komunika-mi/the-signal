@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",
+  "category": "Aksi Korporasi",
+  "title": "MBSS Semester I 2026: [Laba Bersih] Turun 13% jadi Rp177 Miliar",
+  "deck": "Laba bersih MBSS semester I 2026 turun 13% jadi Rp177,1 miliar meski laba kotor anjlok 48% akibat beban pajak baru dan margin usaha tergerus.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MBSS",
+   "laporan keuangan interim",
+   "laba bersih",
+   "utang bank"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a4322463-ae8d-48ca-ae7c-04659c3d6e9a-1/FinancialStatement-2026-II-MBSS.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-swat-denda-rp875-9-juta-lunas-laporan-keuangan-rampung",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi SWAT: Denda Rp875,9 Juta [Lunas], Laporan Keuangan Rampung",
+  "deck": "SWAT melaporkan ke BEI bahwa seluruh laporan keuangan yang tertunggak sudah disampaikan dan denda administratif Rp875,9 juta sudah dilunasi pada 29 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SWAT",
+   "suspensi",
+   "BEI",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SWAT_E019_02546086-453b-41df-afa5-eab377df12f0-20261230151249.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-msja-produk-baru-sap-sheet-topang-ekspansi",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MSJA: [Produk Baru] SAP Sheet Topang Ekspansi",
+  "deck": "MSJA memaparkan empat sektor penggerak permintaan dan dua produk baru, SAP Sheet dan Air-through Nonwoven, dalam public expose tahunan 30 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MSJA",
+   "Public Expose",
+   "Non-woven",
+   "Ekspansi Ekspor"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MSJA_E003_7c1757cc-4fb9-4ae1-9e0c-370e40e6c142-20261230145802.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemulihan-suspensi-wsbp-konversi-utang-rp1-56-triliun-capai-91",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi WSBP: Konversi Utang Rp1,56 Triliun [Capai] 91%",
+  "deck": "WSBP melaporkan progres pemulihan penyebab suspensi: konversi utang ke saham mencapai 91% atau Rp1,56 triliun dari target Rp1,72 triliun, sisanya menyusul lewat penerbitan saham baru.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSBP",
+   "suspensi",
+   "konversi utang",
+   "restrukturisasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WSBP_E019_892a168a-87a1-4987-8fcc-b0d8a8b49a73-20261230144130.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ecii-jawab-uma-bursa-treasuri-dilepas-s-d-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "ECII Jawab UMA Bursa: [Treasuri] Dilepas s.d. Maret 2027",
+  "deck": "ECII pastikan tak ada info material baru soal volatilitas sahamnya, tapi akan melepas saham treasuri pada 30 Desember 2026 hingga 31 Maret 2027 untuk memenuhi syarat free float minimum.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ECII",
+   "saham treasuri",
+   "free float",
+   "UMA Bursa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ECII_E023A_1cbb03fb-ddc9-4872-8dc6-3b8fe53f4e6c-20261230143420.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-flmc-28-desember-pmthmetd-78-1-juta-saham-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB FLMC 28 Desember: [PMTHMETD] 78,1 Juta Saham Disetujui",
+  "deck": "Pemegang saham FLMC menyetujui penerbitan 78,125 juta saham baru ke PT Futura Living Investama senilai Rp7,81 miliar untuk memperkuat posisi keuangan perseroan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FLMC",
+   "RUPSLB",
+   "PMTHMETD",
+   "private placement"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_FLMC_E013_e5e1a406-591e-48cb-badb-d22a42c3a824-20261230141325.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kija-divestasi-saham-lng-rp146-28-miliar-untung-rp22-76-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KIJA Divestasi Saham LNG Rp146,28 Miliar: [Untung] Rp22,76 Miliar",
+  "deck": "Jababeka Infrastruktur, anak usaha KIJA, menjual 59,99% saham PT Likuid Nusantara Gas senilai Rp87,8 miliar, bagian dari transaksi Rp146,28 miliar yang diperkirakan membukukan laba Rp22,76 miliar.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KIJA",
+   "divestasi",
+   "Likuid Nusantara Gas",
+   "Jababeka Infrastruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KIJA_E019_c4d48e54-4f50-423f-96d4-73fe1b94e186-20261230133400.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mtsm-progres-pemulihan-suspensi-rendah-molor-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "MTSM: [Progres] Pemulihan Suspensi Rendah, Molor ke 2027",
+  "deck": "Metro Realty (MTSM) melaporkan ke BEI bahwa realisasi rencana pemulihan penyebab suspensi sahamnya masih rendah, dengan sejumlah target yang semula dikejar 2026 kini mundur ke Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTSM",
+   "suspensi",
+   "free float",
+   "rencana pemulihan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MTSM_E019_e90ec471-2c0c-4b06-9db1-9808cfcfff7f-20261230133235.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "as-patok-tarif-tambahan-ri-maksimal-18-persen",
   "category": "Global",
   "title": "AS Patok Tarif Tambahan RI Maksimal [18] Persen",
@@ -3407,15 +3535,15 @@ var ARTICLES = [
  {
   "slug": "smru-ekuitas-negatif-rp44-8-miliar-per-kuartal-iii-2026",
   "category": "Aksi Korporasi",
-  "title": "SMRU: [Ekuitas Negatif] Rp44,8 Miliar per Kuartal III 2026",
-  "deck": "Materi paparan publik SMRU 30 Desember 2026 menyebut ekuitas negatif Rp44,8 miliar di kuartal III 2026, setelah kontrak tambang terhenti sejak September 2025 belum tergantikan dan pendapatan anjlok.",
+  "title": "Paparan Publik SMRU: [Kontrak] Tambang Pengganti Masih Nihil ke 2027",
+  "deck": "Public expose SMRU 28 Desember mengungkap manajemen belum dapat kontrak tambang pengganti dan memperkirakan kendala serupa masih berlanjut ke 2027.",
   "date": "23 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SMRU",
-   "ekuitas negatif",
-   "public expose",
-   "pertambangan"
+   "Paparan Publik",
+   "Ekuitas Negatif",
+   "Tambang Batu Bara"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMRU_E003_d6ad6326-d08a-47b7-9f47-78b799d4fab2-20261223132938.pdf",
   "sourceLabel": "IDX"
@@ -6379,133 +6507,6 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KAII_E019_2de73079-96e0-40c7-8795-18d3b5692a25-20261218151030.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smle-jelaskan-ke-bursa-piutang-lewat-jatuh-tempo-capai-46",
-  "category": "Aksi Korporasi",
-  "title": "SMLE Jelaskan ke Bursa: [Piutang] Lewat Jatuh Tempo Capai 46%",
-  "deck": "SMLE menjelaskan ke BEI bahwa piutang lewat jatuh tempo lebih dari 90 hari melonjak dari Rp1,24 miliar jadi Rp9,99 miliar, sementara penjualan sembilan bulan turun 9,6 persen.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMLE",
-   "piutang usaha",
-   "laporan keuangan",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMLE_E023A_c28d3c31-68d7-4713-ba91-229d399e83be-20261218150950.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fitch-bold-16-des-turunkan-peringkat-ke-cc-obligasi-ke-c-idn",
-  "category": "Aksi Korporasi",
-  "title": "Fitch BOLD 16 Des: [Turunkan] Peringkat ke CC, Obligasi ke C(idn)",
-  "deck": "Fitch menurunkan peringkat nasional jangka panjang BOLD jadi CC(idn) dan obligasi/sukuknya jadi C(idn), sekaligus mencabut status Rating Watch Negative.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "Fitch Ratings",
-   "peringkat kredit",
-   "obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BOLD_E019_7e8f828d-bb5e-41b0-acd4-f72070c5b30f-20261218150317.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp6-5-miliar-ke-cumawis",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp6,5 Miliar ke Cumawis",
-  "deck": "SMDR menyuntikkan modal Rp6,5 miliar ke anak usaha PT Perusahaan Pelayaran Cumawis lewat penerbitan 6.500 saham baru seharga Rp1 juta per lembar.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMDR",
-   "transaksi afiliasi",
-   "Samudera Indonesia",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_fedac583-9ec7-4005-8543-6d5d67124b31-20261218145928.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp115-8-miliar-ke-sslog",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp115,8 Miliar ke SSLog",
-  "deck": "SMDR menyuntik modal Rp115,8 miliar ke anak usaha PT Samudera Sarana Logistik lewat penerbitan saham baru pada 16 Desember 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMDR",
-   "transaksi afiliasi",
-   "Samudera Sarana Logistik",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_cdf85b31-2ed4-4096-81d5-1a6066a73b21-20261218145902.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmthmetd-gtra-rp90-9-miliar-lunasi-utang-ke-6-kreditur",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Dilusi] Free Float ke 18,18%",
-  "deck": "Perubahan keterbukaan informasi PMTHMETD GTRA mengungkap free float terdilusi ke 18,18% dan profil keuangan terbaru, rencana pelunasan utang Rp90,93 miliar tetap berjalan.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTRA",
-   "PMTHMETD",
-   "Free Float",
-   "Pengendali Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E008_fc9a5052-3cfa-4a97-b201-9cf4223495bc-20261218145815.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suntik-modal-smdr-rp6-2-miliar-ke-samudera-perdana-jadi-19-74",
-  "category": "Aksi Korporasi",
-  "title": "[Suntik Modal] SMDR Rp6,2 Miliar ke Samudera Perdana, Jadi 19,74%",
-  "deck": "SMDR menambah modal Rp6,2 miliar ke anak usaha PT Perusahaan Angkutan Darat Samudera Perdana pada 16 Desember 2026, kepemilikan langsungnya naik jadi 19,74 persen.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMDR",
-   "transaksi afiliasi",
-   "Samudera Indonesia",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_9e0dab54-e907-4085-9984-2307d9872861-20261218145641.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-arko-27-januari-2027-right-issue-i-maks-450-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ARKO 27 Januari 2027: [Right Issue] I Maks 450 Juta Saham",
-  "deck": "Arkora Hydro berencana menerbitkan maksimal 450 juta saham baru lewat rights issue, menunggu persetujuan RUPSLB pada 27 Januari 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "rights issue",
-   "RUPSLB",
-   "PMHMETD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E019_cac33b3b-f001-45c6-a14b-96eaa27b20d3-20261218143730.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-arko-27-januari-2027-pencatatan-pemegang-saham-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ARKO 27 Januari 2027: [Pencatatan] Pemegang Saham 30 Desember",
-  "deck": "Arkora Hydro menjadwalkan RUPSLB 27 Januari 2027. Pemegang saham harus tercatat per 30 Desember 2026 untuk berhak hadir dan memberi suara.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "RUPSLB",
-   "Arkora Hydro"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E001_aca7c254-ab4d-46c4-8c38-1113b877e084-20261218143153.pdf",
   "sourceLabel": "IDX"
  }
 ];

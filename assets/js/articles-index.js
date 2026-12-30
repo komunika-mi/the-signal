@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "as-patok-tarif-tambahan-ri-maksimal-18-persen",
+  "category": "Global",
+  "title": "AS Patok Tarif Tambahan RI Maksimal [18] Persen",
+  "deck": "Indonesia dan Amerika Serikat menyepakati batas atas tarif tambahan 18 persen mulai 15 Desember 2026, turun dari ancaman 32 persen yang sempat diumumkan AS pada 2025.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "tarif AS",
+   "ekspor Indonesia",
+   "Section 301",
+   "perdagangan internasional"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7325/indonesia-dan-as-sepakati-batas-tarif-tambahan-jaga-ekspor-dan-lapangan-kerja",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "rupiah-tembus-rp18-458-terlemah-sepanjang-2026",
+  "category": "Moneter",
+  "title": "Rupiah [Tembus] Rp18.458, Terlemah Sepanjang 2026",
+  "deck": "Bank Indonesia menaikkan suku bunga acuan ke 6,25 persen dan menambah pasokan dolar untuk menahan rupiah yang sudah melemah sekitar 10 persen sepanjang 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/rupiah-kurs.jpg",
+  "tags": [
+   "Rupiah",
+   "Bank Indonesia",
+   "Suku Bunga",
+   "Nilai Tukar"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7326/jaga-stabilitas-rupiah-pemerintah-terus-perkuat-bauran-kebijakan-dan-ketahanan-ekonomi-domestik",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "tldn-suntik-modal-rp65-3-miliar-ke-cdm-setoran-dana-ipo",
   "category": "Aksi Korporasi",
   "title": "TLDN Suntik Modal Rp65,3 Miliar ke CDM: [Setoran] Dana IPO",
@@ -19,6 +51,40 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TLDN_E019_884ed0e4-24e8-43dc-84c0-2d9e518640d2-20261230115417.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sinar-mas-land-luncurkan-klaster-granville-di-rancamaya",
+  "category": "Bisnis",
+  "title": "Sinar Mas Land Luncurkan Klaster [Granville] di Rancamaya",
+  "deck": "Sinar Mas Land merilis klaster hunian baru di Rancamaya, Bogor, saat data Bank Indonesia menunjukkan penjualan properti primer mulai membaik.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/sinar-mas-land-luncurkan-klaster-granville-di-rancamaya.jpg",
+  "imageV": "my9qr9kn",
+  "tags": [
+   "Sinar Mas Land",
+   "properti",
+   "Rancamaya",
+   "Bogor"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486175-sinar-mas-land-hadirkan-granville-golf-view-residence-hunian-modern-colonial-de"
+ },
+ {
+  "slug": "rupiah-sentuh-terlemah-rp18-458-bi-naikkan-bunga-ke-6-25",
+  "category": "Moneter",
+  "title": "Rupiah Sentuh [Terlemah] Rp18.458, BI Naikkan Bunga ke 6,25%",
+  "deck": "Kurs acuan BI sentuh Rp18.458 per dolar AS pada 28 Desember 2026, titik terlemah sejauh ini. Pemerintah dan BI perkuat sinergi jaga rupiah dan daya beli.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/rupiah-sentuh-terlemah-rp18-458-bi-naikkan-bunga-ke-6-25.jpg",
+  "imageV": "my9qr9zf",
+  "tags": [
+   "rupiah",
+   "bank indonesia",
+   "kurs dolar",
+   "suku bunga"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486174-jaga-stabilitas-rupiah-dan-daya-beli-masyarakat-pemerintah-dan-bi-terus-perkuat-sinergi-kebijakan"
  },
  {
   "slug": "divestasi-ptpp-ppre-lepas-51-saham-lma-rp1-615-t",
@@ -5135,7 +5201,7 @@ var ARTICLES = [
   "title": "BI dan Hong Kong Resmikan Transaksi [Rupiah]-Renminbi Langsung",
   "deck": "Bank Indonesia dan otoritas moneter Hong Kong meresmikan kerangka transaksi memakai Rupiah dan Renminbi offshore, melibatkan 17 bank di Indonesia dan 19 bank di Hong Kong.",
   "date": "21 Desember 2026",
-  "image": "assets/img/rupiah-kurs.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "Bank Indonesia",
    "Hong Kong Monetary Authority",
@@ -5527,7 +5593,7 @@ var ARTICLES = [
   "title": "G20 Sepakati Doral Declaration, RI Tegaskan Target Tutup [1.000] BUMN",
   "deck": "Pemimpin G20 di Miami sepakati Doral Declaration soal pertumbuhan ekonomi, energi, dan inovasi, sementara Presiden Prabowo Subianto memaparkan target penutupan 1.000 BUMN hingga Agustus 2027.",
   "date": "19 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "G20",
    "Doral Declaration",
@@ -5543,7 +5609,7 @@ var ARTICLES = [
   "title": "RI Rampungkan Kesepakatan Dagang dengan AS dan [Uni Eropa]",
   "deck": "Indonesia menandatangani amendemen perjanjian dagang dengan AS dan mendapat persetujuan Parlemen Eropa untuk IEU-CEPA dan IEU-IPA, membuka tarif 0 persen bagi 90,4 persen produk ekspor ke Uni Eropa mulai 2027.",
   "date": "19 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "IEU-CEPA",
    "tarif AS",
@@ -5576,7 +5642,7 @@ var ARTICLES = [
   "title": "Syarat Free Float Saham Naik Jadi [15] Persen",
   "deck": "Pemerintah menaikkan ketentuan free float emiten dari 7,5 persen menjadi 15 persen sebagai bagian reformasi pasar modal, sembari menyiapkan program baru untuk kelompok kelas menengah pada 2027.",
   "date": "19 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/seminar-investasi.jpg",
   "tags": [
    "pasar modal",
    "free float",
@@ -6441,71 +6507,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E001_aca7c254-ab4d-46c4-8c38-1113b877e084-20261218143153.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-fire-dicabut-18-desember-perdagangan-aktif-lagi",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi FIRE Dicabut 18 Desember, [Perdagangan] Aktif Lagi",
-  "deck": "BEI mencabut suspensi saham FIRE mulai sesi II Jumat, 18 Desember 2026, setelah emiten memenuhi kewajiban terkait data saham free float yang tidak sesuai.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FIRE",
-   "suspensi saham",
-   "BEI",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_FIRE_B007_e5089718-f008-4591-8137-5953f3c798bb-20261218140004.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-akku-dibuka-18-desember-perdagangan-saham-kembali-aktif",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi AKKU Dibuka 18 Desember: [Perdagangan] Saham Kembali Aktif",
-  "deck": "BEI membuka kembali perdagangan saham AKKU mulai sesi II, 18 Desember 2026, setelah emiten memenuhi kewajiban terkait sanksi soal data free float.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AKKU",
-   "suspensi saham",
-   "BEI",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_AKKU_B007_aa3650ec-d3f3-43c0-b2f1-2a6192fe52a7-20261218135941.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-ss-18-desember-suspensi-aktivitas-broker-dihentikan",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi SS 18 Desember: [Suspensi] Aktivitas Broker Dihentikan",
-  "deck": "BEI menghentikan seluruh aktivitas perdagangan PT Supra Sekuritas Indonesia (SS) di bursa sejak Sesi II, 18 Desember 2026, menyusul sanksi OJK.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SS",
-   "suspensi",
-   "OJK",
-   "broker saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/pabPush20261218064947/Pengumuman Suspensi kepada PT Supra Sekuritas Indonesia (SS) [SS].pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
-  "category": "Bisnis",
-  "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
-  "deck": "Delapan eksportir furnitur dan dekorasi rumah Indonesia tampil di pameran Home·Table Deco Fair 2026 di Seoul, didukung Kemendag untuk memperluas pasar Korea Selatan.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/kemendag-bawa-delapan-eksportir-furnitur-ke-seoul.jpg",
-  "imageV": "mxsmg4q1",
-  "tags": [
-   "ekspor furnitur",
-   "Korea Selatan",
-   "Kemendag",
-   "pameran dagang"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-bawa-delapan-eksportir-ke-hometable-deco-fair-2026-di-korea-selatan",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

@@ -5,6 +5,150 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "acst-pinjaman-afiliasi-rp800-miliar-dari-ksp-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "ACST Pinjaman [Afiliasi] Rp800 Miliar dari KSP, Ekuitas Negatif",
+  "deck": "ACST menandatangani perjanjian pinjaman bergulir hingga Rp800 miliar dari pengendalinya, PT Karya Supra Perkasa, pada 28 Desember 2026, menyusul kondisi ekuitas perseroan yang negatif.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ACST",
+   "Transaksi Afiliasi",
+   "Pinjaman",
+   "United Tractors"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ACST_E019_43a906c1-eeb3-409b-81bb-adba7f36b382-20261230175700.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mpow-direktur-matthew-tee-mundur-rupslb-digelar-27-januari",
+  "category": "Aksi Korporasi",
+  "title": "MPOW: Direktur Matthew Tee Mundur, [RUPSLB] Digelar 27 Januari",
+  "deck": "Direktur Matthew Tee Kai Woon mengundurkan diri lewat surat 30 Desember 2026, keputusan final menunggu RUPSLB yang dijadwalkan 27 Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPOW",
+   "RUPSLB",
+   "pergantian direksi",
+   "Megapower Makmur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MPOW_E019_63bd4b85-5bc9-4bfb-9009-385d01ec0fe4-20261230175311.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-bnbr-22-jan-2027-pmthmetd-maks-10-saham-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BNBR 22 Jan 2027: [PMTHMETD] Maks 10% Saham Baru",
+  "deck": "RUPSLB dan RUPS Independen BNBR digelar 22 Januari 2027 membahas PMTHMETD maksimal 10 persen lewat saham Seri E Rp12 per saham, DPS 29 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNBR",
+   "RUPSLB",
+   "PMTHMETD",
+   "Bakrie & Brothers"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BNBR_E002_b588d151-3003-4022-82a2-75e065683a91-20261230174849.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-pinjaman-ksp-rp800-miliar-ke-acset",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR: [Pinjaman] KSP Rp800 Miliar ke ACSET",
+  "deck": "Anak usaha UNTR, KSP, kucurkan pinjaman bergulir Rp800 miliar ke Acset Indonusa untuk belanja modal, bunga INDONIA plus 2,25 persen, tenor tiga tahun.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "ACSET",
+   "pinjaman"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_UNTR_E025A_c0fe2796-7cb9-4251-82bb-8192d8860155-20261230174613.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "amin-jelaskan-transaksi-28-desember-tak-ada-informasi-material",
+  "category": "Aksi Korporasi",
+  "title": "AMIN Jelaskan Transaksi 28 Desember: [Tak Ada] Informasi Material",
+  "deck": "Bursa meminta penjelasan setelah transaksi saham AMIN melonjak dan harganya turun 2,05% pada 28 Desember; perseroan menyatakan tak ada informasi material yang belum diungkap.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AMIN",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_AMIN_E023A_8d55c19b-7f05-4a20-ae61-25d26b9a2eee-20261230173107.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemulihan-suspensi-indx-penjualan-gedung-baru-20-dari-target",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi INDX: [Penjualan Gedung] Baru 20% dari Target",
+  "deck": "Tanah Laut (INDX) melaporkan progres pemulihan penyebab suspensi Desember 2026: penurunan harga jual gedung dan pemasaran sewa gedung, keduanya baru mencapai 20%.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INDX",
+   "suspensi saham",
+   "Tanah Laut",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_INDX_E019_989419d2-b41e-4f82-8384-a17d53d3573e-20261230172532.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wt-dr-penerbitan-ke-39-delisting-efektif-22-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "WT DR Penerbitan ke-39: [Delisting] Efektif 22 Januari 2027",
+  "deck": "RHB Sekuritas Indonesia (DR) umumkan jadwal berakhirnya 16 seri waran terstruktur penerbitan ke-39, dilaksanakan otomatis 21 Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "waran terstruktur",
+   "RHB Sekuritas Indonesia",
+   "delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DR_E019_dd701b56-c742-4e51-a392-4710099e09d7-20261230171928.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bei-rilis-daftar-potensi-delisting-86-saham-termasuk-wika-bata",
+  "category": "Aksi Korporasi",
+  "title": "BEI Rilis Daftar [Potensi Delisting] 86 Saham, Termasuk WIKA-BATA",
+  "deck": "BEI menetapkan 86 saham berpotensi delisting per 30 Desember 2026 karena suspensi sudah 6 bulan atau lebih, termasuk 27 saham yang baru masuk daftar sejak Juni-Juli 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "delisting",
+   "suspensi saham",
+   "BEI",
+   "WIKA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_B009_621063b7-e2f0-4663-b5f4-78138f914d85-20261230171831.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pefindo-naikkan-peringkat-atic-ke-idbbb-stable",
+  "category": "Aksi Korporasi",
+  "title": "PEFINDO Naikkan Peringkat ATIC ke idBBB+ [Stable]",
+  "deck": "PEFINDO menaikkan peringkat kredit Anabatic Technologies dari idBBB/Outlook Positif menjadi idBBB+/Stable, berlaku hingga 1 April 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATIC",
+   "peringkat kredit",
+   "PEFINDO",
+   "Anabatic Technologies"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ATIC_E019_a131e2d7-1b57-48a2-abb8-5c8418b20187-20261230171600.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
   "category": "Teknologi",
   "title": "Pemerintah Pastikan Chip Nvidia di RI Tak Diekspor [Ulang]",
@@ -6363,151 +6507,6 @@ var ARTICLES = [
    "waran terstruktur"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_d4828251-49b8-4388-a39b-4b926412ff74-20261218163854.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-bbri-rp140-saham-waran-dr-disesuaikan-otomatis",
-  "category": "Aksi Korporasi",
-  "title": "Dividen BBRI Rp140/Saham, Waran DR [Disesuaikan] Otomatis",
-  "deck": "BBRI bagikan dividen Rp140 per saham tahun buku 2026, memicu penyesuaian otomatis rasio dan harga pelaksanaan waran terstruktur BBRI milik RHB Sekuritas (DR).",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "BBRI",
-   "dividen",
-   "waran terstruktur"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_e684171b-610b-4792-bbba-70e5a235e874-20261218163742.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppi-selidiki-perpanjangan-kedua-bea-pengaman-karpet-impor",
-  "category": "Industri",
-  "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
-  "deck": "KPPI membuka penyelidikan untuk menentukan apakah bea masuk tambahan atas impor karpet dan tekstil penutup lantai diperpanjang kedua kalinya, menyusul permohonan produsen tekstil dalam negeri.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
-  "tags": [
-   "KPPI",
-   "tindakan pengamanan",
-   "impor karpet",
-   "bea masuk"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kppi-selidiki-perpanjangan-kedua-tindakan-pengamanan-karpet",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "liabilitas-bumi-naik-31-jadi-us-418-juta-danai-akuisisi-tambang",
-  "category": "Aksi Korporasi",
-  "title": "Liabilitas BUMI Naik 31% jadi US$418 Juta: [Danai] Akuisisi Tambang",
-  "deck": "Total liabilitas Bumi Resources per September 2026 naik US$418 juta atau 31 persen, sebagian besar untuk mendanai akuisisi tambang emas dan modal kerja anak usaha batu bara.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUMI",
-   "Bumi Resources",
-   "liabilitas",
-   "obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BUMI_E019_aeaa1e99-b2d8-452f-b49f-53f9f090e39b-20261218162623.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-siap-bagikan-dividen-interim-rp140-per-saham",
-  "category": "Pasar Modal",
-  "title": "BRI Siap Bagikan Dividen Interim [Rp140] per Saham",
-  "deck": "BRI membagikan dividen interim tahun buku 2026 sebesar Rp140 per saham, berdasarkan laporan keuangan per 30 September 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/bri-siap-bagikan-dividen-interim-rp140-per-saham.jpg",
-  "imageV": "mxsstgdh",
-  "tags": [
-   "bri",
-   "bbri",
-   "dividen interim",
-   "pemegang saham"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484378-bri-beri-nilai-tambah-bagi-pemegang-saham-siap-bagikan-dividen-interim-rp140"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-bmri-rp129-efektif-4-jan",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen BMRI Rp129, Efektif 4 Jan",
-  "deck": "Harga pelaksanaan dan rasio konversi warrant BMRIZPCH7A dan BMRIZPCQ7A disesuaikan menyusul dividen interim BMRI Rp129 per saham, efektif 4 Januari 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "BMRI",
-   "warrant terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ZP_E019_33277e41-addc-4635-bbf5-e3f84b8a6389-20261218160934.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ecii-dematerialisasi-saham-warkat-wajib-rampung-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "ECII: [Dematerialisasi] Saham Warkat Wajib Rampung 6 Mei 2030",
-  "deck": "Perseroan mewajibkan pemegang saham bentuk warkat mengembalikan Surat Kolektif Saham untuk dikonversi jadi saham elektronik, sesuai POJK 9/2025, paling lambat 6 Mei 2030.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ECII",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham warkat"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ECII_E019_f0166733-ce81-4162-a68b-bdaa9d484952-20261218160927.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doid-lunasi-obligasi-28-desember-dana-2027-diproyeksi-kurang",
-  "category": "Aksi Korporasi",
-  "title": "DOID Lunasi Obligasi 28 Desember, [Dana 2027] Diproyeksi Kurang",
-  "deck": "BUMA (DOID) pastikan lunasi Obligasi I BUMA 2023 Seri B pada 28 Desember 2026, tapi akui arus kas 2027 diproyeksi belum cukup menutup seluruh utang pokok jatuh tempo.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BUMA",
-   "obligasi",
-   "going concern"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E023A_785207a6-286f-4c4f-9e16-337dab28887f-20261218160535.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-jati-revenue-2026f-rp1-1-triliun-naik-79",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose JATI 23 Des: [Hasil] Trafik Messaging 2 Miliar, +64,2%",
-  "deck": "JATI mengonfirmasi volume messaging Oktober 2026 tembus 2 miliar pesan, naik 64,2% secara tahunan, dan menjawab pertanyaan investor soal OPEX dan margin dalam laporan hasil Public Expose 23 Desember.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JATI",
-   "Public Expose",
-   "Jatis AI",
-   "Messaging"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_JATI_E003_b69b2c5f-87b6-4d9c-a5d3-6dc81a3de764-20261218160052.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "widi-jawab-bursa-rugi-naik-20-9-piutang-macet-rp3-1-m",
-  "category": "Aksi Korporasi",
-  "title": "WIDI Jawab Bursa: [Rugi] Naik 20,9%, Piutang Macet Rp3,1 M",
-  "deck": "WIDI menjawab permintaan penjelasan BEI: rugi bersih semester I 2026 naik 20,9% menjadi Rp2,30 miliar, piutang macet tembus Rp3,12 miliar, investasi sahamnya di BEI merugi tajam.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIDI",
-   "rugi bersih",
-   "piutang macet",
-   "pengambilalihan saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIDI_E023A_875420bc-fb6c-4a7d-85c5-7033beb279b7-20261218155932.pdf",
   "sourceLabel": "IDX"
  }
 ];

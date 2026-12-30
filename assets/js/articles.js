@@ -3,6 +3,306 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "acst-pinjaman-afiliasi-rp800-miliar-dari-ksp-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "ACST Pinjaman [Afiliasi] Rp800 Miliar dari KSP, Ekuitas Negatif",
+  "deck": "ACST menandatangani perjanjian pinjaman bergulir hingga Rp800 miliar dari pengendalinya, PT Karya Supra Perkasa, pada 28 Desember 2026, menyusul kondisi ekuitas perseroan yang negatif.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:56:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ACST_E019_43a906c1-eeb3-409b-81bb-adba7f36b382-20261230175700.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ACST",
+  "tags": [
+   "ACST",
+   "Transaksi Afiliasi",
+   "Pinjaman",
+   "United Tractors"
+  ],
+  "body": [
+   "PT Acset Indonusa Tbk (ACST) menandatangani perjanjian pinjaman dengan pemegang saham pengendalinya, PT Karya Supra Perkasa (KSP), pada 28 Desember 2026. Pinjaman berbentuk fasilitas bergulir (revolving loan) dalam rupiah dengan nilai maksimal Rp800 miliar, berbunga Indonesia Overnight Index Average (INDONIA) ditambah 2,25 persen per tahun, dan tersedia selama tiga tahun sejak tanggal perjanjian. Dana akan dipakai ACST untuk belanja modal dan modal kerja.",
+   "KSP menguasai 91,17 persen saham ACST, yakni 16.115.027.968 lembar dari total 17.675.160.000 saham beredar, berdasarkan Daftar Pemegang Saham per 30 November 2026 yang diterbitkan PT Sinartama Gunita. Sisanya, 8,83 persen, dipegang publik. KSP sendiri adalah anak usaha PT United Tractors Tbk (UT), yang menggenggam 99,98 persen saham KSP. Ada rangkap jabatan di tiga entitas ini: Presiden Direktur ACST Idot Supriadi merangkap Direktur UT, Presiden Komisaris ACST Vilihati Surya merangkap Direktur KSP, dan Komisaris ACST Iwan Hadiantoro merangkap Presiden Direktur UT sekaligus Komisaris KSP. Karena hubungan ini, transaksi digolongkan sebagai Transaksi Afiliasi sesuai POJK 42/2020, meski manajemen menyatakan transaksi ini bukan transaksi benturan kepentingan.",
+   "Sejatinya transaksi sebesar ini masuk kategori Transaksi Material yang wajib memakai penilai independen dan persetujuan RUPS sesuai POJK 17/2020. Namun ACST dikecualikan dari kedua syarat tersebut karena laporan keuangan tahunan 2025, yang disetujui dalam RUPS Tahunan pada 4 Mei 2026, mencatat ekuitas negatif dan modal kerja bersih negatif, sesuai pengecualian pada Pasal 11 huruf g POJK 17/2020. Perseroan menyebut pinjaman dari KSP ini punya syarat lebih fleksibel dan tidak memerlukan jaminan dibanding bila meminjam dari pihak ketiga, meski tetap disebut dilakukan secara wajar (arm's length)."
+  ],
+  "fotoAdegan": "Construction workers in hard hats checking rebar at a high-rise building site in Jakarta, tower crane overhead, overcast sky",
+  "takeaway": "Laporan ini condong negatif bagi ACST, sebab inti beritanya bukan sekadar pinjaman dari pemegang saham pengendali, melainkan konfirmasi resmi bahwa ekuitas perseroan sudah negatif dan modal kerja bersihnya pun minus, kondisi yang membuat pemegang saham publik patut waspada atas kesehatan keuangan perusahaan. Ekuitas adalah selisih antara aset dan utang perusahaan, semacam kekayaan bersih milik pemegang saham; kalau sudah negatif berarti utang sudah melebihi aset, dan beban bunga pinjaman baru ini, meski suku bunganya mengambang dan relatif wajar, akan menambah tekanan pada arus kas ke depan. Sisi positifnya, pinjaman Rp800 miliar dari KSP datang tanpa jaminan dan dengan syarat lebih longgar dibanding pinjaman pihak ketiga, memberi ruang bagi ACST menutup kebutuhan belanja modal dan modal kerja tanpa harus mencari pendanaan yang mungkin lebih sulit didapat mengingat kondisi neracanya. Yang perlu dipantau berikutnya adalah seberapa besar dan seberapa cepat ACST menarik dana dari fasilitas bergulir yang tersedia sampai tiga tahun sejak 28 Desember 2026 ini, serta apakah laporan keuangan periode mendatang menunjukkan perbaikan ekuitas atau justru makin dalam negatifnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi PT Acset Indonusa Tbk"
+ },
+ {
+  "slug": "mpow-direktur-matthew-tee-mundur-rupslb-digelar-27-januari",
+  "category": "Aksi Korporasi",
+  "title": "MPOW: Direktur Matthew Tee Mundur, [RUPSLB] Digelar 27 Januari",
+  "deck": "Direktur Matthew Tee Kai Woon mengundurkan diri lewat surat 30 Desember 2026, keputusan final menunggu RUPSLB yang dijadwalkan 27 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:53:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MPOW_E019_63bd4b85-5bc9-4bfb-9009-385d01ec0fe4-20261230175311.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPOW",
+  "tags": [
+   "MPOW",
+   "RUPSLB",
+   "pergantian direksi",
+   "Megapower Makmur"
+  ],
+  "body": [
+   "PT Megapower Makmur Tbk (MPOW) melaporkan ke Otoritas Jasa Keuangan bahwa Matthew Tee Kai Woon mengundurkan diri dari jabatan Direktur Perseroan melalui surat tertanggal 30 Desember 2026. Pengunduran diri itu baru berlaku efektif pada tanggal yang ditentukan sesuai peraturan perundang-undangan, Anggaran Dasar Perseroan, dan keputusan Rapat Umum Pemegang Saham, sehingga belum otomatis lepas jabatan hari ini.",
+   "Dalam suratnya, Matthew juga meminta perusahaan mengambil langkah korporasi dan administratif yang diperlukan, termasuk menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan memenuhi kewajiban pelaporan ke OJK serta instansi berwenang lainnya. Perseroan menyatakan pengunduran diri ini tidak berdampak material terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usaha, karena fungsi pengurusan tetap dijalankan anggota direksi dan dewan komisaris lain yang masih menjabat.",
+   "Sesuai Pasal 8 ayat 3 juncto Pasal 27 POJK 33/2014, permohonan pengunduran diri ini akan diputuskan dalam RUPSLB yang telah diumumkan dan dijadwalkan pada Rabu, 27 Januari 2027, dengan agenda mencakup perubahan susunan Dewan Komisaris dan Direksi Perseroan. Tanggal tersebut masih dalam batas waktu 90 hari sejak surat pengunduran diri diterima. Perusahaan juga wajib menyampaikan keterbukaan informasi atas hasil RUPSLB tersebut paling lambat dua hari kerja setelah rapat digelar, dan susunan direksi berikutnya akan ditetapkan berdasarkan keputusan RUPS itu."
+  ],
+  "fotoAdegan": "Technicians in hard hats inspecting large turbine machinery inside a power plant generator hall, dim industrial lighting.",
+  "takeaway": "Pengunduran diri satu direktur ini netral bagi MPOW, karena perusahaan sendiri menegaskan tidak ada dampak material ke operasional maupun keuangan, dan roda bisnis tetap dijalankan anggota direksi serta komisaris lain yang masih menjabat. Yang tersentuh di sini bukan angka keuangan seperti ekuitas, arus kas, atau laba per saham, melainkan susunan pengurus perusahaan, karena siapa yang duduk di kursi direksi menentukan siapa yang mengambil keputusan strategis sehari-hari atas nama pemegang saham. Yang perlu dipantau selanjutnya adalah RUPSLB yang sudah dijadwalkan 27 Januari 2027 dengan agenda perubahan susunan direksi dan komisaris, serta keterbukaan hasil rapat itu yang wajib diumumkan paling lambat dua hari kerja setelahnya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengunduran Diri Anggota Direksi PT Megapower Makmur Tbk.",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-27",
+    "acara": "RUPSLB membahas perubahan susunan direksi dan komisaris"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-bnbr-22-jan-2027-pmthmetd-maks-10-saham-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BNBR 22 Jan 2027: [PMTHMETD] Maks 10% Saham Baru",
+  "deck": "RUPSLB dan RUPS Independen BNBR digelar 22 Januari 2027 membahas PMTHMETD maksimal 10 persen lewat saham Seri E Rp12 per saham, DPS 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:48:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BNBR_E002_b588d151-3003-4022-82a2-75e065683a91-20261230174849.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNBR",
+  "tags": [
+   "BNBR",
+   "RUPSLB",
+   "PMTHMETD",
+   "Bakrie & Brothers"
+  ],
+  "body": [
+   "Direksi Bakrie & Brothers Tbk (BNBR) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) sekaligus RUPS Independen yang akan digelar Jumat, 22 Januari 2027 pukul 14.00 WIB di Ruang Nusantara, Bakrie Tower lantai 36, Jakarta. Rapat diselenggarakan secara hybrid melalui eASY.KSEI, dan pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Selasa, 29 Desember 2026 pukul 16.15 WIB.",
+   "Agenda utama kedua rapat adalah persetujuan rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) sesuai POJK 32/2015, dengan batas maksimal 10 persen dari jumlah saham yang telah ditempatkan dan disetor penuh. Karena aksi ini memerlukan persetujuan Pemegang Saham Independen berdasarkan Pasal 8A POJK 32/2015, perseroan sekaligus meminta persetujuan perubahan Pasal 4 ayat (2) dan (3) anggaran dasar terkait kenaikan modal ditempatkan dan disetor, menyusul rencana penerbitan saham Seri E dengan nilai nominal Rp12 per saham.",
+   "Fasilitas e-Proxy untuk pemegang saham yang ingin memberi kuasa secara elektronik tersedia sejak tanggal pemanggilan hingga Kamis, 21 Januari 2027, satu hari kerja sebelum rapat. Notaris yang ditunjuk untuk rapat ini adalah Humberg Lie, S.H., S.E., M.Kn., sementara biro administrasi efek yang mengurus pendaftaran pemegang saham adalah PT Electronic Data Interchange Indonesia (PT EDI Indonesia)."
+  ],
+  "fotoAdegan": "Empty corporate meeting hall with rows of chairs facing an empty stage, morning light through tall glass windows in a Jakarta office tower",
+  "takeaway": "Laporan ini netral karena baru tahap pemanggilan rapat untuk meminta izin pemegang saham, bukan keputusan final soal harga pelaksanaan atau siapa penerima saham barunya. Yang tersentuh adalah jumlah saham beredar: PMTHMETD memungkinkan BNBR menerbitkan saham Seri E baru sampai 10 persen dari saham yang sudah beredar tanpa menawarkannya lebih dulu ke pemegang saham lama, sehingga laba perusahaan nantinya terbagi ke lebih banyak lembar saham dan laba per saham pemegang lama berpotensi mengecil. Karena aksi ini butuh izin khusus dari pemegang saham independen, yaitu pemegang saham yang tidak punya kaitan dengan direksi, komisaris, atau pengendali, hasil pemungutan suara pada RUPSLB dan RUPS Independen 22 Januari 2027 menjadi penentu apakah rencana ini berlanjut. Dokumen ini belum menyebut harga pelaksanaan maupun pihak yang akan menerima saham baru tersebut, sehingga itu juga masih harus ditunggu.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPS"
+   },
+   {
+    "tanggal": "2027-01-21",
+    "acara": "Batas akhir penggunaan fasilitas e-Proxy eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "RUPSLB dan RUPS Independen BNBR"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-pinjaman-ksp-rp800-miliar-ke-acset",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR: [Pinjaman] KSP Rp800 Miliar ke ACSET",
+  "deck": "Anak usaha UNTR, KSP, kucurkan pinjaman bergulir Rp800 miliar ke Acset Indonusa untuk belanja modal, bunga INDONIA plus 2,25 persen, tenor tiga tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:46:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_UNTR_E025A_c0fe2796-7cb9-4251-82bb-8192d8860155-20261230174613.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNTR",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "ACSET",
+   "pinjaman"
+  ],
+  "body": [
+   "United Tractors Tbk (UNTR) melaporkan bahwa dua anak usahanya, PT Karya Supra Perkasa (KSP) dan PT Acset Indonusa Tbk (ACSET), menandatangani perjanjian pinjaman bergulir pada 28 Desember 2026. Berdasarkan perjanjian itu, KSP memberikan pinjaman maksimum Rp800 miliar kepada ACSET dengan bunga INDONIA ditambah 2,25 persen per tahun, dan dana tersedia selama tiga tahun sejak tanggal perjanjian. Dana ini akan dipakai ACSET untuk membiayai belanja modal dan modal kerja.",
+   "KSP memegang 91,17 persen saham ACSET, sedangkan sisanya 8,83 persen dimiliki publik. Hubungan afiliasi antara UNTR, KSP, dan ACSET juga terbentuk dari rangkap jabatan manajemen: Iwan Hadiantoro adalah Presiden Direktur UNTR sekaligus Komisaris di KSP dan ACSET, Idot Supriadi adalah Direktur UNTR sekaligus Presiden Direktur ACSET, dan Vilihati Surya adalah Direktur UNTR sekaligus Direktur KSP dan Presiden Komisaris ACSET. Manajemen UNTR menyatakan ACSET mendapat syarat pinjaman yang lebih fleksibel dan tidak perlu memberikan jaminan, dibanding jika meminjam dari pihak ketiga.",
+   "Nilai transaksi ini setara 0,79 persen dari ekuitas UNTR per 30 Juni 2026 yang tercatat Rp101,75 triliun, sehingga tidak memenuhi ambang batas transaksi material sebesar 20 persen dari ekuitas sesuai POJK No. 17/2020. Penilai independen KJPP Nirboyo Adiputro, Dewi Apriyanti & Rekan, melalui penilai publik Satya Bima Nugraha, menyimpulkan transaksi ini wajar dalam laporan bertanggal 10 Desember 2026. Karena bukan transaksi benturan kepentingan, transaksi ini tidak memerlukan persetujuan pemegang saham independen, dan hanya membutuhkan pengumuman keterbukaan informasi serta pelaporan ke OJK sesuai Pasal 4 dan Pasal 6 POJK No. 42/2020."
+  ],
+  "fotoAdegan": "Construction cranes and heavy machinery at a mid-rise building site in Jakarta, workers in hard hats, late afternoon light",
+  "takeaway": "Transaksi ini netral bagi fundamental UNTR, sebab dana cuma berpindah dari satu anak usaha ke anak usaha lain yang keduanya tetap digabung ke laporan keuangan UNTR, pola yang sama dengan transaksi afiliasi UNTR pekan lalu antara DTN dan ASA. Yang tersentuh adalah arus kas internal grup, karena Rp800 miliar mengalir dari KSP ke ACSET, dan beban bunga ACSET akan naik mengikuti suku bunga pasar uang antar bank semalam (INDONIA) ditambah 2,25 persen, tapi karena laporan keuangan ACSET ikut dikonsolidasi ke UNTR, penilai independen menyebut rasio keuangan UNTR tidak berubah sebelum dan sesudah transaksi. Yang perlu dipantau berikutnya adalah seberapa besar ACSET benar-benar menarik dana dari plafon Rp800 miliar ini selama masa berlaku tiga tahun sejak 28 Desember 2026, karena laporan ini baru mengatur batas maksimum pinjaman, bukan jumlah yang sudah dicairkan.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penandatanganan perjanjian pinjaman bergulir KSP-ACSET"
+   }
+  ]
+ },
+ {
+  "slug": "amin-jelaskan-transaksi-28-desember-tak-ada-informasi-material",
+  "category": "Aksi Korporasi",
+  "title": "AMIN Jelaskan Transaksi 28 Desember: [Tak Ada] Informasi Material",
+  "deck": "Bursa meminta penjelasan setelah transaksi saham AMIN melonjak dan harganya turun 2,05% pada 28 Desember; perseroan menyatakan tak ada informasi material yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:31:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_AMIN_E023A_8d55c19b-7f05-4a20-ae61-25d26b9a2eee-20261230173107.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AMIN",
+  "tags": [
+   "AMIN",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Ateliers Mecaniques D'Indonesie Tbk (AMIN) menjawab permintaan penjelasan dari Bursa Efek Indonesia terkait lonjakan aktivitas perdagangan sahamnya. Dalam surat bernomor 061/CORSEC/ATM/XII/2026 tanggal 30 Desember 2026, perseroan merespons surat BEI Nomor S-16300/BEI.PP3/12-2026 tanggal 29 Desember 2026 yang mempertanyakan volatilitas transaksi saham AMIN. Menurut surat tersebut, pada 28 Desember 2026 volume transaksi saham AMIN melonjak menjadi 899.700 saham dengan 603 kali transaksi, jauh di atas hari bursa sebelumnya yang hanya 2.400 saham dengan 15 kali transaksi. Pada hari yang sama, harga saham AMIN ditutup turun Rp4 atau 2,05 persen, dari Rp195 menjadi Rp191.",
+   "Menanggapi hal itu, manajemen AMIN menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi harga saham maupun keputusan investasi pemodal, baik yang diatur dalam Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak ada informasi atau kejadian penting lain yang belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/2017 tentang Laporan Kepemilikan Saham.",
+   "Perseroan menambahkan bahwa tidak ada rencana aksi korporasi yang akan memengaruhi pencatatan sahamnya di bursa setidaknya dalam tiga bulan ke depan. Terkait rencana pemegang saham utama atas kepemilikan sahamnya, manajemen menyatakan hingga saat ini belum ada rencana apa pun yang disampaikan. Surat tersebut ditandatangani oleh Corporate Secretary AMIN, Lindataty."
+  ],
+  "fotoAdegan": "Workers inspecting a large industrial steel boiler shell on a factory floor, welding sparks and overhead cranes in a dim workshop",
+  "takeaway": "Laporan ini netral, karena isinya sebatas konfirmasi rutin bahwa tidak ada informasi material di balik lonjakan transaksi dan penurunan harga saham AMIN, bukan kabar baru soal kinerja atau rencana korporasi. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh di sini, karena yang dipersoalkan murni pola perdagangan di pasar, bukan kondisi keuangan perseroan. Yang perlu dipantau selanjutnya adalah apakah lonjakan volume dan tekanan jual serupa berulang pada hari-hari bursa berikutnya, sebab jika polanya berlanjut, Bursa biasanya akan meminta penjelasan ulang atau bahkan mempertimbangkan penghentian sementara perdagangan saham tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pemulihan-suspensi-indx-penjualan-gedung-baru-20-dari-target",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi INDX: [Penjualan Gedung] Baru 20% dari Target",
+  "deck": "Tanah Laut (INDX) melaporkan progres pemulihan penyebab suspensi Desember 2026: penurunan harga jual gedung dan pemasaran sewa gedung, keduanya baru mencapai 20%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:25:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_INDX_E019_989419d2-b41e-4f82-8384-a17d53d3573e-20261230172532.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INDX",
+  "tags": [
+   "INDX",
+   "suspensi saham",
+   "Tanah Laut",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Tanah Laut Tbk (INDX) menyampaikan laporan perkembangan realisasi rencana pemulihan kondisi penyebab suspensi untuk periode Desember 2026 kepada Bursa Efek Indonesia pada 30 Desember 2026. Laporan ini merupakan tanggapan atas surat Bursa Efek Indonesia Nomor S-16147 dan ditandatangani oleh Corporate Secretary Dera Fresky S.H., M.H.",
+   "Dalam laporan tersebut, perusahaan mencantumkan dua langkah pemulihan. Pertama, rencana penjualan aset gedung dengan target waktu 'secepatnya'. Progres yang dilaporkan adalah harga penawaran gedung tersebut sudah diturunkan, dengan persentase progres keseluruhan tercatat 20 persen. Kedua, rencana menyewakan gedung, juga dengan target waktu 'secepatnya', di mana kegiatan pemasaran untuk mencari penyewa masih berlangsung dan progresnya juga tercatat 20 persen.",
+   "Dua kolom rencana lain pada formulir laporan dibiarkan kosong, dan pada bagian informasi lainnya perusahaan tidak mencantumkan keterangan tambahan. Dokumen ini tidak menyebutkan nilai transaksi, calon pembeli, maupun calon penyewa, dan tidak ada tanggal pasti kapan proses penjualan atau penyewaan gedung tersebut akan rampung."
+  ],
+  "fotoAdegan": "Real estate agent and client standing outside a vacant mid-rise office building in Jakarta, gesturing toward the entrance, overcast afternoon light",
+  "takeaway": "Progres ini condong negatif karena dua rencana pemulihan utama, menjual dan menyewakan gedung, sama-sama baru mencapai 20 persen dan tanpa tenggat waktu pasti selain kata 'secepatnya'. Yang tersentuh di sini adalah arus kas perusahaan, yaitu uang yang masuk dan keluar dari kegiatan usahanya: kalau gedung itu laku dijual atau berhasil disewakan, akan ada dana masuk yang bisa dipakai menuntaskan masalah penyebab suspensi, tapi dengan progres yang masih di taraf awal, dana itu belum tentu segera cair. Harga jual gedung memang sudah diturunkan supaya lebih menarik pembeli, dan pemasaran sewa masih berjalan, tapi belum ada kabar transaksi benar-benar terjadi. Yang perlu dipantau adalah laporan bulanan berikutnya ke Bursa Efek Indonesia, yakni apakah persentase progres naik dari 20 persen atau ada pembeli maupun penyewa yang sudah sepakat, karena itu yang akan menentukan kapan suspensi saham INDX bisa dicabut.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Rencana dan Perkembangan Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
+ {
+  "slug": "wt-dr-penerbitan-ke-39-delisting-efektif-22-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "WT DR Penerbitan ke-39: [Delisting] Efektif 22 Januari 2027",
+  "deck": "RHB Sekuritas Indonesia (DR) umumkan jadwal berakhirnya 16 seri waran terstruktur penerbitan ke-39, dilaksanakan otomatis 21 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:19:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DR_E019_dd701b56-c742-4e51-a392-4710099e09d7-20261230171928.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "waran terstruktur",
+   "RHB Sekuritas Indonesia",
+   "delisting"
+  ],
+  "body": [
+   "RHB Sekuritas Indonesia dengan kode emiten DR menerbitkan pemberitahuan kepada pemegang waran terstruktur (WT) penerbitan ke-39 yang dicatatkan sejak 29 Juni 2026, bahwa seluruh seri waran tersebut akan berakhir sesuai jadwal yang sudah ditentukan. Hari terakhir perdagangan jatuh pada Senin, 18 Januari 2027 pukul 16.00 WIB. Perdagangan dihentikan mulai Selasa, 19 Januari 2027, tanggal pelaksanaan atau jatuh tempo ditetapkan Kamis, 21 Januari 2027 pukul 09.00 WIB, dan waran resmi dihapus dari daftar efek bursa (delisting) pada Jumat, 22 Januari 2027 pukul 09.00 WIB.",
+   "Penerbitan ke-39 ini mencakup 16 seri waran call atas 14 saham acuan, masing-masing dengan harga dan rasio pelaksanaan tersendiri: AMMNDRCF7A (harga pelaksanaan 4.300, rasio 11), BRPTDRCF7A (1.920, rasio 7), BRPTDRCF7B (2.560, rasio 7), CPINDRCF7A (3.600, rasio 8), GOTODRCF7A (65, rasio 1,5), INTPDRCF7A (4.700, rasio 23), ISATDRCF7A (2.050, rasio 10), KLBFDRCF7A (880, rasio 4), PTBADRCF7A (2.800, rasio 9), PTRODRCF7A (4.700, rasio 12), PWONDRCF7A (280, rasio 2), RAJADRCF7A (4.880, rasio 11), RATUDRCF7A (5.500, rasio 20), SCMADRCF7A (245, rasio 1,8865), SMGRDRCF7A (1.720, rasio 9), dan TOWRDRCF7A (410, rasio 1,9546).",
+   "Karena berstatus waran call dengan penyelesaian tunai, pada tanggal pelaksanaan seluruh waran otomatis dieksekusi tanpa perlu permintaan dari pemegang, selama Jumlah Penyelesaian Tunai yang dihitung dari selisih harga penyelesaian dengan harga pelaksanaan, dibagi rasio pelaksanaan, bernilai positif. Jika hasilnya nol atau negatif, waran langsung berakhir tanpa nilai dan pemegang tidak perlu membayar apa pun. Jika ada dana yang harus dibayarkan, RHB Sekuritas Indonesia selaku penerbit wajib menyalurkannya melalui KPEI dan KSEI ke rekening pemegang waran dalam tiga hari bursa sejak tanggal pelaksanaan."
+  ],
+  "fotoAdegan": "Exterior of a modern high-rise office tower in Jakarta's SCBD financial district at dusk, telephoto lens",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia karena sifatnya administratif, mengikuti jadwal baku jatuh tempo produk derivatif yang memang sudah ditetapkan sejak penerbitan, bukan keputusan bisnis baru. Yang tersentuh hanya potensi arus kas jangka pendek RHB sebagai penerbit, yaitu kewajiban membayar selisih harga jika nilai penyelesaian tunai dari 16 seri waran ini positif, sementara pos ekuitas dan laba RHB sendiri tidak terpengaruh langsung karena ini bukan aksi korporasi atas saham RHB. Produk ini juga tidak memengaruhi jumlah saham beredar maupun laba per saham dari 14 saham acuan yang mendasarinya, karena waran terstruktur hanya memberi hak penyelesaian tunai, bukan hak untuk membeli saham baru. Yang perlu dipantau pemegang waran adalah tiga tanggal kunci yakni batas akhir perdagangan 18 Januari 2027, tanggal pelaksanaan otomatis 21 Januari 2027, dan delisting dari bursa pada 22 Januari 2027, karena setelah tanggal tersebut status waran berakhir permanen terlepas dari untung atau rugi.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Jadwal Pelaksanaan WT Penerbitan ke-39",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-18",
+    "acara": "Hari dan waktu terakhir perdagangan WT"
+   },
+   {
+    "tanggal": "2027-01-19",
+    "acara": "Mulai penghentian perdagangan WT"
+   },
+   {
+    "tanggal": "2027-01-21",
+    "acara": "Tanggal pelaksanaan otomatis WT"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Delisting WT dari bursa"
+   }
+  ]
+ },
+ {
+  "slug": "bei-rilis-daftar-potensi-delisting-86-saham-termasuk-wika-bata",
+  "category": "Aksi Korporasi",
+  "title": "BEI Rilis Daftar [Potensi Delisting] 86 Saham, Termasuk WIKA-BATA",
+  "deck": "BEI menetapkan 86 saham berpotensi delisting per 30 Desember 2026 karena suspensi sudah 6 bulan atau lebih, termasuk 27 saham yang baru masuk daftar sejak Juni-Juli 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:18:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_B009_621063b7-e2f0-4663-b5f4-78138f914d85-20261230171831.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "",
+  "tags": [
+   "delisting",
+   "suspensi saham",
+   "BEI",
+   "WIKA"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mengumumkan 86 perusahaan tercatat yang sahamnya berpotensi dihapus dari papan perdagangan (delisting) karena suspensi atau penghentian sementara perdagangan sahamnya sudah berjalan 6 bulan atau lebih per 30 Desember 2026. Pengumuman ini mengacu pada Peraturan Bursa Nomor I-N tentang Delisting dan Relisting, yang mewajibkan BEI memberi tahu publik begitu suspensi suatu saham mencapai 6 bulan, dan mengulang pemberitahuan itu setiap Juni dan Desember sampai suspensi dicabut atau delisting benar-benar dieksekusi.",
+   "Dari 86 nama itu, 27 perusahaan baru genap disuspensi 6 bulan pada periode ini, yakni sejak akhir Juni atau awal Juli 2026. Daftar ini mencakup nama yang dikenal publik seperti PT Sepatu Bata Tbk (BATA), PT AirAsia Indonesia Tbk (CMPP), PT Mahaka Media Tbk (ABBA), dan PT Mahaka Radio Integra Tbk (MARI), bersama ADCP, MTFN, JMAS, KOIN, ARKA, MYTX, IBFN, INTA, BHAT, INCF, CANI, SOUL, CNKO, TAYS, INDX, MDRN, DIGI, TIRT, HILL, KARW, FOOD, WSBP, dan MREI.",
+   "Sisanya adalah perusahaan yang sudah lebih lama disuspensi dan kembali masuk daftar karena belum pulih. PT Wijaya Karya (Persero) Tbk (WIKA) dan PT Berkah Beton Sadaya Tbk (BEBS) sudah 22 bulan disuspensi sejak Februari 2025, paling dekat dengan ambang 24 bulan yang menjadi salah satu syarat BEI bisa memutuskan delisting paksa. Nama lain yang tercatat lebih lama antara lain PT Indofarma Tbk (INAF) 30 bulan, PT Plaza Indonesia Realty Tbk (PLIN) dan PT Fajar Surya Wisesa Tbk (FASW) masing-masing 23 bulan, PT Armidian Karyatama Tbk (ARMY) 86 bulan, PT Bakrie Telecom Tbk (BTEL) 92 bulan, hingga yang terlama, PT Kertas Basuki Rachmat Indonesia Tbk (KBRI), yang sudah 93 bulan atau hampir delapan tahun disuspensi sejak April 2019.",
+   "Perusahaan lain dalam daftar berdasarkan lama suspensi meliputi: 9 bulan, POLY, ZINC, dan PTDU; 10 bulan, RAFI; 12 bulan, INRU; 13 bulan, BIMA dan TOPS; 14 bulan, MTPS, DPNS, MENN, dan GLOB; 16 bulan, FIMP; 17 bulan, KIAS; 18 bulan, ALTO, ZBRA, PTMR, PMMP, SWAT, dan TGRA; 23 bulan, MTSM, WICO, MFMI, dan LMSH; 26 bulan, ALMI; 28 bulan, IPPE; 30 bulan, POLL, ARTI, dan BIKA; 32 bulan, KAYU; 34 bulan, BOSS, DEAL, dan IIKP; 35 bulan, ETWA; 41 bulan, TECH; 42 bulan, CPRI, GAMA, dan HKMU; 47 bulan, CBMF; 53 bulan, PURE, HOTL, dan JSKY; 54 bulan, MAGP; 74 bulan, POSA; 75 bulan, TRIO; 77 bulan, NUSA; 79 bulan, POOL; 83 bulan, SIMA dan RIMO; serta 84 bulan, SMRU, HOME, dan TRAM."
+  ],
+  "fotoAdegan": "Dusty, idle factory floor with silent machinery and filtered sunlight through grimy windows in Jakarta",
+  "takeaway": "Daftar ini jelas negatif bagi pemegang saham dari 86 perusahaan yang disebut, karena menegaskan saham mereka makin lama terkunci di luar perdagangan, dan beberapa di antaranya, seperti WIKA, makin dekat ke titik BEI bisa menjatuhkan delisting paksa. Yang tersentuh bukan laba atau utang perusahaan, melainkan likuiditas pemegang saham, yaitu kemampuan mencairkan investasi mereka; selama suspensi berlangsung saham itu praktis tidak bisa dijual di pasar, dan kalau sampai delisting benar terjadi, jalur pencairannya jadi jauh lebih rumit. WIKA dan BEBS patut diawasi karena suspensinya sudah 22 bulan, paling dekat dengan ambang 24 bulan yang menjadi salah satu syarat BEI berwenang memutuskan delisting paksa menurut Peraturan I-N. Pemberitahuan serupa akan terbit lagi pada Juni 2027, sesuai jadwal rutin yang ditetapkan BEI setiap Juni dan Desember sampai suspensi dicabut atau delisting benar dijalankan.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Lain-lain Potensi Delisting"
+ },
+ {
+  "slug": "pefindo-naikkan-peringkat-atic-ke-idbbb-stable",
+  "category": "Aksi Korporasi",
+  "title": "PEFINDO Naikkan Peringkat ATIC ke idBBB+ [Stable]",
+  "deck": "PEFINDO menaikkan peringkat kredit Anabatic Technologies dari idBBB/Outlook Positif menjadi idBBB+/Stable, berlaku hingga 1 April 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:15:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ATIC_E019_a131e2d7-1b57-48a2-abb8-5c8418b20187-20261230171600.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATIC",
+  "tags": [
+   "ATIC",
+   "peringkat kredit",
+   "PEFINDO",
+   "Anabatic Technologies"
+  ],
+  "body": [
+   "PT Anabatic Technologies Tbk (ATIC) menyampaikan bahwa pada 23 Desember 2026 perusahaan menerima hasil Pemantauan Khusus (Special Review) dari PT Pemeringkat Efek Indonesia (PEFINDO) tertanggal 15 Desember 2026. PEFINDO menetapkan peringkat idBBB+ dengan outlook Stabil untuk ATIC, berlaku sejak 15 Desember 2026 hingga 1 April 2027. Peringkat ini naik satu tingkat dari peringkat sebelumnya, yaitu idBBB dengan outlook Positif.",
+   "Peringkat tersebut disusun berdasarkan data dan informasi dari perusahaan, termasuk laporan keuangan tidak diaudit per 30 September 2026 dan laporan keuangan audit per 31 Desember 2025. Dalam suratnya, PEFINDO menjelaskan bahwa obligor dengan peringkat idBBB memiliki kemampuan yang memadai dibanding obligor Indonesia lainnya untuk memenuhi komitmen keuangan jangka panjangnya, meski kemampuan itu lebih mungkin terpengaruh oleh perubahan buruk pada keadaan dan kondisi ekonomi. Tanda tambah pada idBBB+ menandakan posisi peringkat itu relatif kuat dan di atas rata-rata untuk kategori BBB.",
+   "Dalam laporan keterbukaan informasi ini, ATIC menyatakan bahwa hasil pemantauan khusus tersebut tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan."
+  ],
+  "fotoAdegan": "Technicians monitoring server racks in a modern data center, blue indicator lights, quiet corridor, Indonesian technology office setting",
+  "takeaway": "Kenaikan peringkat ini condong positif bagi Anabatic, karena PEFINDO menilai kemampuan perusahaan memenuhi kewajiban keuangannya membaik dibanding periode sebelumnya, meski outlooknya diturunkan dari Positif menjadi Stabil, yang berarti lembaga pemeringkat tidak lagi memperkirakan ada kenaikan peringkat lagi dalam waktu dekat. Peringkat kredit seperti ini biasanya berkaitan dengan beban bunga, yaitu biaya yang harus dibayar perusahaan saat meminjam uang atau menerbitkan obligasi: semakin tinggi peringkatnya, biasanya semakin murah bunga yang diminta pemberi pinjaman karena risiko gagal bayarnya dianggap lebih kecil. Yang perlu dipantau berikutnya adalah masa berlaku peringkat ini hingga 1 April 2027, ketika PEFINDO akan mengevaluasi ulang berdasarkan laporan keuangan tahunan 2026 yang sudah diaudit.",
+  "sentimen": "positif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Hasil Pemantauan Khusus (Special Review) Pemeringkatan atas PT Anabatic Technologies Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2027-04-01",
+    "acara": "Masa berlaku peringkat idBBB+/Stable berakhir, evaluasi ulang PEFINDO"
+   }
+  ]
+ },
+ {
   "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
   "category": "Teknologi",
   "title": "Pemerintah Pastikan Chip Nvidia di RI Tak Diekspor [Ulang]",
@@ -17568,8 +17868,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mpow-dijadwalkan-27-januari-2027-pemanggilan-4-januari",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MPOW Dijadwalkan 27 Januari 2027, [Pemanggilan] 4 Januari",
-  "deck": "Megapower Makmur (MPOW) akan gelar RUPSLB 27 Januari 2027 di Jakarta. Pemegang saham per 30 Desember 2026 yang berhak hadir, agenda baru terbuka lewat pemanggilan 4 Januari.",
+  "title": "RUPSLB MPOW 27 Januari: [Pemanggilan] Dipercepat ke 31 Desember",
+  "deck": "MPOW mengubah tanggal pemanggilan resmi RUPSLB dari rencana semula 4 Januari 2027 menjadi 31 Desember 2026. RUPSLB sendiri tetap digelar 27 Januari 2027 di Jakarta.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T13:35:08",
@@ -17580,15 +17880,16 @@ var ARTICLES = [
    "MPOW",
    "RUPSLB",
    "Megapower Makmur",
-   "RUPS"
+   "Keterbukaan Informasi"
   ],
   "body": [
-   "PT Megapower Makmur Tbk (MPOW) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 27 Januari 2027, pukul 11.00 WIB di Jakarta. Pengumuman ini disampaikan ke Otoritas Jasa Keuangan (OJK) pada 16 Desember 2026 melalui surat bernomor 0152/MPOW-OJK/PRUPSLB/XII-2026, merujuk pada surat sebelumnya bernomor 0151 yang memuat rencana awal rapat tersebut.",
-   "Perseroan menetapkan 30 Desember 2026 pukul 16.00 WIB sebagai batas waktu pencatatan pemegang saham. Hanya nama yang tercatat di Daftar Pemegang Saham atau di rekening efek Kustodian Sentral Efek Indonesia (KSEI) pada tanggal itu yang berhak hadir dan memberikan suara di RUPSLB. Dokumen pengumuman ini belum memuat agenda atau mata acara rapat, karena agenda baru akan dimuat dalam surat pemanggilan resmi yang dijadwalkan terbit 4 Januari 2027 melalui situs Bursa Efek Indonesia, KSEI, dan situs Perseroan sendiri. Sesuai POJK Nomor 15/POJK.04/2020, pemegang saham yang menguasai minimal 1/20 dari seluruh saham berhak suara dapat mengusulkan mata acara rapat secara tertulis kepada Direksi, paling lambat tujuh hari sebelum tanggal pemanggilan itu.",
-   "Rapat akan digelar lewat sarana eASY.KSEI, dengan opsi hadir elektronik, pemberian kuasa lewat fasilitas e-Proxy, atau kuasa manual melalui formulir yang diunduh dari situs Perseroan dan diserahkan ke Biro Administrasi Efek yang ditunjuk. Pengumuman ditandatangani oleh Gina Aftiani selaku Corporate Secretary MPOW, dan buktinya telah dimuat di surat kabar nasional Harian LinkBisnis edisi Rabu, 16 Desember 2026, sebagai pemenuhan kewajiban keterbukaan informasi."
+   "PT Megapower Makmur Tbk (MPOW) mengirimkan ralat pengumuman kepada Otoritas Jasa Keuangan (OJK) yang mengubah tanggal pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) tahun 2027. Semula pemanggilan dijadwalkan 4 Januari 2027, kini dimajukan menjadi 31 Desember 2026. Ralat ini disampaikan lewat surat nomor 0155/MPOW-OJK/PRUPSLB/XII-2026 tertanggal 30 Desember 2026, merujuk pada surat sebelumnya nomor 0152.",
+   "Jadwal pelaksanaan RUPSLB sendiri tidak berubah, tetap digelar Rabu, 27 Januari 2027 pukul 11.00 WIB di Jakarta. Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat di Daftar Pemegang Saham atau di rekening efek Kustodian Sentral Efek Indonesia (KSEI) per 30 Desember 2026 pukul 16.00 WIB. Rapat tetap akan digelar lewat sarana eASY.KSEI, dengan opsi hadir elektronik, kuasa lewat e-Proxy, atau kuasa manual.",
+   "Agenda resmi rapat sampai saat ini belum diumumkan. Agenda itu baru akan terbuka lewat surat pemanggilan resmi, yang kini terbit lebih cepat, yaitu 31 Desember 2026, bukan lagi 4 Januari 2027 seperti pengumuman awal. Karena batas waktu bagi pemegang saham untuk mengusulkan mata acara rapat dihitung dari tanggal pemanggilan itu, majunya tanggal ini turut memajukan jendela waktu pengusulan agenda oleh pemegang saham, meski dokumen tidak menyebut tanggal pastinya.",
+   "Perseroan menegaskan hal-hal lain dalam iklan pengumuman rapat yang dimuat di Harian LinkBisnis pada 16 Desember 2026 tidak berubah dan tetap berlaku. Ralat ini ditandatangani oleh Gina Aftiani selaku Corporate Secretary MPOW."
   ],
   "fotoAdegan": "Empty boardroom with rows of chairs arranged for a shareholders meeting, blank blurred screen, soft morning light through windows",
-  "takeaway": "Laporan ini netral bagi pemegang saham, karena isinya baru soal jadwal rapat, belum memuat keputusan atau agenda apa pun yang bisa dinilai dampaknya ke kinerja Perseroan. Yang disentuh di sini hanya soal hak suara, yaitu siapa yang berhak ikut memutuskan di RUPSLB nanti, yang ditentukan dari siapa pemegang saham tercatat per 30 Desember 2026. Dampak sesungguhnya baru bisa dinilai setelah agenda rapat terbuka, karena kalau isinya misalnya soal penerbitan saham baru, itu bisa menambah jumlah saham beredar dan membuat laba per saham tiap pemegang saham lama berpotensi terdilusi. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 4 Januari 2027, yang akan mengungkap agenda sebenarnya, serta pelaksanaan RUPSLB itu sendiri pada 27 Januari 2027.",
+  "takeaway": "Ralat ini netral bagi pemegang saham, karena isinya murni soal jadwal administratif, yaitu memajukan tanggal pemanggilan, bukan keputusan yang mengubah kinerja atau struktur permodalan Perseroan. Yang tersentuh hanya mekanisme hak suara dan jendela waktu pengusulan agenda oleh pemegang saham, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, karena agenda rapat yang sesungguhnya memuat dampak itu belum terbuka. Substansi RUPSLB, misalnya apakah nanti memuat rencana penerbitan saham baru yang bisa mendilusi laba per saham pemegang lama, baru bisa dinilai setelah surat pemanggilan terbit. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 31 Desember 2026 yang akan mengungkap agenda rapat, serta pelaksanaan RUPSLB itu sendiri pada 27 Januari 2027.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -17598,14 +17899,23 @@ var ARTICLES = [
     "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
    },
    {
-    "tanggal": "2027-01-04",
-    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+    "tanggal": "2026-12-31",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat (dipercepat dari 4 Januari)"
    },
    {
     "tanggal": "2027-01-27",
     "acara": "RUPSLB MPOW digelar di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T17:22:07",
+    "ringkas": "MPOW memajukan tanggal pemanggilan resmi RUPSLB dari 4 Januari 2027 menjadi 31 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MPOW_E001_c408c29e-5875-4b0b-98d4-b18154ffc213-20261230172208.pdf",
+    "judulIdx": "Perubahan dan Pengumuman RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-30T17:22:07"
  },
  {
   "slug": "public-expose-ikai-laba-operasi-rp38-9-m-2027-ditarget-rp48-8-m",
@@ -106769,8 +107079,8 @@ var ARTICLES = [
  {
   "slug": "adhi-rupslb-bahas-divestasi-saham-jasamarga-jogja-solo",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ADHI Mundur ke 28 Desember: [Ganti Direksi] Gantikan Agenda JMJ",
-  "deck": "RUPSLB ADHI yang sempat dijadwalkan 4 Desember mundur lagi ke 28 Desember 2026, dengan agenda baru pergantian direksi, sementara agenda divestasi JMJ hilang dari pemanggilan.",
+  "title": "RUPSLB ADHI 28 Desember: [Direksi] Diganti, Rights Issue Disetujui",
+  "deck": "RUPSLB ADHI yang digelar 28 Desember 2026 menyetujui pergantian direksi dan komisaris, serta perubahan rencana penggunaan dana rights issue kedua.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "22 Oktober 2026",
   "isoDate": "2026-10-22T22:30:49",
@@ -106780,17 +107090,18 @@ var ARTICLES = [
   "tags": [
    "ADHI",
    "RUPSLB",
-   "Rights Issue",
-   "Pergantian Direksi"
+   "Pergantian Direksi",
+   "Rights Issue"
   ],
   "body": [
-   "PT Adhi Karya (Persero) Tbk mengubah lagi jadwal Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Tahun 2026, kali ini mundur dari Jumat, 4 Desember 2026, menjadi Senin, 28 Desember 2026, pukul 10.00 WIB, di lokasi yang sama, ADHI Tower Lantai 16, Jalan MT Haryono Kavling 27, Cawang, Jakarta Timur. Perubahan ini tercantum dalam surat ralat (koreksi) bernomor SD-050/COR/XII/2026 yang terbit 22 Desember 2026, mengoreksi surat pemanggilan ulang sebelumnya, SD-038/COR/XII/2026 tanggal 2 Desember 2026. Koreksi ini sendiri tidak mengubah tanggal maupun agenda rapat, hanya melengkapi penjelasan syarat dan ambang suara untuk tiap agenda.",
-   "Rapat kali ini membawa agenda yang berbeda dari yang sebelumnya diberitakan. Pertama, persetujuan perubahan rencana penggunaan dana hasil Penawaran Umum Terbatas dengan Hak Memesan Efek Terlebih Dahulu kedua (PMHMETD II atau rights issue kedua), karena nilai perubahan rencana itu di atas 10 persen dari total dana hasil penawaran dan berbeda dari yang tertulis di prospektus, sesuai Pasal 16 ayat 1 huruf a POJK 40/2025. Kedua, persetujuan perubahan susunan direksi perseroan, yang menurut anggaran dasar ADHI perlu dihadiri dan disetujui oleh pemegang Saham Seri A Dwiwarna, yaitu satu saham khusus milik pemerintah yang memberi hak veto di perusahaan pelat merah seperti ADHI. Kedua agenda ini butuh suara setuju dari pemegang saham yang mewakili lebih dari separuh total saham berhak suara yang hadir. Agenda divestasi saham ADHI di PT Jasamarga Jogja Solo (JMJ), pengelola ruas tol Jogja-Solo, yang sebelumnya diagendakan berbarengan dengan perubahan dana rights issue untuk RUPSLB 4 Desember, tidak lagi tercantum dalam pemanggilan rapat 28 Desember ini.",
-   "RUPSLB ini sudah tiga kali berubah jadwal. Semula ditetapkan 13 November 2026, lalu diundur ke 4 Desember 2026 dengan agenda divestasi JMJ dan perubahan dana rights issue, dan kini diundur lagi ke 28 Desember 2026 lewat surat pemanggilan ulang 2 Desember 2026, dengan agenda yang berubah seperti disebut di atas. Dokumen yang diterima redaksi tidak menjelaskan alasan pergeseran agenda ini maupun nasib lanjutan dari rencana divestasi JMJ.",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat di Daftar Pemegang Saham ADHI atau pemilik saham di penitipan kolektif KSEI pada penutupan perdagangan Selasa, 1 Desember 2026, pukul 16.00 WIB. Pemberian kuasa, baik lewat sistem elektronik eASY.KSEI maupun surat kuasa fisik yang dikirim ke Biro Administrasi Efek PT Datindo Entrycom, paling lambat Rabu, 23 Desember 2026, pukul 12.00 WIB. Bahan rapat tersedia di situs web ADHI sejak tanggal pemanggilan ini sampai hari pelaksanaan RUPSLB."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Adhi Karya (Persero) Tbk yang digelar Senin, 28 Desember 2026, di ADHI Tower, Jakarta Timur, resmi menyetujui dua agenda yang sebelumnya diumumkan: perubahan rencana penggunaan dana hasil Penawaran Umum Terbatas dengan Hak Memesan Efek Terlebih Dahulu kedua (rights issue kedua), dan pergantian sejumlah direksi serta komisaris. RUPSLB dihadiri pemegang saham yang mewakili 5.436.544.185 saham, atau 64,66 persen dari seluruh saham ADHI yang punya hak suara.",
+   "Agenda perubahan dana rights issue kedua disetujui 99,89 persen suara yang hadir, tanpa suara menolak dan 0,11 persen suara abstain. Dokumen RUPSLB tidak merinci ke pos mana dana itu akan dialihkan setelah rencana awal di prospektus tidak lagi dipakai. Agenda kedua, pergantian direksi dan komisaris, disetujui 99,51 persen suara, dengan 0,49 persen abstain dan tanpa suara menolak. Agenda ini juga sudah direstui pemegang Saham Seri A Dwiwarna, saham khusus milik pemerintah yang punya hak veto di ADHI sebagai badan usaha milik negara.",
+   "RUPSLB memberhentikan Bani Iqbal dari jabatan Direktur Keuangan dan Rustam Sofyan Sirait dari jabatan Komisaris Independen. Ki Syahgolang Permata dialihkan dari Direktur Human Capital dan Legal menjadi Direktur Keuangan dan Hukum, menyusul perubahan nama jabatan itu. Johan Arifin diangkat sebagai Direktur Sumber Daya Manusia dan Doni Ismanto sebagai komisaris baru. Susunan Direksi ADHI kini terdiri dari Moeharmein Z.C sebagai Direktur Utama, Ki Syahgolang Permata (Direktur Keuangan dan Hukum), Johan Arifin (Direktur Human Capital), Rozi Sparta (Direktur Portofolio Bisnis dan Risiko), Harimawan (Direktur Operasi I), dan Yan Arianto (Direktur Operasi II). Dewan Komisaris terdiri dari Dody Usodo Hargo Suseno sebagai Komisaris Utama, Amelia Tetriana, Alexander Rubi Satyoadi, Doni Ismanto, serta dua komisaris independen, Elan Suherlan dan R. Erwin M. Singajuru.",
+   "RUPSLB ini sebelumnya tiga kali berubah jadwal, semula 13 November 2026, mundur ke 4 Desember 2026, lalu mundur lagi ke 28 Desember 2026 lewat surat pemanggilan ulang 2 Desember 2026. Agenda divestasi saham ADHI di PT Jasamarga Jogja Solo (JMJ), pengelola ruas tol Jogja-Solo, yang sempat direncanakan masuk RUPSLB ini, tetap tidak muncul dalam hasil rapat kali ini, sama seperti di pemanggilan sebelumnya.",
+   "Hasil RUPSLB ini masih akan dituangkan dalam akta notaris yang menurut notaris Rosida Rajagukguk-Siregar masih dalam proses penyelesaian."
   ],
   "fotoAdegan": "Elevated toll road stretching through green countryside with light vehicle traffic, soft morning haze over central Java.",
-  "takeaway": "Pembaruan ini netral karena yang berubah bersifat prosedural, yaitu jadwal rapat dan penjelasan syarat kuorum, bukan soal besaran uang atau kinerja bisnis ADHI itu sendiri, meskipun hilangnya agenda divestasi saham Jasamarga Jogja Solo dari pemanggilan kali ini pantas dicermati karena agenda itu sebelumnya berpotensi mengurangi aset penyertaan modal ADHI sekaligus menambah kas untuk membayar utang. Pos yang tersentuh langsung adalah penggunaan dana hasil rights issue kedua, karena RUPSLB ini yang akan menentukan ke mana dana itu dialihkan setelah rencana awal di prospektus tidak lagi dipakai, sementara agenda baru soal pergantian direksi menyangkut tata kelola perusahaan dan perlu restu dari pemegang Saham Seri A Dwiwarna, saham khusus milik pemerintah yang punya hak veto di BUMN seperti ADHI. Dokumen ini tidak menyebut nilai dana yang akan dialihkan maupun nama direksi yang diganti, sehingga dampaknya ke laporan keuangan ADHI belum bisa diukur dari sini. Yang perlu dipantau adalah pelaksanaan RUPSLB pada Senin, 28 Desember 2026, batas akhir pemberian kuasa pada Rabu, 23 Desember 2026 pukul 12.00 WIB, dan apakah agenda divestasi JMJ yang hilang dari pemanggilan ini akan diajukan lagi di rapat berikutnya.",
+  "takeaway": "Hasil RUPSLB ini netral bagi ADHI, karena yang disetujui sifatnya administratif dan tata kelola, yaitu pergantian sejumlah direksi dan komisaris serta perubahan arah penggunaan dana rights issue, tanpa ada angka baru soal berapa dana yang dipindahkan atau ke pos apa. Pos yang tersentuh adalah arus kas perusahaan, karena RUPSLB inilah yang mengesahkan ke mana dana hasil rights issue kedua akan dipakai setelah rencana di prospektus awal tidak lagi berlaku, dan tata kelola perusahaan lewat pergantian direksi serta komisaris yang menentukan siapa mengambil keputusan bisnis ke depan; pelaku pasar mencermati arus kas karena itu menunjukkan ke mana uang perusahaan benar-benar dibelanjakan, bukan sekadar rencana di atas kertas. Yang perlu dipantau berikutnya adalah keterbukaan informasi lanjutan dari ADHI yang merinci alokasi baru dana rights issue itu, penyelesaian akta notaris RUPSLB yang masih diproses, dan apakah agenda divestasi saham JMJ yang hilang dari pemanggilan akan diajukan lagi di RUPS mendatang.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -106804,9 +107115,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB ADHI mundur lagi ke 28 Desember, agenda kini soal pergantian direksi dan dana rights issue, sementara agenda divestasi JMJ hilang dari pemanggilan.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ADHI_E002_2a0fc617-432f-4ef8-8e9f-8bd31a6cd638-20261222200138.pdf",
     "judulIdx": "Pemberitahuan Perubahan Jadwal, Mata Acara, dan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-30T17:42:45",
+    "ringkas": "RUPSLB ADHI 28 Desember menyetujui pergantian direksi, komisaris, dan perubahan penggunaan dana rights issue kedua dengan dukungan di atas 99%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ADHI_E013_6263fa96-822c-4080-8e34-5edee9099fab-20261230174247.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-22T20:01:36",
+  "diperbarui": "2026-12-30T17:42:45",
   "jadwal": [
    {
     "tanggal": "2026-12-01",
@@ -106818,7 +107135,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-28",
-    "acara": "Pelaksanaan RUPSLB baru di ADHI Tower, Jakarta"
+    "acara": "RUPSLB menyetujui pergantian direksi, komisaris, dan perubahan dana rights issue"
    }
   ],
   "peristiwa": "rups"

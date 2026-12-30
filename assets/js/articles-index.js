@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "investasi-rp100-triliun-dikejar-di-kek-gresik-sampai-2029",
+  "category": "Industri",
+  "title": "Investasi [Rp100 Triliun] Dikejar di KEK Gresik Sampai 2029",
+  "deck": "Pemerintah mendorong percepatan realisasi investasi Rp100 triliun di KEK Gresik hingga 2029, menyusul komitmen investasi tiga perusahaan Tiongkok yang diteken di Shenzhen, November 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "KEK Gresik",
+   "Investasi",
+   "Hilirisasi",
+   "Airlangga Hartarto"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7330/menko-airlangga-dorong-realisasi-investasi-rp100-triliun-di-kek-gresik-hingga-2029-percepat-tindak-lanjut-komitmen-investasi-shenzhen",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
   "category": "Aksi Korporasi",
   "title": "ADHI Jawab Bursa: Pinjaman Rp723 M ke ADCP, DER [730,42%]",
@@ -35,6 +51,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KSIX_E023A_fb71b27b-ef0b-478d-81fa-7443244e3c8f-20261230214812.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tarif-ekspor-sawit-baru-berlaku-2027-harga-tbs-terancam-tertekan",
+  "category": "Industri",
+  "title": "Tarif Ekspor Sawit Baru Berlaku 2027, Harga TBS Terancam [Tertekan]",
+  "deck": "Mulai 1 Januari 2027, ekspor sawit kena tarif baru DSI, Rp2,5 juta per kontrak plus 0,5 persen nilai ekspor, saat harga TBS petani sudah turun Rp300/kg dalam tiga bulan terakhir.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/tarif-ekspor-sawit-baru-berlaku-2027-harga-tbs-terancam-tertekan.jpg",
+  "imageV": "myab0npn",
+  "tags": [
+   "tarif ekspor sawit 2027",
+   "petani",
+   "TBS",
+   "DSI"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486273-mulai-1-januari-2027-ekspor-sawit-kena-tarif-baru-dsi-harga-tbs-petani-teranca"
  },
  {
   "slug": "merger-kras-ksi-serap-ksp-efektif-30-desember-2026",
@@ -3074,7 +3107,7 @@ var ARTICLES = [
   "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",
   "deck": "Dewan Nasional KEK menyetujui perluasan KEK Galang Batang di Bintan, Kepulauan Riau, dengan proyeksi investasi Rp166,93 triliun dan 137.922 lapangan kerja dalam sepuluh tahun.",
   "date": "24 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "KEK Galang Batang",
    "Bintan",
@@ -3090,7 +3123,7 @@ var ARTICLES = [
   "title": "Pungutan Ekspor Sawit ke Uni Eropa Resmi [Dibebaskan] 2027",
   "deck": "Pemerintah membebaskan pungutan ekspor sawit ke Uni Eropa mulai 2027 lewat skema kuota IEU-CEPA, sambil mempercepat sistem sertifikasi ISPO dan melanjutkan subsidi solar khusus nelayan.",
   "date": "24 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "Sawit",
    "Ekspor",
@@ -4086,7 +4119,7 @@ var ARTICLES = [
   "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
   "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
   "date": "23 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "Tempe",
    "Ekspor",
@@ -5249,7 +5282,7 @@ var ARTICLES = [
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
   "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
   "date": "21 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "KEK",
    "Investasi",
@@ -6478,37 +6511,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484461-ratifikasi-ieu-cepa-tembus-enam-pekan-cetak-rekor-tercepat-di-eropa"
- },
- {
-  "slug": "transaksi-material-rgas-rp106-miliar-po-setara-ekuitas-2025",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Material RGAS Rp106 Miliar: [PO] Setara Ekuitas 2025",
-  "deck": "RGAS menerima dua purchase order dari KSO PP-ALS-WIKA senilai Rp106,03 miliar untuk proyek jaringan gas rumah tangga, setara 102% ekuitas 2025.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RGAS",
-   "transaksi material",
-   "purchase order",
-   "jaringan gas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_RGAS_E025B_6c525537-4813-4e6c-baef-447334e78563-20261218215107.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "coco-alihkan-dana-rights-issue-rp1-158-triliun-ke-akuisisi-metaside",
-  "category": "Aksi Korporasi",
-  "title": "COCO Alihkan Dana Rights Issue Rp1,158 Triliun ke [Akuisisi] Metaside",
-  "deck": "COCO mengubah skema penggunaan dana rights issue Rp1,158 triliun: dari akuisisi langsung 51% Sari Murni Abadi menjadi penyertaan saham preferen di Metaside, induk usahanya.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "COCO",
-   "rights issue",
-   "akuisisi",
-   "Metaside"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_e6436937-d22e-4eb5-becb-3048d75e604e-20261218212915.pdf",
-  "sourceLabel": "IDX"
  }
 ];

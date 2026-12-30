@@ -2,6 +2,60 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "ehm61finRhA",
+  "title": "Cadangan BBM Tinggal 9 Hari, Bahlil Ungkap Kapal Impor Dibelokkan",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Menteri ESDM Bahlil Lahadalia mengungkapkan cadangan BBM nasional tersisa untuk sembilan hari, sementara kapal impor BBM sempat dibelokkan oleh negara lain di tengah gejolak pasar minyak dunia.",
+  "takeaway": "Informasi soal cadangan BBM relevan bagi pembaca karena menyangkut ketahanan energi dan potensi dampaknya pada harga bahan bakar di dalam negeri.",
+  "terbit": "2026-12-30T15:22:46+00:00"
+ },
+ {
+  "id": "uKubsH6xgQA",
+  "title": "Ketahanan Energi Indonesia di Tengah Gejolak Dunia",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Program ini membahas upaya pemerintah menjaga ketahanan energi nasional saat permintaan bahan bakar minyak melonjak selama libur Natal dan Tahun Baru, di tengah ketidakpastian harga minyak dunia.",
+  "takeaway": "Pembahasan ini penting karena ketahanan energi berkaitan langsung dengan stabilitas harga dan pasokan BBM yang dirasakan masyarakat.",
+  "terbit": "2026-12-30T15:09:17+00:00"
+ },
+ {
+  "id": "RpdB4WOtdv8",
+  "title": "Bahlil: Multi-Effect B50 Bisa Buka Lapangan Pekerjaan",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Menteri ESDM Bahlil Lahadalia memaparkan dampak berganda penerapan biodiesel B50 terhadap perekonomian, termasuk potensi pembukaan lapangan pekerjaan baru dalam agenda transisi energi 2026 hingga 2027.",
+  "takeaway": "Kebijakan B50 penting diikuti karena menyangkut arah transisi energi dan dampaknya pada penyerapan tenaga kerja domestik.",
+  "terbit": "2026-12-30T14:34:28+00:00"
+ },
+ {
+  "id": "npNCXqONjPQ",
+  "title": "Presiden Prabowo Perintahkan Setop Ekspor Bahan Baku Nikel",
+  "category": "Industri",
+  "program": "One On One tvOne",
+  "summary": "Presiden Prabowo Subianto memerintahkan penghentian ekspor bahan baku nikel, kebijakan yang berpotensi mengubah peta industri pengolahan nikel dalam negeri.",
+  "takeaway": "Larangan ekspor nikel mentah berdampak langsung pada agenda hilirisasi industri dan investasi smelter di Indonesia.",
+  "terbit": "2026-12-30T14:28:40+00:00"
+ },
+ {
+  "id": "kQcLxL8Tmfo",
+  "title": "Perintah Presiden Prabowo Saat Geopolitik Dunia Memanas",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Menteri ESDM Bahlil Lahadalia menyebut 2026 sebagai tahun terberat akibat konflik geopolitik di Timur Tengah yang sempat mengganggu jalur distribusi minyak dunia.",
+  "takeaway": "Gangguan jalur distribusi minyak akibat ketegangan geopolitik berpotensi memengaruhi pasokan dan harga energi di Indonesia.",
+  "terbit": "2026-12-30T14:14:21+00:00"
+ },
+ {
+  "id": "AxPB32xxHsk",
+  "title": "Lika-Liku Pemerintah Jaga Stabilitas Harga BBM",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Program ini mengulas upaya pemerintah menstabilkan harga bahan bakar minyak di tengah lonjakan permintaan saat libur Natal dan Tahun Baru serta ketidakpastian harga minyak dunia.",
+  "takeaway": "Stabilitas harga BBM menjadi perhatian karena berpengaruh langsung pada biaya hidup dan daya beli masyarakat.",
+  "terbit": "2026-12-30T14:03:20+00:00"
+ },
+ {
   "id": "lEugXsj2A-g",
   "title": "Bahlil Lahadalia Bahas Ketahanan Energi Nasional",
   "category": "Energi",

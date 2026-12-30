@@ -4,6 +4,54 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "ehm61finRhA",
+  "title": "Cadangan BBM Tinggal 9 Hari, Bahlil Ungkap Kapal Impor Dibelokkan",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Menteri ESDM Bahlil Lahadalia mengungkapkan cadangan BBM nasional tersisa untuk sembilan hari, sementara kapal impor BBM sempat dibelokkan oleh negara lain di tengah gejolak pasar minyak dunia.",
+  "takeaway": "Informasi soal cadangan BBM relevan bagi pembaca karena menyangkut ketahanan energi dan potensi dampaknya pada harga bahan bakar di dalam negeri."
+ },
+ {
+  "id": "uKubsH6xgQA",
+  "title": "Ketahanan Energi Indonesia di Tengah Gejolak Dunia",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Program ini membahas upaya pemerintah menjaga ketahanan energi nasional saat permintaan bahan bakar minyak melonjak selama libur Natal dan Tahun Baru, di tengah ketidakpastian harga minyak dunia.",
+  "takeaway": "Pembahasan ini penting karena ketahanan energi berkaitan langsung dengan stabilitas harga dan pasokan BBM yang dirasakan masyarakat."
+ },
+ {
+  "id": "RpdB4WOtdv8",
+  "title": "Bahlil: Multi-Effect B50 Bisa Buka Lapangan Pekerjaan",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Menteri ESDM Bahlil Lahadalia memaparkan dampak berganda penerapan biodiesel B50 terhadap perekonomian, termasuk potensi pembukaan lapangan pekerjaan baru dalam agenda transisi energi 2026 hingga 2027.",
+  "takeaway": "Kebijakan B50 penting diikuti karena menyangkut arah transisi energi dan dampaknya pada penyerapan tenaga kerja domestik."
+ },
+ {
+  "id": "npNCXqONjPQ",
+  "title": "Presiden Prabowo Perintahkan Setop Ekspor Bahan Baku Nikel",
+  "category": "Industri",
+  "program": "One On One tvOne",
+  "summary": "Presiden Prabowo Subianto memerintahkan penghentian ekspor bahan baku nikel, kebijakan yang berpotensi mengubah peta industri pengolahan nikel dalam negeri.",
+  "takeaway": "Larangan ekspor nikel mentah berdampak langsung pada agenda hilirisasi industri dan investasi smelter di Indonesia."
+ },
+ {
+  "id": "kQcLxL8Tmfo",
+  "title": "Perintah Presiden Prabowo Saat Geopolitik Dunia Memanas",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Menteri ESDM Bahlil Lahadalia menyebut 2026 sebagai tahun terberat akibat konflik geopolitik di Timur Tengah yang sempat mengganggu jalur distribusi minyak dunia.",
+  "takeaway": "Gangguan jalur distribusi minyak akibat ketegangan geopolitik berpotensi memengaruhi pasokan dan harga energi di Indonesia."
+ },
+ {
+  "id": "AxPB32xxHsk",
+  "title": "Lika-Liku Pemerintah Jaga Stabilitas Harga BBM",
+  "category": "Energi",
+  "program": "One On One tvOne",
+  "summary": "Program ini mengulas upaya pemerintah menstabilkan harga bahan bakar minyak di tengah lonjakan permintaan saat libur Natal dan Tahun Baru serta ketidakpastian harga minyak dunia.",
+  "takeaway": "Stabilitas harga BBM menjadi perhatian karena berpengaruh langsung pada biaya hidup dan daya beli masyarakat."
+ },
+ {
   "id": "lEugXsj2A-g",
   "title": "Bahlil Lahadalia Bahas Ketahanan Energi Nasional",
   "category": "Energi",
@@ -434,53 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Presiden Prabowo Subianto bersama Wakil Presiden Andi Amran Sulaiman dan sejumlah menteri membahas kesiapan pasokan energi nasional menjelang libur Natal dan Tahun Baru di Hambalang, Bogor.",
   "takeaway": "Kesiapan pasokan energi selama libur panjang layak disimak karena menyangkut kelancaran distribusi BBM dan listrik yang berdampak pada aktivitas ekonomi masyarakat."
- },
- {
-  "id": "FJItshtPjRg",
-  "title": "Pemerintah Siapkan Rp1,2 Triliun Perbaiki RS dan Sekolah di Papua",
-  "category": "Makroekonomi",
-  "program": "Kabar Pagi",
-  "summary": "Pemerintah mengalokasikan Rp1,2 triliun untuk memperbaiki rumah sakit dan sekolah di Papua sebagai bagian dari percepatan pembangunan infrastruktur yang dibahas Wakil Presiden Andi Amran Sulaiman.",
-  "takeaway": "Alokasi belanja infrastruktur pusat untuk Papua ini relevan bagi pembaca ekonomi karena menyangkut arah prioritas APBN dan upaya pemerataan pembangunan di luar Jawa."
- },
- {
-  "id": "n6rgrZAUj8M",
-  "title": "Kesiapsiagaan Posko Nataru ESDM 2026/2027",
-  "category": "Energi",
-  "program": "Kabar Utama",
-  "summary": "Menteri ESDM Bahlil Lahadalia meresmikan posko nasional sektor energi untuk mengamankan pasokan BBM dan listrik selama periode Natal 2026 dan Tahun Baru 2027.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena kesiapan pasokan energi memengaruhi kelancaran mobilitas dan aktivitas bisnis selama musim liburan."
- },
- {
-  "id": "L7QIc6dnwD0",
-  "title": "Penumpang Bandara Soekarno-Hatta Diprediksi Naik 3,2 Persen",
-  "category": "Industri",
-  "program": "AKIM",
-  "summary": "Jelang libur Natal 2026 dan Tahun Baru 2027, pergerakan penumpang pesawat di Bandara Internasional Soekarno-Hatta mulai meningkat dan diperkirakan naik hingga 3,2 persen.",
-  "takeaway": "Data kenaikan arus penumpang ini jadi indikator awal aktivitas bisnis transportasi udara dan sektor pariwisata selama musim libur akhir tahun."
- },
- {
-  "id": "r659zymmdTs",
-  "title": "Perlengkapan Koperasi Desa Merah Putih Tiba di Banjarmasin",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "Kapal TNI Angkatan Darat mengangkut perlengkapan untuk Koperasi Desa/Kelurahan Merah Putih tiba di Banjarmasin guna mendukung program koperasi di Kalimantan Selatan dan Kalimantan Tengah.",
-  "takeaway": "Menunjukkan progres distribusi fasilitas program koperasi desa yang menjadi salah satu andalan kebijakan ekonomi kerakyatan pemerintah."
- },
- {
-  "id": "gooHZatOsvA",
-  "title": "Harga Tepung Tapioka di Surabaya Terus Melonjak",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "Harga tepung tapioka di Surabaya terus naik dan dikeluhkan warga karena dinilai mengganggu stabilitas usaha mikro, kecil, dan menengah setempat.",
-  "takeaway": "Kenaikan harga bahan baku ini penting dipantau karena berdampak langsung pada biaya produksi pelaku UMKM."
- },
- {
-  "id": "wS1IpfkEoS8",
-  "title": "Bahlil Beri Sinyal Harga BBM Disesuaikan pada 2027",
-  "category": "Energi",
-  "program": "OneNews Update",
-  "summary": "Menteri ESDM Bahlil Lahadalia memberi sinyal adanya peluang penyesuaian harga bahan bakar minyak pada 2027.",
-  "takeaway": "Sinyal penyesuaian harga BBM relevan bagi pembaca ekonomi karena berpotensi memengaruhi biaya hidup dan ongkos produksi industri."
  }
 ];

@@ -441,6 +441,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "suspensi-ptpp-rupo-rupsu-keempat-keputusan-mundur-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi PTPP: RUPO/RUPSu Keempat, [Keputusan] Mundur ke 2027",
+  "deck": "PTPP telah menggelar rapat pemegang obligasi dan sukuk empat kali tanpa keputusan final; persetujuan skema bunga dan pokok kini ditarget molor ke kuartal I 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "suspensi saham",
+   "restrukturisasi obligasi",
+   "RUPO RUPSu"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PTPP_E019_757a11e5-9440-4ea5-9070-a8ed0912add8-20261230203557.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-mbma-pinjaman-us-100-juta-dari-mdka",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi MBMA: [Pinjaman] US$100 Juta dari MDKA",
+  "deck": "MBMA menerima fasilitas pinjaman senilai US$100 juta dari induk usahanya, MDKA, dan dinilai wajar oleh penilai independen.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MBMA",
+   "MDKA",
+   "Transaksi Afiliasi",
+   "Pinjaman"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBMA_E025A_180c9b66-1d0c-40bf-99b1-f441a6a2d2a8-20261230203001.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "flmc-free-float-dikoreksi-ke-44-65-saham-afiliasi-terlewat",
+  "category": "Aksi Korporasi",
+  "title": "FLMC: [Free Float] Dikoreksi ke 44,65%, Saham Afiliasi Terlewat",
+  "deck": "FLMC mengoreksi laporan free float September-November 2026 menjadi 348,8 juta saham (44,65%) setelah saham afiliasi pengendali gagal dikeluarkan dari perhitungan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FLMC",
+   "free float",
+   "pemegang saham",
+   "LBRPE"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_FLMC_E023A_bd492a51-1c94-4a36-b80b-40cb10275b1b-20261230201327.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",
   "category": "Industri",
   "title": "Pemerintah Kenakan Bea Masuk [Pengamanan] ke Terpal Plastik Impor",
@@ -455,6 +503,54 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pengenaan-bea-masuk-tindakan-pengamanan-terhadap-produk-terpal-plastik-tarpaulin-dari-polietilena-pe",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "mdka-mbma-transaksi-afiliasi-pinjaman-us-100-juta",
+  "category": "Aksi Korporasi",
+  "title": "MDKA-MBMA Transaksi Afiliasi: [Pinjaman] US$100 Juta",
+  "deck": "PT Merdeka Copper Gold (MDKA) meminjamkan US$100 juta ke anak usahanya MBMA dengan bunga SOFR tiga bulan plus 3,75 persen per tahun, dinilai wajar oleh penilai independen.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDKA",
+   "MBMA",
+   "Transaksi Afiliasi",
+   "Merdeka Copper Gold"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MDKA_E025A_dc368b77-096d-4c9c-925c-ee784e2a161f-20261230194433.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ertx-peroleh-fasilitas-kredit-dbs-us-10-5-juta-untuk-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "ERTX Peroleh Fasilitas Kredit DBS [US$10,5 Juta] untuk Modal Kerja",
+  "deck": "Eratex Djaja (ERTX) memperoleh fasilitas kredit baru senilai total US$10,5 juta dari Bank DBS Indonesia untuk mendukung transaksi ekspor impor dan modal kerja, dijamin aset Ungaran Sari Garments.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERTX",
+   "Bank DBS Indonesia",
+   "fasilitas perbankan",
+   "modal kerja"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ERTX_E019_8f8cc7b5-c0e4-4867-86bd-6c25195e9427-20261230194339.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "buyback-mbss-rp3-44-m-realisasi-1-4-juta-saham-dibeli",
+  "category": "Aksi Korporasi",
+  "title": "Buyback MBSS Rp3,44 M: [Realisasi] 1,4 Juta Saham Dibeli",
+  "deck": "MBSS merampungkan buyback 1,4 juta saham senilai Rp3,44 miliar pada 30 Desember 2026, harga rata-rata Rp2.456,65 per saham; realisasi baru 1,7 persen dari dana Rp200 miliar yang dialokasikan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MBSS",
+   "buyback",
+   "saham treasuri",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBSS_E019_d98c765b-4011-4f16-baa8-eee16776ea8c-20261230193710.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pertamina-bahas-kemungkinan-kenaikan-harga-bbm-subsidi",
@@ -568,6 +664,22 @@ var ARTICLES = [
    "asuransi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_LIFE_E023A_cb759413-da17-44b8-90d0-5dab8c8a134b-20261230180629.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemulihan-suspensi-jmas-rampung-100-tunggu-putusan-bei",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi JMAS Rampung 100%, [Tunggu] Putusan BEI",
+  "deck": "JMAS melaporkan ke BEI bahwa seluruh rencana pemulihan penyebab suspensi saham, termasuk pelaporan keuangan dan pembayaran denda, telah rampung 100%.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JMAS",
+   "suspensi",
+   "BEI",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_JMAS_E019_9b2a0ee4-2535-44b5-8c60-d0b296dc2991-20261230180542.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -792,6 +904,38 @@ var ARTICLES = [
    "kepemilikan saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TPIA_E019_5793b2b6-283b-4d40-81fe-d304481cf84e-20261230170125.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-rgas-po-meteran-gas-rp52-97-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS: [PO] Meteran Gas Rp52,97 Miliar",
+  "deck": "RGAS menerima PO Rp52,97 miliar dari KSO PP-ALS-WIKA untuk 182.665 meteran gas, total pesanan proyek ini kini Rp158,99 miliar atau 153% dari ekuitas Perseroan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "KSO PP-ALS-WIKA",
+   "jaringan gas rumah tangga"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_RGAS_E025B_86c88ac2-2dc3-4a04-b99e-f7c39b2ef7ce-20261230170116.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akuisisi-aspi-51-18-rampung-tender-offer-wajib-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi ASPI 51,18% Rampung, [Tender Offer] Wajib Menyusul",
+  "deck": "GMP Group Investama resmi umumkan rampungnya pembelian 51,18% saham ASPI senilai Rp35 miliar dari PT Andalan Sakti Inti; tender offer wajib bagi pemegang saham publik akan menyusul.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASPI",
+   "akuisisi",
+   "tender offer",
+   "GMP Group Investama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ASPI_E019_50154348-2323-47c3-9d45-43148e108202-20261230165440.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -4407,15 +4551,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ZINC 30 Desember: [Rugi] Melebar ke Rp186,4 M",
-  "deck": "Materi public expose 2026 ZINC menunjukkan penjualan 9M26 naik ke Rp106 miliar, namun rugi bersih melebar ke Rp186,4 miliar dan ekuitas tergerus ke Rp175,5 miliar.",
+  "title": "Public Expose ZINC 30 Desember: [Smelter Pb] Beroperasi, Belum Untung",
+  "deck": "Hasil public expose ZINC 30 Desember mengungkap smelter timbal sudah beroperasi namun belum menutup biaya modal, smelter seng belum berproduksi, dan negosiasi investor baru masih berlangsung.",
   "date": "23 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ZINC",
-   "Kapuas Prima Coal",
    "Public Expose",
-   "Smelter"
+   "Smelter Timbal",
+   "Kapuas Prima Coal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ZINC_E003_0a6c2628-3d2c-4243-bd1b-668093cd40b8-20261223130045.pdf",
   "sourceLabel": "IDX"
@@ -6355,151 +6499,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_ca967352-6923-4154-b5ab-2b5ab151aa6b-20261221085200.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "inds-sewa-kantor-ke-indoprima-afiliasi-rp120-juta-2-tahun",
-  "category": "Aksi Korporasi",
-  "title": "INDS Sewa Kantor ke Indoprima [Afiliasi] Rp120 Juta/2 Tahun",
-  "deck": "Indospring menyewa ruang kantor 66 m2 di Gresik dari induk usahanya, PT Indoprima Investama, senilai Rp120 juta untuk masa dua tahun mulai 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INDS",
-   "transaksi afiliasi",
-   "sewa kantor",
-   "Indoprima Investama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_75bfdec4-e015-46ca-9edb-82262a609eb5-20261221085138.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perpanjangan-fasilitas-kredit-sdpc-rp360-miliar-dari-cimb-niaga",
-  "category": "Aksi Korporasi",
-  "title": "[Perpanjangan] Fasilitas Kredit SDPC Rp360 Miliar dari CIMB Niaga",
-  "deck": "CIMB Niaga memperpanjang tiga fasilitas kredit SDPC senilai total Rp360 miliar untuk jangka satu tahun, menunjang kegiatan usaha perusahaan distribusi farmasi ini.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SDPC",
-   "fasilitas kredit",
-   "CIMB Niaga",
-   "Millennium Pharmacon"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SDPC_E019_a9c2d077-fd86-436b-a666-314c78ee0eec-20261221083519.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fasilitas-towr-dipangkas-jadi-rp2-triliun-amendemen-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "Fasilitas TOWR Dipangkas Jadi Rp2 Triliun: [Amendemen] 18 Desember",
-  "deck": "Protelindo dan enam anak usaha grup TOWR memangkas plafon fasilitas pinjaman dari Bank SMBC Indonesia dari Rp4 triliun jadi Rp2 triliun lewat amendemen keempat perjanjian fasilitas.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOWR",
-   "Protelindo",
-   "fasilitas kredit",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_8f5e5e21-80d6-4eb4-8a33-4662a66a996c-20261221081751.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "supr-teken-addendum-fasilitas-smbc-total-turun-ke-rp2-triliun",
-  "category": "Aksi Korporasi",
-  "title": "SUPR Teken Addendum Fasilitas SMBC, [Total] Turun ke Rp2 Triliun",
-  "deck": "Batas total fasilitas pinjaman SUPR dan enam afiliasinya di Bank SMBC Indonesia direvisi jadi Rp2 triliun, sub-limit SUPR tetap Rp1,4 triliun, dijamin Protelindo.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SUPR",
-   "Solusi Tunas Pratama",
-   "fasilitas kredit",
-   "Bank SMBC Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E019_2163b2bb-6209-4cc6-864f-ba5aca736777-20261221080727.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gems-suntik-modal-tks-rp19-miliar-modal-disetor-naik-jadi-rp449-2-m",
-  "category": "Aksi Korporasi",
-  "title": "GEMS Suntik Modal TKS Rp19 Miliar: [Modal Disetor] Naik Jadi Rp449,2 M",
-  "deck": "GEMS menambah modal disetor anak usahanya, TKS, sebesar Rp19,02 miliar dari kas internal, sehingga total modal disetor TKS naik jadi Rp449,2 miliar.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GEMS",
-   "Trisula Kencana Sakti",
-   "penambahan modal",
-   "emiten batu bara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GEMS_E019_6b953c97-cb46-478e-95ce-a9276584f6d8-20261221080050.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fmfn-tambah-modal-rp600-miliar-saham-preferen-untuk-kbc",
-  "category": "Aksi Korporasi",
-  "title": "FMFN Tambah Modal Rp600 Miliar: [Saham Preferen] untuk KBC",
-  "deck": "Modal dasar dan disetor FMFN naik Rp600 miliar menjadi Rp1,03 triliun lewat penerbitan 600 juta saham preferen baru yang seluruhnya diserap KB Kookmin Card Corp (KBC).",
-  "date": "20 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FMFN",
-   "Penambahan Modal",
-   "KB Kookmin Card",
-   "Saham Preferen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261220_FMFN_E019_01d377e8-ff7f-4650-9522-b0c06dfd4b53-20261220234714.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "asbi-paparkan-kasus-fraud-rp85-m-dari-samudera-buka-opsi-hmetd",
-  "category": "Aksi Korporasi",
-  "title": "ASBI Paparkan Kasus Fraud, Rp85 M dari Samudera Buka Opsi [HMETD]",
-  "deck": "Materi public expose ASBI tahun 2026 memuat perkembangan kasus dugaan fraud dan rencana penambahan modal lewat kerja sama dengan PT Samudera Indonesia Tangguh senilai Rp85 miliar.",
-  "date": "20 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASBI",
-   "dugaan fraud",
-   "HMETD",
-   "restatement laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261220_ASBI_E003_a00b5e82-d123-41fc-b2de-2189a45afbec-20261220221745.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "alwi-farhan-tembus-peringkat-7-dunia-bni-pbsi-lanjut-bina",
-  "category": "BUMN",
-  "title": "Alwi Farhan Tembus [Peringkat] 7 Dunia, BNI-PBSI Lanjut Bina",
-  "deck": "Alwi Farhan naik ke peringkat 7 dunia usai jadi runner-up BWF World Tour Finals 2026, seiring kerja sama lebih dari lima tahun antara BNI dan PBSI dalam pembinaan bulu tangkis nasional.",
-  "date": "20 Desember 2026",
-  "image": "assets/img/alwi-farhan-tembus-peringkat-7-dunia-bni-pbsi-lanjut-bina.jpg",
-  "imageV": "mxw81i89",
-  "tags": [
-   "BNI",
-   "PBSI",
-   "Alwi Farhan",
-   "BWF"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484735-bni-dan-pbsi-perkuat-pembinaan-berkelanjutan-bulu-tangkis-indonesia"
- },
- {
-  "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
-  "category": "Perbankan",
-  "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",
-  "deck": "Wamenkeu Luky Alfirman menyebut jaringan BRI yang menjangkau pelosok, termasuk lebih dari 1 juta agen BRILink, sebagai kekuatan utama perluasan akses keuangan masyarakat.",
-  "date": "20 Desember 2026",
-  "image": "assets/img/wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan.jpg",
-  "imageV": "mxvyd2mf",
-  "tags": [
-   "BRI",
-   "inklusi keuangan",
-   "BRILink",
-   "perbankan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484721-wamenkeu-ungkap-keunggulan-bri-yang-menjangkau-hingga-pelosok-negeri"
  }
 ];

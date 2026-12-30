@@ -842,6 +842,89 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Penurunan Modal Dasar dan Modal Disetor serta Pembagian Deviden Entitas Anak PT Dafam Maju Bersama"
  },
  {
+  "slug": "suspensi-ptpp-rupo-rupsu-keempat-keputusan-mundur-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi PTPP: RUPO/RUPSu Keempat, [Keputusan] Mundur ke 2027",
+  "deck": "PTPP telah menggelar rapat pemegang obligasi dan sukuk empat kali tanpa keputusan final; persetujuan skema bunga dan pokok kini ditarget molor ke kuartal I 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:35:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PTPP_E019_757a11e5-9440-4ea5-9070-a8ed0912add8-20261230203557.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPP",
+  "tags": [
+   "PTPP",
+   "suspensi saham",
+   "restrukturisasi obligasi",
+   "RUPO RUPSu"
+  ],
+  "body": [
+   "PT PP (Persero) Tbk melaporkan bahwa rapat umum pemegang obligasi dan sukuk (RUPO/RUPSu) yang digelar sejak sahamnya disuspensi pada 5 Oktober 2026 belum juga menghasilkan keputusan final. Perseroan tercatat sudah empat kali menggelar rapat ini, yaitu pada 10 November, 11 November, 29 Desember, dan 30 Desember 2026, namun pada setiap rapat dokumen perusahaan mencatat bahwa hasilnya 'telah dilaksanakan, namun masih diperlukan RUPO/RUPSu kembali'. Suspensi saham PTPP sendiri dijatuhkan otoritas bursa karena perseroan menunda pembayaran bunga dari sejumlah obligasi dan bagi hasil dari sejumlah sukuk yang diterbitkannya.",
+   "Rapat 10 November membahas Sukuk Mudharabah Berkelanjutan I Tahap II 2022 Seri B dan Obligasi Berkelanjutan III Tahap II 2022 Seri B. Rapat 11 November mencakup tiga instrumen sekaligus, yaitu Obligasi Berkelanjutan III Tahap III 2023, Sukuk Mudharabah Berkelanjutan I Tahap III 2023, serta Sukuk Mudharabah Berkelanjutan I Tahap I 2021 Seri B dan Obligasi Berkelanjutan III Tahap I 2021 Seri B. Rapat 29 Desember kembali membahas Obligasi Tahap I 2021 Seri B dan Sukuk Tahap I 2021 Seri B bersama Obligasi Tahap II 2022 Seri B, sementara rapat 30 Desember 2026, yang disampaikan bersamaan dengan laporan ini, membahas kembali Sukuk Tahap II 2022 Seri B dan Obligasi Tahap III 2023. Surat ini ditandatangani Direktur Keuangan PTPP, Faizal Rahmad, yang menyatakan perseroan terus berkoordinasi dengan pemegang saham mayoritas dan wali amanat untuk mencari penyelesaian sesuai Perjanjian Perwaliamanatan, sejalan dengan Master Restructuring Agreement yang telah disepakati dengan kreditur.",
+   "Dokumen ini juga mengungkap target baru: rapat RUPO/RUPSu lanjutan untuk memperoleh persetujuan final soal ketentuan pembayaran kupon atau bagi hasil serta pokok utang baru ditargetkan rampung pada triwulan pertama 2027, dan hingga laporan ini dibuat progresnya masih tercatat 0 persen alias belum dilaksanakan. Perseroan menyatakan jadwal pelaksanaan tahap berikutnya sangat bergantung pada hasil keputusan rapat-rapat sebelumnya, dan berjanji akan terus melaporkan perkembangan pemulihan kondisi suspensi secara berkala."
+  ],
+  "fotoAdegan": "Construction cranes and scaffolding towering over a high-rise building site in Jakarta, workers in safety vests, overcast afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi PTPP, sebab setelah empat kali rapat pemegang obligasi dan sukuk digelar sejak Oktober, tidak satu pun menghasilkan keputusan final, dan target penyelesaiannya kini mundur ke triwulan pertama 2027. Yang tersentuh di sini adalah arus kas dan kemampuan bayar utang perseroan, karena RUPO dan RUPSu adalah forum tempat pemegang obligasi dan sukuk menyetujui jadwal baru pembayaran bunga dan pokok. Selama forum ini terus berujung buntu, pelaku pasar membacanya sebagai tanda bahwa negosiasi restrukturisasi dengan kreditur belum menemukan titik temu, dan selama itu pula saham PTPP tetap terkunci dari perdagangan di bursa. Yang perlu dipantau selanjutnya adalah apakah rapat RUPO/RUPSu putaran kelima yang ditargetkan rampung pada triwulan pertama 2027 akhirnya menghasilkan kesepakatan final, karena itulah syarat yang disebut dokumen ini untuk membuka jalan pencabutan suspensi.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Rencana Pemulihan Kondisi Penyebab Suspensi PT PP (Persero) Tbk"
+ },
+ {
+  "slug": "transaksi-afiliasi-mbma-pinjaman-us-100-juta-dari-mdka",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi MBMA: [Pinjaman] US$100 Juta dari MDKA",
+  "deck": "MBMA menerima fasilitas pinjaman senilai US$100 juta dari induk usahanya, MDKA, dan dinilai wajar oleh penilai independen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:29:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBMA_E025A_180c9b66-1d0c-40bf-99b1-f441a6a2d2a8-20261230203001.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MBMA",
+  "tags": [
+   "MBMA",
+   "MDKA",
+   "Transaksi Afiliasi",
+   "Pinjaman"
+  ],
+  "body": [
+   "PT Merdeka Battery Materials Tbk (MBMA) menandatangani Perjanjian Utang Piutang dengan induk usahanya, PT Merdeka Copper Gold Tbk (MDKA), pada 28 Desember 2026. Berdasarkan perjanjian itu, MBMA menerima fasilitas pinjaman dari MDKA senilai US$100 juta. MDKA tercatat sebagai pengendali MBMA melalui kepemilikan saham tidak langsung sebesar 50,04 persen lewat PT Merdeka Energi Nusantara, sehingga transaksi ini masuk kategori transaksi afiliasi sebagaimana diatur dalam Peraturan OJK Nomor 42/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan.",
+   "Karena melibatkan pihak terafiliasi, MBMA wajib menggunakan penilai independen untuk menilai kewajaran transaksi ini. Perseroan menunjuk KJPP Iskandar dan Rekan, dengan penilai bernama Radithe Pramudito, untuk menilai kewajaran penerimaan fasilitas pinjaman tersebut. Dalam laporan bertanggal 28 Desember 2026, penilai independen menyimpulkan bahwa transaksi ini wajar. Direksi dan dewan komisaris MBMA juga menegaskan bahwa transaksi ini tidak mengandung benturan kepentingan, karena tidak ada kepentingan pribadi pengurus yang berbeda dari kepentingan ekonomis perusahaan.",
+   "Sesuai POJK 42/2020, MBMA wajib mengumumkan keterbukaan informasi ini dan menyerahkan laporan penilai beserta dokumen pendukung ke OJK paling lambat dua hari kerja setelah tanggal transaksi. Dokumen ini sendiri diterbitkan pada 30 Desember 2026, bertepatan dengan tenggat tersebut."
+  ],
+  "fotoAdegan": "Workers inspecting nickel ore stockpiles at a tropical open-pit mining site, heavy haul trucks in the background",
+  "takeaway": "Transaksi ini bernada netral bagi MBMA: pinjaman US$100 juta dari MDKA menambah dana segar yang bisa dipakai untuk operasional atau ekspansi, tapi di sisi lain menambah utang yang kelak harus dibayar berikut bunganya. Pos yang tersentuh adalah arus kas, yaitu uang yang benar-benar masuk dan keluar dari kas perusahaan, karena pinjaman ini menambah dana masuk dalam jangka pendek, serta beban bunga, yaitu biaya yang harus dibayar perusahaan atas pinjaman tersebut dan berpotensi mengurangi laba bersih ke depan. Dokumen ini tidak menyebutkan suku bunga maupun jangka waktu pinjaman, jadi besarnya dampak ke beban keuangan MBMA baru akan terlihat dari laporan keuangan berikutnya. Transaksi antara induk dan anak usaha seperti ini lumrah terjadi, dan penilai independen KJPP Iskandar dan Rekan sudah menyatakannya wajar serta tidak mengandung benturan kepentingan.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "flmc-free-float-dikoreksi-ke-44-65-saham-afiliasi-terlewat",
+  "category": "Aksi Korporasi",
+  "title": "FLMC: [Free Float] Dikoreksi ke 44,65%, Saham Afiliasi Terlewat",
+  "deck": "FLMC mengoreksi laporan free float September-November 2026 menjadi 348,8 juta saham (44,65%) setelah saham afiliasi pengendali gagal dikeluarkan dari perhitungan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:13:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_FLMC_E023A_bd492a51-1c94-4a36-b80b-40cb10275b1b-20261230201327.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FLMC",
+  "tags": [
+   "FLMC",
+   "free float",
+   "pemegang saham",
+   "LBRPE"
+  ],
+  "body": [
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) menjawab permintaan penjelasan Bursa Efek Indonesia terkait kekeliruan perhitungan free float dalam tiga laporan bulanan registrasi pemegang efek (LBRPE) berturut-turut. Perseroan mengonfirmasi bahwa jumlah saham free float per 30 September 2026 dan 31 Oktober 2026 masing-masing sebesar 348.808.052 saham atau 44,65 persen dari total 781.250.000 saham tercatat, lebih rendah dari angka yang sebelumnya dilaporkan sendiri yaitu 49,64 persen untuk September dan 47,54 persen untuk Oktober.",
+   "Penyebabnya, Falmaco Pte. Ltd., yang berstatus afiliasi dari pengendali Theresia Indra Wirawan, tidak dikeluarkan dari perhitungan free float pada laporan September dan Oktober meski kepemilikannya di bawah 5 persen. Menurut Peraturan Bursa Nomor I-A, saham afiliasi pengendali tetap wajib dikecualikan dari free float berapa pun porsinya. Selisihnya sebesar 38.979.377 saham untuk September dan 22.615.613 saham untuk Oktober, persis sebesar kepemilikan Falmaco Pte. Ltd. pada masing-masing periode. Kesalahan berlanjut pada laporan Oktober, di mana angka total saham afiliasi pengendali tetap tercantum 78.786.752 saham, padahal kepemilikan Falmaco Pte. Ltd. sudah turun sehingga seharusnya menjadi 62.422.988 saham. Pada laporan November, kolom kategori 'Pengendali' juga sempat tertulis nol meski Theresia Indra Wirawan tercatat sebagai pengendali dengan 308.477.875 saham atau 39,49 persen.",
+   "Perseroan sekaligus mengungkap hubungan afiliasi yang sebelumnya tidak konsisten tercantum: Rosalina Indra Wirawati, Presiden Direktur, adalah anak kandung Theresia Indra Wirawan, sementara Komisaris Michelle Evangeline Hanafi adalah cucu pengendali tersebut, dan keduanya berstatus afiliasi sejak lahir. Per 30 November 2026, afiliasi pengendali lain yang memegang saham adalah Falmaco Pte. Ltd. dengan 22.615.613 saham atau 2,89 persen. Perseroan menyatakan akan memperbaiki seluruh angka pada LBRPE September, Oktober, dan November 2026 sesuai posisi kepemilikan yang benar di masing-masing akhir bulan."
+  ],
+  "fotoAdegan": "Workers monitoring a continuous nonwoven fabric production line, large rolls of white spunlace textile stacked nearby, bright industrial floor",
+  "takeaway": "Laporan ini netral bagi fundamental FLMC karena jumlah saham beredar, ekuitas, dan hak suara pengendali tidak berubah sama sekali, yang salah hanya cara menghitung dan mencantumkannya dalam laporan ke bursa. Yang tersentuh adalah angka free float, yaitu porsi saham yang benar-benar beredar bebas di luar pengendali dan pihak terafiliasinya, angka ini jadi acuan investor dan penyedia indeks saham untuk menilai seberapa likuid dan representatif suatu saham, sehingga kesalahan hitung tiga bulan berturut-turut tetap layak jadi catatan soal kerapian pelaporan perseroan. Yang perlu dipantau adalah apakah FLMC benar-benar merevisi LBRPE September, Oktober, dan November 2026 sesuai angka koreksi yang dijanjikan, serta apakah laporan bulanan berikutnya sudah konsisten tanpa pengulangan kesalahan serupa.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",
   "category": "Industri",
   "title": "Pemerintah Kenakan Bea Masuk [Pengamanan] ke Terpal Plastik Impor",
@@ -866,6 +949,98 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah masa berlaku dan cakupan produknya: bea masuk pengamanan ini berlaku tiga tahun, mulai 5 Januari 2027 sampai 4 Januari 2030, untuk dua jenis kode barang terpal plastik dari bahan polietilena. Yang terdampak ada dua sisi, produsen terpal plastik dalam negeri mendapat perlindungan tambahan dari serbuan barang impor, sementara importir dan pedagang yang selama ini memasok terpal dari luar negeri harus menanggung biaya ekstra, yang kemungkinan diteruskan ke pembeli di sektor seperti pertanian, konstruksi, atau logistik yang biasa memakai terpal untuk menutup barang atau bangunan. Yang masih belum bisa dipastikan dari siaran pers ini adalah besaran persentase bea tambahan itu sendiri, padahal angka itu yang menentukan seberapa besar selisih harga antara terpal impor dan produk lokal setelah aturan berlaku. Yang perlu dicek berikutnya adalah salinan lengkap PMK Nomor 97 Tahun 2026 atau pengumuman resmi dari otoritas bea cukai begitu aturan ini mulai berlaku awal Januari 2027."
+ },
+ {
+  "slug": "mdka-mbma-transaksi-afiliasi-pinjaman-us-100-juta",
+  "category": "Aksi Korporasi",
+  "title": "MDKA-MBMA Transaksi Afiliasi: [Pinjaman] US$100 Juta",
+  "deck": "PT Merdeka Copper Gold (MDKA) meminjamkan US$100 juta ke anak usahanya MBMA dengan bunga SOFR tiga bulan plus 3,75 persen per tahun, dinilai wajar oleh penilai independen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T19:44:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MDKA_E025A_dc368b77-096d-4c9c-925c-ee784e2a161f-20261230194433.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDKA",
+  "tags": [
+   "MDKA",
+   "MBMA",
+   "Transaksi Afiliasi",
+   "Merdeka Copper Gold"
+  ],
+  "body": [
+   "PT Merdeka Copper Gold Tbk (MDKA) menandatangani Perjanjian Utang Piutang dengan PT Merdeka Battery Materials Tbk (MBMA) pada 28 Desember 2026, dan perjanjian itu langsung berlaku efektif pada tanggal yang sama. Nilai pinjaman yang diberikan MDKA kepada MBMA sebesar US$100 juta, dengan bunga mengambang sebesar suku bunga acuan SOFR tenor tiga bulan ditambah marjin 3,75 persen per tahun.",
+   "Transaksi ini tergolong transaksi afiliasi karena MDKA merupakan pengendali tidak langsung MBMA melalui PT Merdeka Energi Nusantara dengan porsi kepemilikan 50,04 persen, dan terdapat anggota direksi yang merangkap jabatan di direksi kedua perusahaan. Meski begitu, Perseroan menegaskan transaksi ini bukan transaksi benturan kepentingan sebagaimana diatur dalam POJK 42/2020.",
+   "Penilai independen KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai M. Ichsan Suud, S.P., MBA, MAPPI (Cert.), menerbitkan Laporan Penilai Nomor 00259/2.0176-00/BS/02/0453/1/XII/2026 tertanggal 28 Desember 2026 yang menyimpulkan transaksi pemberian pinjaman ini wajar. Sesuai POJK 42/2020, Perseroan wajib menyerahkan laporan penilai beserta dokumen pendukung kepada OJK paling lambat dua hari kerja setelah tanggal transaksi."
+  ],
+  "fotoAdegan": "Open-pit copper and gold mine with haul trucks moving ore along terraced slopes under hazy morning light",
+  "takeaway": "Transaksi ini condong netral bagi MDKA karena sifatnya pendanaan internal dari induk ke anak usaha yang sudah dinyatakan wajar oleh penilai independen, bukan aliran dana yang keluar dari grup usaha. Pos yang tersentuh adalah arus kas MDKA, karena US$100 juta kini terkunci sebagai piutang ke MBMA alih-alih kas yang bisa langsung dipakai Perseroan, sementara MBMA mendapat tambahan dana dengan beban bunga mengambang SOFR ditambah 3,75 persen yang akan menambah pos beban bunga MBMA ke depan. Pelaku pasar mencermati pos ini karena menentukan seberapa besar fleksibilitas kas MDKA berkurang dan seberapa besar beban bunga baru yang harus ditanggung MBMA. Yang perlu dipantau berikutnya adalah laporan keuangan MBMA pada periode mendatang untuk melihat penggunaan dana pinjaman ini, serta kepatuhan Perseroan menyampaikan laporan penilai ke OJK paling lambat dua hari kerja setelah 28 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Perjanjian utang piutang MDKA-MBMA ditandatangani dan efektif"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Tanggal penilaian kewajaran transaksi oleh KJPP"
+   }
+  ]
+ },
+ {
+  "slug": "ertx-peroleh-fasilitas-kredit-dbs-us-10-5-juta-untuk-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "ERTX Peroleh Fasilitas Kredit DBS [US$10,5 Juta] untuk Modal Kerja",
+  "deck": "Eratex Djaja (ERTX) memperoleh fasilitas kredit baru senilai total US$10,5 juta dari Bank DBS Indonesia untuk mendukung transaksi ekspor impor dan modal kerja, dijamin aset Ungaran Sari Garments.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T19:43:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ERTX_E019_8f8cc7b5-c0e4-4867-86bd-6c25195e9427-20261230194339.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERTX",
+  "tags": [
+   "ERTX",
+   "Bank DBS Indonesia",
+   "fasilitas perbankan",
+   "modal kerja"
+  ],
+  "body": [
+   "PT Eratex Djaja Tbk (ERTX) memperoleh fasilitas perbankan baru dari PT Bank DBS Indonesia per 30 Desember 2026. Total pagu kredit yang diberikan mencapai US$10,5 juta, terdiri dari fasilitas lindung nilai valuta asing (Pre-Settlement Currency Exchange) senilai maksimum US$500.000 dan fasilitas omnibus tanpa komitmen senilai maksimum US$10 juta.",
+   "Fasilitas omnibus tersebut terbagi menjadi empat sublimit yang bisa dipakai bergantian hingga batas US$10 juta, bukan dijumlahkan: fasilitas letter of credit impor hingga US$10 juta, fasilitas trust receipt atau talangan pembayaran barang impor hingga US$10 juta, pembiayaan piutang pembelian hingga US$10 juta, dan pembiayaan piutang penjualan hingga US$2,5 juta. Bunga pinjaman dalam dolar AS mengambang di kisaran SOFR ditambah 2 persen per tahun, sementara bunga dalam rupiah mengambang di 8 persen per tahun.",
+   "Sebagai jaminan, Bank DBS Indonesia menerima agunan berupa tanah dan bangunan serta mesin dan peralatan milik PT Ungaran Sari Garments yang berlokasi di Desa Ngempon dan Karangjati, Kecamatan Bergas, Kabupaten Semarang, Jawa Tengah. Ungaran Sari Garments juga memberikan jaminan perusahaan atau corporate guarantee yang menanggung kewajiban Eratex Djaja sekaligus PT Citra Abadi Sejati kepada DBS. Dalam laporan ke Bursa Efek Indonesia yang ditandatangani oleh Corporate Secretary Juliarti Pudji Kurniawati, manajemen menyebut penandatanganan perjanjian ini berdampak hukum berupa akta perjanjian fasilitas perbankan baru, serta berdampak mengurangi beban keuangan dan meningkatkan kelangsungan serta pengembangan usaha Perseroan."
+  ],
+  "fotoAdegan": "Workers loading large rolls of fabric onto a truck outside a textile warehouse, forklift nearby, overcast morning light",
+  "takeaway": "Laporan ini condong positif bagi Eratex Djaja, karena fasilitas baru ini menambah ruang pembiayaan modal kerja dan transaksi ekspor impor tanpa menerbitkan saham baru, sementara agunan utamanya berasal dari aset sister company Ungaran Sari Garments, bukan aset Eratex sendiri. Pos yang tersentuh adalah beban bunga dan arus kas: beban bunga adalah biaya yang harus dibayar perusahaan atas pinjamannya, dan arus kas adalah catatan uang masuk serta keluar dari kegiatan usaha sehari-hari; fasilitas trade finance semacam ini biasanya dipakai membiayai pembelian bahan baku impor dan menjembatani jeda waktu sebelum piutang penjualan cair, sehingga pelaku pasar akan mengamati apakah pemakaiannya benar meringankan beban bunga atau justru menambah utang baru. Yang perlu dipantau selanjutnya adalah realisasi pemakaian plafon ini di laporan keuangan periode mendatang, serta bagaimana skema penjaminan lintas entitas ini berkelindan dengan pinjaman Eratex ke Ungaran Sari Garments yang sebelumnya disorot ikut menekan arus kas Eratex akibat belanja modal otomatisasi pabrik.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Fasilitas Perbankan Baru"
+ },
+ {
+  "slug": "buyback-mbss-rp3-44-m-realisasi-1-4-juta-saham-dibeli",
+  "category": "Aksi Korporasi",
+  "title": "Buyback MBSS Rp3,44 M: [Realisasi] 1,4 Juta Saham Dibeli",
+  "deck": "MBSS merampungkan buyback 1,4 juta saham senilai Rp3,44 miliar pada 30 Desember 2026, harga rata-rata Rp2.456,65 per saham; realisasi baru 1,7 persen dari dana Rp200 miliar yang dialokasikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T19:37:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBSS_E019_d98c765b-4011-4f16-baa8-eee16776ea8c-20261230193710.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MBSS",
+  "tags": [
+   "MBSS",
+   "buyback",
+   "saham treasuri",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Mitrabahtera Segara Sejati Tbk (MBSS) melaporkan telah merampungkan pembelian kembali (buyback) 1.402.300 lembar saham pada 30 Desember 2026, dengan harga rata-rata Rp2.456,65 per saham. Total nilai pembelian mencapai Rp3,44 miliar, ditambah biaya transaksi Rp8,62 juta. Transaksi ini merujuk pada keterbukaan informasi awal program buyback yang diumumkan perseroan pada 21 Oktober 2026.",
+   "Dengan transaksi ini, MBSS kini memegang 1.402.300 lembar saham treasuri, sama persis dengan jumlah yang baru dibeli, yang berarti ini adalah realisasi pertama dari program tersebut. Dari data sisa dana yang dilaporkan, yakni Rp196,55 miliar, total anggaran yang dialokasikan perseroan untuk buyback ini sekitar Rp200 miliar, sehingga realisasi hari ini baru menyerap sekitar 1,7 persen dari total dana itu.",
+   "Pembelian kembali ini dilakukan berdasarkan POJK Nomor 13 Tahun 2023 dan SEOJK Nomor 112/D.04/2026, aturan yang memberi keleluasaan bagi perusahaan terbuka untuk melakukan buyback tanpa persetujuan RUPS saat kondisi pasar dinilai berfluktuasi signifikan. Manajemen menyatakan transaksi ini akan menambah jumlah saham treasuri perseroan."
+  ],
+  "fotoAdegan": "A tugboat pushing a loaded barge across calm coastal waters near a busy Indonesian port, soft morning light.",
+  "takeaway": "Laporan ini condong netral bagi MBSS: realisasi hari ini baru menyerap sekitar 1,7 persen dari total dana buyback sekitar Rp200 miliar yang dialokasikan, jadi masih terlalu dini untuk dibaca sebagai sinyal kuat ke arah mana pun. Yang tersentuh adalah jumlah saham beredar dan laba per saham, karena saham yang dibeli kembali keluar dari peredaran dan jadi saham treasuri, sehingga laba yang sama nantinya dibagi dengan saham yang lebih sedikit; inilah yang membuat pelaku pasar memperhatikan buyback, karena bisa mendorong laba per saham naik meski kinerja operasional tidak berubah sama sekali. Yang perlu dipantau berikutnya adalah laporan realisasi buyback susulan, karena sisa dana sekitar Rp196,5 miliar menunjukkan perseroan masih punya ruang besar untuk melanjutkan pembelian ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Hasil Pembelian Saham Kembali"
  },
  {
   "slug": "pertamina-bahas-kemungkinan-kenaikan-harga-bbm-subsidi",
@@ -1087,6 +1262,34 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong negatif bagi LIFE, karena mengonfirmasi ada gugatan wanprestasi empat tahun yang sudah sampai tahap eksekusi putusan dengan nilai yang belum bisa dipastikan, sampai-sampai Bursa harus meminta penjelasan resmi, meski perseroan meyakinkan belum ada dampak material. Dua pos yang relevan di sini adalah ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi semua utang, dan rasio kecukupan modal asuransi (RBC), yaitu ukuran seberapa besar bantal modal dibanding risiko yang wajib ditanggung; keduanya disebut perseroan jauh di atas batas aman sehingga perusahaan punya ruang menyerap risiko hukum ini. Yang perlu dipantau berikutnya adalah kapan LIFE benar-benar menerima salinan resmi putusan Peninjauan Kembali Kedua yang sudah diputus Mahkamah Agung sejak 13 November 2026, serta kejelasan nilai eksekusi dari putusan pidana terhadap mantan tenaga pemasarnya, karena dua hal itu yang akan menentukan apakah saham milik pemegang saham publik benar-benar berisiko disita atau tidak.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pemulihan-suspensi-jmas-rampung-100-tunggu-putusan-bei",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi JMAS Rampung 100%, [Tunggu] Putusan BEI",
+  "deck": "JMAS melaporkan ke BEI bahwa seluruh rencana pemulihan penyebab suspensi saham, termasuk pelaporan keuangan dan pembayaran denda, telah rampung 100%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T18:05:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_JMAS_E019_9b2a0ee4-2535-44b5-8c60-d0b296dc2991-20261230180542.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JMAS",
+  "tags": [
+   "JMAS",
+   "suspensi",
+   "BEI",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) melaporkan kepada Bursa Efek Indonesia bahwa rencana pemulihan atas kondisi yang menyebabkan suspensi perdagangan sahamnya telah diselesaikan sepenuhnya, atau 100 persen. Laporan bertanggal 30 Desember 2026 ini ditandatangani oleh Direktur Utama Basuki Agus, dan perusahaan menyatakan tidak ada dampak terhadap operasional, kondisi keuangan, hukum, maupun kelangsungan usaha dari penyelesaian ini.",
+   "Dalam lampiran realisasinya, JMAS merinci lima langkah yang sudah dituntaskan. Perusahaan menyampaikan Laporan Keuangan Tahunan Buku 2025 pada 5 November 2026, Laporan Keuangan Triwulan I 2026 pada 24 November 2026, Laporan Keuangan Semester I 2026 pada 14 Desember 2026, dan Laporan Keuangan Triwulan III 2026 pada 28 Desember 2026, semuanya kepada Bursa Efek Indonesia. Terakhir, pada 29 Desember 2026 perusahaan melunasi seluruh denda atas keterlambatan penyampaian laporan-laporan keuangan tersebut ke rekening Bursa Efek Indonesia.",
+   "Suspensi perdagangan saham JMAS sendiri dipicu oleh keterlambatan pemenuhan kewajiban pelaporan keuangan ke bursa. Dengan seluruh laporan dan denda kini terselesaikan, perusahaan menyebut langkah-langkah pemulihan atas penyebab suspensi sudah ditempuh, dan akan terus berkoordinasi dengan Bursa Efek Indonesia untuk menindaklanjuti proses penyelesaian suspensi tersebut sesuai ketentuan yang berlaku. Dokumen ini tidak menyebutkan tanggal pasti kapan suspensi akan dicabut."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in a Jakarta business district, morning light, light street traffic below",
+  "takeaway": "Laporan ini condong positif bagi JMAS karena penyebab suspensi, yaitu empat laporan keuangan yang telat disampaikan beserta dendanya, kini sudah dilunasi dan dilaporkan seluruhnya ke bursa. Yang tersentuh di sini bukan laba atau ekuitas perusahaan, melainkan akses investor untuk memperjualbelikan sahamnya, sebab suspensi berarti saham JMAS berhenti diperdagangkan sejak pelaporan keuangannya telat; begitu syarat administratif ini tuntas, jalan untuk mencabut suspensi jadi terbuka. Catatan ini perlu dibaca berdampingan dengan laporan sebelumnya yang menunjukkan laba bersih JMAS anjlok 86 persen pada kuartal III, sehingga selesainya urusan suspensi tidak serta merta berarti kinerja bisnisnya membaik. Yang perlu dipantau berikutnya adalah keputusan resmi Bursa Efek Indonesia soal pencabutan suspensi, karena dokumen ini hanya menyebut Perseroan akan terus berkoordinasi dengan bursa tanpa mencantumkan tanggal pastinya.",
+  "sentimen": "positif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Rencana Pemulihan Kondisi Penyebab Suspensi"
  },
  {
   "slug": "acst-pinjaman-afiliasi-rp800-miliar-dari-ksp-ekuitas-negatif",
@@ -1546,6 +1749,75 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong positif bagi TPIA, karena pemegang saham menambah kepemilikannya dalam jumlah besar, sekitar 12,98 miliar saham, yang biasanya dibaca pasar sebagai sinyal keyakinan terhadap prospek perusahaan ketimbang tanda pelepasan kendali. Yang tersentuh di sini bukan laporan keuangan perseroan, melainkan konsentrasi hak suara, porsi suara Prajogo Pangestu melonjak dari 5,03% menjadi 20,03%, sementara jumlah saham beredar TPIA sendiri tidak disebut berubah, sehingga laba per saham dan ekuitas perseroan tidak otomatis terpengaruh. Pelaku pasar tetap memperhatikan pergeseran semacam ini karena kepemilikan yang makin terkonsentrasi di satu pihak bisa mengurangi porsi saham yang beredar bebas di pasar, yang pada gilirannya memengaruhi likuiditas perdagangan saham TPIA sehari-hari. Yang perlu dipantau berikutnya adalah apakah Chandra Asri Pacific atau Prajogo Pangestu akan menjelaskan lebih lanjut sumber dan cara perolehan saham tambahan ini, mengingat dokumen keterbukaan yang ada belum merincinya.",
   "sentimen": "positif",
   "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi sehubungan dengan Informasi atau Fakta Material Lainnya"
+ },
+ {
+  "slug": "transaksi-material-rgas-po-meteran-gas-rp52-97-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS: [PO] Meteran Gas Rp52,97 Miliar",
+  "deck": "RGAS menerima PO Rp52,97 miliar dari KSO PP-ALS-WIKA untuk 182.665 meteran gas, total pesanan proyek ini kini Rp158,99 miliar atau 153% dari ekuitas Perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:01:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_RGAS_E025B_86c88ac2-2dc3-4a04-b99e-f7c39b2ef7ce-20261230170116.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RGAS",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "KSO PP-ALS-WIKA",
+   "jaringan gas rumah tangga"
+  ],
+  "body": [
+   "PT Kian Santang Muliatama Tbk (RGAS) menerima pesanan pembelian (PO) bernomor 015/PO.M/PP-726303/XII/2026 dari KSO PP-ALS-WIKA, konsorsium yang beranggotakan PT PP (Persero), PT Alvindo Langgeng Sejahtera, dan PT Wijaya Karya (Persero), tertanggal 29 Desember 2026. Pesanan ini mencakup 182.665 unit meteran gas rumah tangga merek Zenner buatan China senilai Rp52.972.850.000 belum termasuk PPN, untuk proyek pembangunan jaringan gas bumi rumah tangga di Kabupaten Bogor, Tangerang, Bekasi, dan Cirebon.",
+   "Pesanan ini merupakan rangkaian lanjutan dari PO sebelumnya di proyek yang sama. Jika digabung, total nilai pesanan dari KSO PP-ALS-WIKA mencapai Rp158.998.870.600, setara 153,03 persen dari ekuitas RGAS per 31 Desember 2025 yang tercatat Rp103,9 miliar, dan 58,34 persen dari pendapatan usaha 2025 yang sebesar Rp272,5 miliar. Karena melampaui 50 persen ekuitas, transaksi ini masuk kategori transaksi material menurut POJK 17/2020, namun RGAS tidak wajib meminta persetujuan RUPS maupun memakai jasa penilai independen karena pengadaan ini dianggap kegiatan usaha rutin sesuai klasifikasi usaha perusahaan (KBLI 46599), dan KSO PP-ALS-WIKA bukan pihak terafiliasi.",
+   "Dari sisi pembayaran, RGAS menerima uang muka 20 persen atau Rp10.594.570.000 yang harus dijamin dengan asuransi dari perusahaan asuransi terdaftar OJK. Sisanya, 80 persen atau Rp42.378.280.000, baru dibayar 45 hari setelah faktur diterima lengkap dan benar, dengan jaminan berupa giro mundur. Periode pelaksanaan pengiriman ditetapkan 1 Februari sampai 28 Juni 2027, sehingga seluruh pendapatan dari pesanan ini baru tercatat pada tahun buku 2027."
+  ],
+  "fotoAdegan": "Technicians installing small gas meters along a row of houses in an Indonesian residential street, midday light, safety vests visible.",
+  "takeaway": "Laporan ini condong positif karena RGAS berhasil mengamankan pesanan baru dalam jumlah besar dibanding ukuran perusahaannya, menambah kepastian pendapatan untuk tahun 2027. Yang tersentuh di sini adalah arus kas dan pendapatan usaha: untuk memenuhi pesanan ini, Perseroan harus lebih dulu mengeluarkan dana modal kerja sebelum menerima pembayaran penuh, karena pelunasan 80 persen baru cair 45 hari setelah faktur diajukan, sehingga pelaku pasar perlu memperhatikan kemampuan RGAS menjaga kas selama masa pengerjaan. Besaran kontrak yang bila digabung mencapai 153 persen dari ekuitas Perseroan membuat pelaksanaannya krusial, sebab kendala pengiriman atau pembayaran bisa berdampak besar relatif terhadap modal perusahaan yang masih kecil. Yang perlu dipantau berikutnya adalah realisasi pengiriman selama periode pelaksanaan 1 Februari sampai 28 Juni 2027, serta kelancaran RGAS menerima uang muka dan pelunasan sesuai termin yang disepakati.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Penandatanganan PO dari KSO PP-ALS-WIKA"
+   },
+   {
+    "tanggal": "2027-02-01",
+    "acara": "Mulai periode pelaksanaan pengiriman meteran gas"
+   },
+   {
+    "tanggal": "2027-06-28",
+    "acara": "Akhir periode pelaksanaan pengiriman meteran gas"
+   }
+  ]
+ },
+ {
+  "slug": "akuisisi-aspi-51-18-rampung-tender-offer-wajib-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi ASPI 51,18% Rampung, [Tender Offer] Wajib Menyusul",
+  "deck": "GMP Group Investama resmi umumkan rampungnya pembelian 51,18% saham ASPI senilai Rp35 miliar dari PT Andalan Sakti Inti; tender offer wajib bagi pemegang saham publik akan menyusul.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:54:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ASPI_E019_50154348-2323-47c3-9d45-43148e108202-20261230165440.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASPI",
+  "tags": [
+   "ASPI",
+   "akuisisi",
+   "tender offer",
+   "GMP Group Investama"
+  ],
+  "body": [
+   "PT GMP Group Investama pada 30 Desember 2026 mengumumkan di harian Terbit bahwa pihaknya telah rampung mengambil alih PT Andalan Sakti Primaindo Tbk (ASPI). Transaksi dilakukan melalui crossing di Pasar Negosiasi Bursa Efek Indonesia pada 29 Desember 2026 dengan penyelesaian T+1 dan telah selesai. Sebanyak 349.995.000 saham atau 51,18 persen dari seluruh saham ASPI berpindah tangan dari PT Andalan Sakti Inti (ASI) selaku penjual kepada GMP selaku pembeli, dengan harga Rp100 per saham atau total Rp34.999.500.000. Dengan transaksi ini, ASI tidak lagi tercatat sebagai pemegang saham ASPI, sementara GMP resmi menjadi pengendali baru perseroan.",
+   "Dalam pengumuman itu terungkap identitas pengendali baru ASPI. GMP merupakan perusahaan holding yang berkantor di Banyuasin, Sumatera Selatan, dengan modal dasar dan modal disetor masing-masing Rp100 miliar. Perusahaan ini dipimpin oleh Branco Rizky Sitepu sebagai Direktur dan Rina Yohana sebagai Komisaris. Pemegang saham GMP adalah PT Andy Wibowo Investama dengan porsi 75 persen dan Andy Wibowo secara pribadi dengan porsi 25 persen, sementara Andy Wibowo tercatat sebagai pemilik manfaat akhir dari seluruh rangkaian kepemilikan ini.",
+   "Sesuai Peraturan OJK No.9/POJK.04/2018 tentang Pengambilalihan Perusahaan Terbuka, GMP wajib melaksanakan penawaran tender wajib kepada pemegang saham publik ASPI, meski dokumen ini belum mengungkap harga maupun jadwal pelaksanaannya. Perseroan menegaskan tidak ada dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya akibat pergantian pengendali ini. Surat keterbukaan ini sendiri merupakan koreksi atas surat ASPI sebelumnya, nomor 0377ASPI, yang terbit pada tanggal yang sama."
+  ],
+  "fotoAdegan": "Glass office towers in a busy Jakarta financial district at dusk, wide street-level view, no visible signage",
+  "takeaway": "Laporan ini netral bagi fundamental ASPI, karena yang berpindah adalah kendali dan kepemilikan mayoritas, bukan kinerja atau aset operasional perusahaan, dan perseroan sendiri menegaskan tidak ada dampak material. Yang tersentuh di sini adalah hak suara, yakni porsi saham yang menentukan siapa yang mengendalikan keputusan strategis perusahaan, bukan ekuitas atau laba per saham, sebab jumlah saham beredar ASPI tidak bertambah atau berkurang dalam transaksi ini. Yang perlu dipantau selanjutnya adalah pelaksanaan tender offer atau penawaran wajib dari GMP kepada pemegang saham publik ASPI, yakni kesempatan bagi investor ritel untuk menjual sahamnya ke pengendali baru, karena harga dan jadwal penawaran itu belum diumumkan dalam dokumen ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material (KOREKSI)"
  },
  {
   "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
@@ -8610,8 +8882,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ZINC 30 Desember: [Rugi] Melebar ke Rp186,4 M",
-  "deck": "Materi public expose 2026 ZINC menunjukkan penjualan 9M26 naik ke Rp106 miliar, namun rugi bersih melebar ke Rp186,4 miliar dan ekuitas tergerus ke Rp175,5 miliar.",
+  "title": "Public Expose ZINC 30 Desember: [Smelter Pb] Beroperasi, Belum Untung",
+  "deck": "Hasil public expose ZINC 30 Desember mengungkap smelter timbal sudah beroperasi namun belum menutup biaya modal, smelter seng belum berproduksi, dan negosiasi investor baru masih berlangsung.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Desember 2026",
   "isoDate": "2026-12-23T13:00:43",
@@ -8620,20 +8892,30 @@ var ARTICLES = [
   "emiten": "ZINC",
   "tags": [
    "ZINC",
-   "Kapuas Prima Coal",
    "Public Expose",
-   "Smelter"
+   "Smelter Timbal",
+   "Kapuas Prima Coal"
   ],
   "body": [
-   "PT Kapuas Prima Coal Tbk (ZINC) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia pada 23 Desember 2026, menyusul rencana penyelenggaraan acara tersebut yang sebelumnya diberitahukan melalui surat tertanggal 22 Desember 2026. Berdasarkan nama berkas yang dilampirkan, agenda public expose dijadwalkan berlangsung pada 30 Desember 2026. Materi tersebut memaparkan kinerja keuangan kuartal ketiga 2026 serta perkembangan dua proyek smelter milik perusahaan.",
-   "Pada sembilan bulan pertama 2026, ZINC membukukan penjualan Rp106 miliar, naik 106 persen dibanding periode sama tahun sebelumnya. Laba kotor berbalik menjadi Rp17,2 miliar, dari sebelumnya rugi kotor Rp68,7 miliar, dan rugi usaha menyempit dari Rp93,5 miliar menjadi Rp37,8 miliar. Namun rugi bersih justru melebar, dari Rp162,8 miliar di sembilan bulan pertama 2025 menjadi Rp186,4 miliar pada periode yang sama tahun ini. Di sisi neraca, total aset perusahaan turun tipis dari Rp2.347,7 miliar menjadi Rp2.289,0 miliar, total liabilitas naik dari Rp1.895,9 miliar menjadi Rp2.113,5 miliar, sementara ekuitas anjlok dari Rp451,9 miliar menjadi Rp175,5 miliar.",
-   "Materi itu juga memuat progres dua proyek hilirisasi. Smelter timbal milik PT Kapuas Prima Citra sudah rampung 100 persen, dengan kapasitas input 40.000 ton konsentrat timbal dan kapasitas output 20.000 ton bullion berkadar 99,50 persen memakai teknologi pirometalurgi, dengan total investasi US$15 juta, dan ditargetkan mulai berproduksi pada akhir 2026. Sementara smelter seng milik PT Kobar Lamandau Mineral sudah mencapai progres pembangunan 93,004 persen per kuartal III 2025, dengan kapasitas input 81.546 ton konsentrat seng dan output 30.000 ton ingot berkadar 99,99 persen memakai teknologi hidrometalurgi, dengan total investasi US$68 juta. Perusahaan juga mencatat jumlah saham beredar sebanyak 25.250.000.000 lembar per 31 Oktober 2026, dengan 29,5 persen di antaranya dipegang publik."
+   "PT Kapuas Prima Coal Tbk (ZINC) menggelar public expose tahunan 2026 secara virtual melalui Zoom pada Rabu, 30 Desember 2026 pukul 14.00-14.40 WIB, diikuti 24 peserta yang terdiri dari direksi, pemegang saham, analis, media, dan publik. Dalam sesi tanya jawab, Direktur Independen Padli Noor menjelaskan bahwa smelter timbal (Pb) milik perusahaan sudah beroperasi, namun hasil produksinya belum bisa menutup biaya modal yang sudah dikeluarkan. Perseroan berharap produksi smelter itu bisa meningkat pada 2027 sehingga setidaknya menutup sebagian biaya modal.",
+   "Manajemen juga mengungkapkan bahwa smelter seng belum mencatatkan penjualan karena pembangunannya belum selesai sehingga belum bisa berproduksi, sementara rencana penambangan bijih besi belum dijalankan karena harga komoditas itu di pasar lokal dinilai belum ekonomis akibat biaya produksi dan pengangkutan yang tinggi. Soal rencana masuknya investor baru yang ditanyakan pemegang saham, manajemen menyebut proses negosiasi masih berjalan dan akan diumumkan begitu final. Perseroan juga menyatakan harus merampungkan smelter seng lebih dulu agar bisa kembali mengekspor, karena aturan pemerintah saat ini melarang ekspor dalam bentuk konsentrat.",
+   "Public expose ini merupakan tindak lanjut dari materi yang disampaikan ZINC ke Bursa Efek Indonesia pada 23 Desember 2026, yang memperlihatkan penjualan sembilan bulan pertama 2026 naik 106 persen menjadi Rp106 miliar, sementara rugi bersih justru melebar dari Rp162,8 miliar menjadi Rp186,4 miliar dibanding periode sama tahun sebelumnya. Ekuitas perusahaan pada periode itu tergerus dari Rp451,9 miliar menjadi Rp175,5 miliar, sementara total liabilitas naik menjadi Rp2.113,5 miliar.",
+   "Manajemen menegaskan izin usaha produksi perusahaan berlaku sampai tahun 2037 dan menyebut cadangan tambang yang masih banyak sebagai alasan tetap optimistis di tengah tekanan keuangan tersebut."
   ],
   "fotoAdegan": "Workers in hard hats inspecting molten metal flow at a lead smelting furnace inside an industrial plant, orange glow",
-  "takeaway": "Materi ini condong negatif karena kerugian bersih makin membesar dan modal pemegang saham tergerus habis dalam setahun, meski penjualan dan margin kotor membaik. Yang paling perlu dicermati adalah ekuitas, yaitu selisih antara total aset dan total utang perusahaan yang mencerminkan kekayaan bersih pemegang saham, karena angka itu anjlok dari Rp451,9 miliar menjadi Rp175,5 miliar dalam setahun sementara total utangnya justru naik ke Rp2.113,5 miliar, sehingga bantalan perusahaan untuk menyerap kerugian berikutnya kian tipis. Penjualan yang naik 106 persen dan rugi usaha yang menyempit sebenarnya kabar baik, tapi tidak cukup menutup beban lain yang membuat rugi bersih tetap melebar ke Rp186,4 miliar. Yang perlu dipantau selanjutnya adalah apakah smelter timbal milik PT Kapuas Prima Citra, yang progres pembangunannya sudah 100 persen, benar-benar mulai berproduksi pada akhir 2026 seperti ditargetkan perusahaan, karena itu yang diharapkan mendongkrak pendapatan dan menahan laju kerugian.",
-  "sentimen": "negatif",
+  "takeaway": "Hasil tanya jawab public expose ini netral bagi ZINC, kabar bahwa smelter timbal sudah beroperasi sebenarnya positif karena itu proyek yang diharapkan mendongkrak pendapatan, tapi manajemen sendiri mengakui hasilnya belum menutup biaya modal yang sudah dikeluarkan, sementara smelter seng masih mandek dan rencana investor baru belum ada kepastian. Yang tersentuh di sini adalah arus kas dari operasional smelter timbal serta ekuitas perusahaan, yaitu kekayaan bersih pemegang saham yang sudah tergerus dari Rp451,9 miliar menjadi Rp175,5 miliar pada kuartal III 2026, karena selama smelter belum menutup biaya modal, kerugian masih berpotensi membebani modal yang sudah tipis itu. Pelaku pasar memperhatikan ekuitas karena itu bantalan perusahaan untuk menyerap kerugian sebelum beban utang mulai mengancam kelangsungan usaha. Yang perlu dipantau selanjutnya adalah apakah produksi smelter timbal benar-benar meningkat pada 2027 seperti dijanjikan manajemen, serta apakah negosiasi dengan calon investor baru yang disebut belum final ini akhirnya terwujud, karena dua hal itu yang paling berpotensi mengubah tekanan keuangan perusahaan ke depan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T16:54:25",
+    "ringkas": "Public expose ZINC ungkap smelter timbal beroperasi tapi belum tutup biaya modal, investor baru masih dinegosiasikan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ZINC_E003_4509e304-130f-49e9-985a-e99a9f7b5e5a-20261230165427.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-30T16:54:25"
  },
  {
   "slug": "life-jawab-bursa-free-float-dikaji-pengendali-msi-ganti-nama",
@@ -60343,8 +60625,8 @@ var ARTICLES = [
  {
   "slug": "pmthmetd-flmc-investor-futura-living-serap-78-1-juta-saham",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 28 Desember: [PMTHMETD] dan Ubah Anggaran Dasar",
-  "deck": "RUPSLB FLMC pada 28 Desember 2026 akan memutuskan rencana PMTHMETD 78,125 juta saham ke Futura Living Investama di Rp100 per saham sekaligus perubahan Anggaran Dasar untuk mencatatkan modal baru.",
+  "title": "PMTHMETD FLMC 78,125 Juta Saham: [Terbit] 11 Januari 2027",
+  "deck": "RUPSLB FLMC menyetujui penerbitan 78,125 juta saham baru ke PT Futura Living Investama di Rp100 per saham, saham baru terbit 11 Januari 2027 dan tercatat 12 Januari 2027 tanpa mengubah pengendali.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T19:26:33",
@@ -60355,24 +60637,27 @@ var ARTICLES = [
    "FLMC",
    "PMTHMETD",
    "RUPSLB",
-   "Anggaran Dasar"
+   "Dilusi Saham"
   ],
   "body": [
-   "PT Falmaco Nonwoven Industri Tbk (FLMC) menerbitkan dokumen koreksi atas keterbukaan informasi rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD). Dokumen ini menambahkan satu agenda baru ke RUPSLB yang sudah dijadwalkan Senin, 28 Desember 2026, yaitu persetujuan perubahan Anggaran Dasar Perseroan yang diperlukan untuk mencatatkan tambahan modal dari penerbitan saham baru. Dokumen ini juga menegaskan bahwa Theresia Indra Wirawan, Presiden Komisaris FLMC, berstatus Pengendali Perseroan dengan kepemilikan 308.477.875 saham atau 39,48 persen per 30 November 2026.",
-   "Rencana intinya tidak berubah: FLMC akan menerbitkan 78.125.000 saham baru bernilai nominal Rp80 per saham, seluruhnya diserap PT Futura Living Investama (FLI) dengan harga pelaksanaan Rp100 per saham. Perseroan berhak melewati mekanisme hak memesan efek terlebih dahulu karena memenuhi syarat POJK No. 14/2019, yaitu memiliki modal kerja bersih negatif dan liabilitas di atas 80 persen dari aset.",
-   "Per 30 Juni 2026, total aset FLMC tercatat Rp37,14 miliar berbanding liabilitas Rp39,73 miliar, atau rasio liabilitas terhadap aset 106,98 persen, sehingga ekuitas Perseroan negatif Rp2,59 miliar. Kondisi inilah yang membuat Bursa Efek Indonesia memasukkan saham FLMC ke Papan Pemantauan Khusus sejak 7 Oktober 2026, dan menjadi dasar Perseroan mengajukan PMTHMETD untuk memperbaiki posisi keuangannya.",
-   "KJPP Areyanti, Zainab dan Rekan menilai 100 persen ekuitas FLMC senilai Rp57,31 miliar atau setara Rp73 per saham dalam laporan bertanggal 9 Desember 2026, sehingga harga pelaksanaan Rp100 per saham untuk FLI berada sekitar 37 persen di atas nilai wajar tersebut. Jika seluruh saham baru terbit, jumlah saham beredar FLMC bertambah dari 781,25 juta menjadi 859,375 juta lembar, mendilusi kepemilikan pemegang saham lama sekitar 9,09 persen.",
+   "RUPSLB PT Falmaco Nonwoven Industri Tbk (FLMC) pada 28 Desember 2026 resmi menyetujui rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) sebanyak 78.125.000 saham baru di harga Rp100 per saham, seluruhnya diserap PT Futura Living Investama (FLI). Total dana yang akan masuk ke Perseroan sekitar Rp7,81 miliar. Perseroan menjadwalkan penerbitan saham baru pada 11 Januari 2027 dan pencatatannya di Bursa Efek Indonesia pada 12 Januari 2027.",
+   "Perseroan menegaskan pelaksanaan PMTHMETD ini tidak mengubah status pengendali. Theresia Indra Wirawan, Presiden Komisaris FLMC, tetap menjadi pengendali Perseroan. Pemegang saham lama di luar FLI akan mengalami dilusi kepemilikan sebesar 9,09 persen begitu seluruh saham baru diterbitkan, karena jumlah saham beredar FLMC bertambah dari 781,25 juta menjadi 859,375 juta lembar. Seluruh dana bersih hasil PMTHMETD akan dipakai sebagai modal kerja untuk mendukung pemulihan usaha, penguatan likuiditas, dan perbaikan posisi keuangan Perseroan.",
+   "PMTHMETD ini merupakan langkah perbaikan posisi keuangan setelah saham FLMC dimasukkan Bursa Efek Indonesia ke Papan Pemantauan Khusus sejak 7 Oktober 2026, menyusul ekuitas Perseroan yang negatif Rp2,59 miliar per 30 Juni 2026 akibat liabilitas yang mencapai 106,98 persen dari total aset Rp37,14 miliar. KJPP Areyanti, Zainab dan Rekan menilai 100 persen ekuitas FLMC senilai Rp57,31 miliar atau setara Rp73 per saham, sehingga harga pelaksanaan Rp100 per saham untuk FLI berada sekitar 37 persen di atas nilai wajar tersebut.",
    "Susunan pemegang saham FLMC per 30 November 2026 adalah Theresia Indra Wirawan 39,48 persen, Hans Saputra 7,88 persen, Rosalina Indra Wirawati 5,10 persen, Falmaco Pte Ltd 2,89 persen, dan publik di bawah 5 persen sebesar 44,65 persen. Di luar rencana ini, Perseroan, Rosalina Indra Wirawati, dan Theresia Indra Wirawan masih berstatus tergugat dalam perkara perdata Nomor 1418/Pdt.G/2025/PN.Jkt.Sel di Pengadilan Negeri Jakarta Selatan yang diajukan Michael Rusli terkait perjanjian jual beli 655 juta saham senilai Rp25,5 miliar, dan hingga kini belum ada putusan."
   ],
   "fotoAdegan": "Workers monitoring rolls of nonwoven fabric on an industrial production line inside a small Indonesian textile factory",
-  "takeaway": "Rangkaian ini tetap condong positif karena angka inti yang menguntungkan pemegang saham lama tidak berubah: harga pelaksanaan Rp100 per saham masih sekitar 37 persen di atas nilai wajar Rp73 hasil penilai independen, sementara tambahan agenda perubahan Anggaran Dasar hanyalah langkah administratif untuk mencatatkan modal baru, bukan perubahan rencana. Yang tersentuh adalah ekuitas, yaitu selisih aset dan utang Perseroan yang per 30 Juni 2026 masih negatif Rp2,59 miliar sehingga suntikan dana ini tetap dibutuhkan, serta jumlah saham beredar yang akan naik 9,09 persen sehingga porsi kepemilikan pemegang saham lama otomatis mengecil meski tidak dirugikan dari sisi nilai. Dokumen ini juga memastikan Theresia Indra Wirawan tetap memegang kendali Perseroan dengan 39,48 persen saham, jauh di atas ambang 25 persen yang menjadi syarat status Pengendali, sehingga perubahan struktur modal ini tidak mengubah peta kekuasaan di FLMC. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 28 Desember 2026 yang akan memutuskan dua agenda sekaligus, PMTHMETD dan perubahan Anggaran Dasar, serta kelanjutan gugatan perdata di Pengadilan Negeri Jakarta Selatan yang masih berjalan.",
+  "takeaway": "Perkembangan ini tetap condong positif bagi FLMC karena RUPSLB resmi menyetujui penerbitan saham baru di harga Rp100 per saham, masih sekitar 37 persen di atas nilai wajar Rp73 hasil penilai independen, dan dana yang masuk akan langsung dipakai sebagai modal kerja untuk memperbaiki posisi keuangan Perseroan. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang per Juni 2026 masih minus Rp2,59 miliar sehingga suntikan dana segar ini memang dibutuhkan untuk menutup kekurangan modal, serta jumlah saham beredar yang bertambah 78,125 juta lembar menjadi 859,375 juta lembar sehingga kepemilikan pemegang saham lama otomatis mengecil 9,09 persen. Status pengendali tidak berubah, Theresia Indra Wirawan tetap memegang kendali Perseroan, sehingga tidak ada pergeseran kekuasaan akibat transaksi ini. Yang perlu dipantau berikutnya adalah realisasi penerbitan saham baru yang dijadwalkan 11 Januari 2027 dan pencatatannya di bursa sehari setelahnya, 12 Januari 2027, sebagai konfirmasi bahwa dana benar-benar masuk ke Perseroan.",
   "sentimen": "positif",
   "peristiwa": "right-issue",
   "judulIdx": "Rencana Perseroan untuk melakukan Penambahan Modal Perseroan Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) serta persetujuan atas perubahan Anggaran Dasar Perseroan sehubungan dengan pe",
   "jadwal": [
    {
-    "tanggal": "2026-12-28",
-    "acara": "RUPSLB: persetujuan PMTHMETD dan perubahan Anggaran Dasar FLMC"
+    "tanggal": "2027-01-11",
+    "acara": "Distribusi atau penerbitan saham baru PMTHMETD FLMC"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pencatatan saham baru FLMC di Bursa Efek Indonesia"
    }
   ],
   "pembaruan": [
@@ -60381,9 +60666,15 @@ var ARTICLES = [
     "ringkas": "Dokumen koreksi menambah agenda perubahan Anggaran Dasar di RUPSLB dan memastikan status pengendali Theresia Indra Wirawan.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FLMC_E019_c65e8a3f-dd96-4de9-9cef-d90f3354b442-20261222202514.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Rencana Perseroan untuk melakukan Penambahan Modal Perseroan Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) serta persetujuan atas perubahan Anggaran Dasar Perseroan"
+   },
+   {
+    "tanggal": "2026-12-30T20:16:18",
+    "ringkas": "RUPSLB FLMC menyetujui PMTHMETD, saham baru terbit 11 Januari 2027 dan tercatat 12 Januari 2027 ke PT Futura Living Investama.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_FLMC_E008_abe7171c-f409-41f7-ac76-324ddac722a9-20261230201620.pdf",
+    "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD"
    }
   ],
-  "diperbarui": "2026-12-22T20:25:12"
+  "diperbarui": "2026-12-30T20:16:18"
  },
  {
   "slug": "rupslb-flmc-28-desember-jadwal-dps-3-desember-panggilan-4-desember",

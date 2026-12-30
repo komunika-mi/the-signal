@@ -5,6 +5,150 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-toba-jaminan-plta-wado-us-8-82-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TOBA: [Jaminan] PLTA Wado US$8,82 Juta",
+  "deck": "TOBA menjamin fasilitas US$8,82 juta lewat Bank Mandiri agar anak usahanya, TNSE, bisa penuhi syarat jaminan pelaksanaan PLTA Wado 50 MW ke PLN.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "PLTA Wado",
+   "PLN"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TOBA_E019_d2277ac9-f494-4f38-ad5c-73e6f971f6ca-20261230235829.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "brrc-jawab-bursa-kas-anjlok-99-jadi-rp70-54-juta",
+  "category": "Aksi Korporasi",
+  "title": "BRRC Jawab Bursa: [Kas] Anjlok 99% jadi Rp70,54 Juta",
+  "deck": "BRRC mengakui kas tinggal Rp70,54 juta dan piutang Rp8,04 miliar dari mitra yang diduga berelasi macet sebulan, menjawab permintaan penjelasan lanjutan BEI.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BRRC",
+   "likuiditas",
+   "pihak berelasi",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BRRC_E023A_d2fddf46-8ef7-4bcf-836f-7683aced516f-20261230234708.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-toba-pinjaman-ke-ekb-capai-us-23-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TOBA: [Pinjaman] ke EKB Capai US$23 Juta",
+  "deck": "TOBA memperpanjang jatuh tempo pinjaman ke EKB hingga paling lambat 2035 dan menambah dua fasilitas baru US$6,5 juta untuk menopang kas dan modal kerja EKB.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "pinjaman",
+   "kendaraan listrik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TOBA_E019_fb11368b-9357-4c04-a591-a151e5e966b8-20261230234627.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-ppro-lepas-hotel-bandung-rp133-miliar-ke-hin",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi PPRO: [Lepas] Hotel Bandung Rp133 Miliar ke HIN",
+  "deck": "PPRO mengalihkan aset Prime Park Hotel Bandung senilai Rp133,01 miliar ke HIN melalui skema inbreng saham, yang kemudian dibeli tunai oleh InJourney paling lambat 31 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPRO",
+   "transaksi afiliasi",
+   "konsolidasi hotel BUMN",
+   "Prime Park Hotel Bandung"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PPRO_E025A_e651603c-ccec-40e7-839a-34aa1afb580e-20261230231758.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-soho-sip-dan-ppg-setor-rp525-94-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim SOHO: SIP dan PPG [Setor] Rp525,94 Miliar",
+  "deck": "Dua anak usaha SOHO, PT Soho Industri Pharmasi dan PT Parit Padang Global, membagikan dividen interim tahun buku 2026 senilai total Rp525,94 miliar ke perseroan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOHO",
+   "dividen interim",
+   "Soho Industri Pharmasi",
+   "Parit Padang Global"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SOHO_E019_372bca64-6593-46f8-b078-61f76515904e-20261230231751.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-adhi-restrukturisasi-utang-bank-dan-obligasi-capai-100",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi ADHI: [Restrukturisasi] Utang Bank dan Obligasi Capai 100%",
+  "deck": "ADHI laporkan dua langkah pemulihan suspensi rampung: restrukturisasi utang bank efektif sejak 23 Oktober, utang obligasi disepakati 29 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ADHI_E019_c7ca9061-7592-48e1-9d73-6cf24609714f-20261230231557.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cani-lapor-pemulihan-suspensi-konversi-utang-us-26-4-juta",
+  "category": "Aksi Korporasi",
+  "title": "CANI Lapor Pemulihan Suspensi: [Konversi Utang] US$26,4 Juta",
+  "deck": "CANI lapor progres pemulihan suspensi ke BEI: utang afiliasi US$26,4 juta dikonversi jadi ekuitas, revaluasi armada rampung, ekuitas masih minus US$7,77 juta.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CANI",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CANI_E019_9b56e5f8-08b3-4cab-9520-47b8c247487e-20261230224849.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ubo-bike-30-desember-sendi-jadi-pemilik-manfaat-bersama",
+  "category": "Aksi Korporasi",
+  "title": "UBO BIKE 30 Desember: [Sendi] Jadi Pemilik Manfaat Bersama",
+  "deck": "Pengendali BIKE, PT Penajam Makmur Jaya, menambah satu pemilik manfaat akhir sehingga kini dikendalikan bersama oleh dua orang, efektif 30 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIKE",
+   "UBO",
+   "pemegang saham pengendali",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BIKE_E019_f78f910f-2057-4841-9acf-ffd3b72a0614-20261230224734.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wika-divestasi-saham-hipro-49-rp1-2-triliun-ke-hin",
+  "category": "Aksi Korporasi",
+  "title": "WIKA [Divestasi] Saham HIPRO 49% Rp1,2 Triliun ke HIN",
+  "deck": "WIKA melepas seluruh 49% saham anak usahanya di PT Hotel Indonesia Properti kepada PT Hotel Indonesia Natour senilai Rp1,2 triliun tunai, lunas pada 28 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "restrukturisasi",
+   "divestasi",
+   "HIPRO"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WIKA_E025B_14dc2887-49fe-4958-a911-2a00a6181823-20261230223830.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "investasi-rp100-triliun-dikejar-di-kek-gresik-sampai-2029",
   "category": "Industri",
   "title": "Investasi [Rp100 Triliun] Dikejar di KEK Gresik Sampai 2029",
@@ -19,6 +163,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7330/menko-airlangga-dorong-realisasi-investasi-rp100-triliun-di-kek-gresik-hingga-2029-percepat-tindak-lanjut-komitmen-investasi-shenzhen",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "wika-divestasi-saham-spi-rp207-miliar-ke-hin-restrukturisasi",
+  "category": "Aksi Korporasi",
+  "title": "WIKA [Divestasi] Saham SPI Rp207 Miliar ke HIN, Restrukturisasi",
+  "deck": "WIKA melepas 99,9% saham anak usahanya di PT Senggigi Pratama Indonesia (SPI) senilai Rp207,14 miliar kepada PT Hotel Indonesia Natour, bagian dari program asset recycling yang disetujui sejak 2023.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "restrukturisasi",
+   "divestasi",
+   "BUMN"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WIKA_E025B_0436b17f-3aaa-4fc7-ae69-a67a143fabe6-20261230223627.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
@@ -211,6 +371,38 @@ var ARTICLES = [
    "Buana Karya Sugiartha"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_341b2f7b-db7d-44ab-8a00-44f5f93b16a3-20261230204217.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dfam-modal-disetor-dafam-mambo-naik-ke-rp127-89-m-suntikan-kas",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Modal Disetor Dafam Mambo Naik ke Rp127,89 M [Suntikan Kas]",
+  "deck": "DFAM menaikkan modal disetor anak usahanya, Dafam Mambo International, dari Rp96 miliar menjadi Rp127,89 miliar lewat akta notaris 28 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "Dafam Property",
+   "modal disetor",
+   "entitas anak"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_544ef141-4ed7-439b-8b6c-34e019679656-20261230204121.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dfam-terima-dividen-rp9-3-m-dari-dmb-modal-disetor-susut-98",
+  "category": "Aksi Korporasi",
+  "title": "DFAM Terima Dividen Rp9,3 M dari DMB, [Modal] Disetor Susut 98%",
+  "deck": "Anak usaha Dafam Maju Bersama membagikan dividen Rp9,4 miliar, Rp9,306 miliar mengalir ke DFAM, sembari modal disetornya dipangkas dari Rp19,5 miliar jadi Rp300 juta.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "dividen",
+   "modal disetor",
+   "Dafam Maju Bersama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_7823ca61-7322-485d-bf33-f6dab9cfc7a2-20261230203925.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6309,207 +6501,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484611-berkembangnya-industri-baterai-nasional-buka-peluang-elektrifikasi-kapal-nelayan"
- },
- {
-  "slug": "bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton",
-  "category": "BUMN",
-  "title": "BULOG Sidak Pasar Bogor, Pastikan Stok Beras [4,1 Juta Ton]",
-  "deck": "BULOG sidak Pasar Kebun Kembang di Bogor jelang Nataru, pastikan stok 4,1 juta ton beras dan gandakan distribusi ke Jabodetabek jadi dua kali sepekan.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton.jpg",
-  "imageV": "mxug38l9",
-  "tags": [
-   "BULOG",
-   "Pangan",
-   "Nataru",
-   "Harga Pangan"
-  ],
-  "kreditFoto": "Perum BULOG",
-  "sourceUrl": "https://www.bulog.co.id/2026/12/19/sidak-ke-pasar-bogor-naik-krl-dirut-bulog-pastikan-pangan-stabil-jelang-nataru/",
-  "sourceLabel": "Perum BULOG"
- },
- {
-  "slug": "g20-sepakati-doral-declaration-ri-tegaskan-target-tutup-1-000-bumn",
-  "category": "Global",
-  "title": "G20 Sepakati Doral Declaration, RI Tegaskan Target Tutup [1.000] BUMN",
-  "deck": "Pemimpin G20 di Miami sepakati Doral Declaration soal pertumbuhan ekonomi, energi, dan inovasi, sementara Presiden Prabowo Subianto memaparkan target penutupan 1.000 BUMN hingga Agustus 2027.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
-  "tags": [
-   "G20",
-   "Doral Declaration",
-   "BUMN",
-   "Deregulasi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7314/ktt-g20-miami-2026-hasilkan-doral-declaration-dorong-pertumbuhan-ekonomi-ketahanan-energi-dan-inovasi",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",
-  "category": "Global",
-  "title": "RI Rampungkan Kesepakatan Dagang dengan AS dan [Uni Eropa]",
-  "deck": "Indonesia menandatangani amendemen perjanjian dagang dengan AS dan mendapat persetujuan Parlemen Eropa untuk IEU-CEPA dan IEU-IPA, membuka tarif 0 persen bagi 90,4 persen produk ekspor ke Uni Eropa mulai 2027.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "tarif AS",
-   "Uni Eropa",
-   "ekspor"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7313/amankan-dua-kesepakatan-strategis-dengan-as-dan-uni-eropa-indonesia-perluas-akses-pasar-dan-perkuat-daya-saing-ekonomi",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "bri-imbau-waspada-akun-palsu-di-media-sosial",
-  "category": "Perbankan",
-  "title": "BRI Imbau Waspada Akun [Palsu] di Media Sosial",
-  "deck": "BRI mengingatkan nasabah agar tidak mudah percaya akun medsos yang mencatut nama BRImo Festival, layanan bantuan nasabah, dan KUR untuk menipu korban.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/bri-imbau-waspada-akun-palsu-di-media-sosial.jpg",
-  "imageV": "mxu7a1qs",
-  "tags": [
-   "BRI",
-   "penipuan digital",
-   "media sosial",
-   "KUR"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484545-bri-imbau-masyarakat-waspadai-akun-palsu-dan-penipuan-di-media-sosial"
- },
- {
-  "slug": "syarat-free-float-saham-naik-jadi-15-persen",
-  "category": "Pasar Modal",
-  "title": "Syarat Free Float Saham Naik Jadi [15] Persen",
-  "deck": "Pemerintah menaikkan ketentuan free float emiten dari 7,5 persen menjadi 15 persen sebagai bagian reformasi pasar modal, sembari menyiapkan program baru untuk kelompok kelas menengah pada 2027.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/seminar-investasi.jpg",
-  "tags": [
-   "pasar modal",
-   "free float",
-   "investasi",
-   "kelas menengah"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7312/pemerintah-perkuat-investasi-reformasi-pasar-modal-dan-perlindungan-kelas-menengah-menuju-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pendapatan-vktr-naik-49-jadi-rp1-06-triliun-di-9m26",
-  "category": "Bisnis",
-  "title": "Pendapatan VKTR [Naik] 49% Jadi Rp1,06 Triliun di 9M26",
-  "deck": "VKTR bukukan pendapatan Rp1,06 triliun pada 9M26, naik 49 persen dibanding tahun lalu, ditopang penjualan EV dan manufaktur komponen.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/pendapatan-vktr-naik-49-jadi-rp1-06-triliun-di-9m26.jpg",
-  "imageV": "mxtzpm4s",
-  "tags": [
-   "VKTR",
-   "kendaraan listrik",
-   "laporan keuangan",
-   "manufaktur otomotif"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484515-kontribusi-kendaraan-listrik-meningkat-vktr-bukukan-pendapatan-rp106-triliun-pada-9m26"
- },
- {
-  "slug": "harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Turun] Rp15.000 Jadi Rp2.458.000/Gram",
-  "deck": "Harga emas Antam turun Rp15.000 jadi Rp2.458.000 per gram akhir pekan ini, sementara harga buyback turun lebih dalam Rp18.000 menjadi Rp2.187.000 per gram.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram.jpg",
-  "imageV": "mxtubyf2",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "buyback emas",
-   "logam mulia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484496-turun-rp15000-di-akhir-pekan-harga-emas-antam-hari-ini-19-desember-2026-jadi-rp2458000-per-gram"
- },
- {
-  "slug": "pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru",
-  "category": "Energi",
-  "title": "Pemerintah Pastikan Harga BBM dan LPG [Tidak Naik] Saat Nataru",
-  "deck": "Pemerintah menjamin harga BBM, LPG, dan tarif listrik tidak naik hingga 31 Desember 2026, seiring kesiapan stok dan infrastruktur energi menjelang libur Natal dan Tahun Baru.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru.jpg",
-  "imageV": "mxte723j",
-  "tags": [
-   "BBM",
-   "LPG",
-   "Energi Nataru",
-   "ESDM"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-bahlil-buka-posko-nataru-pemerintah-jamin-pasokan-energi-dan-stabilitas-harga",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "obmd-komisaris-utama-tambah-2-21-juta-saham-hak-suara-11-62",
-  "category": "Aksi Korporasi",
-  "title": "OBMD: Komisaris Utama [Tambah] 2,21 Juta Saham, Hak Suara 11,62%",
-  "deck": "Mohamad As'ad, Komisaris Utama sekaligus pengendali OBMD, menambah 2,21 juta saham pada 15-16 Desember 2026, hak suaranya naik dari 11,34% jadi 11,62%.",
-  "date": "19 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OBMD",
-   "kepemilikan saham",
-   "komisaris utama",
-   "pemegang saham pengendali"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261219_OBMD_E012_888e8b0a-e833-4a98-a6d1-5417df8a95b9-20261219000022.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pertamina-trans-kontinental-raih-gelar-esg-laut-2026",
-  "category": "Energi",
-  "title": "Pertamina Trans Kontinental Raih Gelar ESG [Laut] 2026",
-  "deck": "Pertamina Trans Kontinental meraih lima penghargaan di ESG Initiative Awards 2026, termasuk gelar utama atas program energi baru terbarukan dan dekarbonisasi di armada kapalnya.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/pertamina-trans-kontinental-raih-gelar-esg-laut-2026.jpg",
-  "imageV": "mxt7wifq",
-  "tags": [
-   "ESG",
-   "Pertamina",
-   "maritim",
-   "dekarbonisasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484470-bukti-nyata-transisi-energi-ptk-sabet-gelar-esg-initiative-of-the-year"
- },
- {
-  "slug": "primacom-pakai-teknologi-laser-untuk-perluas-jaringan",
-  "category": "Teknologi",
-  "title": "Primacom Pakai Teknologi [Laser] untuk Perluas Jaringan",
-  "deck": "Primacom Interbuana gandeng Transcelestial dari Singapura, menghadirkan komunikasi laser sebagai pelengkap fiber optik di kawasan padat.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/primacom-pakai-teknologi-laser-untuk-perluas-jaringan.jpg",
-  "imageV": "mxt7witt",
-  "tags": [
-   "komunikasi laser",
-   "fiber optik",
-   "Primacom",
-   "Transcelestial"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484465-teknologi-komunikasi-laser-jadi-solusi-kendala-pembangunan-fiber-optik"
- },
- {
-  "slug": "ieu-cepa-diratifikasi-cuma-enam-pekan-rekor-tercepat-di-ue",
-  "category": "Global",
-  "title": "IEU-CEPA Diratifikasi Cuma Enam Pekan, [Rekor] Tercepat di UE",
-  "deck": "Parlemen Eropa mengesahkan IEU-CEPA dan perjanjian perlindungan investasi hanya enam pekan setelah diteken, rekor ratifikasi dagang tercepat UE dalam sedekade terakhir.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/ieu-cepa-diratifikasi-cuma-enam-pekan-rekor-tercepat-di-ue.jpg",
-  "imageV": "mxt7wj87",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "Airlangga Hartarto",
-   "perdagangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484461-ratifikasi-ieu-cepa-tembus-enam-pekan-cetak-rekor-tercepat-di-eropa"
  }
 ];

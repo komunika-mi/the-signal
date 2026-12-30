@@ -3,6 +3,304 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-toba-jaminan-plta-wado-us-8-82-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TOBA: [Jaminan] PLTA Wado US$8,82 Juta",
+  "deck": "TOBA menjamin fasilitas US$8,82 juta lewat Bank Mandiri agar anak usahanya, TNSE, bisa penuhi syarat jaminan pelaksanaan PLTA Wado 50 MW ke PLN.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T23:58:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TOBA_E019_d2277ac9-f494-4f38-ad5c-73e6f971f6ca-20261230235829.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOBA",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "PLTA Wado",
+   "PLN"
+  ],
+  "body": [
+   "PT TBS Energi Utama Tbk (TOBA) mengumumkan transaksi afiliasi berupa Perjanjian Pemanfaatan fasilitas non-cash loan dari PT Bank Mandiri (Persero) Tbk kepada PT Tirta Nusantara Sumedang Energi (TNSE), perusahaan yang dikendalikan TOBA dengan kepemilikan efektif sekitar 29,25 persen. Perjanjian pemanfaatan dan perjanjian fasilitas pendanaan ini diteken 28 Desember 2026, memungkinkan TNSE memakai fasilitas bank garansi milik TOBA untuk menerbitkan tiga jaminan pelaksanaan kepada PT PLN (Persero) dengan nilai masing-masing US$4.410.581,50, US$2.205.290,75, dan US$2.205.290,75, atau total US$8.821.163. Jaminan ini disyaratkan dalam perjanjian jual beli listrik PLTA Wado berkapasitas 50 megawatt di Kabupaten Sumedang, Jawa Barat, yang diteken TNSE dan PLN pada 23 Desember 2026, sebagai salah satu syarat agar kontrak jual beli listrik itu berlaku efektif.",
+   "Kalau TNSE tidak sanggup memenuhi kewajibannya ke Bank Mandiri, TOBA yang akan menanggung pembayaran itu, dan jumlah yang dibayarkan otomatis berubah menjadi pinjaman TNSE kepada TOBA. Pinjaman ini berbunga 6,17 persen per tahun, dengan cicilan bunga baru mulai dibayar triwulanan setelah empat tahun sejak dana ditarik, dan seluruh pinjaman wajib lunas paling lambat tujuh tahun sejak tanggal penarikan. Seluruh biaya penerbitan, provisi, dan administrasi jaminan ditanggung TNSE, bukan TOBA.",
+   "Nilai transaksi maksimal setara 4,67 persen dari ekuitas konsolidasian TOBA yang tercatat US$188.920.467, sehingga tidak masuk kategori transaksi material yang membutuhkan persetujuan pemegang saham. KJPP Patuh Ansori Rahman dan Rekan selaku penilai independen menyimpulkan transaksi ini wajar dan tidak mengandung benturan kepentingan."
+  ],
+  "fotoAdegan": "Workers inspecting pipework at a small hydroelectric dam construction site beside a forested river in West Java, overcast morning light",
+  "takeaway": "Laporan ini condong positif bagi TOBA karena menunjukkan proyek PLTA Wado 50 megawatt milik perusahaan terkendalinya sudah masuk tahap kontrak jual beli listrik dengan PLN, sementara jaminan yang diberikan TOBA nilainya kecil dibanding modalnya sendiri dan sudah dinyatakan wajar oleh penilai independen. Yang tersentuh di sini adalah ekuitas, yaitu modal bersih yang jadi penyangga perusahaan dari kerugian: nilai jaminan US$8,82 juta ini setara 4,67 persen dari ekuitas konsolidasian TOBA, dan kalau TNSE sampai gagal bayar ke Bank Mandiri, jumlah itu otomatis berubah jadi utang baru TNSE kepada TOBA berbunga 6,17 persen per tahun. Yang perlu dipantau selanjutnya adalah apakah TNSE benar-benar menarik jaminan ini untuk diserahkan ke PLN dan apakah pembangunan PLTA Wado berjalan sesuai rencana menuju efektifnya kontrak jual beli listrik itu, karena dari situ kontribusi proyek ini ke TOBA akan mulai terlihat nyata.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material Lainnya"
+ },
+ {
+  "slug": "brrc-jawab-bursa-kas-anjlok-99-jadi-rp70-54-juta",
+  "category": "Aksi Korporasi",
+  "title": "BRRC Jawab Bursa: [Kas] Anjlok 99% jadi Rp70,54 Juta",
+  "deck": "BRRC mengakui kas tinggal Rp70,54 juta dan piutang Rp8,04 miliar dari mitra yang diduga berelasi macet sebulan, menjawab permintaan penjelasan lanjutan BEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T23:47:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BRRC_E023A_d2fddf46-8ef7-4bcf-836f-7683aced516f-20261230234708.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BRRC",
+  "tags": [
+   "BRRC",
+   "likuiditas",
+   "pihak berelasi",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Raja Roti Cemerlang Tbk (BRRC) menyampaikan jawaban atas surat permintaan penjelasan lanjutan dari Bursa Efek Indonesia (BEI) tertanggal 23 Desember 2026. Dalam surat yang ditandatangani Direktur sekaligus Sekretaris Perusahaan Nurjihan Khairunisa itu, Perseroan mengakui kondisi likuiditas yang berat: kas dan setara kas per akhir September 2026 tinggal Rp70,54 juta, anjlok 99,1 persen dari Rp7,90 miliar pada akhir 2025. Utang usaha yang telah lewat jatuh tempo mencapai Rp20,66 miliar, termasuk Rp5,42 miliar yang menunggak lebih dari 90 hari, dengan pemasok utama PT Wilmar Cahaya Indonesia senilai Rp8,10 miliar dan PT Pundi Kencana senilai Rp6,70 miliar di antaranya. Perseroan mengaku sudah menjadwalkan ulang pembayaran ke dua pemasok itu dan berjanji melunasi utang Pajak Penghasilan Pasal 29 tahun 2025 senilai Rp591,42 juta paling lambat 30 Desember 2026.",
+   "BEI juga mempertanyakan hubungan Perseroan dengan dua mitra dagang terbesarnya, CV Golden Food Lestari (GFL) dan CV Bumbu Asik Nusantara (BAN), yang menurut data Ditjen AHU memiliki pemilik manfaat yang sama yakni Samsul Maarif, dengan BAN juga dimiliki bersama Tannia Mega Fernanda, mantan pegawai Perseroan di bagian Product Development yang mengundurkan diri akhir 2024. GFL tercatat sebagai pembeli terbesar dengan transaksi Rp32,36 miliar atau 40 persen dari total penjualan Januari-September 2026 dan menyumbang 85 persen piutang usaha bruto Perseroan senilai Rp26,19 miliar, sementara BAN adalah pemasok dengan pembelian Rp14,06 miliar atau 18 persen dari beban pokok penjualan. Perseroan menegaskan tidak ada hubungan afiliasi atau kekeluargaan dan transaksi dilakukan secara wajar, namun mengakui piutang dari GFL senilai Rp8,04 miliar tidak bergerak selama sebulan penuh dari 10 November sampai 9 Desember 2026, dan baru akan jatuh tempo pada 31 Maret 2027 tanpa jaminan apa pun.",
+   "Perseroan juga mengonfirmasi lima kesalahan dalam laporan keuangan interim per 30 September 2026, antara lain modal dasar yang salah ditulis sebagai 60 miliar saham padahal seharusnya Rp60 miliar atau 2,4 miliar saham, serta saldo cadangan umum yang tercatat Rp1,00 miliar padahal seharusnya Rp1,20 miliar. Koreksi yang dijanjikan rampung awal Desember 2026 itu belum juga disampaikan sampai saat ini. Di sisi tata kelola, Direktur Dicky Chandra Hermawan yang sebelumnya membawahi fungsi keuangan telah diberhentikan lewat RUPS Luar Biasa 19 Juni 2026 dan digantikan Nurjihan Khairunisa, sementara pengunduran diri Komisaris Independen sekaligus Ketua Komite Audit Leo Herlambang pada 24 November 2026 membuat komposisi Dewan Komisaris dan Komite Audit Perseroan tidak lagi memenuhi ketentuan POJK Nomor 33/POJK.04/2014 dan POJK Nomor 55/POJK.04/2015."
+  ],
+  "fotoAdegan": "A bakery warehouse with stacked flour sacks and idle conveyor belts, one worker checking machinery under dim industrial lights",
+  "takeaway": "Laporan ini condong negatif bagi Raja Roti Cemerlang karena mengonfirmasi krisis likuiditas yang parah berbarengan dengan sorotan Bursa atas transaksi dengan pihak yang diduga berelasi, sementara koreksi laporan keuangan yang dijanjikan sejak awal Desember belum juga disampaikan. Yang tersentuh adalah posisi kas, yang anjlok 99,1 persen menjadi hanya Rp70,54 juta, serta arus kas dari piutang usaha yang macet karena pelanggan terbesarnya menunggak pembayaran selama sebulan penuh; pelaku pasar memperhatikan pos ini karena kas yang nyaris habis membuat perusahaan rentan gagal membayar utang jatuh tempo ke pemasok dan bank, meskipun labanya di atas kertas masih positif antara lain berkat laba penjualan aset tetap yang nilainya melebihi laba usaha inti. Yang perlu dipantau berikutnya adalah tenggat pelunasan utang pajak PPh Pasal 29 yang dijanjikan rampung 30 Desember 2026, batas akhir pelunasan piutang dari CV Golden Food Lestari pada 31 Maret 2027, serta apakah Perseroan akhirnya menyampaikan koreksi modal dasar dan cadangan umum dalam laporan keuangan interim yang sampai saat ini masih tertunda.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tenggat pelunasan utang PPh Pasal 29 tahun 2025 Rp591,42 juta"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Jatuh tempo baru piutang Rp8,04 miliar dari CV Golden Food Lestari"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-toba-pinjaman-ke-ekb-capai-us-23-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TOBA: [Pinjaman] ke EKB Capai US$23 Juta",
+  "deck": "TOBA memperpanjang jatuh tempo pinjaman ke EKB hingga paling lambat 2035 dan menambah dua fasilitas baru US$6,5 juta untuk menopang kas dan modal kerja EKB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T23:46:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TOBA_E019_fb11368b-9357-4c04-a591-a151e5e966b8-20261230234627.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOBA",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "pinjaman",
+   "kendaraan listrik"
+  ],
+  "body": [
+   "PT TBS Energi Utama Tbk (TOBA) melalui keterbukaan informasi tanggal 30 Desember 2026 mengumumkan amandemen pinjaman kepada PT Energi Kreasi Bersama (EKB), perusahaan patungan antara anak usaha TOBA, PT Karya Baru TBS (KBT), dengan PT Rekan Anak Bangsa, yang menjalankan bisnis ekosistem kendaraan listrik terintegrasi. Pada 29 Desember 2026, TOBA dan EKB menandatangani amandemen atas perjanjian fasilitas pinjaman yang semula diteken 27 Desember 2024 senilai hingga US$16,5 juta. Saldo terutang pinjaman ini per tanggal keterbukaan informasi tercatat US$13,7 juta. Amandemen tersebut mengubah tanggal jatuh tempo pembayaran, dari semula 36 bulan sejak tanggal efektif perjanjian, menjadi 31 Desember 2031 jika memungkinkan dengan mempertimbangkan arus kas EKB, atau paling lambat 31 Desember 2035. Pembayaran lebih awal pun tidak boleh dilakukan sebelum 1 Januari 2032.",
+   "Pada hari yang sama, KBT turut meneken dua perjanjian pinjaman baru kepada EKB. Pertama, Perjanjian Pinjaman Siaga senilai hingga setara US$5 juta yang bisa dipakai EKB untuk menjaga saldo kas minimum, belanja operasional dan modal kerja, hingga setoran jaminan sewa pembiayaan, dengan batas waktu penarikan sampai dua tahun sejak perjanjian diteken atau sampai EKB mencetak EBITDA positif dua kuartal berturut-turut, mana yang lebih lambat. Kedua, Perjanjian Pinjaman Talangan senilai hingga setara US$1,5 juta khusus untuk belanja operasional dan modal kerja, dengan batas waktu penarikan sampai 30 Juni 2027. Kedua fasilitas itu berbunga SOFR tiga bulan ditambah 3,75 persen per tahun, dengan batas maksimum 10,95 persen per tahun, dan jatuh tempo paling lambat 31 Desember 2035.",
+   "Total nilai keseluruhan transaksi pinjaman ini mencapai maksimum US$23 juta, di bawah ambang 20 persen dari nilai ekuitas TOBA sehingga tidak masuk kategori transaksi material menurut aturan OJK. Karena EKB adalah perusahaan terkendali TOBA, transaksi ini digolongkan transaksi afiliasi, dan Direksi menegaskan tidak ada benturan kepentingan. Kewajaran transaksi sudah dinilai oleh KJPP Kusnanto dan Rekan dalam laporan pendapat kewajaran bertanggal 29 Desember 2026."
+  ],
+  "fotoAdegan": "Workers assembling battery packs for electric vehicles inside an industrial workshop, bright overhead lighting, close-up on components",
+  "takeaway": "Laporan ini condong negatif bagi TOBA karena dua sinyalnya berjalan searah: jatuh tempo pinjaman lama ke EKB yang mestinya lunas sekitar 2027 kini mundur sampai 2031 atau 2035, dan perusahaan menambah pinjaman baru US$6,5 juta yang sebagian memang untuk menutup saldo kas minimum EKB, bukan untuk ekspansi. Ini menyentuh pos piutang dan arus kas Perseroan, karena dana yang seharusnya kembali ke kas TOBA lewat KBT kini tertahan lebih lama di perusahaan patungan yang tidak sepenuhnya dikendalikan TOBA sendiri. Meski begitu, nilainya relatif kecil, di bawah 20 persen ekuitas Perseroan, sehingga belum jadi ancaman besar bagi kondisi keuangan TOBA secara keseluruhan. Yang perlu dipantau adalah apakah EKB bisa mencetak EBITDA positif dua kuartal berturut-turut sebagai syarat habisnya masa penarikan Pinjaman Siaga, batas akhir penarikan Pinjaman Talangan pada 30 Juni 2027, dan apakah pelunasan pinjaman TBS benar bisa dilakukan pada target 31 Desember 2031 atau justru molor sampai batas akhir 31 Desember 2035.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material Lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Batas akhir penarikan Pinjaman Talangan KBT ke EKB"
+   },
+   {
+    "tanggal": "2031-12-31",
+    "acara": "Target pelunasan pinjaman TBS ke EKB jika arus kas memungkinkan"
+   },
+   {
+    "tanggal": "2032-01-01",
+    "acara": "Tanggal paling awal EKB boleh membayar lebih cepat"
+   },
+   {
+    "tanggal": "2035-12-31",
+    "acara": "Jatuh tempo akhir seluruh fasilitas pinjaman ke EKB"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-ppro-lepas-hotel-bandung-rp133-miliar-ke-hin",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi PPRO: [Lepas] Hotel Bandung Rp133 Miliar ke HIN",
+  "deck": "PPRO mengalihkan aset Prime Park Hotel Bandung senilai Rp133,01 miliar ke HIN melalui skema inbreng saham, yang kemudian dibeli tunai oleh InJourney paling lambat 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T23:17:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PPRO_E025A_e651603c-ccec-40e7-839a-34aa1afb580e-20261230231758.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRO",
+  "tags": [
+   "PPRO",
+   "transaksi afiliasi",
+   "konsolidasi hotel BUMN",
+   "Prime Park Hotel Bandung"
+  ],
+  "body": [
+   "PT PP Properti Tbk (PPRO) mengalihkan aset tanah dan bangunan Prime Park Hotel Bandung, berikut perlengkapan dan peralatan penunjang operasional hotel (FF&E), kepada PT Hotel Indonesia Natour (HIN) dengan nilai pengalihan Rp133.010.700.000. Transaksi dilakukan melalui skema penyertaan modal non-tunai atau inbreng: PPRO menerima 16.237 lembar saham Seri C HIN dengan harga Rp8.191.927,65 per lembar, setara Rp133.012.329.320,30. Selisih pembulatan sebesar Rp1.629.320,30 diselesaikan dengan tambahan setoran tunai dari PPRO ke HIN.",
+   "Seluruh saham Seri C HIN yang diterima PPRO itu selanjutnya dibeli tunai oleh PT Aviasi Pariwisata Indonesia (Persero) atau InJourney, dengan nilai yang sama, Rp133.012.329.320,30, melalui rekening escrow. Berdasarkan dokumen transaksi, pembelian ini wajib rampung paling lambat 31 Desember 2026. Pelaksanaannya masih bergantung pada sejumlah prasyarat, antara lain persetujuan kreditur atas pelepasan jaminan kepada PT Bank Tabungan Negara (Persero) Tbk.",
+   "Penilai independen KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai publik Danar Wihandoyo, menyatakan transaksi ini wajar. Nilai pengalihan hanya terpaut 1,37 persen dari nilai pasar aset hasil penilaian KJPP Tobing Panuturi dan Rekan sebesar Rp131,21 miliar, dan nilai transaksi setara 2,24 persen dari ekuitas PPRO per 30 Juni 2026 sebesar Rp5,94 triliun, sehingga tidak tergolong transaksi material. Dana hasil transaksi direncanakan untuk mempercepat pelunasan pokok utang ke Bank BTN sebesar Rp116,26 miliar pada Desember 2026."
+  ],
+  "fotoAdegan": "Exterior facade of a city hotel building in Bandung with a palm-lined driveway, taxis parked outside, overcast afternoon light",
+  "takeaway": "Laporan ini condong positif bagi PPRO, karena perusahaan melepas unit usaha hotel yang bukan bisnis inti dan selama ini berimbal hasil rendah, sembari mendapat dana segar untuk mencicil utang bank. Yang tersentuh adalah pos ekuitas dan utang: dalam hitungan proforma, rugi bersih PPRO tahun ini justru sedikit membesar karena ongkos transaksi yang sifatnya sekali jalan, tapi dana dari InJourney dipakai melunasi sebagian utang ke Bank BTN sehingga rasio utang terhadap modal sendiri, ukuran seberapa berat beban utang perusahaan, membaik dari 0,77 kali menjadi 0,75 kali. Pasar biasanya membaca penurunan beban utang semacam ini sebagai perbaikan kesehatan keuangan jangka panjang, bukan sekadar kabar sesaat. Yang perlu dipantau berikutnya adalah apakah InJourney benar merampungkan pembelian tunai saham HIN paling lambat 31 Desember 2026 sesuai tenggat di dokumen, serta pemenuhan syarat pelepasan jaminan utang ke Bank BTN yang masih jadi prasyarat penyelesaian transaksi.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir pembelian tunai saham Seri C HIN oleh InJourney"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-soho-sip-dan-ppg-setor-rp525-94-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim SOHO: SIP dan PPG [Setor] Rp525,94 Miliar",
+  "deck": "Dua anak usaha SOHO, PT Soho Industri Pharmasi dan PT Parit Padang Global, membagikan dividen interim tahun buku 2026 senilai total Rp525,94 miliar ke perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T23:17:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SOHO_E019_372bca64-6593-46f8-b078-61f76515904e-20261230231751.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOHO",
+  "tags": [
+   "SOHO",
+   "dividen interim",
+   "Soho Industri Pharmasi",
+   "Parit Padang Global"
+  ],
+  "body": [
+   "PT Soho Global Health Tbk (SOHO) melaporkan penerimaan dividen interim tahun buku 2026 dari dua entitas anak usahanya, PT Soho Industri Pharmasi (SIP) dan PT Parit Padang Global (PPG), dengan total yang masuk ke kas perseroan mencapai Rp525,94 miliar. Keputusan pembagian dividen di kedua anak usaha sama-sama diambil lewat keputusan sirkuler, yaitu persetujuan tertulis seluruh anggota Direksi dan Dewan Komisaris sebagai pengganti rapat fisik, yang keduanya diteken pada 30 Desember 2026.",
+   "Di SIP, Direksi dan Dewan Komisaris yang antara lain terdiri dari Presiden Direktur Harry Salam menyetujui dividen interim total Rp275 miliar untuk seluruh pemegang saham seri A dan seri B, setara Rp1 miliar per lembar saham. Karena SOHO menguasai 99,64 persen saham SIP secara langsung, bagian yang diterima SOHO dari pos ini sebesar Rp274 miliar.",
+   "Di PPG, Direksi dan Dewan Komisaris menyetujui dividen interim total Rp251,94 miliar (Rp251.940.000.000), atau Rp285.000 per lembar saham, untuk seluruh pemegang saham seri A dan seri B. SOHO memegang 99,9999 persen saham PPG, sehingga menerima Rp251.939.715.000 dari jumlah tersebut. Perseroan menegaskan penerimaan dividen dari kedua anak usaha ini tidak berdampak material terhadap operasional, aspek hukum, maupun kondisi keuangan konsolidasiannya."
+  ],
+  "fotoAdegan": "Workers in uniforms stacking boxed medicine pallets inside a large pharmaceutical warehouse, forklift nearby, fluorescent lighting",
+  "takeaway": "Laporan ini netral bagi kondisi keuangan SOHO secara konsolidasi, karena dividen dari anak usaha ke induk hanya memindahkan kas dari satu entitas dalam grup ke entitas lain, tanpa menambah laba atau aset baru bagi grup secara keseluruhan, seperti yang ditegaskan sendiri oleh perseroan. Yang berubah justru posisi kas di laporan keuangan SOHO sebagai entitas tunggal, karena lebih dari Rp525 miliar dana segar kini ada di rekening induk usaha, bukan lagi tertahan di anak usaha, dan dana semacam ini biasanya jadi sumber untuk membayar dividen ke pemegang saham publik atau melunasi utang. Dokumen ini tidak mencantumkan tanggal realisasi transfer kas ke rekening SOHO maupun rencana penggunaan dananya, jadi yang perlu dipantau berikutnya adalah apakah dana ini kemudian tercermin dalam kebijakan dividen atau belanja modal SOHO ke depan.",
+  "sentimen": "netral",
+  "peristiwa": "dividen",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material lainnya, yakni pendapatan berupa dividen interim dari anak perusahaan Perseroan"
+ },
+ {
+  "slug": "suspensi-adhi-restrukturisasi-utang-bank-dan-obligasi-capai-100",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi ADHI: [Restrukturisasi] Utang Bank dan Obligasi Capai 100%",
+  "deck": "ADHI laporkan dua langkah pemulihan suspensi rampung: restrukturisasi utang bank efektif sejak 23 Oktober, utang obligasi disepakati 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T23:15:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ADHI_E019_c7ca9061-7592-48e1-9d73-6cf24609714f-20261230231557.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "obligasi"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk (ADHI) melaporkan kepada Bursa Efek Indonesia bahwa dua langkah utama dalam rencana pemulihan penyebab suspensi sahamnya sudah rampung 100 persen per akhir Desember 2026. Restrukturisasi utang perbankan, yang ditargetkan selesai Oktober 2026, sudah disepakati melalui Perjanjian Master Restructuring Agreement (MRA) dengan para kreditur perbankan dan berlaku efektif sejak 23 Oktober 2026. Restrukturisasi utang Obligasi Berkelanjutan III Adhi Karya Tahap III Tahun 2022, yang ditargetkan rampung Desember 2026, juga tuntas setelah Perseroan menyepakati Perubahan Perjanjian Perwaliamanatan berdasarkan hasil Rapat Umum Pemegang Obligasi (RUPO) pada 29 Desember 2026.",
+   "Laporan bertanggal 30 Desember 2026 ini disampaikan dengan merujuk pada Peraturan Bursa Nomor I-N tentang Pembatalan Pencatatan dan Pencatatan Kembali, serta surat pengingat BEI Nomor S-16141/BEI.PLP/122026 soal kewajiban keterbukaan rencana pemulihan penyebab suspensi. Surat ditandatangani oleh Ki Syahgolang Permata selaku Direktur Keuangan dan Hukum ADHI. Pada bagian informasi lainnya dalam formulir laporan, Perseroan tidak mencantumkan keterangan tambahan.",
+   "Laporan ini menyusul sejumlah keterbukaan informasi ADHI dalam sepekan terakhir terkait kondisi keuangan Perseroan, termasuk pinjaman kepada ADCP senilai Rp723 miliar yang membuat rasio utang terhadap modal (DER) ADHI tercatat 730,42 persen, serta jaminan bank garansi senilai Rp1 triliun dari Danayasa Arthatama (DAM) untuk proyek-proyek baru Perseroan tanpa membebani biaya jasa."
+  ],
+  "fotoAdegan": "Construction workers assembling rebar at a large infrastructure project site, cranes in the background, late afternoon light",
+  "takeaway": "Laporan ini condong positif bagi ADHI, karena dua syarat utama pemulihan dinyatakan tuntas 100 persen: perjanjian restrukturisasi dengan kreditur perbankan sudah berjalan sejak 23 Oktober 2026, dan kesepakatan baru dengan pemegang obligasi tercapai pada 29 Desember 2026. Yang tersentuh di sini adalah beban utang dan arus kas perusahaan, sebab restrukturisasi biasanya berarti jadwal bayar utang diperpanjang atau syaratnya dilonggarkan sehingga tekanan kas jangka pendek berkurang, meski ini tidak mengubah fakta bahwa rasio utang ADHI terhadap modalnya masih tinggi seperti yang Perseroan sendiri akui dalam laporan sebelumnya. Yang perlu dipantau berikutnya adalah apakah Bursa Efek Indonesia menilai kedua langkah ini cukup untuk mulai proses pencabutan suspensi saham ADHI, karena dokumen ini sendiri belum menyebut tanggal pencabutan atau tahapan setelahnya.",
+  "sentimen": "positif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perkembangan Realisasi Rencana Pemulihan Kondisi atau Penyebab Suspensi PT ADHI KARYA (Persero) Tbk"
+ },
+ {
+  "slug": "cani-lapor-pemulihan-suspensi-konversi-utang-us-26-4-juta",
+  "category": "Aksi Korporasi",
+  "title": "CANI Lapor Pemulihan Suspensi: [Konversi Utang] US$26,4 Juta",
+  "deck": "CANI lapor progres pemulihan suspensi ke BEI: utang afiliasi US$26,4 juta dikonversi jadi ekuitas, revaluasi armada rampung, ekuitas masih minus US$7,77 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T22:48:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CANI_E019_9b56e5f8-08b3-4cab-9520-47b8c247487e-20261230224849.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CANI",
+  "tags": [
+   "CANI",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "BEI"
+  ],
+  "body": [
+   "PT Capitol Nusantara Indonesia Tbk. (CANI) menyampaikan laporan perkembangan realisasi rencana pemulihan kondisi penyebab suspensi sahamnya untuk periode Desember 2026. Laporan yang ditandatangani Corporate Secretary Riduwan Kosasih pada 30 Desember 2026 ini merupakan tanggapan atas surat PT Bursa Efek Indonesia Nomor S-16154/BEI.PLP/12-2026 tanggal 23 Desember 2026, yang meminta penjelasan soal kondisi keuangan, kinerja operasional, dan rencana restrukturisasi perusahaan.",
+   "Butir utama laporan ini adalah konversi utang. Perseroan telah menandatangani perjanjian dengan beberapa kreditor afiliasi untuk mengonversi kewajiban senilai total US$26.480.000 menjadi instrumen sekuritas perpetual, semacam surat utang tanpa jatuh tempo yang diperhitungkan sebagai modal. Progres butir ini tercatat 70 persen dengan target rampung 30 Juni 2027. Dengan konversi tersebut, ekuitas Perseroan akan naik sebesar US$26.480.000 menjadi minus US$7.767.201, artinya kewajiban memang berkurang signifikan meski modal perusahaan secara keseluruhan masih negatif.",
+   "Di sisi operasional, Perseroan tengah merampingkan jumlah armada kapal dengan menilai tiap kapal berdasarkan tingkat pemakaian, biaya operasional, kondisi fisik, dan prospek komersialnya, progres juga 70 persen dengan target yang sama 30 Juni 2027. Revaluasi aset armada sudah rampung 100 persen per 31 Desember 2026 dan disebut meningkatkan nilai aset serta mengurangi defisiensi modal. Upaya menjaga hubungan dengan pelanggan dan kolaborasi dengan perusahaan afiliasi tercatat progres 60 persen dan berjalan terus. Perseroan juga menyebut tengah mengkaji diversifikasi ke penyewaan kapal offshore marine, pasar luar negeri, dan percepatan penagihan piutang, sambil berkoordinasi dengan Otoritas Jasa Keuangan jika rencana itu akan dijalankan."
+  ],
+  "fotoAdegan": "Cargo ships anchored near a busy Indonesian port at dusk, tugboats moving between hulls, overcast sky",
+  "takeaway": "Laporan ini condong positif bagi CANI karena memperlihatkan langkah konkret mengurangi beban utang: kreditor afiliasi sepakat mengonversi kewajiban senilai US$26,4 juta menjadi instrumen yang diperhitungkan sebagai modal, bukan utang berbunga yang harus dibayar kembali. Pos yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total kewajiban perusahaan; kalau angka ini minus berarti utang lebih besar dari aset, dan inilah salah satu alasan sahamnya disuspensi BEI. Setelah konversi, ekuitas Perseroan memang naik US$26,4 juta tapi masih minus US$7,77 juta, jadi defisiensi modalnya mengecil, belum hilang sepenuhnya. Yang perlu dipantau berikutnya adalah penyelesaian rencana konversi utang dan rasionalisasi armada paling lambat 30 Juni 2027, serta sikap BEI setelahnya soal kelanjutan suspensi.",
+  "sentimen": "positif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Perkembangan Realisasi Rencana Pemulihan Kondisi atau Penyebab Suspensi Perusahaan Tercatat Periode Desember Tahun 2026- sehubungan atas Tanggapan atas Su",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Target penyelesaian revaluasi armada"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Target penyelesaian konversi utang afiliasi dan rasionalisasi armada"
+   }
+  ]
+ },
+ {
+  "slug": "ubo-bike-30-desember-sendi-jadi-pemilik-manfaat-bersama",
+  "category": "Aksi Korporasi",
+  "title": "UBO BIKE 30 Desember: [Sendi] Jadi Pemilik Manfaat Bersama",
+  "deck": "Pengendali BIKE, PT Penajam Makmur Jaya, menambah satu pemilik manfaat akhir sehingga kini dikendalikan bersama oleh dua orang, efektif 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T22:47:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BIKE_E019_f78f910f-2057-4841-9acf-ffd3b72a0614-20261230224734.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIKE",
+  "tags": [
+   "BIKE",
+   "UBO",
+   "pemegang saham pengendali",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) melaporkan kepada OJK dan Bursa Efek Indonesia bahwa pemegang saham pengendalinya, PT Penajam Makmur Jaya (PMJ) yang menguasai 74,9096 persen saham BIKE, menegaskan dan menambah pemilik manfaat akhir atau Ultimate Beneficial Owner (UBO) di tubuhnya. Berdasarkan Akta Notaris Nomor 10 tanggal 30 Desember 2026 yang dibuat di hadapan notaris Dr. Taufik, S.H., Sp.N., M.Kn., UBO PMJ yang sebelumnya dipegang tunggal oleh Cahyadi kini bertambah satu orang lagi bernama Sendi, sehingga keduanya menjadi UBO bersama secara jointly atas PMJ, termasuk dalam kapasitasnya sebagai pengendali BIKE.",
+   "Perseroan menjelaskan bahwa kedua UBO bersama itu memegang kewenangan penuh, otoritas pengambilan keputusan strategis, serta tanggung jawab bersama atas PMJ, termasuk atas posisi PMJ sebagai pengendali BIKE. Penambahan ini secara tegas tidak mengubah susunan Direksi maupun Dewan Komisaris, baik di BIKE maupun di PMJ, dan tidak mengurangi atau mengalihkan kewajiban hukum pengendali yang sedang berjalan. Surat keterbukaan ini sendiri ditandatangani oleh Sendi, yang tercatat menjabat Komisaris Utama BIKE, sehingga individu yang baru ditetapkan sebagai UBO bersama itu juga merupakan pejabat pengawas di level perseroan tercatat.",
+   "Dalam suratnya, manajemen menyebut langkah ini sebagai penguatan tata kelola yang akan mendukung pengawasan permodalan, likuiditas jangka panjang, serta percepatan eksekusi proyek yang sedang dijalankan Perseroan dan entitas anaknya di sektor energi, pertambangan, infrastruktur, dan properti. Perseroan menegaskan akan memperbarui keterbukaan informasi kepada OJK, Bursa, dan Kementerian Hukum RI jika ke depan terjadi perubahan lebih lanjut pada struktur kepemilikan atau pengendalian."
+  ],
+  "fotoAdegan": "Close-up of a notary's wax seal and ribboned legal document bundle on a wooden desk, blurred soft office light.",
+  "takeaway": "Laporan ini netral bagi fundamental BIKE, karena penambahan satu pemilik manfaat akhir hanyalah pemenuhan kewajiban anti pencucian uang, bukan transaksi yang memindahkan uang, saham, atau pengaruh baru ke dalam perseroan. Pemilik manfaat akhir adalah sebutan untuk individu yang sesungguhnya berkuasa di balik sebuah badan usaha, jadi perubahan ini cuma menegaskan ulang siapa yang mengendalikan PT Penajam Makmur Jaya selaku pengendali BIKE, tanpa menyentuh ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham BIKE. Yang patut dicatat, Sendi yang baru ditetapkan sebagai UBO bersama itu juga menjabat Komisaris Utama BIKE, sehingga klaim perseroan bahwa langkah ini berdampak sangat positif lebih terdengar seperti bahasa humas ketimbang perubahan yang terukur pada kinerja perusahaan. Yang perlu dipantau berikutnya adalah apakah ada perubahan lanjutan pada struktur kepemilikan atau pengendalian PMJ, karena perseroan sendiri berjanji akan segera melaporkan pembaruan ke OJK, Bursa, dan Kementerian Hukum bila itu terjadi, terutama di tengah rangkaian proyek dan rencana akuisisi yang sedang dijalankan BIKE.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Penegasan dan Penambahan Pemilik Manfaat Akhir Pada Pemegang Pada Pemegang Saham Pengendali PT Bhineka Inovasi Ketahanan Energi Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Efektif penambahan UBO bersama pada pengendali BIKE"
+   }
+  ]
+ },
+ {
+  "slug": "wika-divestasi-saham-hipro-49-rp1-2-triliun-ke-hin",
+  "category": "Aksi Korporasi",
+  "title": "WIKA [Divestasi] Saham HIPRO 49% Rp1,2 Triliun ke HIN",
+  "deck": "WIKA melepas seluruh 49% saham anak usahanya di PT Hotel Indonesia Properti kepada PT Hotel Indonesia Natour senilai Rp1,2 triliun tunai, lunas pada 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T22:38:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WIKA_E025B_14dc2887-49fe-4958-a911-2a00a6181823-20261230223830.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "restrukturisasi",
+   "divestasi",
+   "HIPRO"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk melalui anak usahanya, PT Wijaya Karya Realty (WR), mengalihkan seluruh 966.701 saham miliknya di PT Hotel Indonesia Properti (HIPRO), yang mewakili 49 persen dari total modal HIPRO, kepada PT Hotel Indonesia Natour (HIN). Nilai transaksinya Rp1.199.725.000.000, dibulatkan Rp1,2 triliun, dibayar sekaligus secara tunai dan lunas. Akta pemindahan hak atas saham ditandatangani WR dan HIN pada Senin, 28 Desember 2026, di hadapan notaris Dian Tendra Damayanti.",
+   "Sebelum transaksi, HIN sudah memegang 1.005.911 saham HIPRO atau 50,99 persen, sementara Koperasi Konsumen Tamansari memegang 0,01 persen. Dengan masuknya 49 persen saham WR, kepemilikan HIN di HIPRO naik menjadi hampir seluruh saham, yakni 99,99 persen, dan WR tidak lagi memiliki saham sama sekali di HIPRO. WIKA sendiri adalah pemegang saham pengendali WR dengan porsi 95,10 persen.",
+   "Transaksi ini merupakan bagian dari program restrukturisasi WIKA yang disetujui RUPSLB 13 Oktober 2023 lewat skema asset recycling atau divestasi aset, dan ditegaskan kembali oleh surat Kepala Badan Pengaturan BUMN (BP BUMN) tanggal 27 Oktober 2026 serta surat Dewan Komisaris WIKA ke Direksi tanggal 2 November 2026. Pemerintah, melalui BP BUMN dan PT Danantara Asset Management, menunjuk HIN sebagai pelaksana integrasi bisnis hotel BUMN, termasuk mengarahkan HIN membeli saham WR di HIPRO. Karena ini transaksi restrukturisasi oleh perusahaan terbuka yang dikendalikan pemerintah, WIKA tidak wajib memakai jasa penilai independen maupun meminta persetujuan RUPS, merujuk Pasal 11 huruf j POJK 17/2020, namun tetap wajib mengumumkan keterbukaan informasi ini. Nilai transaksi tercatat setara 428,03 persen dari ekuitas acuan per laporan keuangan 30 September 2026."
+  ],
+  "fotoAdegan": "Exterior entrance of an upscale Indonesian hotel with a fountain and parked taxis under the porte-cochere, late afternoon light",
+  "takeaway": "Transaksi ini condong positif bagi WIKA karena membawa dana tunai Rp1,2 triliun yang benar-benar masuk ke kelompok usaha WIKA lewat anak usahanya WR, persis di tengah rentetan gagal bayar bunga dan pokok sukuk serta obligasi WIKA yang baru saja direstrukturisasi pekan lalu. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang betul-betul diterima perusahaan, bukan sekadar untung di atas kertas, dan pelaku pasar memperhatikannya karena kas inilah yang dipakai membayar kewajiban utang dan operasional sehari-hari. Transaksi ini juga mengubah komposisi aset WR, yang kini tidak lagi punya saham sama sekali di HIPRO setelah sebelumnya menggenggam 49 persen, sementara HIN otomatis menguasai hampir seluruh saham HIPRO. Yang perlu dipantau selanjutnya adalah ke mana dana Rp1,2 triliun ini dialirkan, apakah ikut memperkuat kemampuan WIKA membayar kewajiban sukuk dan obligasinya yang masih dalam proses restrukturisasi, sebab dokumen ini sendiri tidak menyebutkan rencana penggunaan dananya.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
   "slug": "investasi-rp100-triliun-dikejar-di-kek-gresik-sampai-2029",
   "category": "Industri",
   "title": "Investasi [Rp100 Triliun] Dikejar di KEK Gresik Sampai 2029",
@@ -29,6 +327,34 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target: pemerintah mematok investasi Rp100 triliun di KEK Gresik sampai 2029, dengan mengandalkan proyeksi Rp88,49 triliun dari 2027 sampai 2029 ditambah realisasi Rp7,72 triliun yang sudah masuk sepanjang Januari sampai September 2026. Yang kena dampak langsung adalah tiga investor asal Tiongkok, yaitu Xinyi Group, STL, dan GEABH Joint Technology, serta pekerja dan pelaku usaha di Gresik yang diharapkan ikut terserap dalam rantai pasoknya. Yang perlu dicermati, realisasi sembilan bulan pertama 2026 hanya Rp7,72 triliun, sementara proyeksi tahun 2027 saja melonjak ke Rp27,17 triliun, hampir tiga kali lipat dari laju tahun ini. Artinya target Rp100 triliun masih bertumpu pada asumsi percepatan tajam yang belum terbukti, dan yang akan menunjukkan apakah lompatan itu nyata adalah angka realisasi investasi KEK Gresik yang dilaporkan sepanjang 2027.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "wika-divestasi-saham-spi-rp207-miliar-ke-hin-restrukturisasi",
+  "category": "Aksi Korporasi",
+  "title": "WIKA [Divestasi] Saham SPI Rp207 Miliar ke HIN, Restrukturisasi",
+  "deck": "WIKA melepas 99,9% saham anak usahanya di PT Senggigi Pratama Indonesia (SPI) senilai Rp207,14 miliar kepada PT Hotel Indonesia Natour, bagian dari program asset recycling yang disetujui sejak 2023.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T22:36:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_WIKA_E025B_0436b17f-3aaa-4fc7-ae69-a67a143fabe6-20261230223627.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "restrukturisasi",
+   "divestasi",
+   "BUMN"
+  ],
+  "body": [
+   "PT Wijaya Karya Realty (WR), anak usaha PT Wijaya Karya (Persero) Tbk (WIKA) yang sahamnya dikuasai WIKA sebesar 95,10%, melepas seluruh 14.842 lembar sahamnya atau 99,90% kepemilikan di PT Senggigi Pratama Indonesia (SPI) kepada PT Hotel Indonesia Natour (Persero) atau HIN. Nilai transaksinya ditetapkan Rp207.141.918.937 dan dibayar tunai sekaligus serta lunas pada Senin, 28 Desember 2026. Akta jual beli saham ditandatangani WR dan HIN pada hari yang sama di hadapan notaris Fessy Farizqoh Alwi.",
+   "Transaksi ini merupakan bagian dari program restrukturisasi WIKA dengan metode asset recycling atau divestasi aset, yang sudah disetujui dalam RUPSLB WIKA pada 13 Oktober 2023 dan ditegaskan kembali lewat surat Badan Pengaturan BUMN (BP BUMN) tertanggal 27 Oktober 2026 serta surat Dewan Komisaris WIKA tertanggal 2 November 2026. Pemerintah, melalui BP BUMN dan PT Danantara Asset Management, menunjuk HIN sebagai pelaksana integrasi bisnis hotel milik BUMN, termasuk mengarahkan HIN membeli sejumlah aset saham milik WR, salah satunya saham di SPI ini.",
+   "Karena WIKA mengendalikan WR dan WIKA maupun HIN sama-sama BUMN yang sahamnya dikuasai Pemerintah Republik Indonesia lewat Saham Seri A Dwiwarna, transaksi ini tergolong transaksi afiliasi. Namun karena termasuk transaksi dalam rangka restrukturisasi perusahaan terbuka yang dikendalikan pemerintah, WIKA dikecualikan dari kewajiban memakai jasa penilai independen dan tidak perlu mendapat persetujuan RUPS, meski tetap wajib mengumumkan keterbukaan informasi ini. Dokumen juga mencatat nilai transaksi ini setara 73,9% dari ekuitas berdasarkan laporan keuangan acuan per 30 September 2026."
+  ],
+  "fotoAdegan": "A hotel entrance driveway with parked cars and tropical landscaping in a bustling Indonesian city, late afternoon light",
+  "takeaway": "Laporan ini condong positif bagi WIKA, karena mendatangkan dana tunai Rp207,14 miliar yang dibayar lunas sekaligus ke dalam kelompok usaha lewat anak usahanya WR, di tengah rentetan gagal bayar obligasi dan sukuk WIKA yang baru saja direstrukturisasi sepekan terakhir. Dana tunai ini menambah arus kas, yaitu uang yang benar-benar masuk dan bisa dipakai perusahaan, dan dokumen menyebut nilai transaksi ini setara 73,9% dari ekuitas, modal bersih perusahaan setelah dikurangi utang, sehingga dampaknya ke laporan keuangan tidak kecil. Meski begitu, jumlah Rp207,14 miliar ini jauh lebih kecil dibanding total kewajiban yang baru direstrukturisasi WIKA pekan ini, yang mencapai lebih dari Rp1,5 triliun, sehingga perlu dicermati apakah dana hasil divestasi semacam ini benar-benar dipakai menambal kewajiban utang yang gagal bayar itu. Transaksi sendiri sudah final karena akta jual beli sudah ditandatangani pada 28 Desember 2026 dan tidak memerlukan persetujuan RUPS lagi.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
  },
  {
   "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
@@ -405,6 +731,59 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong positif bagi DFAM, karena dana segar Rp5,17 miliar masuk ke anak usaha Buana Karya tanpa membebani permodalan di tingkat perusahaan induk, sebab yang menyetor adalah pemegang saham di level Buana Karya sendiri, PT Dafam Mambo International. Pos yang tersentuh adalah ekuitas, sebab modal disetor Buana Karya melonjak lebih dari lima kali lipat dari Rp1 miliar menjadi Rp6,17 miliar, yang nantinya ikut tercermin dalam neraca konsolidasi DFAM dan cukup relevan di tengah tekanan keuangan grup setelah rugi Rp44,65 miliar pada kuartal III 2026 serta wanprestasi kepada Maybank. Yang perlu dipantau berikutnya adalah ke mana dana tambahan ini benar-benar dialokasikan, apakah untuk memperkuat posisi Buana Karya menghadapi kewajiban ke Maybank atau untuk kebutuhan usaha lain, serta nasib 660 saham yang masih tersisa di portepel setelah masa penawaran 14 hari berakhir, karena Direksi berhak menawarkannya ke pihak ketiga bila tidak diambil pemegang saham yang ada.",
   "sentimen": "positif",
   "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan Modal Dasar dan di Setor Entitas Anak Perseroan PT Buana Karya Sugiartha"
+ },
+ {
+  "slug": "dfam-modal-disetor-dafam-mambo-naik-ke-rp127-89-m-suntikan-kas",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Modal Disetor Dafam Mambo Naik ke Rp127,89 M [Suntikan Kas]",
+  "deck": "DFAM menaikkan modal disetor anak usahanya, Dafam Mambo International, dari Rp96 miliar menjadi Rp127,89 miliar lewat akta notaris 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:41:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_544ef141-4ed7-439b-8b6c-34e019679656-20261230204121.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "Dafam Property",
+   "modal disetor",
+   "entitas anak"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) melaporkan kenaikan modal disetor entitas anaknya, PT Dafam Mambo International, dari semula Rp96 miliar menjadi Rp127,888 miliar. Perubahan ini tertuang dalam akta notaris Retno Hertiyanti di Semarang Nomor 12 tanggal 28 Desember 2026, yang diambil lewat keputusan seluruh pemegang saham karena direksi menyatakan tidak dapat menggelar RUPS dan situasinya mendesak. Kenaikan dilakukan dengan menerbitkan 31.888 saham baru bernilai nominal Rp1 juta per saham, totalnya Rp31,888 miliar: DFAM mengambil 31.550 saham senilai Rp31,55 miliar, sementara afiliasinya, PT Dafam, mengambil 338 saham senilai Rp338 juta.",
+   "Dengan setoran ini, kepemilikan DFAM di Dafam Mambo International naik dari 95.618 saham menjadi 127.168 saham, sedangkan PT Dafam naik dari 382 saham menjadi 720 saham. Secara persentase porsi DFAM nyaris tidak bergeser, dari 99,60 persen turun tipis ke 99,44 persen, karena PT Dafam ikut menambah porsinya dari 0,40 persen menjadi 0,56 persen. Modal dasar Dafam Mambo International tetap Rp140 miliar atau 140.000 saham, sehingga masih tersisa 12.112 saham dalam portepel yang bisa diterbitkan untuk kebutuhan modal berikutnya, dengan hak memesan terlebih dahulu bagi pemegang saham dalam jangka waktu 14 hari sejak ditawarkan."
+  ],
+  "fotoAdegan": "Exterior of a mid-rise hotel building along a busy street in a Central Java city, workers trimming hedges near the entrance",
+  "takeaway": "Laporan ini condong netral bagi DFAM, sebab mayoritas dana suntikan, Rp31,55 miliar dari total Rp31,888 miliar, berasal dari kas DFAM sendiri, sehingga secara konsolidasi ini lebih mirip pemindahan kas dari induk ke anak usaha ketimbang dana segar baru bagi grup; hanya Rp338 juta dari porsi PT Dafam yang benar-benar uang baru dari luar induk. Yang tersentuh adalah pos ekuitas, bukan utang: modal disetor anak usaha naik sehingga bantalan modalnya lebih tebal tanpa menambah beban bunga, tapi di sisi lain kas DFAM sendiri yang terpakai, pada saat arus kas perusahaan sedang tertekan setelah Maybank menyatakan wanprestasi dan mempercepat tagihannya seperti dilaporkan pekan lalu. Dokumen ini tidak mencantumkan tujuan penggunaan dana di level anak usaha, sehingga yang perlu dipantau berikutnya adalah apakah penyuntikan modal ini berkaitan dengan penyelesaian kewajiban ke Maybank, serta bagaimana DFAM memakai sisa 12.112 saham dalam portepel untuk kebutuhan pendanaan selanjutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan Modal Di Setor Entitas Anak PT Dafam Mambo International"
+ },
+ {
+  "slug": "dfam-terima-dividen-rp9-3-m-dari-dmb-modal-disetor-susut-98",
+  "category": "Aksi Korporasi",
+  "title": "DFAM Terima Dividen Rp9,3 M dari DMB, [Modal] Disetor Susut 98%",
+  "deck": "Anak usaha Dafam Maju Bersama membagikan dividen Rp9,4 miliar, Rp9,306 miliar mengalir ke DFAM, sembari modal disetornya dipangkas dari Rp19,5 miliar jadi Rp300 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:39:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_7823ca61-7322-485d-bf33-f6dab9cfc7a2-20261230203925.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "dividen",
+   "modal disetor",
+   "Dafam Maju Bersama"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan keterbukaan informasi soal keputusan pemegang saham anak usahanya, PT Dafam Maju Bersama, yang diambil lewat keputusan sirkuler tertanggal 28 Desember 2026 di hadapan Notaris Retno Hertiyanti di Semarang. Dalam keputusan itu, seluruh pemegang saham Dafam Maju Bersama menyetujui pembagian dividen sebesar Rp9,4 miliar. Sesuai porsi kepemilikan, DFAM yang memegang 19.305 dari 19.500 saham atau sekitar 99 persen menerima Rp9,306 miliar, sementara PT Dafam, pemegang 195 saham sisanya, menerima Rp94 juta.",
+   "Pada keputusan yang sama, pemegang saham juga menyetujui penurunan modal dasar Dafam Maju Bersama dari Rp78 miliar yang terbagi atas 78.000 saham menjadi Rp1,2 miliar yang terbagi atas 1.200 saham. Modal disetornya ikut dipangkas dari Rp19,5 miliar atas 19.500 saham menjadi Rp300 juta atas 300 saham. Nilai nominal tiap saham tetap Rp1 juta, sehingga perubahan ini murni mengecilkan jumlah lembar saham sekitar 65 kali lipat, bukan menurunkan nilai per sahamnya.",
+   "Perseroan turut melampirkan bukti iklan koran soal penurunan modal tersebut, langkah yang diwajibkan Undang Undang Perseroan Terbatas agar kreditur Dafam Maju Bersama punya kesempatan mengajukan keberatan sebelum penurunan modal berlaku efektif. Akta juga mencatat bahwa pemegang saham lama berhak terlebih dahulu mengambil bagian atas saham baru yang akan diterbitkan dari sisa modal dasar yang belum ditempatkan, dalam jangka waktu 14 hari sejak penawaran dilakukan."
+  ],
+  "fotoAdegan": "Modern hotel building facade with glass windows in an Indonesian city, soft overcast afternoon light",
+  "takeaway": "Laporan ini condong positif bagi DFAM, sebab dividen Rp9,306 miliar dari anak usahanya benar benar mengalir sebagai uang tunai ke kas perusahaan induk, di tengah sorotan likuiditas DFAM menyusul wanprestasi ke Maybank dan kerugian Rp44,65 miliar pada kuartal III 2026. Dana dividen ini akan menambah kas DFAM di laporan keuangan berikutnya, sementara di sisi anak usaha, modal disetor yang diciutkan dari Rp19,5 miliar menjadi Rp300 juta hanya mengecilkan jumlah lembar saham tanpa mengubah nilai nominal per lembar, jadi bukan sinyal kerugian langsung di Dafam Maju Bersama. Yang perlu dipantau berikutnya adalah masa sanggah kreditur Dafam Maju Bersama pasca iklan koran penurunan modal ini, serta apakah dividen Rp9,306 miliar itu benar benar tercatat masuk sebagai kas di laporan keuangan DFAM pada periode berikutnya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penurunan Modal Dasar dan Modal Disetor serta Pembagian Deviden Entitas Anak PT Dafam Maju Bersama"
  },
  {
   "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",

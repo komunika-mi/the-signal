@@ -37,6 +37,58 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "harga-emas-antam-turun-ke-rp2-414-000-per-gram-jelang-akhir-tahun",
+  "category": "Pasar Modal",
+  "title": "Harga [Emas Antam] Turun ke Rp2.414.000 per Gram Jelang Akhir Tahun",
+  "deck": "Harga emas batangan Antam turun Rp10.000 menjadi Rp2.414.000 per gram pada 30 Desember 2026, sementara harga buyback turun lebih dalam ke Rp2.120.000 per gram.",
+  "image": "assets/img/harga-emas-antam-turun-ke-rp2-414-000-per-gram-jelang-akhir-tahun.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T08:35:19+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486158-harga-emas-antam-hari-ini-30-desember-2026-rp2414000-per-gram-turun-jelang-tahun-baru",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi"
+  ],
+  "body": [
+   "Harga emas batangan produksi PT Aneka Tambang (Antam) turun pada perdagangan 30 Desember 2026, menjadi Rp2.414.000 per gram. Penurunan ini tercatat Rp10.000 dibanding hari sebelumnya yang masih berada di level Rp2.424.000 per gram. Pergerakan ini penting diikuti baik oleh masyarakat yang menyimpan emas sebagai aset investasi maupun yang berencana membeli menjelang pergantian tahun.",
+   "Penurunan yang lebih tajam justru terjadi pada harga buyback, yaitu harga ketika Antam membeli kembali emas dari masyarakat. Harga buyback turun Rp28.000, dari Rp2.148.000 menjadi Rp2.120.000 per gram. Karena harga jual turun lebih kecil dibanding harga buyback, selisih antara keduanya melebar dari Rp276.000 menjadi Rp294.000 per gram.",
+   "Selisih yang lebih lebar ini berarti orang yang membeli emas hari ini lalu ingin langsung menjualnya kembali ke Antam akan menanggung potongan yang sedikit lebih besar dibanding sehari sebelumnya. Antam sendiri mengingatkan bahwa harga emas batangan ini bisa berubah sewaktu-waktu mengikuti pergerakan pasar."
+  ],
+  "fotoAdegan": "Stacks of small gold bars arranged inside a glass display case at a precious metals counter, soft warm lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/03/20/67dbcd5e179d5-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah bukan cuma harga jualnya yang turun Rp10.000 menjadi Rp2.414.000 per gram, tapi juga selisih antara harga jual dan harga beli kembali Antam yang melebar, dari Rp276.000 menjadi Rp294.000 per gram, karena harga buyback turun lebih dalam yakni Rp28.000. Yang kena dampak langsung adalah orang yang menyimpan emas Antam dan berniat menjualnya kembali hari ini, sebab potongan yang didapat sedikit lebih besar dibanding kemarin. Data yang tersedia baru mencakup perbandingan satu hari, tanpa menyebut pemicunya seperti pergerakan harga emas dunia atau nilai tukar rupiah, sehingga belum bisa dipastikan apakah pelebaran selisih ini mulai jadi pola menjelang libur panjang akhir tahun atau sekadar fluktuasi harian biasa. Yang perlu dipantau adalah harga emas Antam dalam beberapa hari ke depan setelah musim libur tahun baru berakhir, untuk melihat apakah tren turun ini berlanjut atau justru berbalik naik.",
+  "imageV": "my9l8hld"
+ },
+ {
+  "slug": "freeport-antar-logistik-natal-ke-kampung-tembagapura-papua",
+  "category": "BUMN",
+  "title": "Freeport Antar Logistik [Natal] ke Kampung Tembagapura Papua",
+  "deck": "PTFI menyediakan bus, helikopter kargo, dan logistik darat selama 6-24 Desember agar warga kampung dataran tinggi Tembagapura bisa berbelanja dan merayakan Natal.",
+  "image": "assets/img/freeport-antar-logistik-natal-ke-kampung-tembagapura-papua.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T07:39:36+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486145-freeport-salurkan-semangat-natal-ke-berbagai-kampung-tembagapura-dengan-bus-dan",
+  "tags": [
+   "Freeport Indonesia",
+   "Papua Tengah",
+   "Tembagapura",
+   "Natal"
+  ],
+  "body": [
+   "PT Freeport Indonesia (PTFI) menyediakan layanan transportasi dan logistik khusus menjelang Natal bagi warga di kampung-kampung dataran tinggi Distrik Tembagapura, Kabupaten Mimika Tengah, Papua Tengah. Layanan ini penting karena akses darat ke kampung-kampung tersebut sangat sulit, warga biasanya harus berjalan kaki 2 sampai 4 jam melintasi gunung, sungai, dan jembatan untuk mencapai permukiman mereka. Menyewa helikopter sendiri terlalu mahal bagi kebanyakan warga, sehingga PTFI menyediakan bus belanja dan helikopter kargo agar kebutuhan Natal bisa sampai tanpa warga menanggung sendiri risiko dan biayanya.",
+   "Tahun ini layanan berlangsung dari 6 hingga 24 Desember. Bus Natal mengangkut warga dari kampung Aroanop, Kimbeli, Opitawak, Banti 1, dan Banti 2 untuk berbelanja ke Timika, dengan total 68 perjalanan dan 3.189 penumpang. Helikopter kargo melakukan 28 kali penerbangan sejauh 3.213 kilometer, mengangkut 66,6 ton barang ke kampung Aroanop dan Tsinga. Sementara itu, layanan kargo darat mengantar 85 ekor ternak dan bahan makanan dalam 22 pengiriman.",
+   "Senior Vice President Sustainable Development PTFI, Nathan Kum, menyebut layanan ini merupakan program tahunan yang sudah berjalan sejak 2015 untuk membantu masyarakat sekitar wilayah operasional PTFI merayakan Natal bersama keluarga. Pelaksanaannya melibatkan koordinasi dengan pemerintah distrik, tokoh masyarakat, dan tokoh gereja agar layanan berjalan aman dan tepat sasaran, dengan aspek keselamatan menjadi perhatian utama PTFI setiap tahunnya."
+  ],
+  "fotoAdegan": "Cargo helicopter sling-loading a supply net over rugged green mountain terrain in Papua's highlands, overcast sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/30/6b3450552a68f-tim-ptfi-menerima-barang-barang-milik-warga-distrik-tembagapura-di-terminal-perintis-bandara-mozes-kilangin-sebelum-diangkut-menggunakan-helikopter_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan kebijakan ekonomi, melainkan skala bantuan logistik: tahun ini PTFI mengangkut hampir 3.200 penumpang lewat 68 perjalanan bus dan 66,6 ton barang lewat 28 penerbangan helikopter ke kampung-kampung yang hanya bisa dicapai lewat jalan kaki berjam-jam. Yang terdampak jelas warga kampung Aroanop, Kimbeli, Opitawak, Banti 1, Banti 2, dan Tsinga di dataran tinggi Tembagapura, yang selama ini bergantung pada layanan musiman perusahaan karena belum ada akses darat permanen ke kampung mereka. Program ini sudah berjalan setiap tahun sejak 2015, artinya setelah lebih dari sepuluh tahun pun ketergantungan pada bantuan sementara itu belum tergantikan oleh infrastruktur jalan yang menetap. Yang akan menunjukkan apakah pola ini terus berulang atau mulai berubah adalah ada tidaknya rencana pembangunan akses darat permanen ke kampung-kampung tersebut, serta apakah skala bantuan tahun depan bertambah atau justru menyusut.",
+  "imageV": "my9l8i14"
+ },
+ {
   "slug": "pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026",
   "category": "Energi",
   "title": "Pengamat Nilai RI [Jaga] Stabilitas Energi Sepanjang 2026",

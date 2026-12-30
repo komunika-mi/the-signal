@@ -21,6 +21,40 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "harga-emas-antam-turun-ke-rp2-414-000-per-gram-jelang-akhir-tahun",
+  "category": "Pasar Modal",
+  "title": "Harga [Emas Antam] Turun ke Rp2.414.000 per Gram Jelang Akhir Tahun",
+  "deck": "Harga emas batangan Antam turun Rp10.000 menjadi Rp2.414.000 per gram pada 30 Desember 2026, sementara harga buyback turun lebih dalam ke Rp2.120.000 per gram.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-ke-rp2-414-000-per-gram-jelang-akhir-tahun.jpg",
+  "imageV": "my9l8hld",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486158-harga-emas-antam-hari-ini-30-desember-2026-rp2414000-per-gram-turun-jelang-tahun-baru"
+ },
+ {
+  "slug": "freeport-antar-logistik-natal-ke-kampung-tembagapura-papua",
+  "category": "BUMN",
+  "title": "Freeport Antar Logistik [Natal] ke Kampung Tembagapura Papua",
+  "deck": "PTFI menyediakan bus, helikopter kargo, dan logistik darat selama 6-24 Desember agar warga kampung dataran tinggi Tembagapura bisa berbelanja dan merayakan Natal.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/freeport-antar-logistik-natal-ke-kampung-tembagapura-papua.jpg",
+  "imageV": "my9l8i14",
+  "tags": [
+   "Freeport Indonesia",
+   "Papua Tengah",
+   "Tembagapura",
+   "Natal"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486145-freeport-salurkan-semangat-natal-ke-berbagai-kampung-tembagapura-dengan-bus-dan"
+ },
+ {
   "slug": "pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026",
   "category": "Energi",
   "title": "Pengamat Nilai RI [Jaga] Stabilitas Energi Sepanjang 2026",
@@ -6473,38 +6507,6 @@ var ARTICLES = [
    "sukuk mudharabah"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_245be57c-5c9a-497b-9eda-dbc378b878b5-20261218113042.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inkp-obligasi-sukuk-rp311-57-miliar-siap-dibayar-saat-jatuh-tempo",
-  "category": "Aksi Korporasi",
-  "title": "INKP: [Obligasi-Sukuk] Rp311,57 Miliar Siap Dibayar Saat Jatuh Tempo",
-  "deck": "INKP menyatakan telah menyiapkan dana setara Rp311,57 miliar dalam bentuk kas dan setara kas untuk melunasi pokok obligasi dan sukuk Seri C saat jatuh tempo.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "obligasi",
-   "sukuk",
-   "Pefindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_81d06f5b-91a0-44fb-91d9-21cd67b0cbca-20261218112731.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inkp-kri-tegaskan-peringkat-aa-untuk-obligasi-sukuk-baru",
-  "category": "Aksi Korporasi",
-  "title": "INKP: KRI [Tegaskan] Peringkat AA untuk Obligasi-Sukuk Baru",
-  "deck": "PT Kredit Rating Indonesia menegaskan peringkat AA stabil berlaku untuk tranche baru obligasi dan sukuk INKP, berlaku hingga 1 Desember 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "peringkat kredit",
-   "obligasi",
-   "KRI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_3af7afb1-3061-4376-8d62-15b5ff7a835d-20261218112602.pdf",
   "sourceLabel": "IDX"
  }
 ];

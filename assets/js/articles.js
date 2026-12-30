@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "laba-dpns-kuartal-i-2026-anjlok-67-jadi-rp782-9-juta",
+  "category": "Aksi Korporasi",
+  "title": "Laba DPNS Kuartal I-2026 [Anjlok] 67% Jadi Rp782,9 Juta",
+  "deck": "Laporan keuangan audit yang baru terbit akhir Desember menunjukkan penjualan DPNS turun 65 persen dan laba bersih tergerus jadi Rp782,9 juta pada kuartal pertama 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T02:54:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-0603fd0e-d5d8-4372-812b-822c5e6bf07b-1/FinancialStatement-2026-I-DPNS.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DPNS",
+  "tags": [
+   "DPNS",
+   "laporan keuangan",
+   "kuartal I 2026",
+   "laba bersih"
+  ],
+  "body": [
+   "PT Duta Pertiwi Nusantara Tbk (DPNS) baru menyampaikan laporan keuangan interim teraudit untuk kuartal pertama 2026 pada 31 Desember 2026, sekitar sembilan bulan setelah periode yang dilaporkan berakhir pada 31 Maret 2026. Dalam laporan itu, penjualan bersih perusahaan tercatat Rp2,41 miliar, turun 65 persen dibanding periode yang sama tahun sebelumnya sebesar Rp6,86 miliar. Beban pokok penjualan yang mencapai Rp3,58 miliar membuat DPNS mencatat rugi kotor Rp1,17 miliar, berbalik dari laba kotor Rp931,26 juta pada kuartal pertama 2025.",
+   "Meski rugi di level penjualan, DPNS masih membukukan laba bersih Rp782,89 juta, ditopang pendapatan lain-lain sebesar Rp7,68 miliar di luar kegiatan usaha utama. Angka ini tetap turun 67 persen dibanding laba bersih kuartal pertama 2025 yang sebesar Rp2,36 miliar, sehingga laba bersih per saham ikut turun dari Rp7,13 menjadi Rp2,36. Laporan ini mendapat opini wajar tanpa modifikasian dari auditor, dengan partner penanggung jawab Maria Anna Retno Kurniasari.",
+   "Auditor menyoroti satu hal utama dalam pemeriksaannya, yaitu penilaian dan keberadaan aset keuangan lancar lainnya milik perusahaan senilai Rp174,85 miliar, hampir separuh dari total aset DPNS yang sebesar Rp339,25 miliar per 31 Maret 2026. Pos ini turun tipis dari Rp181,64 miliar pada akhir 2025. Total ekuitas perusahaan ikut turun dari Rp339,55 miliar menjadi Rp333,58 miliar, sementara kas dan setara kas justru naik dari Rp18,92 miliar menjadi Rp27,15 miliar, didukung arus kas operasi yang positif Rp1,56 miliar dan arus kas investasi positif Rp6,60 miliar dari pencairan aset tetap."
+  ],
+  "fotoAdegan": "Workers monitoring chemical processing tanks and pipes at a specialty chemical plant, industrial lighting, overcast daylight",
+  "takeaway": "Laporan ini condong negatif karena penjualan DPNS anjlok 65 persen dan perusahaan sampai rugi di level penjualan sebelum ongkos operasional dihitung, tanda bisnis intinya melemah tajam dalam setahun. Laba bersih yang masih positif Rp782,9 juta sebagian besar ditopang pendapatan di luar usaha utama, bukan dari penjualan produk, sehingga laba per saham, yaitu bagian laba yang jadi hak tiap lembar saham, ikut anjlok dari Rp7,13 menjadi Rp2,36. Yang juga patut dicermati adalah pos bernama aset keuangan lancar lainnya senilai Rp174,85 miliar, hampir separuh dari seluruh aset perusahaan, yang justru menjadi fokus pemeriksaan auditor soal nilai dan keberadaannya secara nyata. Ekuitas, yaitu kekayaan bersih yang jadi hak pemegang saham, turun dari Rp339,55 miliar menjadi Rp333,58 miliar sejalan dengan tergerusnya laba. Keterlambatan sembilan bulan dalam merilis laporan kuartal pertama ini sendiri patut dipantau, dan pembaca sebaiknya menunggu penjelasan manajemen serta laporan kuartal berikutnya untuk melihat apakah pelemahan penjualan ini berlanjut atau sekadar sementara.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
   "slug": "den-setujui-ruen-2026-2035-kaji-bioetanol-e50-di-papua",
   "category": "Energi",
   "title": "DEN Setujui RUEN 2026-2035, Kaji Bioetanol [E50] di Papua",
@@ -508,8 +536,8 @@ var ARTICLES = [
  {
   "slug": "merger-kras-ksi-serap-ksp-efektif-30-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "[Merger] KRAS: KSI Serap KSP Efektif 30 Desember 2026",
-  "deck": "Krakatau Steel menggabungkan dua anak usahanya, KSI menyerap KSP, setelah penggabungan tercatat resmi di Kemenkumham pada 30 Desember 2026.",
+  "title": "Merger KRAS: [Koreksi] Penilai KSP Jadi Erick, Rikarnadi dan Rekan",
+  "deck": "Krakatau Steel mengoreksi laporan transaksi afiliasi penggabungan KSI-KSP, mengubah nama kantor penilai dan penilai independen KSP serta tanggal penilaiannya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 Desember 2026",
   "isoDate": "2026-12-30T21:41:32",
@@ -518,17 +546,17 @@ var ARTICLES = [
   "emiten": "KRAS",
   "tags": [
    "KRAS",
-   "Krakatau Steel",
-   "merger anak usaha",
-   "transaksi afiliasi"
+   "merger",
+   "transaksi afiliasi",
+   "koreksi"
   ],
   "body": [
-   "PT Krakatau Steel (Persero) Tbk (KRAS) melaporkan penggabungan dua anak usahanya, PT Krakatau Sarana Infrastruktur (KSI) dan PT Krakatau Sarana Properti (KSP). KSI bertindak sebagai perusahaan penerima penggabungan, sementara KSP melebur ke dalamnya. Penandatanganan akta penggabungan dilakukan pada 28 Desember 2026 melalui Akta Nomor 302 di hadapan notaris Jose Dima Satria, S.H., M.Kn. di Jakarta Selatan. Pemberitahuan penggabungan ini sudah diterima Kementerian Hukum lewat Surat Penerimaan Pemberitahuan Nomor AHU-AH.01.09-0457875 dan tercatat dalam Daftar Perseroan Nomor AHU-0108304.AH.01.02.TAHUN 2026, keduanya bertanggal 30 Desember 2026.",
-   "Kedua perusahaan yang digabung sama-sama berada dalam genggaman penuh KRAS. KSI dimiliki langsung 99,99 persen oleh KRAS, sedangkan KSP dimiliki 100 persen oleh KSI, sehingga KSP sebenarnya adalah cucu usaha KRAS. Karena transaksi ini terjadi di antara sesama perusahaan yang sahamnya dikuasai KRAS minimal 99 persen, penggabungan ini masuk kategori yang dikecualikan dari prosedur transaksi afiliasi biasa berdasarkan Pasal 6 ayat (1) huruf b POJK No. 42/2020, sehingga cukup dilaporkan ke OJK paling lambat akhir hari kerja kedua setelah tanggal transaksi.",
-   "Kantor Jasa Penilai Publik Edi Andesta dan Rekan, melalui penilai Edi Andesta (STTD Nomor STTD.PPB-01/PJ-1/PM.02/2023), menilai KSP pada 28 Desember 2026 dan menyimpulkan transaksi ini wajar. Dalam suratnya, KRAS menyatakan transaksi ini sejalan dengan strategi bisnis perseroan dan tidak berdampak pada kegiatan operasional, kondisi hukum, keuangan, maupun kelangsungan usaha perseroan. Dokumen juga menegaskan transaksi ini bukan transaksi benturan kepentingan dan bukan transaksi material menurut POJK No. 17/2020. Laporan ditandatangani oleh Rariya Budi Harta selaku Corporate Secretary KRAS."
+   "PT Krakatau Steel (Persero) Tbk (KRAS) mengoreksi laporan transaksi afiliasi penggabungan dua anak usahanya yang sebelumnya disampaikan 30 Desember 2026. Dalam surat koreksi bernomor PG.06/NS-08927A/Corsec-KS/XII/2026, perseroan mengganti identitas pihak yang menilai kewajaran transaksi: dari semula Kantor Jasa Penilai Publik (KJPP) Edi Andesta dan Rekan dengan penilai Edi Andesta, menjadi KJPP Erick, Rikarnadi dan Rekan dengan penilai bernama Erick, STTD Nomor 236/NB.122/STTD-P/2022. Tanggal penilaian juga berubah, dari sebelumnya disebut 28 Desember 2026 menjadi 31 Desember 2025 menurut dokumen koreksi ini. Kesimpulan penilaian tetap sama, yakni transaksi dinyatakan wajar.",
+   "Transaksi yang dinilai tidak berubah: penggabungan PT Krakatau Sarana Infrastruktur (KSI) dan PT Krakatau Sarana Properti (KSP), dengan KSI sebagai penerima penggabungan dan KSP melebur ke dalamnya. Akta penggabungan Nomor 302 ditandatangani 28 Desember 2026 di hadapan notaris Jose Dima Satria, S.H., M.Kn., dan penggabungan sudah tercatat resmi di Kementerian Hukum pada 30 Desember 2026.",
+   "KSI dimiliki 99,99 persen langsung oleh KRAS, sedangkan KSP dimiliki 100 persen oleh KSI. Karena keduanya sama-sama dikuasai KRAS minimal 99 persen, transaksi ini tetap masuk kategori yang dikecualikan dari prosedur transaksi afiliasi biasa berdasarkan Pasal 6 ayat (1) huruf b POJK No. 42/2020, dan cukup dilaporkan ke OJK paling lambat akhir hari kerja kedua setelah tanggal transaksi. KRAS kembali menegaskan transaksi ini bukan transaksi benturan kepentingan maupun transaksi material, dan tidak berdampak pada operasional, hukum, atau keuangan perseroan. Laporan koreksi ditandatangani oleh Rariya Budi Harta selaku Corporate Secretary KRAS."
   ],
   "fotoAdegan": "Wide view of an industrial steel plant complex with office buildings and pipework, Cilegon morning haze",
-  "takeaway": "Laporan ini netral bagi KRAS, karena yang digabung adalah dua entitas yang sudah sepenuhnya berada dalam kendali KRAS, bukan pihak luar, dan perseroan sendiri menyatakan tidak ada dampak pada operasional maupun keuangannya. Yang tersentuh hanya struktur kelompok usaha di bawah KRAS, karena aset KSP sekarang menyatu ke KSI. Ini sebetulnya cuma rapi-rapi struktur internal, bukan transaksi yang mengubah kas, utang, atau jumlah saham beredar KRAS di pasar, sehingga saat laporan keuangan konsolidasi KRAS disusun, transaksi semacam ini lazimnya saling meniadakan karena terjadi di dalam grup yang sama. Karena transaksi ini masuk kategori yang dikecualikan dari prosedur afiliasi biasa, tidak ada RUPS atau persetujuan pemegang saham lanjutan yang perlu ditunggu, penggabungan sudah final begitu tercatat di Kementerian Hukum pada 30 Desember 2026, jadi yang perlu dipantau selanjutnya hanya apakah KRAS mengungkapkan rencana restrukturisasi anak usaha lain yang serupa di kemudian hari.",
+  "takeaway": "Koreksi ini netral bagi KRAS, karena yang diubah hanya identitas kantor penilai dan penilai independennya serta tanggal penilaian, sementara kesimpulan bahwa penggabungan ini wajar dan tidak berdampak ke operasional maupun keuangan perseroan tetap sama. Yang tersentuh bukan pos keuangan seperti ekuitas atau arus kas, melainkan kredibilitas administratif laporan itu sendiri, karena pemegang saham dan regulator perlu tahu siapa sebenarnya penilai independen (KJPP) yang memberi opini kewajaran atas penggabungan KSI dan KSP, lengkap dengan nomor izinnya (STTD) sebagai bukti dia memang berwenang menilai. Patut dicatat, dokumen koreksi ini menyebut tanggal penilaian 31 Desember 2025, setahun lebih awal dari tanggal transaksi 28 Desember 2026, sebuah selisih yang sejauh ini belum dijelaskan perseroan. Karena transaksi ini dikecualikan dari prosedur afiliasi biasa dan tidak memerlukan RUPS, penggabungan sendiri sudah final sejak tercatat di Kementerian Hukum pada 30 Desember 2026, sehingga yang perlu dipantau selanjutnya adalah apakah KRAS akan memberi penjelasan lebih lanjut soal selisih tanggal penilaian ini atau menerbitkan koreksi susulan.",
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
@@ -541,7 +569,16 @@ var ARTICLES = [
     "tanggal": "2026-12-30",
     "acara": "Penggabungan tercatat resmi di Kementerian Hukum"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T04:13:42",
+    "ringkas": "KRAS koreksi nama dan identitas penilai independen KSP serta tanggal penilaiannya, kesimpulan wajar tetap sama.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_KRAS_E025A_80e129d0-b312-48fc-a326-c47a54dca50c-20261231041344.pdf",
+    "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-31T04:13:42"
  },
  {
   "slug": "tmpo-pt-jru-hibah-128-48-juta-saham-ke-yayasan-jadi-16-28",
@@ -923,6 +960,68 @@ var ARTICLES = [
   "takeaway": "Laporan ini netral bagi fundamental FLMC karena jumlah saham beredar, ekuitas, dan hak suara pengendali tidak berubah sama sekali, yang salah hanya cara menghitung dan mencantumkannya dalam laporan ke bursa. Yang tersentuh adalah angka free float, yaitu porsi saham yang benar-benar beredar bebas di luar pengendali dan pihak terafiliasinya, angka ini jadi acuan investor dan penyedia indeks saham untuk menilai seberapa likuid dan representatif suatu saham, sehingga kesalahan hitung tiga bulan berturut-turut tetap layak jadi catatan soal kerapian pelaporan perseroan. Yang perlu dipantau adalah apakah FLMC benar-benar merevisi LBRPE September, Oktober, dan November 2026 sesuai angka koreksi yang dijanjikan, serta apakah laporan bulanan berikutnya sudah konsisten tanpa pengulangan kesalahan serupa.",
   "sentimen": "netral",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rights-issue-ultj-7-88-miliar-saham-fcih-jadi-pengendali",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue ULTJ 7,88 Miliar Saham: [FCIH] Jadi Pengendali",
+  "deck": "ULTJ menawarkan hingga 7,88 miliar saham baru di Rp2.150 lewat PMHMETD IV; FrieslandCampina jadi pengendali baru setelah menukar saham Frisian Flag Indonesia, periode pelaksanaan 14-20 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:08:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ULTJ_E021_ae014c93-b3e3-4ae5-a4fc-5dd4e2fb1e7c-20261230200812.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ULTJ",
+  "tags": [
+   "ULTJ",
+   "rights issue",
+   "PMHMETD",
+   "FrieslandCampina"
+  ],
+  "body": [
+   "PT Ultrajaya Milk Industry & Trading Company Tbk (ULTJ) menyampaikan tambahan informasi atas prospektus Penambahan Modal dengan Memberikan Hak Memesan Efek Terlebih Dahulu IV (PMHMETD IV), setelah mendapat pernyataan efektif dari Otoritas Jasa Keuangan pada 29 Desember 2026. Perseroan akan menerbitkan sebanyak-banyaknya 7.878.669.985 saham baru bernilai nominal Rp50 per saham, setara maksimal 43,11 persen dari total saham ULTJ setelah aksi ini rampung. Setiap pemegang 15.200 saham lama berhak atas 11.517 Hak Memesan Efek Terlebih Dahulu (HMETD), dan setiap satu HMETD bisa ditukar dengan satu saham baru seharga Rp2.150. Jika seluruh jatah terserap, dana yang masuk ke ULTJ mencapai Rp16,94 triliun, terdiri dari Rp14,57 triliun dalam bentuk setoran saham (inbreng) dan Rp2,37 triliun dalam bentuk uang tunai dari publik.",
+   "Bagian paling signifikan dari aksi ini adalah perpindahan kendali perusahaan. Sabana Prawira Widjaja, pemegang saham pengendali ULTJ dengan 5.528.219.300 saham atau 53,17 persen, menyatakan tidak akan menebus haknya sendiri dan mengalihkan seluruh 4.188.717.215 HMETD miliknya kepada FrieslandCampina International Holding B.V. (FCIH). PT Prawirawidjaja Prakarsa, pemegang 23,78 persen saham, juga mengalihkan haknya, dengan rincian 1.146.278.726 HMETD ke Blue Waves Group Ventures Pte. Ltd., 388.142.597 HMETD ke FCIH, dan 338.837.108 HMETD ke PT Bahtera Wiraniaga Internusa. Empat pemegang saham lain, Samudera Prawirawidjaja, Suhendra Prawirawidjaja, Nila S, dan Lili Melati, juga mengalihkan seluruh haknya ke FCIH. Total 5.291.626.319 HMETD yang diterima FCIH akan ditebus bukan dengan uang, melainkan dengan menyetorkan 19.084 lembar saham PT Frisian Flag Indonesia yang setara 78,09 persen kepemilikan di perusahaan susu itu. Blue Waves Group menyetor 4.134 lembar saham Frisian Flag Indonesia (16,91 persen) dan Bahtera Wiraniaga Internusa menyetor 1.222 lembar (5 persen). Dengan begitu, seluruh saham PT Frisian Flag Indonesia pindah ke ULTJ, dan FCIH berubah status menjadi pemegang saham pengendali baru ULTJ, sesuai surat pernyataan bersama yang diteken SPW, PPP, dan FCIH pada 28 Oktober 2026.",
+   "Dokumen menegaskan tidak ada pembeli siaga dalam aksi ini, sehingga jika ada sisa saham yang tidak terserap, sisa itu tidak akan diterbitkan. Pemegang saham lama yang tidak ikut menebus haknya akan terdilusi sampai maksimal 43,11 persen. HMETD bisa diperdagangkan di BEI maupun di luar bursa selama 14 sampai 20 Januari 2027, dan hak yang tidak dilaksanakan hingga tanggal tersebut akan hangus. Perseroan menyebut risiko utama yang dihadapinya adalah risiko pasokan bahan baku."
+  ],
+  "fotoAdegan": "Dairy factory workers checking rows of packaged milk cartons moving along an industrial conveyor belt inside a processing plant",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik yang tidak ikut menebus haknya, sebab hasil utamanya bukan sekadar modal baru, melainkan beralihnya kursi pengendali ULTJ dari keluarga Prawirawidjaja ke FrieslandCampina International Holding B.V., sementara yang tidak ikut menebus bisa kehilangan porsi kepemilikan sampai 43,11 persen. Yang tersentuh adalah jumlah saham beredar dan ekuitas: saham baru bertambah hingga 7,88 miliar lembar, tapi sebagian besar dananya, Rp14,57 triliun dari total Rp16,94 triliun, dibayar bukan dengan uang tunai melainkan dengan setoran saham PT Frisian Flag Indonesia (disebut inbreng), sehingga neraca ULTJ membesar lewat aset bisnis susu itu, bukan lewat kas segar. Investor perlu mencermati bahwa dengan jumlah saham beredar yang melonjak, laba per saham bisa terdilusi kalau laba perusahaan belum naik sebanding. Yang perlu dipantau berikutnya adalah batas akhir pelaksanaan HMETD pada 20 Januari 2027, karena pemegang saham yang tidak menukar haknya pada tanggal itu kehilangan haknya secara permanen, serta kepastian FrieslandCampina resmi menjadi pengendali begitu proses setoran saham Frisian Flag Indonesia rampung.",
+  "sentimen": "negatif",
+  "peristiwa": "right-issue",
+  "judulIdx": "Penyampaian Prospektus dan / atau Term SheetTambahan Informasi atas Informasi Penting Sehubungan dengan Penambahan Modal dengan Memberikan Hak Memesan Efek Terlebih Dahulu IV (“PMHMETD IV”) kepada Pem",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-06",
+    "acara": "RUPSLB menyetujui PMHMETD IV"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Tanggal efektif dari OJK"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Cum-right terakhir di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Recording date pemegang saham berhak HMETD"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Pencatatan HMETD di BEI, mulai periode pelaksanaan"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Batas akhir pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Batas akhir pembayaran pemesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-01-27",
+    "acara": "Pengembalian uang pemesanan saham tambahan"
+   }
+  ]
  },
  {
   "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",
@@ -1820,6 +1919,34 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material (KOREKSI)"
  },
  {
+  "slug": "realisasi-pemulihan-suspensi-trio-bayar-rp32-5-miliar-ke-kreditor",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Pemulihan Suspensi TRIO: [Bayar] Rp32,5 Miliar ke Kreditor",
+  "deck": "TRIO melaporkan progres pemulihan penyebab suspensi: cicilan ke BNI dan Bank Mandiri capai Rp32,5 miliar hingga November 2026, status suspensi belum dicabut.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:53:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TRIO_E019_a9e024b6-a621-45a0-b9d6-d96d0b2f2b84-20261230165350.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRIO",
+  "tags": [
+   "TRIO",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "Trikomsel"
+  ],
+  "body": [
+   "Trikomsel Oke Tbk (TRIO) menyampaikan laporan realisasi rencana pemulihan kondisi penyebab suspensi saham untuk periode Desember 2026, merujuk Ketentuan III.5.2.3 Peraturan Bursa Nomor I-N tentang Delisting dan Relisting Saham. Untuk rencana meningkatkan penjualan lewat transformasi bisnis, progres yang dilaporkan baru mencapai 65 persen, meliputi pengalihan operasional sejumlah toko monobrand dari entitas anak ke pihak ketiga, perluasan usaha ke sektor ekonomi hijau, dan upaya mencari sumber pendapatan baru.",
+   "Soal kewajiban ke kreditor perbankan, perusahaan melaporkan sampai November 2026 realisasi pembayaran kepada BNI dan Bank Mandiri tercatat Rp32.503.699.500. Dana pembayaran itu tidak hanya berasal dari angsuran rutin, tetapi juga dari hasil penjualan aset jaminan fasilitas kredit yang diperhitungkan sebagai pengurang pokok utang. Perseroan menyebut rutin berkomunikasi dengan kreditor perbankan terkait perkembangan ini.",
+   "Mengenai pertimbangan membuka kembali suspensi perdagangan sahamnya, TRIO menyatakan tetap fokus mengembangkan bisnis yang berjalan, meningkatkan efisiensi operasional, memberi update rutin ke kreditor perbankan soal cicilan dan perkembangan bisnis, serta masih aktif mencari investor baru. Laporan ditandatangani oleh Djoko Harijanto selaku Direktur Trikomsel Oke Tbk."
+  ],
+  "fotoAdegan": "A technician arranging smartphone boxes on shelves inside a small mobile phone retail store, soft afternoon light",
+  "takeaway": "Laporan ini netral: ada progres pemulihan, tapi belum cukup untuk mengangkat status suspensi saham TRIO, dan sebagian pembayaran utang justru berasal dari menjual aset jaminan, bukan murni dari kas hasil operasi. Yang tersentuh di sini adalah arus kas dan beban bunga perusahaan, karena makin rutin cicilan pokok dibayar, beban bunga ke depan makin ringan, tapi kalau pelunasan mengandalkan penjualan aset, itu tanda modal kerja masih tertekan. Yang perlu dipantau berikutnya adalah apakah Trikomsel berhasil menggaet investor baru yang disebut masih terus dicari, serta kelanjutan transformasi bisnis yang baru mencapai 65 persen, karena dua hal itu yang akan menentukan kapan suspensi saham TRIO bisa dicabut.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
+ {
   "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
   "category": "Teknologi",
   "title": "Pemerintah Pastikan Chip Nvidia di RI Tak Diekspor [Ulang]",
@@ -1847,6 +1974,82 @@ var ARTICLES = [
   "takeaway": "Yang berubah bukan aturan baru yang langsung mengikat, melainkan posisi tawar pemerintah: menjanjikan verifikasi ketat ke mana chip Nvidia benar-benar dipakai, sebagai syarat agar Indonesia tidak kena pembatasan ekspor Amerika Serikat yang menyasar pengiriman ulang chip ke negara lain. Yang kena dampak langsung adalah investor pusat data seperti proyek Kabil, Batam senilai US$4,5 miliar, dan perusahaan teknologi global seperti Amazon Web Services yang tengah mengajukan rencana memasukkan unit prosesor grafis bekas pakai ke Indonesia. Arahnya terlihat menuju pengawasan yang makin formal lewat aturan Strategic Trade Management, bukan pembatasan akses chip, sebab pemerintah justru ingin memperbesar kapasitas pusat data dari 800 megawatt sekarang menuju tambahan 1,3 gigawatt. Yang akan memastikan arah ini adalah kapan aturan Strategic Trade Management itu rampung dan apakah rencana GPU bekas pakai AWS disetujui, karena dari situ terlihat seberapa ketat verifikasi itu benar-benar dijalankan.",
   "fotoGagal": 5,
   "fotoDitolak": true
+ },
+ {
+  "slug": "gmfi-danantara-alihkan-82-1-miliar-saham-ke-giaa-inbreng",
+  "category": "Aksi Korporasi",
+  "title": "GMFI: Danantara Alihkan 82,1 Miliar Saham ke GIAA [Inbreng]",
+  "deck": "Danantara Asset Management mengalihkan 82,1 miliar saham Seri B GMFI ke Garuda Indonesia lewat setoran non-tunai (inbreng), bagian dari rights issue GIAA, tanpa mengubah pengendali perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:29:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GMFI_E019_e0187083-4238-4ca4-bfec-fe04a16f4b42-20261230162909.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GMFI",
+  "tags": [
+   "GMFI",
+   "Danantara Asset Management",
+   "Garuda Indonesia",
+   "restrukturisasi"
+  ],
+  "body": [
+   "PT Garuda Maintenance Facility Aero Asia Tbk (GMFI) melaporkan pengalihan 82,1 miliar saham Seri B milik PT Danantara Asset Management (DAM) kepada PT Garuda Indonesia (Persero) Tbk (GIAA), efektif 30 Desember 2026. Pengalihan dilakukan lewat Akta Pemasukan Modal Dalam Perseroan Terbatas No. 72 tanggal 30 Desember 2026 yang dibuat di hadapan notaris Aulia Taufani, S.H. Transaksi ini merupakan bagian dari Penambahan Modal Dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD) atau rights issue yang dilaksanakan GIAA, di mana DAM menggunakan hak membeli saham barunya (HMETD) dengan cara menyetor bukan uang tunai, melainkan menyerahkan saham GMFI yang selama ini dipegangnya langsung sebagai setoran modal, atau yang lazim disebut transaksi inbreng.",
+   "Berdasarkan Daftar Pemegang Saham yang disusun PT Datindo Entrycom selaku biro administrasi efek GMFI, susunan pemegang saham perseroan setelah transaksi ini adalah: GIAA memegang 25.156.058.796 saham Seri A dan 91.193.419.500 saham Seri B, total 116.349.478.296 saham atau 93,20 persen dari seluruh saham GMFI. PT Aero Wisata memegang 254.101.604 saham Seri A dan 91.850.900 saham Seri B, total 345.952.504 saham atau 0,27 persen. Sisanya, 8.139.827.634 saham atau 6,52 persen, tersebar di pemegang saham lain yang masing-masing memiliki kurang dari 5 persen. Total saham GMFI yang beredar tetap 124.835.258.434 lembar, terdiri dari 28.233.511.500 saham Seri A dan 96.601.746.934 saham Seri B.",
+   "Manajemen GMFI menyatakan pengalihan ini merupakan bagian dari restrukturisasi dan penyehatan Garuda Indonesia Group, dan tidak mengubah pihak pengendali perseroan. Yang berubah hanya cara kepemilikan: DAM yang semula memegang saham GMFI secara langsung, kini memegangnya secara tidak langsung lewat GIAA. Pemerintah Republik Indonesia melalui Badan Pengelola BUMN tetap menjadi pengendali kelompok usaha Garuda, termasuk GMFI."
+  ],
+  "fotoAdegan": "Aircraft maintenance technicians working beneath a wide-body plane fuselage inside a large hangar, tool carts nearby, bright overhead lights",
+  "takeaway": "Laporan ini netral bagi fundamental GMFI, karena yang terjadi adalah pergeseran kepemilikan di antara dua entitas yang sama-sama berada dalam satu kelompok usaha milik negara, tanpa ada saham baru yang diterbitkan GMFI atau perubahan pihak pengendali. Jumlah saham beredar dan ekuitas GMFI sendiri tidak tersentuh oleh transaksi ini, yang berubah hanya siapa yang tercatat sebagai pemegang saham utama, dari Danantara Asset Management langsung menjadi lewat Garuda Indonesia. Pelaku pasar tetap perlu mencatat siapa pengendali di balik layar, karena pemegang saham pengendali itulah yang menentukan kebijakan strategis dan menanggung risiko keuangan bila restrukturisasi Garuda Group berlanjut. Dokumen ini tidak mencantumkan tanggal atau agenda lanjutan, sehingga yang perlu dipantau berikutnya adalah pengumuman resmi soal kelanjutan rights issue Garuda Indonesia dan ada tidaknya langkah restrukturisasi lain menyusul transaksi inbreng ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengalihan Saham Seri B Perseroan Milik PT Danantara Asset Management kepada PT Garuda Indonesia (Persero) Tbk"
+ },
+ {
+  "slug": "moya-pam-jaya-ajukan-pengakhiran-sukarela-kontrak-63",
+  "category": "Aksi Korporasi",
+  "title": "MOYA: PAM Jaya Ajukan [Pengakhiran] Sukarela, Kontrak -63%",
+  "deck": "PAM Jaya ajukan pengakhiran sukarela sebagian kontrak SPAM ke MOYA, berpotensi memangkas kapasitas kontrak 63% dan pendapatan operasional 50%, efektif 15 Juni 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:26:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MOYA_E019_52663921-9b51-4793-bc47-1e0be30ebb36-20261230162629.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MOYA",
+  "tags": [
+   "MOYA",
+   "PAM Jaya",
+   "kontrak SPAM Jakarta",
+   "IPO PAM Jaya"
+  ],
+  "body": [
+   "PT Air Minum Jaya (Perseroda) alias PAM Jaya mengirim surat pemberitahuan pengakhiran perjanjian secara sukarela kepada PT Moya Indonesia (MOYA) dan mitranya PT Air Bersih Jakarta (ABJ) pada 14 Desember 2026, yang diterima MOYA pada 17 Desember 2026. Lingkup yang diakhiri mencakup seluruh Perjanjian Kerja Sama Brownfield senilai Rp5,86 triliun, serta Perjanjian Kerja Sama Greenfield senilai Rp22,43 triliun kecuali bagian jaringan distribusi Jatiluhur yang tetap berjalan. Menurut PAM Jaya, tanggal efektif pengakhiran jatuh pada 15 Juni 2027, yakni enam bulan sejak surat diterima. MOYA menyebut potensi dampaknya adalah penurunan kapasitas kontrak kerja sama sekitar 63 persen dan penurunan pendapatan operasional sekitar 50 persen.",
+   "Dalam pertemuan pada 28 Desember 2026, Direktur Utama PAM Jaya Arief Nasrudin menjelaskan bahwa surat pemberitahuan itu merupakan bagian dari proses penawaran umum perdana saham (IPO) PAM Jaya, khususnya untuk menyusun rencana penggunaan dana hasil IPO. PAM Jaya menegaskan langkah ini bukan pengakhiran kerja sama, proyek, maupun perjanjian, melainkan opsi percepatan pembayaran atas pekerjaan yang sudah dikerjakan ABJ. Namun dalam risalah rapat, MOYA dan ABJ mencatat bahwa risalah tersebut bukan persetujuan atas pengakhiran, bukan pelepasan hak, dan kewajiban pembayaran menurut perjanjian tetap berlaku terlepas dari hasil IPO. Ketiga pihak sepakat membentuk tim bersama untuk menyusun pembaruan perjanjian kerja sama dengan target rampung paling lama tiga bulan, dibantu konsultasi dari Jaksa Pengacara Negara dan Badan Pengawasan Keuangan dan Pembangunan (BPKP).",
+   "Sampai tanggal laporan ini, surat pemberitahuan pengakhiran belum dicabut atau diubah secara tertulis, status jangka waktu pemberitahuan enam bulan belum dijelaskan PAM Jaya, dan belum ada perkara hukum di pengadilan maupun arbitrase terkait perjanjian ini. ABJ telah melakukan penagihan atas paket pekerjaan pertama. Pada 30 Desember 2026, MOYA juga menyampaikan pemberitahuan kepada wali amanat Obligasi I Moya Indonesia Tahun 2026 dan Sukuk Wakalah Bi Al-Istitsmar I Moya Indonesia Tahun 2026 sesuai ketentuan perjanjian perwaliamanatan masing-masing."
+  ],
+  "fotoAdegan": "Technicians checking large water pipes and valves at an urban water treatment facility, early morning light, hazy skyline in background",
+  "takeaway": "Laporan ini condong negatif bagi MOYA, sebab angka dampak yang disebutkan sendiri oleh perusahaan, yakni kapasitas kontrak bisa susut 63 persen dan pendapatan operasional bisa turun 50 persen, jauh lebih besar daripada klaim PAM Jaya bahwa langkah ini cuma opsi percepatan pembayaran dan bukan pengakhiran sungguhan. Yang tersentuh adalah pendapatan operasional, yaitu uang yang masuk dari proyek air minum yang sedang berjalan sebelum dikurangi biaya, karena sebagian besar proyek MOYA di Jakarta terancam berhenti menghasilkan pemasukan jika pengakhiran benar terjadi. Kelangsungan usaha perusahaan juga perlu dicermati, termasuk kemampuannya memenuhi kewajiban ke pemegang Obligasi I dan Sukuk Wakalah Moya Indonesia 2026 yang baru saja diberi tahu soal kejadian ini pada 30 Desember 2026. Yang perlu dipantau berikutnya adalah hasil kerja tim gabungan PAM Jaya, MOYA, dan ABJ yang ditargetkan merampungkan revisi perjanjian dalam tiga bulan, serta kejelasan status jangka waktu pemberitahuan enam bulan yang sampai saat ini belum dijawab PAM Jaya, mengingat tanggal efektif pengakhiran versi PAM Jaya sendiri jatuh pada 15 Juni 2027.",
+  "sentimen": "negatif",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "MOYA terima Surat Pemberitahuan Pengakhiran dari PAM Jaya"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pertemuan PAM Jaya, MOYA, dan ABJ membahas tindak lanjut"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "PAM Jaya terbitkan Surat Tindak Lanjut hasil pertemuan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "MOYA beri tahu wali amanat Obligasi I dan Sukuk Wakalah 2026"
+   },
+   {
+    "tanggal": "2027-06-15",
+    "acara": "Tanggal efektif pengakhiran menurut versi PAM Jaya"
+   }
+  ]
  },
  {
   "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
@@ -4379,8 +4582,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-meja-3-feb-2027-rights-issue-danai-akuisisi-tambang-rp1-2-t",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MEJA 3 Feb 2027: [Rights Issue] Danai Akuisisi Tambang Rp1,2 T",
-  "deck": "MEJA akan menerbitkan hingga 4,7 miliar saham baru senilai Rp1,34 triliun untuk mengambil alih 45% saham tambang batu bara TCP senilai Rp1,2 triliun. RUPSLB digelar 3 Februari 2027.",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Beri SW 59% Saham MEJA",
+  "deck": "Dokumen tambahan IDX ungkap SW bakal kuasai 59,07% saham MEJA pasca rights issue Rp1,34 triliun, meski Triple Berkah tetap pengendali.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "28 Desember 2026",
   "isoDate": "2026-12-28T23:39:00",
@@ -4389,18 +4592,18 @@ var ARTICLES = [
   "emiten": "MEJA",
   "tags": [
    "MEJA",
-   "rights issue",
-   "transaksi material",
-   "akuisisi tambang"
+   "RUPSLB",
+   "Right Issue",
+   "Akuisisi Tambang"
   ],
   "body": [
-   "PT Harta Djaya Karya Tbk (MEJA) berencana menggelar penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I) dengan menerbitkan sebanyak-banyaknya 4,7 miliar saham baru bernilai nominal Rp20 per saham. Harga pelaksanaan ditetapkan Rp286 per saham, sehingga dana yang bisa terkumpul dari aksi ini mencapai Rp1,34 triliun. Rencana ini akan dimintakan persetujuan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 3 Februari 2027.",
-   "Dari total saham baru itu, 4,2 miliar lembar akan dipakai untuk mengambil alih 5.400.000 lembar saham PT Trimata Coal Perkasa (TCP), perusahaan tambang batu bara yang saat ini 99,90 persen sahamnya dimiliki Subagio Wirjoatmodjo (SW). Nilai pengambilalihan 45 persen saham TCP itu ditaksir Rp1,2 triliun, dan dibayar bukan dengan uang tunai melainkan dengan tukar saham atau inbreng, saham TCP disetorkan sebagai pengganti saham baru MEJA. Sisanya, 500 juta lembar saham baru, diterbitkan untuk tambahan modal kerja. Karena nilai pengambilalihan ini melebihi separuh ekuitas MEJA yang per 31 Oktober 2026 tercatat Rp92,8 miliar, transaksi ini digolongkan sebagai transaksi material yang wajib memakai penilai independen, dalam hal ini KJPP Dedy, Arifin, Nazir dan Rekan.",
-   "Setiap 10 saham baru hasil PMHMETD I ini akan disertai 1 waran yang bisa dibeli dengan harga pelaksanaan Rp500 per saham, berlaku dua tahun sejak pencatatan di bursa. Perseroan juga akan menambah kegiatan usaha baru berupa aktivitas perusahaan induk (holding company) untuk mengakomodasi kepemilikan di TCP, sehingga laporan keuangan TCP nantinya dikonsolidasikan ke laporan keuangan MEJA. Meski ada penerbitan saham dalam jumlah besar, PT Triple Berkah Bersama dipastikan tetap menjadi pemegang saham pengendali MEJA setelah transaksi ini rampung, sesuai perjanjian tukar saham antara Triple Berkah Bersama dan SW.",
-   "Rencana ini masih bergantung pada sejumlah syarat, antara lain persetujuan RUPSLB, pernyataan efektif dari Otoritas Jasa Keuangan atas pendaftaran PMHMETD I, serta persetujuan dan pelaporan perubahan pemegang saham TCP kepada instansi pertambangan mineral dan batu bara."
+   "Dokumen tambahan keterbukaan informasi yang diterbitkan PT Harta Djaya Karya Tbk (MEJA) pada 30 Desember 2026 mengungkap rincian baru soal siapa yang akan mengendalikan perusahaan setelah rencana penerbitan saham baru (rights issue) senilai Rp1,34 triliun rampung. Menurut dokumen itu, Subagio Wirjoatmodjo (SW), pemilik Trimata Coal Perkasa (TCP), perusahaan tambang batu bara yang 45 persen sahamnya akan diambil alih MEJA, bakal memegang 59,07 persen saham MEJA secara tidak langsung begitu transaksi ini selesai. SW juga tetap memegang 55 persen saham TCP secara langsung, sesuai porsi yang tidak dialihkan ke MEJA.",
+   "Meski begitu, berdasarkan perjanjian tukar saham antara PT Triple Berkah Bersama dan SW, Triple Berkah Bersama dipastikan tetap berstatus pemegang saham pengendali MEJA setelah transaksi rampung. Kombinasi kepemilikan SW yang melebihi separuh saham MEJA secara tidak langsung inilah yang nantinya mewajibkan laporan keuangan TCP dikonsolidasikan ke neraca MEJA begitu akuisisi 45 persen saham TCP itu tuntas.",
+   "Rencana besar yang mendasari seluruh transaksi ini masih sama seperti yang pertama kali diumumkan. MEJA akan menerbitkan sebanyak-banyaknya 4,7 miliar saham baru dengan harga pelaksanaan Rp286 per saham, sehingga dana yang bisa terkumpul mencapai Rp1,34 triliun. Dari jumlah itu, 4,2 miliar saham dipakai untuk membayar pengambilalihan 45 persen saham TCP senilai Rp1,2 triliun, dibayar lewat tukar saham alias inbreng, bukan uang tunai, sementara 500 juta saham sisanya untuk tambahan modal kerja. Setiap 10 saham baru disertai 1 waran yang bisa dibeli seharga Rp500 per saham dalam dua tahun sejak pencatatan di bursa.",
+   "Dokumen terbaru juga mengonfirmasi seluruh laporan penilai independen yang jadi dasar transaksi ini sudah rampung: Laporan Studi Kelayakan terbit 23 Desember 2026, sementara Laporan Penilaian Saham, Laporan Pendapat Kewajaran Transaksi, dan Laporan Competent Person Indonesia soal cadangan batu bara TCP terbit 28 Desember 2026, semuanya disusun KJPP Dedy, Arifin, Nazir dan Rekan. MEJA juga akan menambah kegiatan usaha baru berupa aktivitas perusahaan induk (KBLI 64210) ke anggaran dasarnya agar bisa mengonsolidasikan kepemilikan di TCP. Karena nilai akuisisi ini melebihi separuh ekuitas MEJA yang per 31 Oktober 2026 tercatat Rp92,8 miliar, seluruh rencana ini tetap harus mendapat persetujuan RUPSLB yang dijadwalkan 3 Februari 2027, pernyataan efektif OJK atas pendaftaran rights issue, serta persetujuan otoritas pertambangan atas perubahan pemegang saham TCP."
   ],
   "fotoAdegan": "Wide shot of a coal stockpile yard with heavy excavators and haul trucks, hazy daylight at an Indonesian mining site",
-  "takeaway": "Rencana ini condong negatif bagi pemegang saham lama, karena penerbitan saham baru hingga 4,7 miliar lembar itu jauh lebih besar dibanding basis ekuitas MEJA yang cuma Rp92,8 miliar, dan aset tambang yang masuk dibayar lewat tukar saham tanpa dana tunai sehingga kewajarannya baru bisa diuji lewat opini penilai independen, bukan harga pasar terbuka. Yang tersentuh adalah jumlah saham beredar dan laba per saham: begitu saham baru ini terbit, porsi kepemilikan pemegang saham lama otomatis mengecil dan laba perusahaan harus dibagi ke jumlah saham yang jauh lebih banyak, sementara di sisi ekuitas, aset dan kewajiban tambang batu bara TCP akan ikut masuk ke neraca MEJA begitu laporan keuangannya dikonsolidasikan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 3 Februari 2027, lalu pernyataan efektif OJK atas pendaftaran rights issue ini, serta kepastian persetujuan perubahan pemegang saham TCP dari otoritas pertambangan, karena tanpa salah satu syarat ini transaksi belum bisa dieksekusi.",
+  "takeaway": "Perkembangan ini tetap condong negatif bagi pemegang saham lama MEJA, dan rincian baru soal kepemilikan SW justru menambah alasan untuk waspada. Begitu rights issue ini tuntas, jumlah saham beredar MEJA melonjak drastis sehingga laba per saham yang bisa dinikmati pemegang saham lama otomatis terdilusi, sementara aset dan utang tambang TCP akan ikut masuk ke neraca MEJA lewat konsolidasi. Yang jadi sorotan baru adalah komposisi pemegang saham: SW, pihak yang melepas tambangnya ke MEJA, bakal menjadi pemegang saham dengan porsi terbesar secara tidak langsung yaitu 59,07 persen, meski Triple Berkah Bersama tetap berstatus pengendali berdasarkan perjanjian tukar saham, situasi yang membuat struktur kendali perusahaan pasca transaksi lebih rumit dari yang terlihat di atas kertas. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 3 Februari 2027, pernyataan efektif OJK atas pendaftaran rights issue ini, dan persetujuan otoritas pertambangan mineral dan batu bara atas perubahan pemegang saham TCP, karena ketiganya adalah syarat yang belum terpenuhi sebelum transaksi bisa dieksekusi.",
   "sentimen": "negatif",
   "peristiwa": "transaksi",
   "judulIdx": "Informasi atau Fakta Material lainnya RENCANA PENAMBAHAN MODAL DENGAN MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU I (“PMHMETD I”), RENCANA PENAMBAHAN KEGIATAN USAHA, DAN TRANSAKSI MATERIAL",
@@ -4409,13 +4612,22 @@ var ARTICLES = [
     "tanggal": "2027-02-03",
     "acara": "RUPSLB persetujuan rights issue dan akuisisi 45% saham TCP"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T16:48:56",
+    "ringkas": "Dokumen koreksi IDX ungkap SW akan kuasai 59,07% saham MEJA pasca rights issue, meski Triple Berkah tetap pengendali formal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MEJA_E019_3035ce7d-e801-47e6-876e-b0fd9e5b670e-20261230164858.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RENCANA PENAMBAHAN MODAL DENGAN MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU I (“PMHMETD I”), RENCANA PENAMBAHAN KEGIATAN USAHA, DAN TRANSAKSI MATERIAL (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-30T16:48:56"
  },
  {
   "slug": "rupslb-meja-3-feb-2027-right-issue-rp1-34-t-untuk-akuisisi-tambang",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Rp1,34 T untuk Akuisisi Tambang",
-  "deck": "MEJA berencana right issue sebanyak-banyaknya 4,7 miliar saham senilai Rp1,34 triliun untuk mengambil alih 45% PT Trimata Coal Perkasa senilai Rp1,2 triliun, RUPSLB digelar 3 Februari 2027.",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Rp1,34 T, SW Kuasai 59%",
+  "deck": "Dokumen tambahan right issue MEJA mengungkap Subagio Wirjoatmodjo bakal menguasai 59,07% saham Perseroan, meski Triple Berkah Bersama tetap pengendali. RUPSLB 3 Februari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "28 Desember 2026",
   "isoDate": "2026-12-28T23:38:32",
@@ -4424,18 +4636,18 @@ var ARTICLES = [
   "emiten": "MEJA",
   "tags": [
    "MEJA",
-   "right issue",
+   "Right Issue",
    "RUPSLB",
-   "akuisisi tambang"
+   "Akuisisi Tambang"
   ],
   "body": [
-   "PT Harta Djaya Karya Tbk (MEJA) mengumumkan rencana penambahan modal dengan hak memesan efek terlebih dahulu (HMETD), atau rights issue, dengan menerbitkan saham baru sebanyak-banyaknya 4,7 miliar lembar. Harga pelaksanaannya Rp286 per saham, sehingga total dana yang bisa terkumpul mencapai Rp1,34 triliun. Sebanyak 4,2 miliar lembar atau 89,36 persen dari dana itu dipakai untuk mengambil alih 5.400.000 lembar saham, setara 45 persen kepemilikan, di PT Trimata Coal Perkasa (TCP), perusahaan tambang batu bara milik Subagio Wirjoatmodjo (SW). Sisanya, 500 juta lembar atau 10,64 persen, dipakai sebagai modal kerja.",
-   "Pembayaran atas akuisisi TCP tidak memakai uang tunai, melainkan skema inbreng, yaitu SW menyetorkan sahamnya di TCP sebagai ganti saham baru MEJA yang ia terima. KJPP Dedy, Arifin, Nazir, dan Rekan menjadi penilai independen yang menaksir nilai wajar 45 persen saham TCP tersebut, dengan penilai utama Pardomuan, S.TP., M.M., dan hasil pendapat kewajarannya menyatakan transaksi ini wajar. Setiap 10 saham baru hasil rights issue ini akan disertai 1 waran gratis yang bisa ditukar jadi saham dengan harga Rp500 per saham dan berlaku dua tahun sejak pencatatan di bursa, sehingga total waran yang diterbitkan bisa mencapai 470 juta lembar.",
-   "Berdasarkan laporan keuangan per 31 Oktober 2026, ekuitas MEJA hanya Rp92,8 miliar, jauh lebih kecil dari nilai akuisisi TCP yang mencapai Rp1,2 triliun. Karena nilai transaksi melebihi 50 persen ekuitas, rencana ini masuk kategori transaksi material yang wajib mendapat persetujuan RUPS. Perseroan juga akan menambah kegiatan usaha baru berupa Aktivitas Perusahaan Induk ke anggaran dasarnya, langkah yang biasa diambil saat sebuah perusahaan mulai mengonsolidasikan laporan keuangan anak usaha, dalam hal ini TCP, ke laporan keuangannya sendiri. Pemegang saham pengendali MEJA, PT Triple Berkah Bersama, dipastikan tetap menjadi pengendali setelah transaksi, sementara SW akan memegang sisa 55 persen saham TCP secara langsung.",
-   "Rencana ini masih bergantung pada beberapa syarat, yakni persetujuan pemegang saham dalam RUPSLB yang dijadwalkan 3 Februari 2027, pernyataan efektif dari OJK atas pendaftaran rights issue, serta persetujuan atau pelaporan perubahan pemegang saham TCP ke otoritas pertambangan mineral dan batu bara. Jika semua syarat terpenuhi, periode pelaksanaan HMETD diperkirakan berlangsung pada 22 hingga 28 April 2027."
+   "PT Harta Djaya Karya Tbk (MEJA) merilis dokumen tambahan keterbukaan informasi pada 30 Desember 2026 yang merinci rencana right issue dan akuisisi tambang batu bara yang sebelumnya diumumkan. Dokumen ini mengungkap bahwa begitu transaksi rampung, Subagio Wirjoatmodjo (SW), pemilik PT Trimata Coal Perkasa (TCP), akan menguasai 59,07 persen saham MEJA secara tidak langsung lewat saham baru yang ia terima, ditambah 55 persen kepemilikan langsung di TCP sendiri. Meski begitu, status pemegang saham pengendali tetap berada di tangan PT Triple Berkah Bersama, berdasarkan perjanjian share swap terpisah yang diteken Triple B dan SW sejak 22 Desember 2025.",
+   "Rencana right issue ini akan menerbitkan sebanyak-banyaknya 4,7 miliar saham baru dengan harga pelaksanaan Rp286 per saham, sehingga dana yang bisa terkumpul mencapai Rp1,34 triliun. Sebanyak 4,2 miliar lembar, atau 89,36 persen dari dana itu, dipakai untuk mengambil alih 5.400.000 lembar saham, setara 45 persen kepemilikan, di TCP. Pembayarannya memakai skema inbreng, yaitu SW menyetorkan sahamnya di TCP sebagai ganti saham baru MEJA, bukan uang tunai. Sisanya, 500 juta lembar atau 10,64 persen, dipakai sebagai modal kerja. Setiap 10 saham baru disertai 1 waran gratis yang bisa ditukar jadi saham dengan harga Rp500 per saham, berlaku dua tahun sejak pencatatan di bursa, sehingga total waran yang diterbitkan bisa mencapai 470 juta lembar.",
+   "Berdasarkan laporan keuangan per 31 Oktober 2026, ekuitas MEJA hanya Rp92,8 miliar, jauh di bawah nilai akuisisi TCP yang mencapai Rp1,2 triliun, sehingga transaksi ini masuk kategori transaksi material yang wajib mendapat persetujuan RUPS. Perseroan juga akan menambah kegiatan usaha baru berupa Aktivitas Perusahaan Induk (KBLI 64210) ke anggaran dasarnya, langkah yang lazim diambil saat sebuah perusahaan mulai mengonsolidasikan laporan keuangan anak usaha, dalam hal ini TCP, ke laporan keuangannya sendiri. KJPP Dedy, Arifin, Nazir, dan Rekan, lewat penilai utama Pardomuan, S.TP., M.M., menyatakan transaksi pengambilalihan 45 persen saham TCP ini wajar.",
+   "Rencana ini masih bergantung pada sejumlah syarat: persetujuan pemegang saham dalam RUPSLB yang dijadwalkan 3 Februari 2027, pernyataan efektif dari OJK atas pendaftaran right issue, serta persetujuan atau pelaporan perubahan pemegang saham TCP ke otoritas pertambangan mineral dan batu bara. Jika semua syarat terpenuhi, periode pelaksanaan HMETD diperkirakan berlangsung pada 22 hingga 28 April 2027."
   ],
   "fotoAdegan": "Yellow excavators loading coal onto heavy dump trucks at an open-pit mine, dust haze under overcast tropical sky",
-  "takeaway": "Rencana ini condong negatif bagi pemegang saham lama MEJA, karena ekuitas perusahaan yang cuma Rp92,8 miliar dipakai sebagai basis untuk menyerap aset tambang senilai Rp1,2 triliun, lebih dari 12 kali lipatnya, lewat penerbitan saham baru sebanyak 4,7 miliar lembar yang akan membanjiri jumlah saham beredar. Yang tersentuh adalah jumlah saham beredar dan laba per saham, yaitu keuntungan perusahaan yang dibagi rata ke setiap lembar saham, karena begitu banyak saham baru masuk, porsi kepemilikan dan jatah laba pemegang saham lama otomatis mengecil meski mereka tidak menjual apa pun. Ekuitas, yaitu selisih aset dan utang yang jadi bantalan modal pemegang saham, juga akan berubah drastis begitu TCP dikonsolidasikan, sehingga kinerja keuangan MEJA ke depan jadi sangat bergantung pada bisnis tambang batu bara yang sebelumnya tidak berkaitan dengan bisnis konstruksi dan desain interiornya. Yang perlu dipantau berikutnya adalah keputusan RUPSLB pada 3 Februari 2027, pernyataan efektif OJK atas pendaftaran rights issue, dan periode pelaksanaan HMETD pada 22 hingga 28 April 2027 yang menentukan seberapa besar pemegang saham lama ikut menyuntik dana agar porsi kepemilikannya tidak makin tergerus.",
+  "takeaway": "Dokumen tambahan ini memperkuat penilaian negatif terhadap rencana right issue MEJA, karena kini diketahui Subagio Wirjoatmodjo akan menguasai 59,07 persen saham baru Perseroan usai transaksi rampung, jauh melampaui porsi pemegang saham lama, meski gelar pengendali secara formal tetap dipegang Triple Berkah Bersama lewat perjanjian terpisah. Yang tersentuh adalah hak suara dan jumlah saham beredar, karena begitu 4,7 miliar saham baru diterbitkan dan sebagian besar jatuh ke tangan SW, peta kekuatan suara di RUPS berubah signifikan meski status pengendali tidak berpindah secara hukum. Ekuitas Perseroan yang sebelumnya cuma Rp92,8 miliar juga akan bercampur dengan neraca tambang TCP begitu dikonsolidasikan, sehingga kinerja MEJA ke depan akan sangat bergantung pada bisnis batu bara yang baru masuk. Yang perlu dipantau berikutnya adalah keputusan RUPSLB pada 3 Februari 2027, pernyataan efektif OJK atas pendaftaran right issue, dan periode pelaksanaan HMETD pada 22 hingga 28 April 2027, karena tanggal-tanggal itu yang menentukan apakah struktur kepemilikan baru ini benar terwujud.",
   "sentimen": "negatif",
   "peristiwa": "right-issue",
   "judulIdx": "Aksi Korporasi - Rencana Penambahan Modal dengan HMETD",
@@ -4443,6 +4655,10 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-28",
     "acara": "Pengumuman RUPSLB dan keterbukaan informasi"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Penerbitan tambahan informasi keterbukaan kepada pemegang saham"
    },
    {
     "tanggal": "2027-02-03",
@@ -4456,7 +4672,16 @@ var ARTICLES = [
     "tanggal": "2027-04-28",
     "acara": "Berakhir periode pelaksanaan HMETD"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T16:49:37",
+    "ringkas": "Dokumen tambahan mengungkap Subagio Wirjoatmodjo bakal menguasai 59,07% saham MEJA usai right issue, meski Triple Berkah Bersama tetap pengendali.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MEJA_E0X1_643aeba9-66db-4ee5-9ab0-644aaeb57bec-20261230164938.pdf",
+    "judulIdx": "Aksi Korporasi - Rencana Penambahan Modal dengan HMETD (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-30T16:49:37"
  },
  {
   "slug": "konsumsi-avtur-naik-3-3-selama-libur-nataru",
@@ -8235,8 +8460,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ctth-30-desember-rugi-2026-melebar-jadi-rp34-9-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CTTH 30 Desember: Rugi 2026 [Melebar] jadi Rp34,9 M",
-  "deck": "Materi Public Expose Tahunan 2026 CTTH memproyeksikan rugi bersih Rp34,86 miliar, melebar dari Rp20,74 miliar pada 2025, dengan penjualan baru 60 persen dari target.",
+  "title": "Public Expose CTTH 30 Desember: [Klaim] Beban Naik Cuma One-Time Cost",
+  "deck": "Public expose CTTH 30 Desember dihadiri 4 peserta eksternal; manajemen sebut kenaikan beban usaha biaya satu kali, tegaskan target 2027 Rp123 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Desember 2026",
   "isoDate": "2026-12-23T16:28:31",
@@ -8245,19 +8470,19 @@ var ARTICLES = [
   "emiten": "CTTH",
   "tags": [
    "CTTH",
-   "Citatah Tbk",
    "Public Expose",
-   "kinerja keuangan"
+   "Citatah",
+   "Chememan"
   ],
   "body": [
-   "Citatah Tbk (CTTH) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang dijadwalkan berlangsung di Jakarta pada 30 Desember 2026. Materi tersebut memuat proyeksi kinerja keuangan perseroan tahun 2026 yang masih merugi, dengan rugi bersih diperkirakan melebar menjadi Rp34,855 miliar dari rugi Rp20,742 miliar pada 2025 yang sudah diaudit.",
-   "Penjualan neto 2026 diproyeksikan hanya Rp84,002 miliar, turun dari realisasi 2025 sebesar Rp116,84 miliar, dan jauh di bawah target tahunan perseroan sebesar Rp140 miliar, atau baru tercapai 60 persen. Manajemen menyebut penundaan proyek domestik akibat sikap wait and see pengembang, ketidakpastian tarif dagang Amerika Serikat, dan dampak konflik Timur Tengah terhadap harga energi dan logistik sebagai penyebab utama. Penjualan sembilan bulan pertama 2026 tercatat Rp61,13 miliar, turun dari Rp88,34 miliar pada periode sama 2025, dengan penjualan marmer lokal anjlok dari Rp37,97 miliar menjadi Rp15,96 miliar dan bahan bangunan impor turun dari Rp50,37 miliar menjadi Rp45,16 miliar.",
-   "Ekuitas perseroan turun dari Rp164,70 miliar per akhir 2025 menjadi Rp145,43 miliar per akhir September 2026, sementara liabilitas naik dari Rp493,94 miliar menjadi Rp511,05 miliar. Arus kas dari kegiatan operasi masih negatif Rp2,35 miliar pada sembilan bulan 2026, meski membaik dibanding negatif Rp3,15 miliar pada periode yang sama tahun lalu. Kas dan setara kas perseroan tipis, naik dari Rp2,19 miliar menjadi Rp3,68 miliar, sementara rasio lancar turun dari 286,8 persen menjadi 252,9 persen.",
-   "Untuk 2027, Citatah menargetkan penjualan tumbuh 46,4 persen menjadi Rp123 miliar, didukung pesanan senilai Rp57 miliar yang sudah diterima untuk pengiriman tahun depan dan proyeksi kontribusi lebih dari 30 persen penjualan dari Indonesia Timur. Proyek yang diincar antara lain renovasi Terminal 1 dan Terminal 3 Bandara Soekarno-Hatta, proyek Summarecon Bekasi dan Summarecon BSD, dua proyek rumah ibadah di Jakarta dan Solo, Pullman Hotel Balikpapan, serta The EDITION Hotel Bali, Karma Kandara Villa, dan Raffles Hotel Villa di Bali. Di luar bisnis inti batu alam, perseroan tengah menjajaki kerja sama dengan Chememan melalui anak usaha PT Bukit Bunea, yang 99 persen sahamnya masih dimiliki Citatah, untuk mengembangkan batu kapur dan quicklime dengan kapasitas awal 200.000 ton per tahun dan potensi hingga 500.000 ton per tahun. Namun perizinan proyek ini diperkirakan baru rampung pada triwulan II 2027 dan pelaksanaannya tetap bersyarat."
+   "Citatah Tbk (CTTH) telah melaksanakan Public Expose Tahunan 2026 pada Rabu, 30 Desember 2026, melalui Google Meet, dengan hanya 4 peserta di luar manajemen dan karyawan perseroan yang hadir. Dalam sesi tanya jawab, seorang analis bernama Daniel mempertanyakan mengapa beban usaha naik di saat penjualan justru turun. Manajemen menjawab bahwa kenaikan itu berasal dari kewajiban operasional yang baru muncul tahun ini dan bersifat satu kali alias tidak berulang, sehingga menurut mereka beban usaha sebenarnya relatif stabil dan penurunan penjualan lebih disebabkan oleh pengembang domestik yang masih menahan diri.",
+   "Soal target penjualan 2027 sebesar Rp123 miliar, tumbuh 46,4 persen dari proyeksi 2026, manajemen menyebut pesanan senilai Rp57 miliar yang sudah di tangan sebagai angka konservatif dan meyakini potensi realisasinya bisa lebih besar, didukung pasar Indonesia Timur. Untuk rencana ekspor, manajemen berharap tekanan dari konflik Timur Tengah mereda karena konflik diperkirakan bergeser ke Kuba, serta menaruh harapan pada perjanjian dagang Indonesia-Uni Eropa sebagai pasar baru. Klaim-klaim ini bersifat proyeksi manajemen dan belum disertai bukti kontrak atau data konkret.",
+   "Mengenai rencana kerja sama pengolahan batu kapur dan quicklime dengan Chememan melalui anak usaha PT Bukit Bunea, manajemen menegaskan terus berkoordinasi dengan instansi berwenang agar perizinan selesai sesuai jadwal dan tidak mengharapkan penundaan. Jika penundaan tetap terjadi, perseroan berjanji menyesuaikan jadwal proyek dan menyampaikan keterbukaan informasi apabila ada perubahan material.",
+   "Fakta-fakta inti dari materi sebelumnya belum berubah: rugi bersih 2026 masih diproyeksikan melebar menjadi Rp34,86 miliar dari Rp20,74 miliar pada 2025, dengan penjualan neto yang hanya diperkirakan Rp84 miliar, atau 60 persen dari target Rp140 miliar. Ekuitas perseroan per September 2026 tercatat Rp145,43 miliar, turun dari Rp164,70 miliar di akhir 2025, sementara arus kas dari kegiatan operasi masih negatif Rp2,35 miliar meski membaik dibanding periode yang sama tahun lalu."
   ],
   "fotoAdegan": "Workers polishing large pale marble slabs on an industrial production line, stone dust in the air, factory lighting",
-  "takeaway": "Laporan ini condong negatif bagi Citatah: proyeksi rugi 2026 melebar signifikan dibanding 2025, dan penjualan tahun ini hanya mencapai 60 persen dari target yang dipatok Rp140 miliar. Pos yang paling tersentuh adalah ekuitas, yaitu modal bersih pemegang saham setelah dikurangi utang, yang susut dari Rp164,70 miliar menjadi Rp145,43 miliar dalam sembilan bulan karena kerugian berjalan terus menggerus kekayaan pemegang saham. Arus kas operasi, yaitu uang tunai yang benar-benar masuk dari kegiatan usaha sehari-hari, juga masih minus meski membaik, tanda bahwa penjualan belum cukup menutup biaya operasional. Yang perlu dipantau selanjutnya adalah penjelasan manajemen dalam paparan publik 30 Desember 2026, kepastian izin kerja sama batu kapur dengan Chememan yang ditargetkan rampung triwulan II 2027, serta realisasi pesanan Rp57 miliar untuk pengiriman 2027.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil public expose ini netral bagi Citatah: tidak ada data keuangan baru yang mengubah proyeksi rugi 2026 yang sudah melebar jadi Rp34,86 miliar, hanya penjelasan lisan manajemen yang menyebut kenaikan beban usaha sebagai biaya satu kali dan menilai target penjualan 2027 tetap realistis. Pos yang disorot adalah beban usaha dan laba bersih, sebab jika klaim manajemen bahwa kenaikan beban tahun ini tidak akan berulang terbukti benar, tekanan pada laba per saham tahun depan bisa mereda, tetapi klaim ini belum dibuktikan dengan angka audit. Minimnya partisipasi publik, hanya 4 peserta eksternal yang hadir, juga menunjukkan perhatian pasar terhadap saham ini masih tipis. Yang perlu dipantau berikutnya adalah realisasi pesanan Rp57 miliar untuk pengiriman 2027, kepastian izin kerja sama batu kapur dengan Chememan yang ditargetkan rampung triwulan II 2027, dan laporan keuangan audit 2026 yang akan mengonfirmasi apakah beban usaha benar-benar hanya kejadian sekali itu.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -8265,7 +8490,16 @@ var ARTICLES = [
     "tanggal": "2026-12-30",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 Citatah"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T16:46:20",
+    "ringkas": "Public expose CTTH 30 Desember dihadiri 4 peserta eksternal; manajemen klaim kenaikan beban usaha cuma biaya satu kali, tegaskan target 2027 Rp123 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CTTH_E003_f7109a22-7c0e-4e13-8be8-bccec365317d-20261230164622.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-30T16:46:20"
  },
  {
   "slug": "akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t",
@@ -14911,8 +15145,8 @@ var ARTICLES = [
  {
   "slug": "pmthmetd-gtra-rp90-9-miliar-lunasi-utang-ke-6-kreditur",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Dilusi] Free Float ke 18,18%",
-  "deck": "Perubahan keterbukaan informasi PMTHMETD GTRA mengungkap free float terdilusi ke 18,18% dan profil keuangan terbaru, rencana pelunasan utang Rp90,93 miliar tetap berjalan.",
+  "title": "PMTHMETD GTRA 30 Desember: [Tuntas] Rp90,9 Miliar, Suzuyo 34%",
+  "deck": "PMTHMETD GTRA tuntas 30 Desember 2026: Suzuyo & Co. terima 189,4 juta saham baru seharga Rp480, dana Rp90,93 miliar lunasi utang ke enam kreditur, kepemilikannya kini 34%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "18 Desember 2026",
   "isoDate": "2026-12-18T14:58:13",
@@ -14922,24 +15156,36 @@ var ARTICLES = [
   "tags": [
    "GTRA",
    "PMTHMETD",
-   "Free Float",
-   "Pengendali Saham"
+   "Pelunasan Utang",
+   "Dilusi Saham"
   ],
   "body": [
-   "PT Grahaprima Suksesmandiri Tbk (GTRA) menerbitkan perubahan dan tambahan keterbukaan informasi atas rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) pada 21 Desember 2026, melengkapi pengumuman sebelumnya tertanggal 18 Desember. Dokumen ini mengungkap dua hal baru yang belum pernah disampaikan sebelumnya: porsi saham beredar bebas atau free float GTRA akan turun dari 20 persen menjadi 18,18 persen setelah seluruh saham baru diterbitkan, namun masih memenuhi batas minimum yang disyaratkan bursa. Selain itu, perusahaan menegaskan Ronny Senjaya tetap menjadi satu-satunya pengendali dengan total kepemilikan 40 persen, terdiri dari 5,05 persen langsung dan 34,95 persen tidak langsung lewat PT Adika Eka Putra dan PT Trimulti Adinata Perkasa, sehingga struktur kendali perusahaan tidak berubah oleh transaksi ini.",
-   "Substansi transaksi utama tidak berubah. GTRA tetap akan menerbitkan 189.437.500 saham baru kepada Suzuyo & Co., Ltd. seharga Rp480 per saham, sehingga dana yang masuk ke kas perusahaan mencapai Rp90,93 miliar. Rencana ini telah disetujui RUPSLB pada 7 Desember 2026 dan seluruh dananya akan dipakai melunasi pokok utang pembiayaan kendaraan ke enam kreditur non-afiliasi, yakni PT Astra Sedaya Finance, PT Bank Hibank Indonesia, PT Orico Balimor Finance, PT Surya Artha Nusantara Finance, PT Dipo Star Finance, dan PT Bank Victoria Internasional Tbk, dengan saldo utang per 30 November 2026 tercatat Rp90.600.265.341.",
-   "Dokumen ini juga untuk pertama kalinya membeberkan profil keuangan GTRA. Per 30 Juni 2026, ekuitas perusahaan tercatat Rp441,25 miliar, naik dari Rp386,55 miliar pada akhir 2025. Namun jumlah liabilitas naik lebih cepat, dari Rp856,25 miliar pada akhir 2025 menjadi Rp1,30 triliun per 30 Juni 2026, sementara total aset tercatat Rp1,74 triliun pada periode yang sama, naik dari Rp1,24 triliun pada akhir 2025.",
-   "Jadwal pelaksanaan tidak berubah. Distribusi saham tambahan kepada Suzuyo & Co. masih dijadwalkan pada 29 Desember 2026, disusul pencatatannya di Bursa Efek Indonesia dan pengumuman hasil pelaksanaan pada 30 Desember 2026, dengan catatan keduanya masih bergantung pada pemenuhan syarat dalam Perjanjian Penyertaan Saham Bersyarat dan persetujuan resmi dari bursa."
+   "PT Grahaprima Suksesmandiri Tbk (GTRA) resmi merampungkan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) pada 30 Desember 2026, setelah 189.437.500 saham baru didistribusikan kepada Suzuyo & Co., Ltd pada 29 Desember 2026 dan dicatatkan di Bursa Efek Indonesia sehari kemudian. Dana yang terkumpul dari penerbitan saham seharga Rp480 per lembar itu mencapai Rp90,93 miliar, seluruhnya dipakai melunasi pokok utang pembiayaan kendaraan kepada enam kreditur non-afiliasi. Dengan transaksi ini, Suzuyo & Co. kini tercatat memegang 34 persen saham GTRA, sementara jumlah total saham perusahaan yang beredar bertambah dari 1.894.375.000 menjadi 2.083.812.500 lembar.",
+   "Rincian pembagian dana pelunasan utang ke enam kreditur adalah sebagai berikut: PT Astra Sedaya Finance menerima Rp1,52 miliar, PT Bank Hibank Indonesia (dahulu PT Bank Mayora) Rp25,82 miliar, PT Orico Balimor Finance Rp3,12 miliar, PT Surya Artha Nusantara Finance Rp17,90 miliar, PT Dipo Star Finance Rp37,51 miliar, dan PT Bank Victoria Internasional Tbk Rp4,74 miliar. Seluruh kreditur tersebut bukan pihak terafiliasi dengan GTRA, dan pinjamannya sebelumnya dipakai membiayai truk dengan jaminan kendaraan yang dibiayai. Saldo pokok utang yang dilunasi per 30 November 2026 tercatat Rp90.600.265.341.",
+   "Pelaksanaan ini menindaklanjuti persetujuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GTRA pada 7 Desember 2026, serta surat persetujuan pencatatan saham tambahan dari Bursa Efek Indonesia Nomor S-16199/BEI.PP3/12-2026 tanggal 23 Desember 2026. Saham baru yang diterbitkan memiliki nilai nominal Rp100 per lembar.",
+   "Seperti sudah diungkap pada pengumuman rencana pelaksanaan sebelumnya, transaksi ini menggerus porsi saham beredar bebas atau free float GTRA dari 20 persen menjadi 18,18 persen, meski masih memenuhi batas minimum yang disyaratkan bursa. Ronny Senjaya tetap menjadi satu-satunya pengendali perusahaan dengan total kepemilikan 40 persen, terdiri dari 5,05 persen langsung dan 34,95 persen tidak langsung lewat PT Adika Eka Putra dan PT Trimulti Adinata Perkasa, sehingga struktur kendali tidak berubah meski Suzuyo & Co. kini menjadi pemegang saham dengan porsi signifikan."
   ],
   "fotoAdegan": "Rows of commercial trucks parked at a large vehicle depot yard under overcast morning light, no readable signage.",
-  "takeaway": "Laporan tambahan ini condong netral bagi GTRA karena isinya lebih banyak melengkapi syarat keterbukaan informasi yang diwajibkan regulator ketimbang mengubah substansi transaksi, dan data baru yang terungkap memberi sinyal campuran. Pos yang tersentuh adalah ekuitas yang naik 14 persen jadi Rp441,25 miliar dalam enam bulan, tetapi liabilitas naik jauh lebih cepat, 52 persen jadi Rp1,30 triliun, sehingga proporsi utang terhadap modal justru melebar meski sebagian utang akan dilunasi lewat PMTHMETD; free float, yakni porsi saham yang bebas diperdagangkan publik, juga akan menyusut tipis dari 20 persen ke 18,18 persen meski masih memenuhi batas minimum bursa. Yang perlu dipantau adalah distribusi saham baru pada 29 Desember 2026 dan pencatatannya di BEI sehari setelahnya, karena pelaksanaan final masih bergantung pada pemenuhan syarat pendahuluan dalam Perjanjian Penyertaan Saham Bersyarat serta persetujuan resmi dari bursa.",
-  "sentimen": "netral",
+  "takeaway": "Rampungnya PMTHMETD ini condong positif bagi GTRA karena dana Rp90,93 miliar yang terkumpul benar-benar dipakai melunasi utang pembiayaan kendaraan ke enam kreditur, bukan sekadar rencana di atas kertas, sehingga beban liabilitas perusahaan berkurang nyata. Pos yang tersentuh adalah jumlah saham beredar, yang naik sekitar 10 persen dari 1,89 miliar menjadi 2,08 miliar lembar sehingga laba per saham ke depan bisa terdilusi, serta struktur kepemilikan karena Suzuyo & Co. kini memegang 34 persen saham GTRA, porsi yang cukup besar meski belum menggeser kendali Ronny Senjaya yang tetap di 40 persen. Free float, yakni porsi saham yang bebas diperdagangkan publik, juga susut tipis ke 18,18 persen namun masih di atas batas minimum bursa. Yang perlu dipantau berikutnya adalah laporan keuangan GTRA untuk tahun buku 2026 guna melihat sejauh mana pelunasan utang ini menurunkan rasio liabilitas terhadap ekuitas, serta kemungkinan laporan kepemilikan lanjutan dari Suzuyo & Co. mengingat porsinya yang kini signifikan di perusahaan.",
+  "sentimen": "positif",
   "peristiwa": "right-issue",
   "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD",
   "jadwal": [
    {
+    "tanggal": "2026-12-03",
+    "acara": "Keterbukaan informasi rencana penambahan modal sebelum RUPS"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "RUPSLB menyetujui PMTHMETD"
+   },
+   {
     "tanggal": "2026-12-18",
     "acara": "Pengumuman rencana pelaksanaan PMTHMETD"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Persetujuan pencatatan saham tambahan dari BEI"
    },
    {
     "tanggal": "2026-12-29",
@@ -14948,10 +15194,6 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-30",
     "acara": "Pencatatan saham tambahan PMTHMETD di BEI"
-   },
-   {
-    "tanggal": "2026-12-30",
-    "acara": "Pengumuman hasil pelaksanaan PMTHMETD"
    }
   ],
   "pembaruan": [
@@ -14960,9 +15202,15 @@ var ARTICLES = [
     "ringkas": "Dokumen tambahan ungkap free float GTRA akan terdilusi ke 18,18% dan profil keuangan terbaru, tanpa mengubah rencana pelaksanaan PMTHMETD.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GTRA_E019_df14c891-24ff-4cfe-abd6-61e8f11a3f4a-20261221143712.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian PerubahanKeterbukaan Informasi Rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu PT GRAHAPRIMA SUKSESMANDIRI Tbk (&#34;Perseroan&#34;)"
+   },
+   {
+    "tanggal": "2026-12-30T16:30:42",
+    "ringkas": "PMTHMETD GTRA rampung: saham baru tercatat 30 Desember, dana Rp90,93 miliar lunasi utang ke enam kreditur, Suzuyo & Co. kini kuasai 34% saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GTRA_E008_bba7eb04-acba-487b-bae2-fdb0f5eab620-20261230163044.pdf",
+    "judulIdx": "Hasil Pelaksanaan Penambahan Modal Tanpa HMETD"
    }
   ],
-  "diperbarui": "2026-12-21T14:37:10"
+  "diperbarui": "2026-12-30T16:30:42"
  },
  {
   "slug": "suntik-modal-smdr-rp6-2-miliar-ke-samudera-perdana-jadi-19-74",
@@ -64659,8 +64907,8 @@ var ARTICLES = [
  {
   "slug": "rupst-rupslb-tgra-28-desember-2026-jadwal-dps-1-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB Kedua TGRA 11 Januari 2027: [Private Placement] Diajukan Lagi",
-  "deck": "RUPSLB kedua TGRA dijadwalkan 11 Januari 2027 setelah rapat pertama gagal kuorum; agenda private placement Rp210 miliar dan pergantian direksi-komisaris diajukan ulang.",
+  "title": "RUPSLB Kedua TGRA 11 Januari 2027: [DPS] Dikoreksi ke 29 Desember",
+  "deck": "TGRA mengoreksi pemanggilan RUPSLB Kedua: tanggal pencatatan pemegang saham berhak hadir mundur ke 29 Desember 2026, bukan 30 Desember; agenda private placement Rp210 miliar tetap sama untuk rapat 11 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T14:29:21",
@@ -64671,23 +64919,23 @@ var ARTICLES = [
    "TGRA",
    "RUPSLB",
    "Private Placement",
-   "Kuorum"
+   "Koreksi"
   ],
   "body": [
-   "PT Terregra Asia Energy Tbk (TGRA) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Kedua pada Senin, 11 Januari 2027 pukul 14.00 WIB, di Ballroom Fairview Hotel by ARTOTEL, Jalan Radio Dalam Raya No.1, Cilandak, Jakarta Selatan. Pemanggilan ini menyusul gagalnya RUPSLB pertama pada 28 Desember 2026 mencapai kuorum kehadiran. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Rabu, 30 Desember 2026 pukul 16.00 WIB.",
-   "Agenda RUPSLB Kedua ini sama persis dengan yang gagal diputuskan sebelumnya. Lima mata acaranya adalah persetujuan perubahan anggaran dasar untuk menaikkan modal dasar lewat penerbitan sebanyak-banyaknya 165 miliar saham seri B baru, rencana penambahan modal tanpa hak memesan efek terlebih dahulu atau private placement, yaitu penjualan saham baru langsung ke pembeli tertentu tanpa menawarkannya dulu ke pemegang saham lama, sebanyak-banyaknya 21 miliar saham seri B dengan harga pelaksanaan Rp10 per saham yang bisa mendatangkan dana hingga Rp210 miliar untuk memperbaiki posisi keuangan perusahaan, perubahan susunan direksi dan komisaris, perubahan kedudukan dan alamat perusahaan, serta penyesuaian kode klasifikasi usaha mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 terbitan Badan Pusat Statistik.",
-   "RUPSLB pertama pada 28 Desember 2026 gagal mengambil keputusan karena pemegang saham yang hadir hanya mewakili 59,14% dari total saham dengan hak suara, padahal anggaran dasar perusahaan mensyaratkan kehadiran minimal sekitar 66,67% agar rapat bisa memutuskan. Pada hari yang sama, Rapat Umum Pemegang Saham Tahunan (RUPST) TGRA sudah lebih dulu selesai dan sah memutuskan untuk tidak membagikan dividen tunai karena perusahaan masih merugi dan belum mencatat pendapatan, keputusan yang tidak tersentuh oleh gagalnya RUPSLB dan tetap berlaku.",
-   "Karena RUPSLB belum juga menghasilkan keputusan, susunan pengurus perusahaan untuk sementara tidak berubah. Direktur Utama dijabat Djani Sutedja dan Direktur dijabat Daniel Tagu Dedo, sedangkan Komisaris Utama dijabat Ngurah Adnyana dan Komisaris dijabat Roy Petrus Chalim, masing-masing menjabat hingga 20 September 2027."
+   "PT Terregra Asia Energy Tbk (TGRA) menerbitkan surat koreksi atas pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Kedua yang dijadwalkan pada Senin, 11 Januari 2027. Koreksinya menyangkut tanggal pencatatan pemegang saham yang berhak hadir dan memberikan suara, yang semula per Rabu, 30 Desember 2026, dimundurkan menjadi Selasa, 29 Desember 2026, pukul 16.00 WIB, sesuai Daftar Pemegang Saham (DPS) Perseroan.",
+   "Selain perubahan tanggal DPS itu, seluruh ketentuan lain dalam pemanggilan sebelumnya tidak berubah. RUPSLB Kedua tetap digelar Senin, 11 Januari 2027 pukul 14.00 WIB, di Ballroom Fairview Hotel by ARTOTEL, Jalan Radio Dalam Raya No.1, Cilandak, Jakarta Selatan, baik secara fisik maupun elektronik lewat aplikasi eASY.KSEI. Pemanggilan kedua ini terbit setelah RUPSLB pertama pada 28 Desember 2026 gagal mencapai kuorum, karena pemegang saham yang hadir hanya mewakili 59,14% dari total saham berhak suara, di bawah syarat minimal sekitar 66,67% dalam anggaran dasar perusahaan.",
+   "Lima agenda yang diajukan juga sama persis dengan pemanggilan sebelumnya: persetujuan kenaikan modal dasar lewat penerbitan sebanyak-banyaknya 165 miliar saham seri B baru, rencana penambahan modal tanpa hak memesan efek terlebih dahulu (private placement) sebanyak-banyaknya 21 miliar saham seri B dengan harga pelaksanaan Rp10 per saham yang bisa mendatangkan dana hingga Rp210 miliar untuk memperbaiki posisi keuangan perusahaan, perubahan susunan direksi dan komisaris, perubahan kedudukan dan alamat perusahaan, serta penyesuaian kode klasifikasi usaha mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025.",
+   "Pada RUPST yang digelar bersamaan pada 28 Desember 2026, pemegang saham sudah sah memutuskan tidak membagikan dividen tunai karena perusahaan masih merugi dan belum mencatat pendapatan, keputusan yang tidak terpengaruh oleh koreksi maupun gagalnya RUPSLB. Selama RUPSLB belum menghasilkan keputusan, susunan pengurus perusahaan juga belum berubah: Direktur Utama dijabat Djani Sutedja dan Direktur dijabat Daniel Tagu Dedo, sedangkan Komisaris Utama dijabat Ngurah Adnyana dan Komisaris dijabat Roy Petrus Chalim, masing-masing menjabat hingga 20 September 2027."
   ],
   "fotoAdegan": "Technicians inspecting rows of solar panels at a utility-scale solar farm under bright Indonesian daylight",
-  "takeaway": "Perkembangan ini netral bagi pemegang saham TGRA, sebab pemanggilan RUPSLB Kedua ini hanya mengulang jadwal setelah upaya pertama gagal kuorum, tanpa ada keputusan baru soal private placement maupun perubahan direksi dan komisaris. Pos yang tersentuh tetap jumlah saham beredar dan laba per saham, karena rencana penerbitan hingga 21 miliar saham baru yang masih menunggu persetujuan itu, kalau disetujui, akan menambah jumlah saham beredar sehingga porsi laba per saham pemegang saham lama berpotensi mengecil; di sisi lain dana segar hingga Rp210 miliar yang disebut perusahaan untuk memperbaiki posisi keuangannya juga belum cair selama rapat belum menghasilkan keputusan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB Kedua pada 11 Januari 2027, karena hasilnya, baik disetujui, ditolak, atau kembali gagal kuorum, akan menentukan apakah rencana private placement dan pergantian direksi-komisaris benar-benar terjadi.",
+  "takeaway": "Koreksi ini netral bagi pemegang saham TGRA, karena hanya memperbaiki tanggal pencatatan pemegang saham yang berhak hadir, tanpa mengubah agenda, jumlah saham yang ditawarkan, atau harga private placement. Pos yang masih tersentuh tetap jumlah saham beredar dan laba per saham: kalau RUPSLB kedua menyetujui private placement hingga 21 miliar saham seri B, porsi laba per saham pemegang saham lama berpotensi mengecil karena jumlah saham beredar bertambah, sementara dana segar hingga Rp210 miliar yang disebut perusahaan untuk memperbaiki posisi keuangannya baru cair kalau rapat benar menyetujuinya. Konsekuensi langsung koreksi ini, pemegang saham yang tercatat per 29 Desember 2026 pukul 16.00 WIB, bukan 30 Desember seperti pemanggilan sebelumnya, yang berhak hadir dan memberi suara. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB Kedua pada 11 Januari 2027, karena hasilnya menentukan apakah private placement dan pergantian direksi-komisaris benar-benar terjadi setelah RUPSLB pertama gagal kuorum pada 28 Desember 2026.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan dan Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-12-30",
-    "acara": "Batas Daftar Pemegang Saham (DPS) berhak hadir RUPSLB Kedua"
+    "tanggal": "2026-12-29",
+    "acara": "Batas Daftar Pemegang Saham (DPS) berhak hadir RUPSLB Kedua (dikoreksi)"
    },
    {
     "tanggal": "2027-01-11",
@@ -64712,9 +64960,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB Kedua TGRA dijadwalkan 11 Januari 2027, mengulang agenda private placement Rp210 miliar setelah rapat pertama gagal kuorum.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TGRA_E002_49c558fb-b5f5-4e09-bf2f-a259d6a96515-20261230114515.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-30T16:29:31",
+    "ringkas": "TGRA mengoreksi tanggal pencatatan pemegang saham berhak hadir RUPSLB Kedua, mundur ke 29 Desember 2026 dari sebelumnya 30 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TGRA_E002_419c07a6-2436-4c38-9362-c815e8a6e90f-20261230162932.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-30T11:45:12"
+  "diperbarui": "2026-12-30T16:29:31"
  },
  {
   "slug": "shid-semester-i-2026-rugi-menyempit-ke-rp15-07-miliar",

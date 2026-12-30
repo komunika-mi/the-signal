@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "laba-dpns-kuartal-i-2026-anjlok-67-jadi-rp782-9-juta",
+  "category": "Aksi Korporasi",
+  "title": "Laba DPNS Kuartal I-2026 [Anjlok] 67% Jadi Rp782,9 Juta",
+  "deck": "Laporan keuangan audit yang baru terbit akhir Desember menunjukkan penjualan DPNS turun 65 persen dan laba bersih tergerus jadi Rp782,9 juta pada kuartal pertama 2026.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DPNS",
+   "laporan keuangan",
+   "kuartal I 2026",
+   "laba bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-0603fd0e-d5d8-4372-812b-822c5e6bf07b-1/FinancialStatement-2026-I-DPNS.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "den-setujui-ruen-2026-2035-kaji-bioetanol-e50-di-papua",
   "category": "Energi",
   "title": "DEN Setujui RUEN 2026-2035, Kaji Bioetanol [E50] di Papua",
@@ -267,15 +283,15 @@ var ARTICLES = [
  {
   "slug": "merger-kras-ksi-serap-ksp-efektif-30-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "[Merger] KRAS: KSI Serap KSP Efektif 30 Desember 2026",
-  "deck": "Krakatau Steel menggabungkan dua anak usahanya, KSI menyerap KSP, setelah penggabungan tercatat resmi di Kemenkumham pada 30 Desember 2026.",
+  "title": "Merger KRAS: [Koreksi] Penilai KSP Jadi Erick, Rikarnadi dan Rekan",
+  "deck": "Krakatau Steel mengoreksi laporan transaksi afiliasi penggabungan KSI-KSP, mengubah nama kantor penilai dan penilai independen KSP serta tanggal penilaiannya.",
   "date": "30 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KRAS",
-   "Krakatau Steel",
-   "merger anak usaha",
-   "transaksi afiliasi"
+   "merger",
+   "transaksi afiliasi",
+   "koreksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KRAS_E025A_a4ebdcac-4fe2-4805-9bba-0e8be931fd19-20261230214134.pdf",
   "sourceLabel": "IDX"
@@ -486,6 +502,22 @@ var ARTICLES = [
    "LBRPE"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_FLMC_E023A_bd492a51-1c94-4a36-b80b-40cb10275b1b-20261230201327.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rights-issue-ultj-7-88-miliar-saham-fcih-jadi-pengendali",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue ULTJ 7,88 Miliar Saham: [FCIH] Jadi Pengendali",
+  "deck": "ULTJ menawarkan hingga 7,88 miliar saham baru di Rp2.150 lewat PMHMETD IV; FrieslandCampina jadi pengendali baru setelah menukar saham Frisian Flag Indonesia, periode pelaksanaan 14-20 Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ULTJ",
+   "rights issue",
+   "PMHMETD",
+   "FrieslandCampina"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ULTJ_E021_ae014c93-b3e3-4ae5-a4fc-5dd4e2fb1e7c-20261230200812.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -939,6 +971,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "realisasi-pemulihan-suspensi-trio-bayar-rp32-5-miliar-ke-kreditor",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Pemulihan Suspensi TRIO: [Bayar] Rp32,5 Miliar ke Kreditor",
+  "deck": "TRIO melaporkan progres pemulihan penyebab suspensi: cicilan ke BNI dan Bank Mandiri capai Rp32,5 miliar hingga November 2026, status suspensi belum dicabut.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRIO",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "Trikomsel"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TRIO_E019_a9e024b6-a621-45a0-b9d6-d96d0b2f2b84-20261230165350.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
   "category": "Teknologi",
   "title": "Pemerintah Pastikan Chip Nvidia di RI Tak Diekspor [Ulang]",
@@ -953,6 +1001,38 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7329/menko-airlangga-indonesia-siap-perkuat-ekosistem-data-center-dan-semikonduktor-dorong-kemitraan-strategis-dengan-amerika-serikat",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "gmfi-danantara-alihkan-82-1-miliar-saham-ke-giaa-inbreng",
+  "category": "Aksi Korporasi",
+  "title": "GMFI: Danantara Alihkan 82,1 Miliar Saham ke GIAA [Inbreng]",
+  "deck": "Danantara Asset Management mengalihkan 82,1 miliar saham Seri B GMFI ke Garuda Indonesia lewat setoran non-tunai (inbreng), bagian dari rights issue GIAA, tanpa mengubah pengendali perseroan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GMFI",
+   "Danantara Asset Management",
+   "Garuda Indonesia",
+   "restrukturisasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GMFI_E019_e0187083-4238-4ca4-bfec-fe04a16f4b42-20261230162909.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "moya-pam-jaya-ajukan-pengakhiran-sukarela-kontrak-63",
+  "category": "Aksi Korporasi",
+  "title": "MOYA: PAM Jaya Ajukan [Pengakhiran] Sukarela, Kontrak -63%",
+  "deck": "PAM Jaya ajukan pengakhiran sukarela sebagian kontrak SPAM ke MOYA, berpotensi memangkas kapasitas kontrak 63% dan pendapatan operasional 50%, efektif 15 Juni 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MOYA",
+   "PAM Jaya",
+   "kontrak SPAM Jakarta",
+   "IPO PAM Jaya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MOYA_E019_52663921-9b51-4793-bc47-1e0be30ebb36-20261230162629.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
@@ -2270,15 +2350,15 @@ var ARTICLES = [
  {
   "slug": "rupslb-meja-3-feb-2027-rights-issue-danai-akuisisi-tambang-rp1-2-t",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MEJA 3 Feb 2027: [Rights Issue] Danai Akuisisi Tambang Rp1,2 T",
-  "deck": "MEJA akan menerbitkan hingga 4,7 miliar saham baru senilai Rp1,34 triliun untuk mengambil alih 45% saham tambang batu bara TCP senilai Rp1,2 triliun. RUPSLB digelar 3 Februari 2027.",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Beri SW 59% Saham MEJA",
+  "deck": "Dokumen tambahan IDX ungkap SW bakal kuasai 59,07% saham MEJA pasca rights issue Rp1,34 triliun, meski Triple Berkah tetap pengendali.",
   "date": "28 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MEJA",
-   "rights issue",
-   "transaksi material",
-   "akuisisi tambang"
+   "RUPSLB",
+   "Right Issue",
+   "Akuisisi Tambang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E019_aa118389-9d44-4074-93fe-08c644b894dd-20261228233902.pdf",
   "sourceLabel": "IDX"
@@ -2286,15 +2366,15 @@ var ARTICLES = [
  {
   "slug": "rupslb-meja-3-feb-2027-right-issue-rp1-34-t-untuk-akuisisi-tambang",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Rp1,34 T untuk Akuisisi Tambang",
-  "deck": "MEJA berencana right issue sebanyak-banyaknya 4,7 miliar saham senilai Rp1,34 triliun untuk mengambil alih 45% PT Trimata Coal Perkasa senilai Rp1,2 triliun, RUPSLB digelar 3 Februari 2027.",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Right Issue] Rp1,34 T, SW Kuasai 59%",
+  "deck": "Dokumen tambahan right issue MEJA mengungkap Subagio Wirjoatmodjo bakal menguasai 59,07% saham Perseroan, meski Triple Berkah Bersama tetap pengendali. RUPSLB 3 Februari 2027.",
   "date": "28 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MEJA",
-   "right issue",
+   "Right Issue",
    "RUPSLB",
-   "akuisisi tambang"
+   "Akuisisi Tambang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E0X1_62fb7ba8-6015-45a3-b852-20cad782edf9-20261228233834.pdf",
   "sourceLabel": "IDX"
@@ -4226,15 +4306,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ctth-30-desember-rugi-2026-melebar-jadi-rp34-9-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CTTH 30 Desember: Rugi 2026 [Melebar] jadi Rp34,9 M",
-  "deck": "Materi Public Expose Tahunan 2026 CTTH memproyeksikan rugi bersih Rp34,86 miliar, melebar dari Rp20,74 miliar pada 2025, dengan penjualan baru 60 persen dari target.",
+  "title": "Public Expose CTTH 30 Desember: [Klaim] Beban Naik Cuma One-Time Cost",
+  "deck": "Public expose CTTH 30 Desember dihadiri 4 peserta eksternal; manajemen sebut kenaikan beban usaha biaya satu kali, tegaskan target 2027 Rp123 miliar.",
   "date": "23 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "CTTH",
-   "Citatah Tbk",
    "Public Expose",
-   "kinerja keuangan"
+   "Citatah",
+   "Chememan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_CTTH_E003_46fc63d4-881e-4e5b-a3ce-595e4e3c8374-20261223162832.pdf",
   "sourceLabel": "IDX"
@@ -6418,86 +6498,6 @@ var ARTICLES = [
    "Samuel Sekuritas"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-8282-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doid-jawab-bei-arus-kas-2027-kurang-obligasi-lunas-28-desember",
-  "category": "Aksi Korporasi",
-  "title": "DOID Jawab BEI: Arus Kas 2027 [Kurang], Obligasi Lunas 28 Desember",
-  "deck": "Penjelasan resmi BOLD ke Bursa: kas tahun 2027 diproyeksikan tak cukup menutup seluruh pokok utang jatuh tempo, namun pelunasan obligasi 28 Desember dipastikan tepat waktu.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BOLD",
-   "obligasi",
-   "going concern"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E023A_8c268931-7c4e-40b9-bd07-fda448648e34-20261221105629.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sukuk-medp-jatuh-tempo-18-jan-2027-pelunasan-rp176-miliar-siap",
-  "category": "Aksi Korporasi",
-  "title": "Sukuk MEDP Jatuh Tempo 18 Jan 2027: [Pelunasan] Rp176 Miliar Siap",
-  "deck": "PT Medco Power Indonesia (MEDP) menyatakan dana pelunasan pokok dan kupon Sukuk Wakalah senilai Rp175,995 miliar yang jatuh tempo 18 Januari 2027 sudah tersedia di rekening giro perusahaan.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDP",
-   "Sukuk Wakalah",
-   "Medco Power Indonesia",
-   "Obligasi Jatuh Tempo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MEDP_E019_3958abef-59c4-411e-ba2f-abc326a98f18-20261221100457.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "drma-komisaris-noel-jual-650-000-saham-hak-suara-jadi-1-94",
-  "category": "Aksi Korporasi",
-  "title": "DRMA: Komisaris Noel [Jual] 650.000 Saham, Hak Suara Jadi 1,94%",
-  "deck": "Komisaris DRMA Noel Aelyo Laras Kusuma Negara menjual 650.000 saham secara bertahap pada kisaran harga Rp920-Rp940, hak suaranya turun tipis ke 1,94 persen.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DRMA",
-   "kepemilikan saham",
-   "komisaris",
-   "divestasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-5313-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mglv-hentikan-layanan-ke-pelanggan-ikuti-aturan-ekspor-as",
-  "category": "Aksi Korporasi",
-  "title": "MGLV: [Hentikan] Layanan ke Pelanggan Ikuti Aturan Ekspor AS",
-  "deck": "NexAI (MGLV) menegaskan kepatuhan terhadap aturan ekspor AS dan menghentikan layanan ke sejumlah pelanggan pusat data sesuai aturan itu, tanpa merinci identitas maupun dampak keuangannya.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MGLV",
-   "pengendalian ekspor AS",
-   "pusat data AI",
-   "kepatuhan regulasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_7bfae84e-889e-4587-97cc-1a39968d4b52-20261221085911.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-inds-tpf-sewa-gedung-rp2-1-miliar-tahun",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi INDS-TPF: [Sewa] Gedung Rp2,1 Miliar/Tahun",
-  "deck": "Indospring (INDS) menyewakan lahan dan bangunan seluas 5.976 m2 ke afiliasinya, PT Toshin Prima Fine Blanking, senilai Rp2,1 miliar per tahun mulai 1 Januari 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INDS",
-   "Transaksi Afiliasi",
-   "Indospring",
-   "Toshin Prima Fine Blanking"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_ca967352-6923-4154-b5ab-2b5ab151aa6b-20261221085200.pdf",
   "sourceLabel": "IDX"
  }
 ];

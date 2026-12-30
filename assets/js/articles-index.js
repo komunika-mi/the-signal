@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "suspensi-nato-dpns-30-des-telat-submit-laporan-keuangan-q2",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi NATO & DPNS 30 Des: [Telat] Submit Laporan Keuangan Q2",
+  "deck": "BEI menyuspensi perdagangan saham NATO mulai 30 Desember 2026 dan melanjutkan suspensi DPNS, menyusul keterlambatan laporan keuangan interim Juni 2026 dan denda Rp150 juta yang belum dibayar.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DPNS",
+   "NATO",
+   "Suspensi BEI",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_B007_a3b8ae8c-0bbc-4baf-8ad1-c3d5b17857fc-20261230091248.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026",
   "category": "Energi",
   "title": "Pengamat Nilai RI [Jaga] Stabilitas Energi Sepanjang 2026",
@@ -76,15 +92,15 @@ var ARTICLES = [
  {
   "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
   "category": "Aksi Korporasi",
-  "title": "CBMF [Kuartal I 2025]: Ekuitas Minus Rp23,63 Miliar",
-  "deck": "CBMF akhirnya sampaikan laporan keuangan kuartal I 2025, telat lebih setahun: laba tipis Rp29,45 juta, ekuitas masih minus Rp23,63 miliar per Maret 2025.",
+  "title": "CBMF Koreksi Laporan 2024: Pendapatan [Turun] jadi Rp2,85 Miliar",
+  "deck": "CBMF mengoreksi laporan tahunan 2024: pendapatan turun jadi Rp2,85 miliar, defisit modal kerja Rp37,05 miliar terungkap, ekuitas tetap minus Rp23,66 miliar imbas banjir November 2024.",
   "date": "29 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "CBMF",
    "laporan keuangan",
-   "kuartal I 2025",
-   "ekuitas negatif"
+   "going concern",
+   "banjir"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_6e25071e-7072-4426-81f9-2b6b6ab204be-20261229222622.pdf",
   "sourceLabel": "IDX"
@@ -6489,22 +6505,6 @@ var ARTICLES = [
    "KRI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_3af7afb1-3061-4376-8d62-15b5ff7a835d-20261218112602.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-skbm-26-januari-2027-recording-date-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB SKBM 26 Januari 2027: [Recording Date] 30 Desember",
-  "deck": "Sekar Bumi menjadwalkan RUPSLB pada 26 Januari 2027, dengan tanggal pencatatan pemegang saham 30 Desember 2026 dan pemanggilan resmi 4 Januari 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SKBM",
-   "RUPSLB",
-   "Sekar Bumi",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SKBM_E001_729046ca-5136-443b-a521-ee3ff7e40130-20261218103135.pdf",
   "sourceLabel": "IDX"
  }
 ];

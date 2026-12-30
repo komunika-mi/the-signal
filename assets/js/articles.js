@@ -3,6 +3,40 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "suspensi-nato-dpns-30-des-telat-submit-laporan-keuangan-q2",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi NATO & DPNS 30 Des: [Telat] Submit Laporan Keuangan Q2",
+  "deck": "BEI menyuspensi perdagangan saham NATO mulai 30 Desember 2026 dan melanjutkan suspensi DPNS, menyusul keterlambatan laporan keuangan interim Juni 2026 dan denda Rp150 juta yang belum dibayar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T09:12:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_B007_a3b8ae8c-0bbc-4baf-8ad1-c3d5b17857fc-20261230091248.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "",
+  "tags": [
+   "DPNS",
+   "NATO",
+   "Suspensi BEI",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Bursa Efek Indonesia (BEI) menghentikan sementara perdagangan saham PT Olympus Strategic Indonesia Tbk (NATO) di Pasar Reguler dan Tunai mulai sesi perdagangan 30 Desember 2026. Pada saat yang sama, Bursa melanjutkan suspensi yang sudah berjalan atas saham PT Duta Pertiwi Nusantara Tbk (DPNS) di seluruh pasar. Pengumuman ini tertuang dalam surat Nomor Peng-S-00043/BEI.PLP/12-2026 yang diteken Kukuh Wicaksono, Pelaksana Harian Kepala Divisi Peraturan dan Layanan Perusahaan Tercatat, bersama Pande Made Kusuma Ari A., Kepala Divisi Pengaturan dan Operasional Perdagangan.",
+   "Keputusan ini adalah sanksi atas keterlambatan penyampaian Laporan Keuangan Interim per 30 Juni 2026 yang diaudit akuntan publik. Berdasarkan ketentuan II.6.3 Peraturan Bursa Nomor I-H, Bursa sebelumnya sudah menjatuhkan Peringatan Tertulis III dan denda Rp150.000.000 kepada masing-masing perusahaan karena belum menyampaikan laporan keuangan tersebut dan/atau belum membayar denda keterlambatannya. Mengacu ketentuan II.6.4 peraturan yang sama, suspensi dijatuhkan apabila sampai hari kalender ke-91 setelah batas waktu pelaporan terlampaui, kewajiban itu masih belum dipenuhi. Berdasarkan pemantauan Bursa per 29 Desember 2026, DPNS dan NATO masih belum memenuhi kewajiban itu.",
+   "Suspensi berlaku pada sesi pra-pembukaan dengan mekanisme continuous auction, mencakup Pasar Reguler dan Tunai. Sebelum pengumuman ini terbit, status perdagangan DPNS sudah berstatus suspensi di seluruh pasar, sementara saham NATO masih aktif diperdagangkan. Dokumen tidak mencantumkan tanggal atau syarat kapan suspensi ini akan dicabut, selain kewajiban kedua perusahaan menuntaskan penyampaian laporan keuangan dan pembayaran denda."
+  ],
+  "fotoAdegan": "A deserted stock trading floor with rows of darkened computer monitors and empty chairs, muted morning light through tall windows",
+  "takeaway": "Laporan ini negatif bagi kedua emiten, terutama NATO yang baru pertama kali disuspensi setelah telat menyerahkan laporan keuangan dan menunggak denda, sementara DPNS sudah lebih dulu terjebak kondisi serupa dan kini makin lama sahamnya tidak bisa diperdagangkan. Yang tersentuh bukan laba atau arus kas secara langsung, melainkan likuiditas saham itu sendiri, karena investor yang sudah memegang saham DPNS dan NATO tidak bisa menjual atau membeli selama suspensi berlangsung, dan keterlambatan laporan keuangan auditan sendiri lazim dibaca pasar sebagai sinyal ada masalah administrasi atau keuangan di balik layar. Yang perlu dipantau adalah kapan kedua perusahaan akhirnya menyerahkan laporan keuangan interim Juni 2026 yang diaudit dan melunasi denda Rp150 juta masing-masing, sebab pencabutan suspensi baru mungkin terjadi setelah dua syarat itu dipenuhi, dan dokumen ini tidak mencantumkan tenggat baru untuk itu.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Mulai suspensi NATO dan lanjutan suspensi DPNS sesi pra-pembukaan"
+   }
+  ]
+ },
+ {
   "slug": "pengamat-nilai-ri-jaga-stabilitas-energi-sepanjang-2026",
   "category": "Energi",
   "title": "Pengamat Nilai RI [Jaga] Stabilitas Energi Sepanjang 2026",
@@ -112,8 +146,8 @@ var ARTICLES = [
  {
   "slug": "laporan-keuangan-cbmf-ekuitas-minus-rp23-9-miliar-going-concern",
   "category": "Aksi Korporasi",
-  "title": "CBMF [Kuartal I 2025]: Ekuitas Minus Rp23,63 Miliar",
-  "deck": "CBMF akhirnya sampaikan laporan keuangan kuartal I 2025, telat lebih setahun: laba tipis Rp29,45 juta, ekuitas masih minus Rp23,63 miliar per Maret 2025.",
+  "title": "CBMF Koreksi Laporan 2024: Pendapatan [Turun] jadi Rp2,85 Miliar",
+  "deck": "CBMF mengoreksi laporan tahunan 2024: pendapatan turun jadi Rp2,85 miliar, defisit modal kerja Rp37,05 miliar terungkap, ekuitas tetap minus Rp23,66 miliar imbas banjir November 2024.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "29 Desember 2026",
   "isoDate": "2026-12-29T22:26:20",
@@ -123,18 +157,18 @@ var ARTICLES = [
   "tags": [
    "CBMF",
    "laporan keuangan",
-   "kuartal I 2025",
-   "ekuitas negatif"
+   "going concern",
+   "banjir"
   ],
   "body": [
-   "PT Cahaya Bintang Medan Tbk (CBMF) pada 29 Desember 2026 turut menyampaikan laporan keuangan kuartal I 2025 untuk periode yang berakhir 31 Maret 2025, tidak diaudit, baru diotorisasi 24 Desember 2026. Laporan ini mencatat laba neto tipis Rp29.453.472 untuk kuartal tersebut, berbalik dari rugi Rp6.531.023.708 pada kuartal I 2024, sementara ekuitas per 31 Maret 2025 tercatat minus Rp23.629.358.722, membaik tipis dari minus Rp23.658.812.194 pada akhir 2024.",
-   "Perbaikan itu terutama didorong beban pokok penjualan yang turun tajam dari Rp6,59 miliar pada kuartal I 2024 menjadi Rp467,36 juta, sehingga laba kotor berbalik positif Rp304,93 juta. Namun kondisi keuangan Perseroan tetap rapuh: total aset hanya Rp26,27 miliar, sementara total liabilitas mencapai Rp49,90 miliar, dan kas di tangan cuma Rp1,02 miliar, jauh di bawah liabilitas jangka pendek Rp49,88 miliar.",
-   "Keterpurukan CBMF ini berakar dari rangkaian kejadian yang terungkap lewat laporan-laporan telat sepanjang Desember 2026: rugi Rp129,11 miliar pada 2023 akibat pabrik di Patumbak disita lelang eksekusi BCA dan banjir Desember 2023 yang menghapus persediaan Rp49,81 miliar, lalu rugi Rp143,87 miliar pada 2024 akibat banjir November 2024 yang menghapus persediaan Rp119,05 miliar hingga ekuitas berbalik defisit Rp23,66 miliar di akhir 2024. Setelah sempat membaik tipis di kuartal I 2025 ini, ekuitas kembali melemah menjadi minus Rp23,65 miliar pada kuartal II 2025 dan minus Rp23,74 miliar pada kuartal III 2025.",
-   "Sebagai rencana pemulihan, manajemen CBMF mengalihkan fokus bisnis ke perdagangan dan distribusi produk furnitur serta menandatangani perjanjian pinjaman dengan PT Mikap Indo Utama pada 15 Desember 2026 dengan fasilitas maksimum Rp20 miliar."
+   "CBMF mengoreksi laporan keuangan tahunan 2024 yang sebelumnya disampaikan, kali ini melampirkan rincian pendapatan dan penjelasan resmi ke OJK soal anjloknya aset. Pendapatan 2024 tercatat Rp2,85 miliar, turun Rp350,98 juta atau sekitar 11 persen dari Rp3,20 miliar pada 2023. Dalam laporan yang sama, auditor independen Jonnardi, Jamaludin, Sukimto & Rekan memberi opini wajar tanpa pengecualian, tetapi menyoroti ketidakpastian material atas kelangsungan usaha karena perusahaan mencatat defisit modal kerja Rp37,05 miliar dan defisiensi modal (ekuitas negatif) Rp23,66 miliar per akhir 2024.",
+   "Dalam surat terpisah ke Otoritas Jasa Keuangan, Direktur Utama CBMF Andre William menjelaskan bahwa total aset per 31 Desember 2024 anjlok menjadi Rp26,24 miliar, dari Rp174,39 miliar setahun sebelumnya, atau turun sekitar 84,95 persen, memenuhi ambang batas perubahan lebih dari 20 persen yang wajib dijelaskan ke bursa. Penurunan itu dipicu penghapusan persediaan senilai Rp119,05 miliar akibat banjir yang merendam fasilitas Perseroan di Patumbak pada 27 November 2024, kejadian yang didukung surat keterangan kepala desa setempat dan data Badan Meteorologi, Klimatologi, dan Geofisika. Persediaan yang tersisa di pembukuan per akhir 2024 hanya Rp5,28 miliar.",
+   "Rugi neto tahun 2024 tercatat Rp143,87 miliar, sejalan dengan yang sudah diungkap sebelumnya, dan membuat ekuitas Perseroan berbalik minus Rp23,66 miliar dari sebelumnya positif. Setelah itu, posisi ekuitas sempat membaik tipis menjadi minus Rp23,63 miliar pada kuartal I 2025, namun kembali melemah menjadi minus Rp23,65 miliar pada kuartal II dan minus Rp23,74 miliar pada kuartal III 2025.",
+   "Sebagai jalan keluar, manajemen mengalihkan fokus bisnis ke perdagangan dan distribusi produk furnitur serta meneken perjanjian pinjaman dengan PT Mikap Indo Utama pada 15 Desember 2026 dengan fasilitas maksimum Rp20 miliar. Auditor menyebut kelangsungan usaha Perseroan bergantung pada realisasi pencairan pinjaman itu, keberhasilan rencana bisnis baru, dan kemampuan memenuhi kewajiban yang jatuh tempo. Keterpurukan ini berakar dari pabrik di Patumbak yang disita lelang eksekusi BCA dan banjir Desember 2023 yang menghapus persediaan Rp49,81 miliar, hingga rugi Rp129,11 miliar pada 2023."
   ],
   "fotoAdegan": "Workers stacking wooden furniture pieces in a dim warehouse, forklift nearby, stacks of chairs and cabinets under dusty skylight",
-  "takeaway": "Laporan ini netral bagi CBMF: laba tipis Rp29,45 juta untuk kuartal I 2025 memang berbalik dari rugi pada periode yang sama tahun lalu, tapi nilainya terlalu kecil dibanding akumulasi defisit Rp231,34 miliar untuk mengubah gambaran perusahaan yang masih dalam kondisi keuangan rapuh. Pos yang tersentuh adalah ekuitas, selisih antara aset dan utang yang jadi bantalan kekayaan pemegang saham, yang membaik tipis menjadi minus Rp23,63 miliar namun tetap negatif, ditambah arus kas operasi yang cuma positif Rp6,52 juta sementara kas di tangan hanya Rp1,02 miliar, jauh di bawah utang jangka pendek Rp49,88 miliar, sehingga risiko likuiditas belum reda. Yang perlu dipantau berikutnya adalah apakah pencairan fasilitas pinjaman Rp20 miliar dari PT Mikap Indo Utama yang diteken 15 Desember 2026 benar terealisasi, serta apakah perbaikan ekuitas di kuartal I 2025 ini bisa bertahan, mengingat angkanya justru kembali melemah pada kuartal II dan III 2025.",
-  "sentimen": "netral",
+  "takeaway": "Laporan koreksi ini condong negatif bagi CBMF, karena auditor independen resmi mempertegas keraguan atas kelangsungan usaha Perseroan dengan menyebut defisit modal kerja Rp37,05 miliar, angka yang sebelumnya belum terungkap dan berarti aset lancar jauh tak cukup menutup utang jangka pendek. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang jadi ukuran kekayaan bersih pemegang saham, yang tetap minus Rp23,66 miliar, serta pendapatan yang justru turun 11 persen menjadi Rp2,85 miliar meski perusahaan sedang berusaha bangkit lewat lini bisnis baru. Yang perlu dipantau berikutnya adalah apakah pinjaman Rp20 miliar dari PT Mikap Indo Utama yang diteken 15 Desember 2026 benar-benar cair, dan apakah ekuitas bisa kembali membaik seperti sempat terjadi pada kuartal I 2025, mengingat posisinya justru melemah lagi pada kuartal II dan III tahun yang sama.",
+  "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan",
   "pembaruan": [
@@ -185,9 +219,15 @@ var ARTICLES = [
     "ringkas": "CBMF sampaikan laporan kuartal I 2025: laba tipis Rp29,45 juta, ekuitas masih minus Rp23,63 miliar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_CBMF_E019_e9c474eb-fb90-4173-af65-c17dae079804-20261229222432.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-30T08:14:30",
+    "ringkas": "CBMF mengoreksi laporan tahunan 2024, mengungkap defisit modal kerja Rp37,05 miliar dan pendapatan turun ke Rp2,85 miliar akibat banjir November 2024.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CBMF_E019_36ee6898-bcfb-4d71-9b99-75f263b50112-20261230081433.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-29T22:24:31"
+  "diperbarui": "2026-12-30T08:14:30"
  },
  {
   "slug": "bunga-8-kpps-jadi-modal-nasabah-mekaar-hadapi-nataru",
@@ -19105,8 +19145,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-trgu-22-januari-2027-pemanggilan-resmi-30-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TRGU 22 Januari 2027: [Pemanggilan] Resmi 30 Desember",
-  "deck": "TRGU menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan pemanggilan resmi terbit 30 Desember 2026 dan pemegang saham tercatat 29 Desember 2026 berhak hadir.",
+  "title": "RUPSLB TRGU 22 Januari 2027: [Agenda] Ganti Susunan Komisaris",
+  "deck": "Pemanggilan resmi RUPSLB TRGU terbit 30 Desember 2026, dengan satu agenda: persetujuan perubahan susunan Dewan Komisaris. Rapat tetap digelar 22 Januari 2027 di Jakarta.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T13:58:09",
@@ -19116,16 +19156,16 @@ var ARTICLES = [
   "tags": [
    "TRGU",
    "RUPSLB",
-   "Cerestar Indonesia",
-   "RUPS"
+   "Dewan Komisaris",
+   "Cerestar Indonesia"
   ],
   "body": [
-   "PT Cerestar Indonesia Tbk (TRGU) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 22 Januari 2027 pukul 14.00 WIB, bertempat di The City Tower, Jalan M.H. Thamrin No. 81, Jakarta Pusat. Pemegang saham yang berhak hadir atau diwakili adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per 29 Desember 2026 sampai penutupan perdagangan di Bursa Efek Indonesia pada tanggal tersebut. Perseroan akan menggelar rapat ini melalui sistem eASY.KSEI dengan fasilitas e-proxy dan e-voting, sehingga pemegang saham bisa hadir atau memberi kuasa secara elektronik.",
-   "Pemanggilan resmi yang memuat agenda lengkap RUPSLB baru akan diumumkan pada 30 Desember 2026 melalui situs web Bursa Efek Indonesia, situs resmi Cerestar, dan sistem eASY.KSEI. Dokumen pengumuman rencana ini sendiri belum menyebutkan mata acara atau keputusan yang akan dibahas, dan baru menjadi tahap awal sesuai kewajiban POJK Nomor 15/POJK.04/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka serta POJK Nomor 16/POJK.04/2020 tentang pelaksanaan RUPS secara elektronik.",
-   "Perseroan juga mengimbau pemegang saham yang ingin memberi kuasa secara manual untuk mengunduh dan mengisi formulir surat kuasa di situs resminya, lalu menyerahkannya ke perseroan atau Biro Administrasi Efek paling lambat tiga hari sebelum rapat berlangsung. Pengumuman ini ditandatangani oleh Direksi Cerestar Indonesia, Mulyadi Chandra, dan terbit 15 Desember 2026."
+   "PT Cerestar Indonesia Tbk (TRGU) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 30 Desember 2026, yang sebelumnya baru berupa rencana tanpa agenda. Pemanggilan ini mengungkap satu mata acara tunggal, yaitu persetujuan pengangkatan kembali atau perubahan susunan Dewan Komisaris untuk tahun buku 2026. Dokumen belum menyebut nama calon komisaris yang diusulkan, sehingga keputusan akhirnya baru akan diketahui setelah rapat berlangsung.",
+   "RUPSLB tetap dijadwalkan pada Jumat, 22 Januari 2027 pukul 14.00 hingga 16.00 WIB, bertempat di The City Tower Lantai 28, Jalan M.H. Thamrin No. 81, Menteng, Jakarta Pusat. Pemegang saham yang berhak hadir atau diwakili adalah mereka yang tercatat dalam Daftar Pemegang Saham per 29 Desember 2026 sampai pukul 16.00 WIB, baik yang sahamnya disimpan di PT Sinartama Gunita selaku Biro Administrasi Efek maupun yang berada dalam penitipan kolektif KSEI.",
+   "Perseroan tidak mengirim undangan khusus ke masing-masing pemegang saham, sehingga pemanggilan ini berlaku sebagai undangan resmi bagi seluruh pemegang saham. Kehadiran dan pemberian suara bisa dilakukan secara elektronik lewat aplikasi eASY.KSEI, dengan batas waktu deklarasi kehadiran, kuasa, atau pilihan suara paling lambat pukul 12.00 WIB pada satu hari kerja sebelum rapat. Perseroan tidak membagikan bahan rapat dalam bentuk cetak, seluruh materi hanya tersedia di situs resmi www.cerestargroup.co.id. Pemanggilan ditandatangani oleh Direksi Cerestar Indonesia, Mulyadi Chandra."
   ],
   "fotoAdegan": "Rows of empty conference chairs set up in a corporate meeting hall ahead of a shareholders assembly, soft morning light through tall windows",
-  "takeaway": "Pengumuman ini kami nilai netral bagi TRGU, karena isinya baru jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa mengubah gambaran kinerja perseroan. RUPSLB biasanya menjadi wadah keputusan besar seperti perubahan struktur modal, pembagian dividen, atau pergantian direksi dan komisaris, yang kalau terjadi bisa mengubah jumlah saham beredar atau laba per saham, makanya pelaku pasar biasanya menunggu agendanya sebelum menilai dampaknya. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 30 Desember 2026, yang semestinya baru memuat mata acara rapat secara rinci, serta jalannya RUPSLB itu sendiri pada 22 Januari 2027.",
+  "takeaway": "Kami menilai pemanggilan ini netral bagi TRGU, karena agenda yang diungkap baru soal pengangkatan kembali atau perubahan susunan Dewan Komisaris, tanpa nama calon atau rincian lain yang bisa langsung dihitung dampaknya. Perubahan di jajaran komisaris sendiri adalah soal tata kelola dan pengawasan direksi, bukan pos yang langsung mengubah ekuitas, arus kas, atau laba per saham perseroan, sehingga pelaku pasar biasanya baru bereaksi kalau pergantian itu diikuti perubahan strategi atau kebijakan permodalan. Yang perlu dipantau berikutnya adalah jalannya RUPSLB pada 22 Januari 2027, termasuk siapa yang akhirnya disetujui mengisi kursi Dewan Komisaris dan apakah ada keterkaitannya dengan rencana korporasi lain yang belum diumumkan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -19136,13 +19176,22 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-30",
-    "acara": "Pemanggilan resmi RUPSLB beserta agenda diumumkan"
+    "acara": "Pemanggilan resmi RUPSLB dengan agenda komisaris diumumkan"
    },
    {
     "tanggal": "2027-01-22",
     "acara": "RUPSLB digelar di The City Tower, Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T09:13:07",
+    "ringkas": "Pemanggilan resmi RUPSLB TRGU terbit, agenda tunggal: persetujuan perubahan susunan Dewan Komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TRGU_E002_b5c6c05e-4d0e-460f-8338-5a3f0170688a-20261230091308.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-30T09:13:07"
  },
  {
   "slug": "bukk-terima-dividen-rp122-56-miliar-dari-malea-energy",

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "lEugXsj2A-g",
+  "title": "Bahlil Lahadalia Bahas Ketahanan Energi Nasional",
+  "category": "Energi",
+  "program": "One on One",
+  "summary": "Menko Hilirisasi dan Transisi Energi sekaligus Menteri ESDM, Bahlil Lahadalia, memaparkan strategi pemerintah menjaga ketahanan energi di tengah dinamika geopolitik global.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan energi dan hilirisasi yang berdampak pada iklim investasi dan industri dalam negeri."
+ },
+ {
   "id": "-Jb8tQv4vu4",
   "title": "BEI Tutup Perdagangan 2026, Jumlah Investor Meningkat",
   "category": "Pasar Modal",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Menteri ESDM Bahlil Lahadalia memberi sinyal adanya peluang penyesuaian harga bahan bakar minyak pada 2027.",
   "takeaway": "Sinyal penyesuaian harga BBM relevan bagi pembaca ekonomi karena berpotensi memengaruhi biaya hidup dan ongkos produksi industri."
- },
- {
-  "id": "Z9mMhARnYEQ",
-  "title": "Pangdam Bukit Barisan Tinjau Koperasi Desa Merah Putih",
-  "category": "UMKM",
-  "program": "Kabar Pagi",
-  "summary": "Pangdam I/Bukit Barisan Mayjen TNI Hendy Antariksa meninjau operasional Koperasi Desa/Kelurahan Merah Putih di Nagori Marjandi, Kecamatan Panei, yang diharapkan dapat menggerakkan ekonomi desa.",
-  "takeaway": "Program koperasi desa menjadi salah satu instrumen pemerintah untuk mendorong ekonomi kerakyatan dan UMKM di wilayah pedesaan."
  }
 ];

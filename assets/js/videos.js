@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "lEugXsj2A-g",
+  "title": "Bahlil Lahadalia Bahas Ketahanan Energi Nasional",
+  "category": "Energi",
+  "program": "One on One",
+  "summary": "Menko Hilirisasi dan Transisi Energi sekaligus Menteri ESDM, Bahlil Lahadalia, memaparkan strategi pemerintah menjaga ketahanan energi di tengah dinamika geopolitik global.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan energi dan hilirisasi yang berdampak pada iklim investasi dan industri dalam negeri.",
+  "terbit": "2026-12-30T12:16:14+00:00"
+ },
+ {
   "id": "-Jb8tQv4vu4",
   "title": "BEI Tutup Perdagangan 2026, Jumlah Investor Meningkat",
   "category": "Pasar Modal",

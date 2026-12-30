@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",
+  "category": "Industri",
+  "title": "Pemerintah Kenakan Bea Masuk [Pengamanan] ke Terpal Plastik Impor",
+  "deck": "Pemerintah mengenakan bea masuk pengamanan atas impor terpal plastik polietilena mulai 5 Januari 2027 selama tiga tahun, menyusul temuan KPPI bahwa lonjakan impor merugikan industri dalam negeri.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/industri-tekstil.jpg",
+  "tags": [
+   "bea masuk pengamanan",
+   "terpal plastik",
+   "KPPI",
+   "Kementerian Perdagangan"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pengenaan-bea-masuk-tindakan-pengamanan-terhadap-produk-terpal-plastik-tarpaulin-dari-polietilena-pe",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "pertamina-bahas-kemungkinan-kenaikan-harga-bbm-subsidi",
+  "category": "Energi",
+  "title": "Pertamina Bahas Kemungkinan [Kenaikan] Harga BBM Subsidi",
+  "deck": "Pertamina menyebut akan berkoordinasi dengan pemerintah membahas penyesuaian harga BBM subsidi Pertalite, Solar, dan non-subsidi.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/pertamina-bahas-kemungkinan-kenaikan-harga-bbm-subsidi.jpg",
+  "imageV": "mya4tzqt",
+  "tags": [
+   "pertamina",
+   "pertalite",
+   "harga bbm",
+   "solar"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486247-pertamina-ungkap-akan-bahas-penyesuaian-harga-bbm-subsidi-dan-non-subsidi"
+ },
+ {
+  "slug": "bri-ingatkan-modus-penipuan-apk-jelang-libur-akhir-tahun",
+  "category": "Perbankan",
+  "title": "BRI Ingatkan Modus Penipuan [APK] Jelang Libur Akhir Tahun",
+  "deck": "BRI mengimbau nasabah mewaspadai file APK palsu dan modus rekayasa sosial lain yang marak saat libur Natal dan tahun baru, demi menjaga data pribadi dan rekening.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/bri-ingatkan-modus-penipuan-apk-jelang-libur-akhir-tahun.jpg",
+  "imageV": "mya4u06e",
+  "tags": [
+   "BRI",
+   "penipuan digital",
+   "APK",
+   "Nataru"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486243-bri-bagikan-tips-hindari-penipuan-file-apk-saat-liburan"
+ },
+ {
   "slug": "rupslb-bnba-8-februari-2027-recording-date-13-januari-2027",
   "category": "Aksi Korporasi",
   "title": "RUPSLB BNBA 8 Februari 2027: [Recording Date] 13 Januari 2027",
@@ -340,6 +390,23 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/486212-saling-berkaitan-rangkap-jabatan-bahlil-dinilai-sebagai-kesinambungan-kerja"
+ },
+ {
+  "slug": "subsidi-bbm-bengkak-harga-pertalite-terancam-naik",
+  "category": "Energi",
+  "title": "Subsidi BBM Bengkak, Harga Pertalite Terancam [Naik]",
+  "deck": "Kementerian ESDM mengkaji kenaikan harga Pertalite dan Biosolar setelah realisasi subsidi energi 2026 diperkirakan tembus Rp850-900 triliun, jauh melampaui pagu APBN sekitar Rp450-470 triliun.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/subsidi-bbm-bengkak-harga-pertalite-terancam-naik.jpg",
+  "imageV": "mya4u0md",
+  "tags": [
+   "BBM subsidi",
+   "Pertalite",
+   "Biosolar",
+   "Kementerian ESDM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486208-harga-bbm-subsidi-bakal-naik-menko-bahlil-kami-sedang-kaji"
  },
  {
   "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",
@@ -5006,7 +5073,7 @@ var ARTICLES = [
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
   "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
   "date": "21 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "KEK",
    "Investasi",
@@ -6443,70 +6510,6 @@ var ARTICLES = [
    "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MKAP_E003_9f211fb0-37d4-4e91-8d3a-c965ba5d42db-20261218182700.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cssa-coco-metaside-rp1-158-triliun-dana-rights-issue-dialihkan",
-  "category": "Aksi Korporasi",
-  "title": "CSSA COCO-Metaside Rp1,158 Triliun: [Dana] Rights Issue Dialihkan",
-  "deck": "COCO menandatangani CSSA senilai Rp1,158 triliun untuk mengambil saham preferen Metaside, didanai dari rights issue PMHMETD III yang rencana penggunaannya akan diubah via RUPS.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "COCO",
-   "Wahana Interfood",
-   "Metaside",
-   "rights issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_a029c398-9fc7-4ccc-8b48-e12192e01e98-20261218182247.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tol-cimanggis-cibitung-diskon-30-persen-saat-nataru-2027",
-  "category": "Bisnis",
-  "title": "Tol Cimanggis-Cibitung [Diskon] 30 Persen Saat Nataru 2027",
-  "deck": "PT Cimanggis Cibitung Tollways memberi diskon tarif tol 30 persen untuk perjalanan menerus pada libur Natal 25-26 Desember dan Tahun Baru 1-2 Januari 2027, berlaku semua golongan kendaraan.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/tol-cimanggis-cibitung-diskon-30-persen-saat-nataru-2027.jpg",
-  "imageV": "mxsyctsp",
-  "tags": [
-   "Tol Cimanggis-Cibitung",
-   "Diskon Tarif Tol",
-   "Nataru 2026/2027"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484410-cct-berikan-diskon-tarif-tol-30-persen-untuk-perjalanan-menerus-jatikarya-utama"
- },
- {
-  "slug": "doid-kontrak-goonyella-diperpanjang-hingga-2028-aud107-juta",
-  "category": "Aksi Korporasi",
-  "title": "DOID: Kontrak Goonyella [Diperpanjang] hingga 2028, AUD107 Juta",
-  "deck": "BUMA Australia, anak usaha DOID, memperpanjang kontrak jasa pertambangan dengan BHP Mitsubishi Alliance di tambang Goonyella Riverside senilai sekitar AUD107 juta hingga Juni 2028.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BUMA Australia",
-   "kontrak pertambangan",
-   "Goonyella Riverside"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E019_bf1ae2c1-17c3-4e4a-b392-22fff58389c6-20261218181415.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bsde-ekum-alihkan-25-63-saham-ke-mdu-pengendali-tetap",
-  "category": "Aksi Korporasi",
-  "title": "BSDE: EKUM Alihkan 25,63% Saham ke MDU [Pengendali Tetap]",
-  "deck": "EKUM mengalihkan 5.425.964.486 saham BSDE, setara 25,63% modal disetor, ke MDU pada 17 Desember 2026. Perseroan sebut pengendali dan pemilik manfaat tidak berubah.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BSDE",
-   "pemegang saham",
-   "pengalihan saham",
-   "Bumi Serpong Damai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BSDE_E019_67ea342d-2f41-49cf-8b95-4be838637a32-20261218181103.pdf",
   "sourceLabel": "IDX"
  }
 ];

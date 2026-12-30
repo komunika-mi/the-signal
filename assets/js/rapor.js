@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-30T04:32:22.914+07:00",
+ "diperbarui": "2026-12-31T03:59:21.446+07:00",
  "entri": [
+  {
+   "id": "2026-12-30-3",
+   "edisi": "2026-12-30",
+   "benang": "Restrukturisasi BUMN karya, tuntas di atas kertas",
+   "klaim": "Restrukturisasi administratif yang sudah rampung lebih mungkin memulihkan kepercayaan dan membuka jalan keluar suspensi bagi emiten seperti ADHI, sementara beban utang riil yang belum membaik membuat masalah PTPP dan POST berlanjut ke 2027.",
+   "penanda": "Keputusan RUPO/RUPSu PTPP serta keputusan BEI atas status suspensi saham dalam daftar 86 saham berpotensi delisting",
+   "tenggat": "2027-03-31",
+   "tenggatLabel": "ditarget kuartal I 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-30-2",
+   "edisi": "2026-12-30",
+   "benang": "Aset BUMN mengalir ke Danantara dan InJourney",
+   "klaim": "Arah konsolidasi aset non inti BUMN ke Danantara dan InJourney kemungkinan berlanjut hingga awal 2027.",
+   "penanda": "Ada tidaknya transaksi pelepasan aset serupa dari BUMN karya lain yang masih dalam proses pemulihan suspensi",
+   "tenggat": null,
+   "tenggatLabel": "berlanjut ke awal 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-30-1",
+   "edisi": "2026-12-30",
+   "benang": "Rupiah terlemah, tekanan naikkan harga BBM menguat",
+   "klaim": "Pelemahan rupiah ke titik terendah 2026 dan membengkaknya realisasi subsidi energi mengarahkan situasi ke penyesuaian harga BBM bersubsidi seperti Pertalite dan Solar dalam waktu dekat.",
+   "penanda": "Keputusan resmi pemerintah soal harga baru Pertalite dan Solar, atau besaran pagu subsidi energi dalam APBN 2027",
+   "tenggat": null,
+   "tenggatLabel": "keputusan resmi pemerintah soal harga baru Pertalite dan Solar atau besaran pagu subsidi energi dalam APBN 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-29-3",
    "edisi": "2026-12-29",
@@ -2125,8 +2158,13 @@ var RAPOR = {
    "penanda": "Berapa banyak lagi perusahaan yang menempuh skema konversi utang-saham seperti MKNT dan Apexindo",
    "tenggat": "2026-12-31",
    "tenggatLabel": "pada sisa tahun ini",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "cani-lapor-pemulihan-suspensi-konversi-utang-us-26-4-juta",
+    "judul": "CANI Lapor Pemulihan Suspensi: Konversi Utang US$26,4 Juta",
+    "tanggal": "30 Desember 2026",
+    "alasan": "Artikel ini melaporkan kreditor afiliasi CANI mengonversi kewajiban utang US$26,4 juta menjadi instrumen ekuitas sebagai bagian pemulihan suspensi, menambah satu kasus skema konversi utang-saham setelah MKNT dan Apexindo."
+   }
   },
   {
    "id": "2026-10-02-1",

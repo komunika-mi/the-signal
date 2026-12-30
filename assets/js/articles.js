@@ -734,7 +734,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan baru yang langsung mengikat, melainkan posisi tawar pemerintah: menjanjikan verifikasi ketat ke mana chip Nvidia benar-benar dipakai, sebagai syarat agar Indonesia tidak kena pembatasan ekspor Amerika Serikat yang menyasar pengiriman ulang chip ke negara lain. Yang kena dampak langsung adalah investor pusat data seperti proyek Kabil, Batam senilai US$4,5 miliar, dan perusahaan teknologi global seperti Amazon Web Services yang tengah mengajukan rencana memasukkan unit prosesor grafis bekas pakai ke Indonesia. Arahnya terlihat menuju pengawasan yang makin formal lewat aturan Strategic Trade Management, bukan pembatasan akses chip, sebab pemerintah justru ingin memperbesar kapasitas pusat data dari 800 megawatt sekarang menuju tambahan 1,3 gigawatt. Yang akan memastikan arah ini adalah kapan aturan Strategic Trade Management itu rampung dan apakah rencana GPU bekas pakai AWS disetujui, karena dari situ terlihat seberapa ketat verifikasi itu benar-benar dijalankan.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
@@ -1058,7 +1058,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret: batas atas tarif tambahan AS untuk barang Indonesia dipatok 18 persen sejak 15 Desember 2026, jauh turun dari ancaman awal 32 persen pada 2025. Sebagai imbalannya, Indonesia menghapus bea masuk untuk sebagian besar barang AS yang tadinya rata-rata kena pungutan 8,1 persen, terutama bahan baku seperti kapas dan kedelai yang dipakai pabrik tekstil serta perajin tahu tempe. Yang paling kena dampak adalah pekerja industri padat karya seperti tekstil dan alas kaki, yang jumlahnya 4 sampai 5 juta orang, serta petani sawit, karet, kopi, dan kakao yang produknya dikecualikan dari tarif tambahan. Tapi kepastian ini belum final, sebab AS lewat jalur terpisah bernama Section 301 masih bisa mengusulkan tarif setinggi 18 persen untuk Indonesia, atau menaikkannya sampai 25 persen kalau pembahasan dianggap tidak memuaskan. Arahnya baru akan terlihat setelah tenggat tanggapan tertulis 5 Januari 2027 dan dengar pendapat yang mulai digelar 25 Januari 2027, jadi dua kemungkinan ini, tarif bertahan di 18 persen atau terkerek naik lewat jalur penyelidikan terpisah, masih terbuka.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "rupiah-tembus-rp18-458-terlemah-sepanjang-2026",
@@ -1088,7 +1088,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini: BI menaikkan suku bunga acuan dari 6,00 persen menjadi 6,25 persen, lalu ikut campur langsung di pasar dengan menambah pasokan dolar supaya kurs tidak melorot lebih dalam dari Rp18.458. Pemerintah juga mempercepat substitusi bahan bakar nabati B50 sejak Juli 2026 agar kebutuhan dolar untuk impor solar berkurang, karena impor minyak dan gas selama ini defisit 27,76 miliar dolar AS dibanding ekspornya. Yang paling merasakan dampak pelemahan rupiah adalah importir bahan baku dan konsumen barang yang mengandalkan komponen impor, sementara nasabah bank berpotensi mendapat bunga simpanan sedikit lebih tinggi akibat kenaikan suku bunga acuan tadi. Pola yang terlihat adalah pemerintah dan BI memilih menahan tekanan kurs lewat kombinasi suku bunga dan intervensi pasar, sambil berharap substitusi energi dan penguatan ekspor meringankan kebutuhan dolar dalam jangka lebih panjang, bukan membiarkan rupiah bergerak bebas mengikuti pasar. Yang akan menunjukkan apakah kombinasi ini cukup adalah pergerakan kurs dan angka inflasi pada awal 2027, serta apakah BI perlu menaikkan suku bunga lagi pada rapat dewan gubernur berikutnya.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "tldn-suntik-modal-rp65-3-miliar-ke-cdm-setoran-dana-ipo",

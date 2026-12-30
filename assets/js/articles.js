@@ -3,6 +3,355 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
+  "category": "Aksi Korporasi",
+  "title": "ADHI Jawab Bursa: Pinjaman Rp723 M ke ADCP, DER [730,42%]",
+  "deck": "ADHI menjelaskan ke Bursa bahwa pinjaman Rp723 miliar dari pemegang saham diteruskan penuh ke anak usaha ADCP, sementara rasio utang terhadap modalnya sudah 730,42 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:56:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ADHI_E023A_823cd339-560f-4561-8dcb-29006461fc49-20261230215622.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "restrukturisasi utang",
+   "ADCP",
+   "obligasi"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk (ADHI) menyampaikan tanggapan resmi atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-16084/BEI.PP2/12-2026 tanggal 28 Desember 2026. Surat tanggapan bernomor SD-125/DIR/XII/2026 itu ditandatangani Direktur Keuangan dan Hukum ADHI, Ki Syahgolang Permata, dan diserahkan ke bursa pada 30 Desember 2026.",
+   "Salah satu poin yang dijelaskan adalah transaksi afiliasi berupa pinjaman pemegang saham sebesar Rp723 miliar dari PT Danantara Asset Management (DAM), pemegang saham seri B terbesar ADHI. Dana ini diterima ADHI lalu diteruskan seluruhnya ke anak usahanya, PT Adhi Commuter Properti Tbk (ADCP), untuk menyelesaikan konstruksi empat proyek properti prioritas dan mengembalikan dana ke konsumen. Selisih bunga pinjaman dari DAM ke ADHI dengan bunga pinjaman ADHI ke ADCP hanya 1 basis poin, dan ketentuan pinjaman mewajibkan bunga yang dibayar ADCP sekurang-kurangnya menutup bunga yang harus dibayar ADHI ke DAM.",
+   "ADHI mengungkapkan, sebelum transaksi ini, rasio utang terhadap modal (debt to equity ratio) Perseroan sudah berada di level 730,42 persen, dan tambahan pinjaman ini menambah beban bunga sekitar Rp44,56 miliar. Dalam skenario terburuk, yaitu jika ADCP gagal membayar kembali pinjamannya dan DAM tidak memilih opsi mengonversi piutangnya menjadi saham ADHI, Perseroan memproyeksikan kekurangan kas sebesar Rp642,28 miliar. ADHI menyebut penyelesaiannya akan mengandalkan dana cadangan milik ADCP, hasil penjualan aset ADCP, atau pengambilalihan aset ADCP, tanpa membebani arus kas operasional ADHI sendiri atau rekening restrukturisasi.",
+   "Di luar transaksi tersebut, ADHI melaporkan perolehan kontrak baru hingga November 2026 mencapai Rp15,2 triliun, didominasi proyek pemerintah sebesar 75 persen, proyek BUMN 20 persen, dan swasta 5 persen. Untuk 2027, Perseroan memproyeksikan kebutuhan modal kerja Rp14,2 triliun, terdiri dari Rp4,76 triliun untuk proyek lanjutan, Rp7,1 triliun untuk proyek baru, dan Rp2,34 triliun untuk operasional. ADHI juga mengonfirmasi bahwa Rapat Umum Pemegang Obligasi (RUPO) pada 29 Desember 2026 telah menyetujui restrukturisasi Obligasi Berkelanjutan III Tahap III 2022 Seri B dan Seri C, menyusul Perjanjian Induk Restrukturisasi dengan para kreditur perbankan yang efektif berlaku sejak 23 Oktober 2026."
+  ],
+  "fotoAdegan": "Unfinished apartment tower construction site with workers on scaffolding, cranes visible, overcast afternoon light in Jakarta suburb.",
+  "takeaway": "Laporan ini condong negatif bagi ADHI, sebab di balik penjelasan yang menenangkan soal struktur pinjaman berjenjang, Perseroan sendiri mengonfirmasi rasio utang terhadap modalnya sudah 730,42 persen, yaitu total utang lebih dari tujuh kali modal sendirinya, dan kini masih menanggung tambahan beban bunga Rp44,56 miliar. Yang tersentuh adalah beban bunga dan arus kas: kalau ADCP gagal membayar dan DAM tak memilih mengonversi tagihannya jadi saham, ADHI mengaku akan kekurangan kas Rp642,28 miliar, dan kalau opsi konversi itu benar dipakai, jumlah saham ADHI beredar akan bertambah sehingga laba per saham milik pemegang saham publik berpotensi terdilusi encer. Yang perlu dipantau berikutnya adalah tindak lanjut restrukturisasi obligasi yang baru disetujui pemegang obligasi pada RUPO 29 Desember 2026, serta apakah DAM akhirnya memilih mencairkan dananya lewat opsi konversi saham atau tetap sebagai pinjaman, karena pilihan itu yang akan menentukan apakah risiko dilusi tersebut benar-benar terjadi.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-23",
+    "acara": "Perjanjian Induk Restrukturisasi dengan kreditur perbankan efektif berlaku"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "RUPO menyetujui restrukturisasi Obligasi Seri B dan Seri C"
+   }
+  ]
+ },
+ {
+  "slug": "ksix-jawab-bursa-pendapatan-turun-39-rugi-usaha-rp1-83-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KSIX Jawab Bursa: [Pendapatan] Turun 39%, Rugi Usaha Rp1,83 Miliar",
+  "deck": "KSIX jelaskan ke Bursa: pendapatan turun 39,18% jadi Rp51,20 miliar, rugi usaha Rp1,83 miliar, dan tak ada dividen tunai dari laba 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:48:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KSIX_E023A_fb71b27b-ef0b-478d-81fa-7443244e3c8f-20261230214812.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KSIX",
+  "tags": [
+   "KSIX",
+   "laporan keuangan",
+   "properti",
+   "bursa efek indonesia"
+  ],
+  "body": [
+   "PT Kentanix Supra International Tbk (KSIX) menyampaikan jawaban tertulis atas permintaan penjelasan Bursa Efek Indonesia nomor S-16208/BEI.PP1/12-2026 yang diterima 28 Desember 2026. Surat bursa itu merujuk pada dokumen proyeksi keuangan perseroan, laporan keuangan per 31 Desember 2025 dan 30 September 2026, serta dua surat sebelumnya soal penggunaan dana hasil penawaran umum dan registrasi pemegang efek. Jawaban KSIX, yang diteken atas nama manajemen oleh Bony, mencakup sembilan kelompok pertanyaan bursa.",
+   "Pada bagian kinerja, KSIX mengonfirmasi pendapatan turun 39,18 persen dari Rp84,17 miliar pada Januari-September 2025 menjadi Rp51,20 miliar pada periode sama 2026, terutama karena penjualan rumah hunian yang anjlok 41,07 persen menjadi Rp48,03 miliar. Penurunan ini melanjutkan tren 2025, saat pendapatan setahun penuh turun 41,83 persen menjadi Rp132,09 miliar. Akibatnya perseroan mencatat rugi usaha Rp1,83 miliar, berbanding laba usaha Rp5,25 miliar pada periode sama tahun sebelumnya, sementara laba bersih berjalan anjlok 77,8 persen dan sebagian besar ditopang penghasilan bunga Rp5,96 miliar atau setara 12 persen dari nilai penjualan. Manajemen menyebut penurunan penjualan dipicu melemahnya daya beli konsumen dan makin ketatnya seleksi kredit pemilikan rumah, dan berencana memperluas kerja sama dengan bank KPR serta agen penjualan baru. Soal dividen, KSIX memastikan RUPS Tahunan pada 10 Juni 2026 memutuskan tidak membagikan dividen tunai dari laba bersih 2025 sebesar Rp18,20 miliar, dan hanya menyisihkan Rp1,82 miliar ke dana cadangan umum berdasarkan Akta No. 139 tanggal 10 Juni 2026, dengan alasan kebutuhan modal kerja untuk pembebasan lahan.",
+   "Perseroan juga menjelaskan piutang lain-lain non-usaha kepada pihak berelasi, yaitu PT Cakrawala Nusa Dimensi sebesar Rp124,13 juta dan PT Nur Akbar sebesar Rp28,40 juta per 30 September 2026, yang berasal dari pengalihan kewajiban imbalan kerja karyawan dan direksi tahun 2025 dan disebut sudah diselesaikan sepanjang 2026. Dari persediaan senilai Rp415,01 miliar atau 30,42 persen total aset, hanya 38 dari 291 unit rumah siap jual senilai Rp83,43 miliar yang terjual hingga akhir November 2026, dan manajemen menyatakan tidak mengasuransikan persediaan real estat karena nilainya dinilai aman. Untuk tanah pengembangan senilai Rp282,42 miliar seluas 573.339 meter persegi di Bogor dan Depok, sebanyak 416.093 meter persegi atau 72,57 persen masih berstatus Surat Pelepasan Hak dan belum bersertifikat HGB, dan sebagian tanah di Bogor masih berperkara hukum perdata yang belum berkekuatan hukum tetap sehingga rencana pengembangannya ditunda sampai pembebasan lahan tuntas.",
+   "Uang muka tidak lancar perseroan naik 355,9 persen dari Rp3,98 miliar menjadi Rp18,14 miliar, terdiri dari uang muka investasi Rp9 miliar ke PT Intan Buana Mandiri (IBM) dan Rp795,51 juta ke PT Kuripan Raya, keduanya pihak afiliasi yang ditargetkan rampung 31 Desember 2026 namun hingga surat ini dibuat belum terealisasi. Investasi pada entitas asosiasi tercatat Rp372,68 miliar atau 27,32 persen dari total aset, dengan PSPU dan IBM masih merugi karena belum beroperasi meski sudah menanggung biaya. Perseroan juga mengonfirmasi Komisaris Independen Krishnan Rabindra Sjarif memegang saham minoritas 2,72 persen di PT Novagriya Ciptaimpian, salah satu entitas asosiasi KSIX."
+  ],
+  "fotoAdegan": "Rows of unfinished suburban houses and vacant land plots under overcast skies at a housing development site, construction workers nearby",
+  "takeaway": "Laporan ini condong negatif bagi KSIX: pendapatan menyusut dua tahun berturut-turut, perseroan membukukan rugi usaha, dan laba yang tersisa sebagian besar berasal dari bunga simpanan, bukan dari bisnis properti intinya. Yang tersentuh adalah arus kas dan laba per saham, yaitu ukuran laba yang dibagi jumlah saham beredar: penjualan rumah yang melambat berarti uang masuk dari operasi mengecil, sementara laba bersih yang turun 77,8 persen ikut menekan laba per saham, dan kas yang ada tertahan di perusahaan karena dividen tidak dibagikan demi modal kerja pembebasan lahan. Beban umum dan administrasi yang hanya turun tipis di tengah pendapatan yang anjlok juga menandakan biaya tetap perseroan belum menyesuaikan dengan skala bisnis yang mengecil. Yang perlu dipantau berikutnya adalah realisasi uang muka investasi ke PT Intan Buana Mandiri dan PT Kuripan Raya yang ditargetkan rampung 31 Desember 2026, serta perkembangan perkara hukum atas sebagian tanah di Bogor yang belum berkekuatan hukum tetap dan bisa memengaruhi nilai aset tanah perseroan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "merger-kras-ksi-serap-ksp-efektif-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "[Merger] KRAS: KSI Serap KSP Efektif 30 Desember 2026",
+  "deck": "Krakatau Steel menggabungkan dua anak usahanya, KSI menyerap KSP, setelah penggabungan tercatat resmi di Kemenkumham pada 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:41:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KRAS_E025A_a4ebdcac-4fe2-4805-9bba-0e8be931fd19-20261230214134.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KRAS",
+  "tags": [
+   "KRAS",
+   "Krakatau Steel",
+   "merger anak usaha",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Krakatau Steel (Persero) Tbk (KRAS) melaporkan penggabungan dua anak usahanya, PT Krakatau Sarana Infrastruktur (KSI) dan PT Krakatau Sarana Properti (KSP). KSI bertindak sebagai perusahaan penerima penggabungan, sementara KSP melebur ke dalamnya. Penandatanganan akta penggabungan dilakukan pada 28 Desember 2026 melalui Akta Nomor 302 di hadapan notaris Jose Dima Satria, S.H., M.Kn. di Jakarta Selatan. Pemberitahuan penggabungan ini sudah diterima Kementerian Hukum lewat Surat Penerimaan Pemberitahuan Nomor AHU-AH.01.09-0457875 dan tercatat dalam Daftar Perseroan Nomor AHU-0108304.AH.01.02.TAHUN 2026, keduanya bertanggal 30 Desember 2026.",
+   "Kedua perusahaan yang digabung sama-sama berada dalam genggaman penuh KRAS. KSI dimiliki langsung 99,99 persen oleh KRAS, sedangkan KSP dimiliki 100 persen oleh KSI, sehingga KSP sebenarnya adalah cucu usaha KRAS. Karena transaksi ini terjadi di antara sesama perusahaan yang sahamnya dikuasai KRAS minimal 99 persen, penggabungan ini masuk kategori yang dikecualikan dari prosedur transaksi afiliasi biasa berdasarkan Pasal 6 ayat (1) huruf b POJK No. 42/2020, sehingga cukup dilaporkan ke OJK paling lambat akhir hari kerja kedua setelah tanggal transaksi.",
+   "Kantor Jasa Penilai Publik Edi Andesta dan Rekan, melalui penilai Edi Andesta (STTD Nomor STTD.PPB-01/PJ-1/PM.02/2023), menilai KSP pada 28 Desember 2026 dan menyimpulkan transaksi ini wajar. Dalam suratnya, KRAS menyatakan transaksi ini sejalan dengan strategi bisnis perseroan dan tidak berdampak pada kegiatan operasional, kondisi hukum, keuangan, maupun kelangsungan usaha perseroan. Dokumen juga menegaskan transaksi ini bukan transaksi benturan kepentingan dan bukan transaksi material menurut POJK No. 17/2020. Laporan ditandatangani oleh Rariya Budi Harta selaku Corporate Secretary KRAS."
+  ],
+  "fotoAdegan": "Wide view of an industrial steel plant complex with office buildings and pipework, Cilegon morning haze",
+  "takeaway": "Laporan ini netral bagi KRAS, karena yang digabung adalah dua entitas yang sudah sepenuhnya berada dalam kendali KRAS, bukan pihak luar, dan perseroan sendiri menyatakan tidak ada dampak pada operasional maupun keuangannya. Yang tersentuh hanya struktur kelompok usaha di bawah KRAS, karena aset KSP sekarang menyatu ke KSI. Ini sebetulnya cuma rapi-rapi struktur internal, bukan transaksi yang mengubah kas, utang, atau jumlah saham beredar KRAS di pasar, sehingga saat laporan keuangan konsolidasi KRAS disusun, transaksi semacam ini lazimnya saling meniadakan karena terjadi di dalam grup yang sama. Karena transaksi ini masuk kategori yang dikecualikan dari prosedur afiliasi biasa, tidak ada RUPS atau persetujuan pemegang saham lanjutan yang perlu ditunggu, penggabungan sudah final begitu tercatat di Kementerian Hukum pada 30 Desember 2026, jadi yang perlu dipantau selanjutnya hanya apakah KRAS mengungkapkan rencana restrukturisasi anak usaha lain yang serupa di kemudian hari.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penandatanganan akta penggabungan KSI dan KSP"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Penggabungan tercatat resmi di Kementerian Hukum"
+   }
+  ]
+ },
+ {
+  "slug": "tmpo-pt-jru-hibah-128-48-juta-saham-ke-yayasan-jadi-16-28",
+  "category": "Aksi Korporasi",
+  "title": "TMPO: PT JRU [Hibah] 128,48 Juta Saham ke Yayasan, Jadi 16,28%",
+  "deck": "PT Jaya Raya Utama menghibahkan 128,48 juta saham TMPO (12,14%) ke Yayasan Museum dan Pendidikan Tempo Media, settlement 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:31:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TMPO_E019_29802856-2e42-4777-8bc5-6995fcd3a0bc-20261230213118.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TMPO",
+  "tags": [
+   "TMPO",
+   "pemegang saham",
+   "hibah saham",
+   "Tempo Inti Media"
+  ],
+  "body": [
+   "Tempo Inti Media Tbk (TMPO) melaporkan bahwa salah satu pemegang sahamnya, PT Jaya Raya Utama (PT JRU), mengalihkan 128.480.002 saham TMPO, setara 12,14 persen, kepada Yayasan Museum dan Pendidikan Tempo Media melalui hibah saham. Instruksi transaksi disampaikan 29 Desember 2026 lewat Pasar Negosiasi di Bursa Efek Indonesia, dengan tanggal penyelesaian atau settlement pada 30 Desember 2026.",
+   "Dengan pengalihan ini, kepemilikan PT JRU di TMPO berkurang dari 300.809.207 saham (28,42 persen) menjadi 172.329.205 saham (16,28 persen). Yayasan Museum dan Pendidikan Tempo Media tercatat sebagai pemegang saham baru dengan 128.480.002 saham atau 12,14 persen. Secara keseluruhan, susunan pemegang saham TMPO setelah transaksi ini adalah: PT Pikatan Baru 107.827.142 saham (10,19 persen), Yayasan Tempo 21 Juni 1994 181.322.500 saham (17,13 persen), PT Jaya Raya Utama 172.329.205 saham (16,28 persen), Yayasan Karyawan Tempo 87.627.267 saham (8,28 persen), Yayasan Pembangunan Jaya Raya 90.429.394 saham (8,54 persen), Yayasan Museum dan Pendidikan Tempo Media 128.480.002 saham (12,14 persen), dan masyarakat 290.317.740 saham (27,43 persen).",
+   "Perseroan menyatakan pengalihan saham tersebut hanya mengubah komposisi pemegang saham dan tidak menimbulkan dampak hukum maupun dampak material terhadap kegiatan operasional, kondisi keuangan, atau kelangsungan usaha TMPO. Keterbukaan informasi ini disampaikan secara elektronik atas nama Perseroan oleh Yudianto Sri Wicaksono."
+  ],
+  "fotoAdegan": "Exterior of a modern high-rise office tower in Jakarta's financial district, glass facade, busy street traffic, overcast daylight.",
+  "takeaway": "Laporan ini netral bagi fundamental TMPO karena saham yang berpindah tangan adalah hibah antar pihak yang tampak berafiliasi dengan kelompok Tempo, bukan penjualan ke pihak luar atau aksi korporasi yang mengubah jumlah saham beredar maupun kas Perseroan. Yang tersentuh hanya komposisi pemegang saham dan porsi suara dalam rapat umum pemegang saham (RUPS), forum tertinggi yang menentukan keputusan penting perusahaan: PT JRU yang semula pemegang saham tunggal terbesar dengan 28,42 persen kini turun ke 16,28 persen dan disalip Yayasan Tempo 21 Juni 1994 yang menguasai 17,13 persen, sementara jumlah saham beredar, ekuitas, dan laba per saham TMPO tidak berubah sama sekali. Yang perlu dipantau berikutnya adalah apakah pergeseran posisi pemegang saham terbesar ini memicu keterbukaan lanjutan soal status pengendali Perseroan, mengingat dokumen ini belum menyebut adanya RUPS atau jadwal lain terkait perubahan tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Instruksi transaksi hibah saham PT JRU ke Yayasan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Penyelesaian transaksi (settlement) pengalihan saham"
+   }
+  ]
+ },
+ {
+  "slug": "smdr-transaksi-afiliasi-suntik-modal-rp56-3-miliar-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "SMDR: [Transaksi Afiliasi] Suntik Modal Rp56,3 Miliar ke Anak Usaha",
+  "deck": "PT Samudera Sarana Logistik menyuntik modal Rp56,3 miliar ke anak usaha PT Samudera Perdana lewat 29,3 juta saham baru, bagian dari penguatan integrasi grup SMDR.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:22:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SMDR_E025A_55787941-06f6-4775-bb0f-67fbe9eb3567-20261230212213.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMDR",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Indonesia",
+   "Samudera Perdana"
+  ],
+  "body": [
+   "PT Samudera Sarana Logistik, anak usaha yang 99,9997 persen sahamnya dimiliki PT Samudera Indonesia Tbk (SMDR), menyuntikkan modal senilai Rp56,3 miliar ke PT Perusahaan Angkutan Darat Samudera Perdana pada 28 Desember 2026. Suntikan ini diwujudkan lewat penerbitan 29.325.600 saham baru Samudera Perdana dengan harga Rp1.920 per saham, mengacu pada nilai buku bersih perusahaan. Selisih antara harga itu dengan nilai nominal saham Rp1.000 per lembar akan dicatat sebagai agio, yakni premium setoran modal di atas nilai nominal yang masuk pos tambahan modal disetor.",
+   "Transaksi ini mengubah susunan pemegang saham Samudera Perdana. Sebelum penambahan modal, SMDR langsung memegang 5.887.400 saham atau 19,74 persen, Samudera Sarana Logistik memegang 23.941.800 saham atau 80,26 persen, dan PT Samudera Wadah Mitra memegang 2.000 saham atau 0,01 persen, dari total 29.831.200 saham beredar. Setelah transaksi, jumlah saham SMDR secara langsung tetap 5.887.400 lembar tapi porsinya turun menjadi 9,95 persen karena total saham beredar Samudera Perdana membengkak jadi 59.156.800 lembar. Sebaliknya, porsi Samudera Sarana Logistik naik dari 80,26 persen menjadi 90,04 persen atau setara 53.267.400 saham, sementara porsi Samudera Wadah Mitra tidak berubah di 0,01 persen.",
+   "Karena Samudera Sarana Logistik sendiri hampir seluruhnya, yakni 99,9997 persen, dimiliki SMDR, penurunan porsi kepemilikan langsung itu tidak mengubah kendali efektif perusahaan induk. Kepemilikan efektif SMDR di Samudera Perdana, gabungan dari porsi langsung 9,95 persen dan porsi tidak langsung lewat Samudera Sarana Logistik 90,04 persen, tetap sekitar 99,99 persen baik sebelum maupun sesudah transaksi. Manajemen menyebut penambahan modal ini sebagai bagian dari strategi memperkuat integrasi segmen logistik di dalam grup usaha, dengan harapan Samudera Perdana bisa menambah kapasitas dan kualitas layanannya. Perseroan menegaskan opini kewajaran atas transaksi ini adalah wajar, dan nilainya yang setara 0,384 persen dari ekuitas konsolidasian SMDR per 30 September 2026 sebesar Rp14,9 triliun membuat transaksi ini tidak masuk kategori transaksi material yang mensyaratkan persetujuan pemegang saham independen."
+  ],
+  "fotoAdegan": "Rows of cargo trucks parked at a logistics depot yard, workers checking tie-down straps, early morning haze, Indonesia",
+  "takeaway": "Laporan ini netral bagi pemegang saham SMDR karena transaksi penambahan modal ini murni perputaran dana antar dua anak usaha yang sama-sama dikendalikan penuh oleh SMDR, sehingga kepemilikan efektif perusahaan induk di Samudera Perdana nyaris tidak berubah, tetap di kisaran 99,99 persen. Yang tersentuh hanyalah struktur permodalan di level anak usaha, bukan ekuitas konsolidasian SMDR secara keseluruhan: dana yang disetor tetap berputar di dalam grup, tidak ada kas baru yang keluar ke pihak luar maupun masuk dari pemegang saham publik, dan tidak ada saham baru SMDR yang diterbitkan sehingga laba per saham pemegang saham publik tidak ikut terdilusi. Dokumen ini tidak mencantumkan agenda RUPS atau tenggat lanjutan karena transaksi ini dikecualikan dari sejumlah kewajiban dalam POJK 42/2020, sehingga yang perlu dicermati investor selanjutnya adalah apakah janji manajemen soal peningkatan kapasitas dan kontribusi Samudera Perdana ke kinerja konsolidasian benar-benar terlihat di laporan keuangan SMDR pada periode berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp145-78-miliar-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp145,78 Miliar ke Anak Usaha",
+  "deck": "SMDR menyuntikkan modal Rp145,78 miliar ke anak usaha PT Samudera Perkapalan Indonesia pada 28 Desember 2026, memperbesar kepemilikannya jadi 631.748 saham (99,998 persen).",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:16:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SMDR_E025A_c6119b8c-fe7b-4f9d-a01f-3c989d27c64f-20261230211644.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMDR",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "penambahan modal",
+   "Samudera Indonesia"
+  ],
+  "body": [
+   "PT Samudera Indonesia Tbk (SMDR) menyuntikkan modal senilai Rp145,78 miliar ke anak usahanya, PT Samudera Perkapalan Indonesia, melalui penerbitan 131.760 saham baru pada 28 Desember 2026. Transaksi ini tercatat sebagai transaksi afiliasi karena Samudera Perkapalan Indonesia adalah anak usaha yang 99,99 persen sahamnya dimiliki langsung oleh SMDR.",
+   "Harga saham baru ditetapkan berdasarkan nilai buku sebesar Rp1.106.368 per saham, dan kelebihan setoran di atas nilai nominal Rp1 juta per saham dicatat sebagai agio saham. Dengan transaksi ini, kepemilikan SMDR di Samudera Perkapalan Indonesia naik dari 499.988 saham (99,99 persen) menjadi 631.748 saham (99,998 persen), sementara saham milik pemegang saham minoritas, PT Samudera Wadah Mitra, tetap 12 lembar tapi porsinya menyusut dari 0,01 persen menjadi 0,002 persen karena tidak ikut menyetor modal baru. Dasar hukumnya adalah akta rapat pemegang saham nomor 72 tanggal 23 Desember 2026 di hadapan notaris Jessy Darmawan, yang perubahan anggaran dasarnya disetujui Kementerian Hukum pada 28 Desember 2026.",
+   "Perseroan menyebut tujuan suntikan modal ini untuk memperkuat lini usaha pelayaran dan pengangkutan barang serta sinergi operasional di dalam kelompok usaha, dengan harapan mendongkrak kinerja dan pendapatan Samudera Perkapalan Indonesia. Nilai transaksi Rp145,78 miliar ini setara sekitar 0,986 persen dari ekuitas konsolidasian SMDR per 30 September 2026 yang tidak diaudit, yaitu US$808,07 juta atau setara Rp14,92 triliun, sehingga tidak masuk kategori transaksi material menurut aturan OJK dan dikecualikan dari kewajiban persetujuan pemegang saham independen berdasarkan POJK 42/2020."
+  ],
+  "fotoAdegan": "Tugboats guiding a large container ship away from a busy Indonesian port terminal at sunrise.",
+  "takeaway": "Transaksi ini netral bagi pemegang saham SMDR: nilainya cuma Rp145,78 miliar, kurang dari 1 persen ekuitas Perseroan, dan sekadar memindahkan dana dari induk ke anak usaha yang memang sudah dikuasai penuh, tanpa menambah saham SMDR sendiri atau mengubah hak suara pemegang saham publiknya. Ini juga suntikan modal kedua yang diumumkan SMDR pada hari yang sama, setelah sebelumnya Rp56,3 miliar ke anak usaha lain, memperkuat kesan bahwa Perseroan sedang menata ulang permodalan di dalam grup, bukan mencari dana segar dari luar. Pos yang tersentuh adalah ekuitas Perseroan, yang dipakai sebagai patokan untuk menilai apakah transaksi ini cukup besar untuk disebut material menurut aturan OJK; karena nilainya di bawah 1 persen dari ekuitas Rp14,92 triliun, transaksi ini dianggap terlalu kecil untuk perlu persetujuan RUPS. Yang berubah hanya komposisi saham di level anak usaha, di mana porsi pemegang saham minoritasnya menyusut dari 0,01 persen jadi 0,002 persen karena tidak ikut menambah modal, sementara kelebihan setoran di atas nilai nominal dicatat sebagai agio saham, pos ekuitas tambahan yang lazim muncul saat harga setoran saham lebih tinggi dari nilai nominalnya. Yang perlu dipantau berikutnya adalah apakah suntikan ini benar-benar mendongkrak kinerja dan pendapatan Samudera Perkapalan Indonesia seperti alasan yang disampaikan Perseroan, karena itu baru akan terlihat di laporan keuangan konsolidasian periode mendatang, sebab transaksi ini sendiri sudah rampung dan tidak memerlukan persetujuan RUPS lebih lanjut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "nine-rugi-bersih-semester-i-2026-melonjak-ke-rp7-79-miliar",
+  "category": "Aksi Korporasi",
+  "title": "NINE: [Rugi] Bersih Semester I 2026 Melonjak ke Rp7,79 Miliar",
+  "deck": "Rugi bersih PT Techno9 Indonesia Tbk membengkak hampir tiga kali lipat pada semester I 2026, sementara ekuitas tergerus 30 persen dalam enam bulan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:12:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-2d12b5b3-92ad-47e5-b387-6ba81d77643a-1/FinancialStatement-2026-II-NINE.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NINE",
+  "tags": [
+   "NINE",
+   "Techno9 Indonesia",
+   "laporan keuangan",
+   "rugi bersih"
+  ],
+  "body": [
+   "PT Techno9 Indonesia Tbk (NINE) melaporkan rugi bersih sebesar Rp7,79 miliar untuk semester pertama 2026, naik tajam dibandingkan rugi Rp2,79 miliar pada periode yang sama tahun lalu. Pendapatan perseroan sebenarnya naik tipis dari Rp1,19 miliar menjadi Rp1,29 miliar, tapi laba kotor justru turun dari Rp469,24 juta menjadi Rp333,58 juta karena beban pokok pendapatan naik lebih cepat dari penjualan. Rugi usaha melebar dari Rp3,43 miliar menjadi Rp5,39 miliar, dan rugi per saham membesar dari Rp1,29 menjadi Rp3,61.",
+   "Di sisi neraca, jumlah aset perseroan turun dari Rp30,50 miliar pada akhir 2025 menjadi Rp23,84 miliar pada akhir Juni 2026. Kas dan setara kas menyusut dari Rp2,10 miliar menjadi Rp674,28 juta, sementara total ekuitas berkurang dari Rp25,64 miliar menjadi Rp17,85 miliar akibat akumulasi rugi yang terus bertambah menjadi Rp28,15 miliar. Rasio lancar, yang mengukur kemampuan membayar kewajiban jangka pendek dengan aset lancar, anjlok dari 2,82 kali menjadi 1,11 kali. Jumlah karyawan tetap juga berkurang dari 14 menjadi 12 orang pada periode yang sama.",
+   "Laporan keuangan interim ini telah diaudit dan memperoleh opini wajar tanpa modifikasian atau opini bersih dari akuntan publik. Pemegang saham pengendali dan pemilik manfaat utama perseroan adalah Poh Kay Ping, sementara posisi direktur utama dijabat Teo Bee Cheng. Perseroan, yang bergerak di perdagangan besar komputer dan perlengkapan komputer, tidak memiliki anak perusahaan."
+  ],
+  "fotoAdegan": "Warehouse staff arranging stacked computer hardware boxes on metal shelving under fluorescent lights in a Jakarta trading depot.",
+  "takeaway": "Laporan ini condong negatif bagi NINE karena rugi bersihnya melonjak hampir tiga kali lipat dalam setahun, sementara pendapatan nyaris stagnan, tanda biaya operasional tumbuh jauh lebih cepat dari penjualan. Yang paling tersentuh adalah ekuitas, yaitu selisih antara aset dan utang yang jadi bantalan keuangan perusahaan, yang tergerus 30 persen dalam enam bulan, serta rasio lancar yang anjlok dari 2,82 kali menjadi 1,11 kali, artinya kas dan aset jangka pendek perseroan semakin pas-pasan untuk menutup kewajiban yang jatuh tempo dalam setahun. Rugi per saham pun membesar dari Rp1,29 menjadi Rp3,61, mencerminkan beban kerugian yang makin berat untuk tiap lembar saham yang beredar. Yang perlu dipantau pemegang saham adalah laporan keuangan periode berikutnya untuk melihat apakah pembengkakan rugi ini berlanjut atau mulai mereda, terutama karena jumlah karyawan tetap sudah berkurang dari 14 menjadi 12 orang, yang bisa jadi sinyal efisiensi sedang berjalan.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
+  "slug": "transaksi-material-coco-rp66-5-miliar-kredit-bri-tanpa-rups",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material COCO Rp66,5 Miliar: [Kredit] BRI Tanpa RUPS",
+  "deck": "COCO mengikat fasilitas kredit modal kerja Rp66,5 miliar dari BRI, setara 68,27% ekuitas, tanpa perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T21:07:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_COCO_E025B_1b05cde8-2c94-4d03-bf30-c91f3c8e29a0-20261230210757.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COCO",
+  "tags": [
+   "COCO",
+   "Wahana Interfood Nusantara",
+   "transaksi material",
+   "fasilitas kredit BRI"
+  ],
+  "body": [
+   "PT Wahana Interfood Nusantara Tbk (COCO), produsen kakao dan cokelat di Sumedang, mengumumkan telah mengikat fasilitas kredit modal kerja dari PT Bank Rakyat Indonesia (Persero) Tbk senilai total Rp66,5 miliar. Fasilitas ini terbagi dua, masing-masing Rp33,25 miliar, berdasarkan dua akta perjanjian kredit modal kerja yang keduanya tertanggal 23 Desember 2026. Nilai fasilitas ini setara 68,27 persen dari ekuitas perseroan berdasarkan laporan keuangan konsolidasian per 31 Maret 2026, sehingga masuk kategori transaksi material menurut aturan OJK.",
+   "Masing-masing fasilitas dikenakan bunga 0,75 persen per tahun yang dibayar setiap bulan, dan bank berhak meninjau ulang suku bunga sewaktu-waktu tanpa pemberitahuan lebih dulu. Perseroan tidak dikenakan biaya provisi, tetapi membayar biaya administrasi Rp2,5 juta untuk tiap fasilitas. Jangka waktu pinjaman tiga bulan, terhitung sejak 23 Desember 2026 hingga 23 Maret 2027, dengan jaminan berupa rekening escrow bernomor 0137-01-002726-30-2 senilai Rp33,25 miliar atas nama perseroan sendiri, diikat lewat cessie dan gadai tabungan.",
+   "Karena transaksi ini berupa pinjaman langsung dari bank dan jaminan diberikan kepada bank yang sama, aturan POJK 17/2020 membebaskan perseroan dari kewajiban memakai penilai independen maupun meminta persetujuan RUPS. Dana dipakai untuk menunjang modal kerja perseroan, dan akan menambah liabilitas sebesar jumlah yang ditarik serta menimbulkan kewajiban bunga bulanan, dengan pelunasan pokok paling lambat 23 Maret 2027. Direksi dan dewan komisaris menegaskan transaksi ini bukan transaksi afiliasi maupun transaksi yang mengandung benturan kepentingan, karena pihak lawannya, BRI, adalah pihak ketiga."
+  ],
+  "fotoAdegan": "Workers sorting dried cocoa beans in a rural Indonesian processing warehouse, sacks stacked nearby, warm daylight",
+  "takeaway": "Laporan ini netral bagi kinerja COCO: nilainya memang besar, setara 68,27 persen ekuitas atau modal sendiri perseroan, tetapi bunganya sangat rendah, 0,75 persen per tahun, dan dijamin dengan rekening escrow senilai sama persis dengan plafonnya, sehingga risikonya lebih mirip pinjaman beragun simpanan tunai sendiri ketimbang utang berisiko tinggi. Yang tersentuh adalah liabilitas, yaitu total utang perseroan, yang akan naik sebesar dana yang ditarik, serta muncul beban bunga bulanan baru yang ikut mengurangi laba bersih selama fasilitas berjalan. Pelaku pasar perlu memperhatikan pos ini karena kenaikan utang memengaruhi rasio keuangan dan kemampuan bayar perseroan ke depan. Yang perlu dipantau selanjutnya adalah tanggal jatuh tempo pelunasan pokok pada 23 Maret 2027, serta apakah perseroan menariknya penuh dan melunasinya tepat waktu dari arus kas operasional, mengingat jaminannya sendiri berupa simpanan tunai senilai plafon pinjaman.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Penandatanganan perjanjian kredit modal kerja dengan BRI"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Tanggal transaksi fasilitas kredit"
+   },
+   {
+    "tanggal": "2027-03-23",
+    "acara": "Jatuh tempo pelunasan pokok fasilitas kredit"
+   }
+  ]
+ },
+ {
+  "slug": "inpp-jawab-bursa-soal-lonjakan-saham-akui-rencana-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "INPP Jawab Bursa soal Lonjakan Saham: Akui [Rencana Aksi Korporasi]",
+  "deck": "INPP menjawab permintaan penjelasan BEI atas lonjakan volume transaksi 23 Desember, dan mengaku punya rencana aksi korporasi dalam 3 bulan ke depan tanpa merinci jenisnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:58:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_INPP_E023A_cda650b3-b881-44bd-9081-a91709c13c92-20261230205848.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INPP",
+  "tags": [
+   "INPP",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "aksi korporasi"
+  ],
+  "body": [
+   "Indonesian Paradise Property Tbk (INPP) menyampaikan penjelasan resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan BEI No. S-16215/BEI.PP2/12-2026 tanggal 28 Desember 2026 soal lonjakan transaksi saham perseroan. Dalam surat bernomor 059/INPP-CS/XII/2026 tertanggal 30 Desember 2026 yang ditandatangani Sekretaris Perusahaan Ispandiati Makmur, perseroan menegaskan tidak mengetahui adanya informasi atau fakta material yang bisa memengaruhi harga saham atau keputusan investor, sesuai kewajiban keterbukaan informasi di POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E.",
+   "Pemicu pertanyaan BEI adalah data pada 23 Desember 2026: volume transaksi saham INPP melonjak menjadi 863.300 saham dengan 45 kali transaksi, dibandingkan hari bursa sebelumnya yang hanya 20.200 saham dengan 5 kali transaksi, atau naik sekitar 42 kali lipat. Meski volumenya melonjak tajam, harga saham hanya bergerak tipis, ditutup naik Rp5 atau 0,72 persen dari Rp695 menjadi Rp700. Perseroan juga menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sesuai POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham.",
+   "Yang menarik, pada poin kelima surat tersebut INPP mengakui memiliki rencana aksi korporasi dalam waktu dekat, termasuk yang berpotensi memengaruhi status pencatatan sahamnya di bursa dalam tiga bulan mendatang, namun tidak merinci bentuk aksi korporasi dimaksud. Di sisi lain, pemegang saham utama perseroan menginformasikan kepada Corporate Secretary bahwa tidak ada rencana mengubah kepemilikan sahamnya di INPP dalam waktu dekat."
+  ],
+  "fotoAdegan": "Blurred stock ticker displays glow behind brokers in motion on a busy Jakarta exchange trading floor, afternoon light",
+  "takeaway": "Saya menilai laporan ini netral: kenaikan harga saham cuma 0,72 persen meski volume transaksinya melonjak sekitar 42 kali lipat, dan perseroan membantah ada fakta material yang memicunya, jadi belum ada bukti ada bocoran informasi penting di balik lonjakan itu. Dokumen ini tidak menyentuh pos kinerja keuangan seperti ekuitas atau laba per saham karena isinya cuma soal pergerakan harga dan volume saham di pasar, bukan laporan keuangan, meski pengakuan adanya rencana aksi korporasi berarti pos semacam jumlah saham beredar atau laba per saham baru akan terpengaruh belakangan kalau rencana itu benar direalisasikan. Fakta material sendiri artinya informasi yang bisa mengubah keputusan investor, seperti rencana akuisisi atau pergantian pengendali, dan bursa rutin menanyakannya setiap kali ada lonjakan transaksi tak wajar untuk memastikan tidak ada yang bertransaksi memakai informasi yang belum terbuka ke publik. Yang perlu dipantau adalah pengungkapan resmi berikutnya dari INPP yang akan menjelaskan jenis aksi korporasi yang baru diakui ini, karena surat kali ini belum menyebut tanggal maupun bentuknya secara spesifik.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "transaksi-afiliasi-tlkm-rp155-m-lepas-metra-tv-ke-danantara",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TLKM Rp155 M: [Lepas] Metra TV ke Danantara",
+  "deck": "TelkomMetra dan MDI melepas seluruh saham PT Metra TV (Mediacast) ke Danantara senilai Rp155 miliar, efektif 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:54:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TLKM_E025A_b1db5fa0-1e9d-4e9c-b926-67b0f103d3d2-20261230205404.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLKM",
+  "tags": [
+   "TLKM",
+   "Transaksi Afiliasi",
+   "Danantara Asset Management",
+   "Mediacast"
+  ],
+  "body": [
+   "PT Telkom Indonesia (Persero) Tbk (TLKM) menuntaskan pengalihan seluruh saham anak usahanya, PT Metra TV (Mediacast), kepada PT Danantara Asset Management (DAM) pada 28 Desember 2026. Transaksi ini mencakup 1.212.158 saham, yaitu seluruh modal ditempatkan dan disetor Mediacast, yang sebelumnya dimiliki PT Multimedia Nusantara (TelkomMetra) sebanyak 1.212.157 saham atau 99,9999 persen, dan PT Metra Digital Investama (MDI) sebanyak 1 saham atau 0,0001 persen. Nilai transaksinya Rp155 miliar, dengan rincian Rp154,99 miliar untuk saham milik TelkomMetra dan Rp127.871 untuk satu saham milik MDI.",
+   "Transaksi ini bagian dari program TLKM 30, yaitu transformasi Telkom menuju model strategic holding, khususnya pilar streamlining yang bertujuan memfokuskan sumber daya pada bisnis inti. Harga transaksi Rp155 miliar berada sedikit di atas nilai pasar wajar Mediacast per 30 Juni 2026 yang ditaksir penilai independen KJPP Ruky, Safrudin & Rekan sebesar Rp150,53 miliar. Penilai yang sama, Nursatrio MAPPI, menyatakan rencana transaksi ini wajar dalam laporan pendapat kewajaran bertanggal 2 Desember 2026. Transaksi ini berawal dari surat Danantara tertanggal 17 Juni 2026 perihal rencana konsolidasi aset media di seluruh BUMN, dan manajemen Telkom menilai Mediacast sebagai entitas yang cocok untuk masuk dalam konsolidasi tersebut.",
+   "Transaksi ini tergolong transaksi afiliasi karena DAM adalah pemegang saham pengendali Telkom, dengan kepemilikan 51.086.330.024 saham Seri B atau 51,57 persen dari seluruh saham Telkom. TelkomMetra dikendalikan langsung oleh Telkom, sedangkan MDI dikendalikan secara tidak langsung melalui TelkomMetra. Telkom menyatakan transaksi ini bukan transaksi material dan tidak mengandung benturan kepentingan sesuai aturan OJK. Manajemen Telkom juga memastikan kelangsungan layanan Mediacast kepada Telkomsel, pelanggan utamanya, akan tetap terjaga melalui perjanjian layanan transisi dan kerja sama jangka panjang dengan syarat yang secara substansial sama dengan yang berlaku saat ini."
+  ],
+  "fotoAdegan": "Technicians adjusting a satellite uplink dish and broadcast cables on a rooftop at dusk, city skyline silhouette behind them",
+  "takeaway": "Laporan ini condong netral bagi Telkom, sebab nilai transaksinya, Rp155 miliar, sangat kecil dibanding skala bisnis Telkom sehingga nyaris tidak terasa di laporan keuangan konsolidasiannya, meski harga jual sedikit di atas taksiran nilai pasar wajar yang berarti Telkom tidak dirugikan dalam pelepasan ini. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang masuk ke kas TelkomMetra dan MDI dari penjualan saham ini, serta struktur anak usaha Telkom yang jadi lebih ramping karena satu entitas media keluar dari grup. Ini juga bagian dari pola yang lebih besar, karena surat Danantara Juni 2026 menyebut rencana konsolidasi aset media di seluruh BUMN, sehingga transaksi serupa pada anak usaha media BUMN lain patut dicermati. Yang perlu dipantau selanjutnya adalah apakah layanan Mediacast ke Telkomsel, pelanggan utamanya, tetap berjalan sesuai perjanjian transisi yang dijanjikan dalam dokumen ini, serta apakah Telkom melanjutkan pelepasan anak usaha non-inti lain di bawah program streamlining TLKM 30.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "dfam-modal-disetor-anak-usaha-naik-ke-rp6-17-m-penambahan-modal",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Modal Disetor Anak Usaha Naik ke Rp6,17 M [Penambahan Modal]",
+  "deck": "Anak usaha DFAM, PT Buana Karya Sugiartha, menambah modal disetor dari Rp1 miliar menjadi Rp6,17 miliar lewat penerbitan 10.340 saham baru yang seluruhnya diambil PT Dafam Mambo International.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T20:42:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_341b2f7b-db7d-44ab-8a00-44f5f93b16a3-20261230204217.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "modal disetor",
+   "anak usaha",
+   "Buana Karya Sugiartha"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan keterbukaan informasi mengenai peningkatan modal dasar dan modal disetor anak usahanya, PT Buana Karya Sugiartha, berdasarkan akta notaris Retno Hertiyanti Nomor 13 tertanggal 28 Desember 2026. Modal dasar Buana Karya dinaikkan menjadi Rp6,5 miliar, terbagi atas 13.000 saham dengan nilai nominal Rp500.000 per saham.",
+   "Dari modal dasar tersebut, Buana Karya mengeluarkan 10.340 saham baru dari portepel senilai total Rp5,17 miliar. Seluruh saham baru ini diambil dan disetor penuh oleh PT Dafam Mambo International, salah satu pemegang saham Buana Karya. Dengan penambahan ini, modal disetor Buana Karya naik dari Rp1 miliar atau 2.000 saham menjadi Rp6,17 miliar atau 12.340 saham.",
+   "Susunan pemegang saham Buana Karya setelah transaksi ini berubah menjadi: PT Dafam Mambo International menguasai 12.320 saham senilai Rp6,16 miliar, sementara PT Dafam tetap memegang 20 saham senilai Rp10 juta. Keputusan ini diambil lewat mekanisme keputusan sirkuler seluruh pemegang saham tanpa menggelar RUPS, sesuai ketentuan UU Perseroan Terbatas, dan ditandatangani terakhir pada 28 Desember 2026. Sisa 660 saham yang masih tersimpan di portepel berhak diambil lebih dulu oleh pemegang saham yang ada dalam waktu 14 hari sejak penawaran, dan jika tidak diambil, Direksi berhak menawarkannya ke pihak ketiga."
+  ],
+  "fotoAdegan": "Wide shot of a mid-rise hotel or apartment building under construction in an Indonesian city, cranes and workers, daytime",
+  "takeaway": "Laporan ini condong positif bagi DFAM, karena dana segar Rp5,17 miliar masuk ke anak usaha Buana Karya tanpa membebani permodalan di tingkat perusahaan induk, sebab yang menyetor adalah pemegang saham di level Buana Karya sendiri, PT Dafam Mambo International. Pos yang tersentuh adalah ekuitas, sebab modal disetor Buana Karya melonjak lebih dari lima kali lipat dari Rp1 miliar menjadi Rp6,17 miliar, yang nantinya ikut tercermin dalam neraca konsolidasi DFAM dan cukup relevan di tengah tekanan keuangan grup setelah rugi Rp44,65 miliar pada kuartal III 2026 serta wanprestasi kepada Maybank. Yang perlu dipantau berikutnya adalah ke mana dana tambahan ini benar-benar dialokasikan, apakah untuk memperkuat posisi Buana Karya menghadapi kewajiban ke Maybank atau untuk kebutuhan usaha lain, serta nasib 660 saham yang masih tersisa di portepel setelah masa penawaran 14 hari berakhir, karena Direksi berhak menawarkannya ke pihak ketiga bila tidak diambil pemegang saham yang ada.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan Modal Dasar dan di Setor Entitas Anak Perseroan PT Buana Karya Sugiartha"
+ },
+ {
   "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",
   "category": "Industri",
   "title": "Pemerintah Kenakan Bea Masuk [Pengamanan] ke Terpal Plastik Impor",
@@ -140200,8 +140549,8 @@ var ARTICLES = [
  {
   "slug": "untr-buka-buyback-rp2-triliun-baru-di-tengah-pasar-bergejolak",
   "category": "Aksi Korporasi",
-  "title": "UNTR Buka Buyback [Rp2 Triliun] Baru di Tengah Pasar Bergejolak",
-  "deck": "United Tractors siapkan dana hingga Rp2 triliun untuk buyback saham periode 1 Oktober-31 Desember 2026, memakai aturan khusus OJK untuk pasar bergejolak.",
+  "title": "Buyback UNTR Rp2 Triliun [Rampung]: Rp590,65 Miliar Terserap",
+  "deck": "Realisasi buyback UNTR periode 1 Oktober-31 Desember 2026 hanya Rp590,65 miliar dari pagu Rp2 triliun, jauh di bawah rencana awal.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Oktober 2026",
   "isoDate": "2026-10-01T08:20:15",
@@ -140210,18 +140559,40 @@ var ARTICLES = [
   "emiten": "UNTR",
   "tags": [
    "UNTR",
-   "buyback saham",
-   "pasar modal",
-   "OJK"
+   "buyback",
+   "United Tractors",
+   "pasar modal"
   ],
   "body": [
-   "United Tractors Tbk (UNTR) menyampaikan keterbukaan informasi terkoreksi tentang rencana pembelian kembali saham dengan dana sebanyak-banyaknya Rp2 triliun. Rencana ini memakai jalur khusus yang dibuka Otoritas Jasa Keuangan lewat Peraturan OJK No. 13 Tahun 2023 dan surat OJK tanggal 9 September 2026, yang mengizinkan emiten membeli kembali sahamnya sendiri tanpa persetujuan RUPS lebih dulu ketika kondisi pasar sedang bergejolak signifikan.",
-   "Perseroan menetapkan dua batas dalam pelaksanaannya: jumlah saham yang dibeli tidak akan melebihi 20 persen dari modal ditempatkan dan disetor, dan porsi saham publik yang masih beredar bebas (free float) tidak boleh turun di bawah 15 persen. Pembelian akan berlangsung mulai 1 Oktober sampai 31 Desember 2026, dilakukan bertahap lewat Bursa Efek Indonesia melalui satu perusahaan efek yang akan ditunjuk, dan dibiayai sepenuhnya dari kas internal, bukan dari pinjaman atau dana hasil penawaran umum. Selama periode ini, komisaris, direksi, pegawai, dan pemegang saham utama dilarang bertransaksi atas saham perseroan.",
-   "Dalam proyeksi keuangan per 30 Juni 2026 yang disertakan, jika seluruh pagu Rp2 triliun terpakai, total aset perseroan akan turun dari Rp179,1 triliun menjadi Rp177,1 triliun dan total ekuitas turun dari Rp101,8 triliun menjadi Rp99,8 triliun. Laba per saham proforma justru naik dari Rp271 menjadi Rp277. Rencana ini menyusul program buyback sebelumnya senilai Rp1,42 triliun dari pagu Rp2 triliun yang baru saja dirampungkan dan dihentikan perseroan pada 30 September 2026."
+   "United Tractors Tbk (UNTR) melaporkan hasil program pembelian kembali (buyback) sahamnya. Sampai dengan 30 Desember 2026, perseroan telah membeli kembali 24.517.700 saham senilai Rp590.652.091.441, atau sekitar 29,5 persen dari pagu maksimal Rp2 triliun yang diumumkan pada awal Oktober 2026.",
+   "Perseroan juga menegaskan bahwa 31 Desember 2026, hari terakhir periode buyback, adalah hari libur Bursa Efek Indonesia berdasarkan kalender libur bursa 2026. Karena itu, tidak adanya transaksi pembelian pada tanggal tersebut tidak dianggap sebagai penghentian program sebelum waktunya.",
+   "Program ini dibuka pada 1 Oktober 2026 lewat jalur khusus yang diizinkan Otoritas Jasa Keuangan bagi emiten yang ingin membeli kembali sahamnya tanpa persetujuan RUPS lebih dulu, ketika pasar sedang bergejolak signifikan. Perseroan menetapkan batas pembelian tidak melebihi 20 persen dari modal ditempatkan dan disetor, dengan syarat porsi saham publik yang beredar bebas tidak turun di bawah 15 persen, dan seluruh dana berasal dari kas internal, bukan utang.",
+   "Dalam proyeksi awal, jika seluruh pagu Rp2 triliun terpakai, total aset perseroan diperkirakan turun dari Rp179,1 triliun menjadi Rp177,1 triliun dan ekuitas dari Rp101,8 triliun menjadi Rp99,8 triliun, sementara laba per saham naik dari Rp271 menjadi Rp277. Karena realisasi akhir jauh di bawah pagu, dampak sesungguhnya terhadap aset, ekuitas, dan laba per saham jauh lebih kecil dari proyeksi tersebut.",
+   "Program buyback ini menyusul program sebelumnya senilai Rp1,42 triliun dari pagu Rp2 triliun yang dirampungkan perseroan pada 30 September 2026, sehingga ini menjadi kali kedua berturut-turut UNTR tidak menghabiskan seluruh pagu buyback yang disediakan."
   ],
   "fotoAdegan": "Rows of large yellow heavy equipment and excavators parked in an industrial dealer yard, overcast sky, no visible text",
-  "takeaway": "Rencana buyback baru ini condong positif bagi UNTR, karena perseroan kembali memakai kas sendiri, bukan utang, untuk menopang keyakinan pasar di tengah kondisi yang bergejolak, melanjutkan pola yang sudah dijalankan pada program sebelumnya senilai Rp1,42 triliun. Yang tersentuh adalah ekuitas dan laba per saham: ekuitas adalah modal milik pemegang saham, dan jika seluruh pagu Rp2 triliun terpakai, angkanya turun dari Rp101,8 triliun menjadi Rp99,8 triliun, sementara laba per saham naik dari Rp271 menjadi Rp277 karena jumlah saham yang beredar di pasar berkurang sehingga bagian laba untuk tiap saham yang tersisa membesar. Perlu dicatat, dana ini hanya sekitar 2 persen dari total ekuitas perseroan, jadi dampaknya terhadap kondisi keuangan memang tidak besar, seperti yang diakui sendiri dalam dokumen. Yang perlu dipantau berikutnya adalah realisasi pembelian sepanjang 1 Oktober sampai 31 Desember 2026, sebab pada program sebelumnya perseroan hanya memakai Rp1,42 triliun dari pagu Rp2 triliun yang disediakan, jadi belum tentu dana kali ini terserap penuh.",
-  "sentimen": "positif"
+  "takeaway": "Laporan realisasi ini netral bagi UNTR: perseroan memang kembali memakai kas sendiri untuk menopang sahamnya, tapi dana yang benar-benar terpakai, Rp590,65 miliar, cuma sekitar 29,5 persen dari pagu Rp2 triliun yang diumumkan Oktober lalu, bahkan lebih kecil ketimbang porsi yang terserap pada program sebelumnya. Yang tersentuh adalah ekuitas dan laba per saham: ekuitas adalah modal milik pemegang saham, dan dengan dana yang terpakai kurang dari satu persen dari total ekuitas Rp101,8 triliun, pengaruhnya terhadap laba per saham praktis tidak terasa dibanding proyeksi awal yang memakai asumsi pagu penuh. Perseroan sendiri menyatakan informasi ini tidak berdampak material terhadap kondisi operasional, hukum, maupun keuangannya saat ini. Yang perlu dipantau berikutnya adalah apakah UNTR akan membuka program buyback baru setelah periode ini resmi berakhir 31 Desember 2026, mengingat perseroan sudah dua kali berturut-turut tidak menghabiskan pagu yang disediakan.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T20:48:28",
+    "ringkas": "UNTR hanya merealisasikan Rp590,65 miliar atau sekitar 29,5 persen dari pagu Rp2 triliun untuk buyback Oktober-Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_UNTR_E019_e8c457cd-007b-4cd3-9c1b-6737f510e60a-20261230204829.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Laporan hasil pembelian kembali saham dalam kondisi pasar yang berfluktuasi secara signifikan"
+   }
+  ],
+  "diperbarui": "2026-12-30T20:48:28",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-01",
+    "acara": "Mulai periode pembelian kembali saham"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Berakhirnya periode buyback (hari libur bursa)"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "penjualan-vktr-tumbuh-56-di-semester-i-2026",

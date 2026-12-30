@@ -5,6 +5,182 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "adhi-jawab-bursa-pinjaman-rp723-m-ke-adcp-der-730-42",
+  "category": "Aksi Korporasi",
+  "title": "ADHI Jawab Bursa: Pinjaman Rp723 M ke ADCP, DER [730,42%]",
+  "deck": "ADHI menjelaskan ke Bursa bahwa pinjaman Rp723 miliar dari pemegang saham diteruskan penuh ke anak usaha ADCP, sementara rasio utang terhadap modalnya sudah 730,42 persen.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "restrukturisasi utang",
+   "ADCP",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ADHI_E023A_823cd339-560f-4561-8dcb-29006461fc49-20261230215622.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ksix-jawab-bursa-pendapatan-turun-39-rugi-usaha-rp1-83-miliar",
+  "category": "Aksi Korporasi",
+  "title": "KSIX Jawab Bursa: [Pendapatan] Turun 39%, Rugi Usaha Rp1,83 Miliar",
+  "deck": "KSIX jelaskan ke Bursa: pendapatan turun 39,18% jadi Rp51,20 miliar, rugi usaha Rp1,83 miliar, dan tak ada dividen tunai dari laba 2025.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KSIX",
+   "laporan keuangan",
+   "properti",
+   "bursa efek indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KSIX_E023A_fb71b27b-ef0b-478d-81fa-7443244e3c8f-20261230214812.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-kras-ksi-serap-ksp-efektif-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "[Merger] KRAS: KSI Serap KSP Efektif 30 Desember 2026",
+  "deck": "Krakatau Steel menggabungkan dua anak usahanya, KSI menyerap KSP, setelah penggabungan tercatat resmi di Kemenkumham pada 30 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KRAS",
+   "Krakatau Steel",
+   "merger anak usaha",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_KRAS_E025A_a4ebdcac-4fe2-4805-9bba-0e8be931fd19-20261230214134.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tmpo-pt-jru-hibah-128-48-juta-saham-ke-yayasan-jadi-16-28",
+  "category": "Aksi Korporasi",
+  "title": "TMPO: PT JRU [Hibah] 128,48 Juta Saham ke Yayasan, Jadi 16,28%",
+  "deck": "PT Jaya Raya Utama menghibahkan 128,48 juta saham TMPO (12,14%) ke Yayasan Museum dan Pendidikan Tempo Media, settlement 30 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TMPO",
+   "pemegang saham",
+   "hibah saham",
+   "Tempo Inti Media"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TMPO_E019_29802856-2e42-4777-8bc5-6995fcd3a0bc-20261230213118.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smdr-transaksi-afiliasi-suntik-modal-rp56-3-miliar-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "SMDR: [Transaksi Afiliasi] Suntik Modal Rp56,3 Miliar ke Anak Usaha",
+  "deck": "PT Samudera Sarana Logistik menyuntik modal Rp56,3 miliar ke anak usaha PT Samudera Perdana lewat 29,3 juta saham baru, bagian dari penguatan integrasi grup SMDR.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Indonesia",
+   "Samudera Perdana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SMDR_E025A_55787941-06f6-4775-bb0f-67fbe9eb3567-20261230212213.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp145-78-miliar-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp145,78 Miliar ke Anak Usaha",
+  "deck": "SMDR menyuntikkan modal Rp145,78 miliar ke anak usaha PT Samudera Perkapalan Indonesia pada 28 Desember 2026, memperbesar kepemilikannya jadi 631.748 saham (99,998 persen).",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "penambahan modal",
+   "Samudera Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SMDR_E025A_c6119b8c-fe7b-4f9d-a01f-3c989d27c64f-20261230211644.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nine-rugi-bersih-semester-i-2026-melonjak-ke-rp7-79-miliar",
+  "category": "Aksi Korporasi",
+  "title": "NINE: [Rugi] Bersih Semester I 2026 Melonjak ke Rp7,79 Miliar",
+  "deck": "Rugi bersih PT Techno9 Indonesia Tbk membengkak hampir tiga kali lipat pada semester I 2026, sementara ekuitas tergerus 30 persen dalam enam bulan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NINE",
+   "Techno9 Indonesia",
+   "laporan keuangan",
+   "rugi bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-2d12b5b3-92ad-47e5-b387-6ba81d77643a-1/FinancialStatement-2026-II-NINE.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-coco-rp66-5-miliar-kredit-bri-tanpa-rups",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material COCO Rp66,5 Miliar: [Kredit] BRI Tanpa RUPS",
+  "deck": "COCO mengikat fasilitas kredit modal kerja Rp66,5 miliar dari BRI, setara 68,27% ekuitas, tanpa perlu persetujuan RUPS.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COCO",
+   "Wahana Interfood Nusantara",
+   "transaksi material",
+   "fasilitas kredit BRI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_COCO_E025B_1b05cde8-2c94-4d03-bf30-c91f3c8e29a0-20261230210757.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inpp-jawab-bursa-soal-lonjakan-saham-akui-rencana-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "INPP Jawab Bursa soal Lonjakan Saham: Akui [Rencana Aksi Korporasi]",
+  "deck": "INPP menjawab permintaan penjelasan BEI atas lonjakan volume transaksi 23 Desember, dan mengaku punya rencana aksi korporasi dalam 3 bulan ke depan tanpa merinci jenisnya.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INPP",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "aksi korporasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_INPP_E023A_cda650b3-b881-44bd-9081-a91709c13c92-20261230205848.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-tlkm-rp155-m-lepas-metra-tv-ke-danantara",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TLKM Rp155 M: [Lepas] Metra TV ke Danantara",
+  "deck": "TelkomMetra dan MDI melepas seluruh saham PT Metra TV (Mediacast) ke Danantara senilai Rp155 miliar, efektif 28 Desember 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLKM",
+   "Transaksi Afiliasi",
+   "Danantara Asset Management",
+   "Mediacast"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TLKM_E025A_b1db5fa0-1e9d-4e9c-b926-67b0f103d3d2-20261230205404.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dfam-modal-disetor-anak-usaha-naik-ke-rp6-17-m-penambahan-modal",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Modal Disetor Anak Usaha Naik ke Rp6,17 M [Penambahan Modal]",
+  "deck": "Anak usaha DFAM, PT Buana Karya Sugiartha, menambah modal disetor dari Rp1 miliar menjadi Rp6,17 miliar lewat penerbitan 10.340 saham baru yang seluruhnya diambil PT Dafam Mambo International.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "modal disetor",
+   "anak usaha",
+   "Buana Karya Sugiartha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_DFAM_E019_341b2f7b-db7d-44ab-8a00-44f5f93b16a3-20261230204217.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-kenakan-bea-masuk-pengamanan-ke-terpal-plastik-impor",
   "category": "Industri",
   "title": "Pemerintah Kenakan Bea Masuk [Pengamanan] ke Terpal Plastik Impor",
@@ -6333,183 +6509,6 @@ var ARTICLES = [
    "Metaside"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_e6436937-d22e-4eb5-becb-3048d75e604e-20261218212915.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-pgeo-digelar-27-januari-2027-dps-30-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PGEO Digelar 27 Januari 2027, [DPS] 30 Desember 2026",
-  "deck": "PGEO menjadwalkan RUPSLB pada 27 Januari 2027. Pemegang saham yang tercatat di DPS per 30 Desember 2026 berhak hadir dan memberi suara.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PGEO",
-   "RUPSLB",
-   "Pertamina Geothermal Energy",
-   "jadwal RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PGEO_E001_1394a864-fa5f-44a6-8a13-367f41c275e2-20261218204850.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "realisasi-dana-ipo-bach-rp259-87-miliar-utang-lunas",
-  "category": "Aksi Korporasi",
-  "title": "Realisasi Dana IPO BACH Rp259,87 Miliar: [Utang Lunas]",
-  "deck": "BACH melaporkan seluruh dana IPO Rp259,87 miliar sudah terpakai: Rp91,02 miliar melunasi utang Bank Permata, sisanya jadi modal kerja.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BACH",
-   "IPO",
-   "penggunaan dana IPO",
-   "Bach Multi Global"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BACH_E022_b13acf1e-6e27-425c-92a0-368c915a23c1-20261218202444.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "vktr-q3-2026-liabilitas-naik-25-6-laba-pemilik-nyaris-flat",
-  "category": "Aksi Korporasi",
-  "title": "VKTR Q3 2026: [Liabilitas] Naik 25,6%, Laba Pemilik Nyaris Flat",
-  "deck": "Penjualan VKTR naik 48,5% dan laba konsolidasi naik 44% di kuartal III 2026, tapi laba hak pemegang saham VKTR cuma naik 4,3% karena untung lebih banyak dinikmati pemegang minoritas anak usaha.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VKTR",
-   "laporan keuangan",
-   "kuartal III 2026",
-   "liabilitas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f2553b6d-bd2d-4211-bb88-7ad4bf75282d-1/FinancialStatement-2026-III-VKTR.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smgr-divestasi-saham-smor-52-senilai-rp3-5-miliar",
-  "category": "Aksi Korporasi",
-  "title": "SMGR [Divestasi] Saham SMOR 52% Senilai Rp3,5 Miliar",
-  "deck": "Anak usaha SMGR, PT Semen Gresik, melepas seluruh 52% sahamnya di PT Sinergi Mitra Operasi Rembang kepada enam BUMDes dan koperasi karyawan senilai Rp3,52 miliar pada 17 Desember 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMGR",
-   "Semen Gresik",
-   "divestasi",
-   "BUMN"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMGR_E019_f5591661-595a-4a1b-9e0b-21bc5a6fb422-20261218192904.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ppri-27-januari-2027-cut-off-pemegang-saham-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PPRI 27 Januari 2027: [Cut-off] Pemegang Saham 30 Desember",
-  "deck": "PPRI akan menggelar RUPSLB pada 27 Januari 2027, dengan pencatatan pemegang saham yang berhak hadir ditutup 30 Desember 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRI",
-   "RUPSLB",
-   "Paperocks Indonesia",
-   "Jadwal RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PPRI_E001_3f0c5429-af66-4242-92bd-972be7be0856-20261218191256.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-setujui-akuisisi-schroder-manulife-dengan-tujuh-syarat",
-  "category": "Pasar Modal",
-  "title": "KPPU Setujui Akuisisi Schroder-Manulife dengan [Tujuh] Syarat",
-  "deck": "KPPU memberi izin bersyarat atas pengambilalihan 99 persen saham Schroder Investment Management Indonesia oleh Manulife, dengan tujuh syarat yang harus dipenuhi selama dua tahun.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/rapat-manajer-investasi.jpg",
-  "tags": [
-   "KPPU",
-   "Manulife",
-   "Schroder",
-   "Manajer Investasi"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-tetapkan-persetujuan-bersyarat-atas-akuisisi-schroder-oleh-manulife",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-resmi-jadi-anggota-komite-kewirausahaan-nasional",
-  "category": "UMKM",
-  "title": "KPPU Resmi Jadi Anggota [Komite] Kewirausahaan Nasional",
-  "deck": "KPPU bergabung dalam Pelaksana Komite Pengembangan Kewirausahaan Nasional sesuai Perpres 38/2026, ikut merumuskan kebijakan wirausaha lintas kementerian.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/batik-umkm.jpg",
-  "tags": [
-   "KPPU",
-   "UMKM",
-   "kewirausahaan",
-   "Perpres 38/2026"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-bergabung-dalam-pelaksana-komite-pkn-kawal-pengembangan-kewirausahaan-nasional",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "pemerintah-siapkan-stimulus-rp31-7-t-kejar-pertumbuhan-6",
-  "category": "Makroekonomi",
-  "title": "Pemerintah Siapkan Stimulus Rp31,7 T Kejar Pertumbuhan [6%]",
-  "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027 dan menyiapkan stimulus Rp31,7 triliun plus lima agenda reformasi struktural, meski proyeksi internasional lebih rendah.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/bongkar-muat-truk.jpg",
-  "tags": [
-   "pertumbuhan ekonomi 2027",
-   "stimulus fiskal",
-   "reformasi struktural",
-   "Kemenko Perekonomian"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7311/pemerintah-padukan-stimulus-rp317-triliun-dan-reformasi-struktural-untuk-perkuat-pertumbuhan-ekonomi-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru",
-  "category": "Energi",
-  "title": "Pemerintah Jamin Harga BBM-Listrik [Tak Naik] Saat Nataru",
-  "deck": "Kementerian ESDM membuka Posko Nataru dan memastikan stok BBM, LPG, serta listrik aman hingga awal Januari, tanpa kenaikan harga sampai akhir tahun.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru.jpg",
-  "imageV": "mxsyctdm",
-  "tags": [
-   "Posko Nataru",
-   "BBM",
-   "LPG",
-   "ESDM"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-bahlil-buka-posko-nataru-pemerintah-jamin-pasokan-energi-dan-stabiitas-harga",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "rupslb-coco-27-januari-2027-cum-saham-30-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB COCO 27 Januari 2027: [Cum] Saham 30 Desember 2026",
-  "deck": "Wahana Interfood Nusantara menjadwalkan RUPSLB pada 27 Januari 2027, dengan batas pencatatan pemegang saham pada 30 Desember 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "COCO",
-   "RUPSLB",
-   "Wahana Interfood",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E001_ba86af7c-9118-4114-8444-2c062453513b-20261218183036.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-mkap-laba-bersih-9m2026-turun-63-4",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MKAP 23 Desember: Direksi Tanpa [Target] Laba 2027",
-  "deck": "MKAP gelar Public Expose Tahunan 23 Desember dihadiri 19 peserta. Direksi belum pasang target laba 2027, pastikan integrated machining center beroperasi penuh awal 2027 dan kontrak terjaga sampai 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKAP",
-   "Public Expose",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MKAP_E003_9f211fb0-37d4-4e91-8d3a-c965ba5d42db-20261218182700.pdf",
   "sourceLabel": "IDX"
  }
 ];

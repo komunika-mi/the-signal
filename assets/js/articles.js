@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
+  "category": "Teknologi",
+  "title": "Pemerintah Pastikan Chip Nvidia di RI Tak Diekspor [Ulang]",
+  "deck": "Di tengah pengetatan ekspor chip AS, Pemerintah menjamin chip Nvidia di data center RI hanya dipakai untuk kebutuhan domestik, bukan untuk ekspor ulang.",
+  "image": "assets/img/server-data.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T09:38:42.785Z",
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7329/menko-airlangga-indonesia-siap-perkuat-ekosistem-data-center-dan-semikonduktor-dorong-kemitraan-strategis-dengan-amerika-serikat",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian",
+  "tags": [
+   "data center",
+   "semikonduktor",
+   "Nvidia",
+   "kemitraan AS"
+  ],
+  "body": [
+   "Pemerintah Indonesia menegaskan posisi soal pemanfaatan chip Nvidia di pusat data dalam negeri, menyusul kebijakan pengendalian ekspor chip Amerika Serikat yang menyasar praktik pengiriman ulang atau transshipment ke negara ketiga. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyatakan chip Nvidia yang masuk ke Indonesia dipakai untuk operasional pusat data domestik, bukan dijual kembali ke luar negeri. Pernyataan ini relevan karena menyangkut kepastian pasokan teknologi bagi rencana besar Indonesia membangun ekosistem pusat data dan kecerdasan buatan.",
+   "Menurut Kementerian Koordinator Bidang Perekonomian, Indonesia saat ini memiliki 182 pusat data, dengan konsentrasi terbanyak di Jakarta sebanyak 94 unit dan Batam 16 unit. Kapasitas listrik pusat data yang sudah beroperasi sekitar 800 megawatt, dan ada rencana investasi tambahan hingga 1,3 gigawatt ke depan. Salah satu proyek besar adalah pusat data berbasis teknologi Nvidia di kawasan Kabil, Batam, senilai US$4,5 miliar yang sudah memasuki tahap konstruksi, didukung status Kawasan Ekonomi Khusus di wilayah tersebut.",
+   "Pemerintah menyebut memiliki landasan kemitraan dagang dengan Amerika Serikat lewat perjanjian Agreement on Reciprocal Trade yang memuat klausul soal ekonomi digital, sehingga menilai posisi Indonesia relatif aman dari kebijakan pembatasan ekspor chip AS. Untuk memperkuat kepercayaan mitra dagang, pemerintah tengah menyiapkan aturan tata kelola perdagangan strategis bernama Strategic Trade Management, serta mengkaji rencana Amazon Web Services memasukkan unit prosesor grafis bekas pakai ke pusat data di Indonesia.",
+   "Selain sektor hilir pusat data, pemerintah juga menyebut peluang masuk ke rantai pasok semikonduktor dari sisi hulu lewat inisiatif yang disebut Pax Silica, mencakup produksi bahan dasar silikon, pemrosesan wafer, hingga perakitan dan pengujian komponen elektronik. Langkah ini disebut sebagai bagian dari upaya memperkuat keterlibatan Indonesia dalam rantai pasok teknologi global, tidak hanya sebagai pasar."
+  ],
+  "fotoAdegan": "Technicians inspecting rows of server racks inside a large data center hall, cables organized along the floor, cool blue lighting",
+  "fotoSumber": "",
+  "kreditFoto": "",
+  "takeaway": "Yang berubah bukan aturan baru yang langsung mengikat, melainkan posisi tawar pemerintah: menjanjikan verifikasi ketat ke mana chip Nvidia benar-benar dipakai, sebagai syarat agar Indonesia tidak kena pembatasan ekspor Amerika Serikat yang menyasar pengiriman ulang chip ke negara lain. Yang kena dampak langsung adalah investor pusat data seperti proyek Kabil, Batam senilai US$4,5 miliar, dan perusahaan teknologi global seperti Amazon Web Services yang tengah mengajukan rencana memasukkan unit prosesor grafis bekas pakai ke Indonesia. Arahnya terlihat menuju pengawasan yang makin formal lewat aturan Strategic Trade Management, bukan pembatasan akses chip, sebab pemerintah justru ingin memperbesar kapasitas pusat data dari 800 megawatt sekarang menuju tambahan 1,3 gigawatt. Yang akan memastikan arah ini adalah kapan aturan Strategic Trade Management itu rampung dan apakah rencana GPU bekas pakai AWS disetujui, karena dari situ terlihat seberapa ketat verifikasi itu benar-benar dijalankan.",
+  "fotoGagal": 1
+ },
+ {
+  "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
+  "category": "Energi",
+  "title": "Rangkap Jabatan Bahlil Dinilai [Perkuat] Koordinasi Energi",
+  "deck": "Presiden Prabowo Subianto menyoroti rangkap jabatan Bahlil Lahadalia di dua kementerian, yang menurut sejumlah pakar justru memperkuat koordinasi kebijakan hilirisasi dan energi.",
+  "image": "assets/img/rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:12:33+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486212-saling-berkaitan-rangkap-jabatan-bahlil-dinilai-sebagai-kesinambungan-kerja",
+  "tags": [
+   "Bahlil Lahadalia",
+   "ESDM",
+   "Hilirisasi",
+   "Danantara"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto menyinggung soal Bahlil Lahadalia yang memegang dua jabatan sekaligus, yaitu Menteri Koordinator Bidang Hilirisasi dan Transisi Energi sekaligus Menteri Energi dan Sumber Daya Mineral. Pernyataan itu disampaikan saat meresmikan RSUP Jayapura, Papua, Senin (28/12/2026), dan memicu diskusi di kalangan ekonom serta pengamat kebijakan publik soal efektivitas rangkap jabatan tersebut. Sejumlah pakar menilai penggabungan dua peran itu justru bisa memperkuat koordinasi lintas kementerian, sebab kebijakan hilirisasi dan energi selama ini melibatkan banyak instansi yang kerap berjalan sendiri-sendiri.",
+   "Pakar kebijakan publik dari Universitas Katolik Parahyangan, Kristian Widya Wicaksono, menyebut penyatuan kewenangan pada satu pejabat membuka peluang menyelaraskan arah kebijakan yang sebelumnya tersebar di banyak kementerian. Menurutnya, modal utama Bahlil menjalankan dua peran ini adalah pengalamannya memimpin Satuan Tugas Percepatan Hilirisasi dan Ketahanan Energi Nasional, yang sebelum kementerian koordinator baru terbentuk sudah menyerahkan 18 dokumen prastudi kelayakan proyek hilirisasi ke Badan Pengelola Investasi Danantara. Nilai total proyek-proyek itu mencapai Rp618,13 triliun, mencakup sektor mineral dan batu bara, ketahanan energi, pertanian, hingga kelautan dan perikanan.",
+   "Kristian menambahkan, ukuran keberhasilan dari rangkap jabatan ini pada akhirnya bukan soal struktur organisasi, melainkan kemampuan pemerintah menuntaskan persoalan publik, membuka lapangan kerja, dan mengurangi ketergantungan pada impor energi. Dari sudut pandang ekonomi, ekonom Universitas Muhammadiyah Surabaya, Fatkur Huda, turut menyoroti keterkaitan erat antara keberhasilan program hilirisasi dan arah kebijakan energi nasional, dua urusan yang kini berada di bawah satu kendali."
+  ],
+  "fotoAdegan": "Workers inspecting conveyor belts at a mineral processing plant, steam rising, industrial machinery, overcast daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/30/6b34ca28e1191-menteri-koordinator-bidang-hilirisasi-dan-transisi-energi-sekaligus-menteri-energi-dan-sumber-daya-mineral-esdm-bahlil-lahadalia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan kebijakan baru, melainkan cara mengelola kebijakan lama: wewenang hilirisasi dan energi kini dipegang satu orang, Bahlil Lahadalia, lewat dua jabatan sekaligus. Pihak yang terdampak langsung adalah pelaku usaha di sektor mineral, batu bara, pertanian, dan kelautan yang proyeknya sudah diajukan ke Badan Pengelola Investasi Danantara, yaitu 18 proyek senilai Rp618,13 triliun, serta calon pekerja yang bergantung pada terserapnya proyek-proyek itu jadi lapangan kerja nyata. Pembelaan para pakar terhadap rangkap jabatan ini mengarah pada pola yang sama dengan pembentukan kementerian koordinator sebelumnya, yaitu mengumpulkan kewenangan di tangan lebih sedikit pejabat dengan alasan mempercepat koordinasi lintas sektor. Yang akan membuktikan benar tidaknya pembacaan ini adalah angka realisasi dari 18 proyek senilai Rp618,13 triliun yang sudah diserahkan ke Danantara, karena di situlah klaim soal percepatan investasi dan penciptaan lapangan kerja akan diuji.",
+  "imageV": "my9y5pzm"
+ },
+ {
   "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",
   "category": "Aksi Korporasi",
   "title": "MBSS Semester I 2026: [Laba Bersih] Turun 13% jadi Rp177 Miliar",
@@ -272,7 +326,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret: batas atas tarif tambahan AS untuk barang Indonesia dipatok 18 persen sejak 15 Desember 2026, jauh turun dari ancaman awal 32 persen pada 2025. Sebagai imbalannya, Indonesia menghapus bea masuk untuk sebagian besar barang AS yang tadinya rata-rata kena pungutan 8,1 persen, terutama bahan baku seperti kapas dan kedelai yang dipakai pabrik tekstil serta perajin tahu tempe. Yang paling kena dampak adalah pekerja industri padat karya seperti tekstil dan alas kaki, yang jumlahnya 4 sampai 5 juta orang, serta petani sawit, karet, kopi, dan kakao yang produknya dikecualikan dari tarif tambahan. Tapi kepastian ini belum final, sebab AS lewat jalur terpisah bernama Section 301 masih bisa mengusulkan tarif setinggi 18 persen untuk Indonesia, atau menaikkannya sampai 25 persen kalau pembahasan dianggap tidak memuaskan. Arahnya baru akan terlihat setelah tenggat tanggapan tertulis 5 Januari 2027 dan dengar pendapat yang mulai digelar 25 Januari 2027, jadi dua kemungkinan ini, tarif bertahan di 18 persen atau terkerek naik lewat jalur penyelidikan terpisah, masih terbuka.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "rupiah-tembus-rp18-458-terlemah-sepanjang-2026",
@@ -302,7 +356,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini: BI menaikkan suku bunga acuan dari 6,00 persen menjadi 6,25 persen, lalu ikut campur langsung di pasar dengan menambah pasokan dolar supaya kurs tidak melorot lebih dalam dari Rp18.458. Pemerintah juga mempercepat substitusi bahan bakar nabati B50 sejak Juli 2026 agar kebutuhan dolar untuk impor solar berkurang, karena impor minyak dan gas selama ini defisit 27,76 miliar dolar AS dibanding ekspornya. Yang paling merasakan dampak pelemahan rupiah adalah importir bahan baku dan konsumen barang yang mengandalkan komponen impor, sementara nasabah bank berpotensi mendapat bunga simpanan sedikit lebih tinggi akibat kenaikan suku bunga acuan tadi. Pola yang terlihat adalah pemerintah dan BI memilih menahan tekanan kurs lewat kombinasi suku bunga dan intervensi pasar, sambil berharap substitusi energi dan penguatan ekspor meringankan kebutuhan dolar dalam jangka lebih panjang, bukan membiarkan rupiah bergerak bebas mengikuti pasar. Yang akan menunjukkan apakah kombinasi ini cukup adalah pergerakan kurs dan angka inflasi pada awal 2027, serta apakah BI perlu menaikkan suku bunga lagi pada rapat dewan gubernur berikutnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "tldn-suntik-modal-rp65-3-miliar-ke-cdm-setoran-dana-ipo",
@@ -40279,7 +40333,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "KEK Singhasari Gandeng Kampus India [Latih] Insinyur AI",
   "deck": "KEK Singhasari dan IIM Bangalore India menjalin kerja sama melatih insinyur AI, menyusul target ARM mencetak 15.000 insinyur semikonduktor dalam tiga tahun.",
-  "image": "assets/img/server-data.jpg",
+  "image": "assets/img/kantor-startup.jpg",
   "date": "2 Desember 2026",
   "isoDate": "2026-12-01T19:08:58.890Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7269/kolaborasi-dengan-iim-bangalore-indonesia-perkuat-kapasitas-sdm-dan-ekosistem-ai",
@@ -71111,7 +71165,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Pemerintah Tetapkan Empat Agenda [Digitalisasi] Ekonomi dan Keuangan",
   "deck": "Pemerintah menetapkan empat agenda digitalisasi ekonomi, dari efisiensi belanja negara lewat e-katalog hingga adopsi AI di sektor keuangan, saat ekonomi digital mendekati US$100 miliar.",
-  "image": "assets/img/kantor-startup.jpg",
+  "image": "assets/img/menara-bts.jpg",
   "date": "11 November 2026",
   "isoDate": "2026-11-11T06:09:56.040Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7210/wamenko-dradjad-transformasi-digital-harus-lebih-tepat-sasaran-efisien-dan-memiliki-akses-luas",
@@ -104643,7 +104697,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Ekonomi Digital RI Tembus [US$100] Miliar, Terbesar di Asia Tenggara",
   "deck": "Ekonomi digital Indonesia disebut mendekati US$100 miliar dan tumbuh 14 persen, seiring pemerintah menyiapkan infrastruktur pusat data dan energi hingga 2030.",
-  "image": "assets/img/menara-bts.jpg",
+  "image": "assets/img/rapat-tim-teknologi.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T11:09:03.868Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7180/perkuat-pertumbuhan-ekonomi-digital-pemerintah-dorong-media-lokal-jadi-penggerak-ekonomi-daerah",
@@ -108710,7 +108764,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Pemerintah Patok Target [AI] lewat Listrik dan SDM Digital",
   "deck": "Pemerintah merinci empat prioritas kedaulatan AI, dari penambahan listrik 70 gigawatt hingga target 9 juta talenta digital pada 2030.",
-  "image": "assets/img/rapat-tim-teknologi.jpg",
+  "image": "assets/img/kabel-jaringan.jpg",
   "date": "21 Oktober 2026",
   "isoDate": "2026-10-21T11:36:55.162Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7169/tegaskan-empat-prioritas-strategis-pemerintah-bersiap-wujudkan-kedaulatan-ai-dan-transformasi-digital",
@@ -116687,7 +116741,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "RI Bahas Ancaman Komputasi [Kuantum] ke Keamanan Data Digital",
   "deck": "Pemerintah dan BSSN membahas kesiapan Indonesia menghadapi risiko komputasi kuantum terhadap keamanan data digital, di tengah pertumbuhan ekonomi digital yang pesat.",
-  "image": "assets/img/kabel-jaringan.jpg",
+  "image": "assets/img/lorong-server.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T15:09:16.694Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7160/perkuat-keamanan-ekonomi-digital-pemerintah-dorong-kesiapan-indonesia-hadapi-era-komputasi-kuantum",
@@ -148752,7 +148806,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Transaksi Nontunai Pemda Rp165 Triliun, KKI Meluas ke [E-Katalog]",
   "deck": "Kartu Kredit Indonesia bisa dipakai di e-katalog nasional mulai Oktober 2026, seiring transaksi nontunai pemerintah daerah tembus Rp165 triliun pada semester I 2026.",
-  "image": "assets/img/lorong-server.jpg",
+  "image": "assets/img/pengembang-koding.jpg",
   "date": "24 September 2026",
   "isoDate": "2026-09-24T13:37:49.764Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7113/perkuat-sinergi-dan-inovasi-pemerintah-dorong-akselerasi-ekonomi-keuangan-digital-untuk-dukung-pertumbuhan-ekonomi-nasional",

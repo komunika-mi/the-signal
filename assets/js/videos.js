@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "-Jb8tQv4vu4",
+  "title": "BEI Tutup Perdagangan 2026, Jumlah Investor Meningkat",
+  "category": "Pasar Modal",
+  "program": "Kabar Merah Putih",
+  "summary": "Bursa Efek Indonesia resmi menutup perdagangan pasar modal 2026 pada 30 Desember, dengan jumlah investor tercatat naik menjadi sekitar 35,92 juta.",
+  "takeaway": "Data penutupan tahunan ini jadi acuan investor menilai pertumbuhan pasar modal domestik selama setahun terakhir.",
+  "terbit": "2026-12-30T08:58:54+00:00"
+ },
+ {
+  "id": "he3WjMmjD_0",
+  "title": "Wapres Amran Kumpulkan Direktur BUMN Bahas Investasi",
+  "category": "BUMN",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Presiden Andi Amran Sulaiman mengumpulkan pimpinan BP BUMN dan direktur utama perusahaan pelat merah di Istana Wakil Presiden untuk membahas percepatan realisasi investasi.",
+  "takeaway": "Pertemuan ini menunjukkan upaya pemerintah mendorong BUMN merealisasikan komitmen investasi yang masih tertunda.",
+  "terbit": "2026-12-30T08:52:14+00:00"
+ },
+ {
+  "id": "U1S5dL8IBHA",
+  "title": "Bakom RI: Belum Ada Pembahasan Penyesuaian Harga BBM",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Badan Komunikasi Pemerintah menegaskan belum ada rencana resmi menyesuaikan harga BBM subsidi untuk 2027, di tengah sorotan terhadap anggaran subsidi energi.",
+  "takeaway": "Kepastian harga BBM subsidi penting bagi pelaku usaha dan masyarakat dalam menyusun rencana biaya operasional tahun depan.",
+  "terbit": "2026-12-30T08:49:43+00:00"
+ },
+ {
+  "id": "UlmTKEB4078",
+  "title": "OJK dan Polri Ungkap Tindak Pidana Pasar Modal",
+  "category": "Pasar Modal",
+  "program": "Breaking News",
+  "summary": "OJK mengapresiasi kinerja Bareskrim Polri dalam mengungkap tindak pidana di pasar modal, hasil sinergi penegakan hukum antara kedua lembaga.",
+  "takeaway": "Penegakan hukum di pasar modal berperan menjaga kepercayaan investor terhadap integritas perdagangan saham di bursa.",
+  "terbit": "2026-12-30T08:32:21+00:00"
+ },
+ {
+  "id": "2kS106C8Dxg",
+  "title": "PT DSSA Diduga Lakukan Manipulasi Saham",
+  "category": "Pasar Modal",
+  "program": "Breaking News",
+  "summary": "Bareskrim Polri membongkar dugaan praktik goreng saham yang melibatkan PT Dian Swastatika Sentosa (DSSA), lengkap dengan modus yang digunakan.",
+  "takeaway": "Kasus dugaan manipulasi saham emiten besar ini relevan bagi investor yang memegang saham DSSA di pasar modal.",
+  "terbit": "2026-12-30T08:22:51+00:00"
+ },
+ {
   "id": "5S_HRsPrRJk",
   "title": "Posko Nataru BRI Hadirkan Kemudahan Layanan Perbankan",
   "category": "Perbankan",

@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "-Jb8tQv4vu4",
+  "title": "BEI Tutup Perdagangan 2026, Jumlah Investor Meningkat",
+  "category": "Pasar Modal",
+  "program": "Kabar Merah Putih",
+  "summary": "Bursa Efek Indonesia resmi menutup perdagangan pasar modal 2026 pada 30 Desember, dengan jumlah investor tercatat naik menjadi sekitar 35,92 juta.",
+  "takeaway": "Data penutupan tahunan ini jadi acuan investor menilai pertumbuhan pasar modal domestik selama setahun terakhir."
+ },
+ {
+  "id": "he3WjMmjD_0",
+  "title": "Wapres Amran Kumpulkan Direktur BUMN Bahas Investasi",
+  "category": "BUMN",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Presiden Andi Amran Sulaiman mengumpulkan pimpinan BP BUMN dan direktur utama perusahaan pelat merah di Istana Wakil Presiden untuk membahas percepatan realisasi investasi.",
+  "takeaway": "Pertemuan ini menunjukkan upaya pemerintah mendorong BUMN merealisasikan komitmen investasi yang masih tertunda."
+ },
+ {
+  "id": "U1S5dL8IBHA",
+  "title": "Bakom RI: Belum Ada Pembahasan Penyesuaian Harga BBM",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Badan Komunikasi Pemerintah menegaskan belum ada rencana resmi menyesuaikan harga BBM subsidi untuk 2027, di tengah sorotan terhadap anggaran subsidi energi.",
+  "takeaway": "Kepastian harga BBM subsidi penting bagi pelaku usaha dan masyarakat dalam menyusun rencana biaya operasional tahun depan."
+ },
+ {
+  "id": "UlmTKEB4078",
+  "title": "OJK dan Polri Ungkap Tindak Pidana Pasar Modal",
+  "category": "Pasar Modal",
+  "program": "Breaking News",
+  "summary": "OJK mengapresiasi kinerja Bareskrim Polri dalam mengungkap tindak pidana di pasar modal, hasil sinergi penegakan hukum antara kedua lembaga.",
+  "takeaway": "Penegakan hukum di pasar modal berperan menjaga kepercayaan investor terhadap integritas perdagangan saham di bursa."
+ },
+ {
+  "id": "2kS106C8Dxg",
+  "title": "PT DSSA Diduga Lakukan Manipulasi Saham",
+  "category": "Pasar Modal",
+  "program": "Breaking News",
+  "summary": "Bareskrim Polri membongkar dugaan praktik goreng saham yang melibatkan PT Dian Swastatika Sentosa (DSSA), lengkap dengan modus yang digunakan.",
+  "takeaway": "Kasus dugaan manipulasi saham emiten besar ini relevan bagi investor yang memegang saham DSSA di pasar modal."
+ },
+ {
   "id": "5S_HRsPrRJk",
   "title": "Posko Nataru BRI Hadirkan Kemudahan Layanan Perbankan",
   "category": "Perbankan",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Pangdam I/Bukit Barisan Mayjen TNI Hendy Antariksa meninjau operasional Koperasi Desa/Kelurahan Merah Putih di Nagori Marjandi, Kecamatan Panei, yang diharapkan dapat menggerakkan ekonomi desa.",
   "takeaway": "Program koperasi desa menjadi salah satu instrumen pemerintah untuk mendorong ekonomi kerakyatan dan UMKM di wilayah pedesaan."
- },
- {
-  "id": "UU87oMmLCQw",
-  "title": "Selat Hormuz Memanas, Delapan Kapal Tanker Diserang",
-  "category": "Energi",
-  "program": "OneNews Update",
-  "summary": "Delapan kapal tanker minyak di kawasan Timur Tengah menjadi sasaran serangan dalam kurun waktu 24 jam, seiring eskalasi ketegangan di jalur pelayaran Selat Hormuz.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena Selat Hormuz merupakan jalur distribusi minyak dunia yang vital, sehingga gangguan di kawasan itu berisiko memengaruhi pasokan dan harga energi global."
- },
- {
-  "id": "JsO8Glb6YsU",
-  "title": "Posko Nasional ESDM Periode Nataru 2026-2027 Dibuka",
-  "category": "Energi",
-  "program": "Indonesia Terkini",
-  "summary": "Menteri ESDM Bahlil Lahadalia membuka Posko Nasional Sektor ESDM untuk mengawal pasokan energi selama periode Natal 2026 dan Tahun Baru 2027.",
-  "takeaway": "Relevan karena menyangkut jaminan pasokan BBM, listrik, dan LPG bagi masyarakat selama musim libur akhir tahun."
- },
- {
-  "id": "_wilIGFrM8o",
-  "title": "80 Ribu Pekerja Kena PHK, Wamenko Jelaskan Faktanya",
-  "category": "Ketenagakerjaan",
-  "program": "tvOneNews",
-  "summary": "Wakil menteri koordinator menjelaskan data di balik laporan 80 ribu pekerja terkena PHK, di tengah pertumbuhan ekonomi 5,45 persen pada Januari-September 2026.",
-  "takeaway": "Data PHK ini penting untuk menguji kualitas pertumbuhan ekonomi yang diklaim pemerintah."
- },
- {
-  "id": "BkT3eNRr1K4",
-  "title": "Ekonomi Melejit, Indonesia Bangkit",
-  "category": "Makroekonomi",
-  "program": "One On One",
-  "summary": "Pertumbuhan ekonomi Indonesia pada Januari hingga September 2026 tercatat 5,45 persen, didorong penguatan industri manufaktur dan realisasi investasi.",
-  "takeaway": "Angka pertumbuhan ini jadi acuan penting untuk menilai arah kebijakan ekonomi menjelang akhir tahun."
- },
- {
-  "id": "rpT79DF5_A4",
-  "title": "Presiden Prabowo Difitnah Anti Bisnis, Wamenko Perekonomian Buka Suara",
-  "category": "Makroekonomi",
-  "program": "One On One",
-  "summary": "Wakil Menteri Koordinator Perekonomian merespons tudingan bahwa Presiden Prabowo antibisnis, sembari memaparkan pertumbuhan ekonomi yang mencapai 5,45 persen pada Januari-September 2026.",
-  "takeaway": "Pernyataan resmi pejabat ekonomi ini penting untuk menjernihkan persepsi pelaku usaha terhadap arah kebijakan pemerintah."
  }
 ];

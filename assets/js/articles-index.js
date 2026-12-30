@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
+  "category": "Teknologi",
+  "title": "Pemerintah Pastikan Chip Nvidia di RI Tak Diekspor [Ulang]",
+  "deck": "Di tengah pengetatan ekspor chip AS, Pemerintah menjamin chip Nvidia di data center RI hanya dipakai untuk kebutuhan domestik, bukan untuk ekspor ulang.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/server-data.jpg",
+  "tags": [
+   "data center",
+   "semikonduktor",
+   "Nvidia",
+   "kemitraan AS"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7329/menko-airlangga-indonesia-siap-perkuat-ekosistem-data-center-dan-semikonduktor-dorong-kemitraan-strategis-dengan-amerika-serikat",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
+  "category": "Energi",
+  "title": "Rangkap Jabatan Bahlil Dinilai [Perkuat] Koordinasi Energi",
+  "deck": "Presiden Prabowo Subianto menyoroti rangkap jabatan Bahlil Lahadalia di dua kementerian, yang menurut sejumlah pakar justru memperkuat koordinasi kebijakan hilirisasi dan energi.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi.jpg",
+  "imageV": "my9y5pzm",
+  "tags": [
+   "Bahlil Lahadalia",
+   "ESDM",
+   "Hilirisasi",
+   "Danantara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486212-saling-berkaitan-rangkap-jabatan-bahlil-dinilai-sebagai-kesinambungan-kerja"
+ },
+ {
   "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",
   "category": "Aksi Korporasi",
   "title": "MBSS Semester I 2026: [Laba Bersih] Turun 13% jadi Rp177 Miliar",
@@ -6475,38 +6508,6 @@ var ARTICLES = [
    "pengambilalihan saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIDI_E023A_875420bc-fb6c-4a7d-85c5-7033beb279b7-20261218155932.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bei-sanksi-43-emiten-telat-lapor-keuangan-q3-denda-rp50-juta",
-  "category": "Aksi Korporasi",
-  "title": "BEI Sanksi 43 Emiten Telat Lapor Keuangan Q3 [Denda Rp50 Juta]",
-  "deck": "BEI menjatuhkan Peringatan Tertulis II dan denda Rp50 juta ke 43 emiten yang belum menyampaikan laporan keuangan interim per 30 September 2026 hingga batas akhir 30 November 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEI",
-   "sanksi emiten",
-   "laporan keuangan interim",
-   "BTEL"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_B009_698589ef-5c9a-4df7-a4f6-7d4eac41c92e-20261218151912.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-sukuk-kaii-efektif-penawaran-21-23-desember-rp1-1-t",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi-Sukuk KAII Efektif: [Penawaran] 21-23 Desember Rp1,1 T",
-  "deck": "OJK nyatakan efektif PUB III KAI Tahap I senilai Rp1,1 triliun, terdiri obligasi Rp800 miliar dan sukuk ijarah Rp300 miliar, masa penawaran 21-23 Desember 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KAII",
-   "obligasi",
-   "sukuk ijarah",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KAII_E019_2de73079-96e0-40c7-8795-18d3b5692a25-20261218151030.pdf",
   "sourceLabel": "IDX"
  }
 ];

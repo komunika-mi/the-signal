@@ -383,7 +383,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target: pemerintah mematok investasi Rp100 triliun di KEK Gresik sampai 2029, dengan mengandalkan proyeksi Rp88,49 triliun dari 2027 sampai 2029 ditambah realisasi Rp7,72 triliun yang sudah masuk sepanjang Januari sampai September 2026. Yang kena dampak langsung adalah tiga investor asal Tiongkok, yaitu Xinyi Group, STL, dan GEABH Joint Technology, serta pekerja dan pelaku usaha di Gresik yang diharapkan ikut terserap dalam rantai pasoknya. Yang perlu dicermati, realisasi sembilan bulan pertama 2026 hanya Rp7,72 triliun, sementara proyeksi tahun 2027 saja melonjak ke Rp27,17 triliun, hampir tiga kali lipat dari laju tahun ini. Artinya target Rp100 triliun masih bertumpu pada asumsi percepatan tajam yang belum terbukti, dan yang akan menunjukkan apakah lompatan itu nyata adalah angka realisasi investasi KEK Gresik yang dilaporkan sepanjang 2027.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "wika-divestasi-saham-spi-rp207-miliar-ke-hin-restrukturisasi",

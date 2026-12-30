@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-bnba-8-februari-2027-recording-date-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BNBA 8 Februari 2027: [Recording Date] 13 Januari 2027",
+  "deck": "Bank Bumi Arta menjadwalkan RUPSLB pada 8 Februari 2027 di Jakarta, dengan recording date pemegang saham 13 Januari 2027 dan pemanggilan resmi 14 Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNBA",
+   "RUPSLB",
+   "Bank Bumi Arta",
+   "perbankan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BNBA_E019_ad1fc354-a93b-4d8c-99ba-16b75e958c5f-20261230191424.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gzco-pinjaman-anak-usaha-tarik-rp120-miliar-dari-ksp-mcm",
+  "category": "Aksi Korporasi",
+  "title": "GZCO [Pinjaman]: Anak Usaha Tarik Rp120 Miliar dari KSP MCM",
+  "deck": "Anak usaha GZCO, PT Suryabumi Agrolanggeng, meminjam Rp120 miliar dari koperasi KSP MCM dengan bunga 13% untuk modal kerja kebun sawit.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GZCO",
+   "Pinjaman",
+   "Suryabumi Agrolanggeng",
+   "KSP MCM"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GZCO_E019_6426108c-a9d6-4f74-a781-d0043b16f19e-20261230185626.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bike-akuisisi-tambang-nikel-set-rp0-utang-diambil-alih",
+  "category": "Aksi Korporasi",
+  "title": "BIKE Akuisisi Tambang Nikel SET [Rp0], Utang Diambil Alih",
+  "deck": "BIKE ambil alih 90% saham PT Sarana Eranas Tambang lewat anak usaha PNE seharga Rp0, dengan syarat menanggung seluruh utang SET. Laporan keuangan revisi molor ke pertengahan Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIKE",
+   "akuisisi tambang nikel",
+   "restatement laporan keuangan",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BIKE_E023A_b7d93556-c37e-47c9-936b-1ab73dfba2c3-20261230181028.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cbdk-suntik-modal-rp104-miliar-ke-ipn-kepemilikan-99-99",
+  "category": "Aksi Korporasi",
+  "title": "CBDK [Suntik Modal] Rp104 Miliar ke IPN, Kepemilikan 99,99%",
+  "deck": "IPN, anak usaha CBDK, menambah modal Rp103,955 miliar lewat saham baru yang seluruhnya disetor CBDK; porsi kepemilikan Perseroan tetap 99,99%.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBDK",
+   "IPN",
+   "peningkatan modal",
+   "anak usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CBDK_E019_24208d9e-049c-44dd-ae28-5994ce61ef95-20261230181017.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "life-jawab-bursa-soal-eksekusi-putusan-ma-nilai-belum-pasti",
+  "category": "Aksi Korporasi",
+  "title": "LIFE Jawab Bursa soal [Eksekusi] Putusan MA, Nilai Belum Pasti",
+  "deck": "LIFE menjawab permintaan penjelasan Bursa soal putusan PK Kedua MA atas gugatan wanprestasi 2022, menegaskan belum ada dampak material meski nilai eksekusi belum pasti.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LIFE",
+   "litigasi",
+   "Bursa Efek Indonesia",
+   "asuransi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_LIFE_E023A_cb759413-da17-44b8-90d0-5dab8c8a134b-20261230180629.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "acst-pinjaman-afiliasi-rp800-miliar-dari-ksp-ekuitas-negatif",
   "category": "Aksi Korporasi",
   "title": "ACST Pinjaman [Afiliasi] Rp800 Miliar dari KSP, Ekuitas Negatif",
@@ -146,6 +226,86 @@ var ARTICLES = [
    "Anabatic Technologies"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ATIC_E019_a131e2d7-1b57-48a2-abb8-5c8418b20187-20261230171600.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mbss-teken-kontrak-afiliasi-rp750-32-m-bangun-92-tongkang",
+  "category": "Aksi Korporasi",
+  "title": "MBSS Teken Kontrak Afiliasi Rp750,32 M: [Bangun] 92 Tongkang",
+  "deck": "MBSS menandatangani kontrak pembangunan 92 unit kapal tongkang senilai Rp750,32 miliar dengan dua galangan kapal terafiliasi pengendali barunya, Wibowo Group Capital.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MBSS",
+   "transaksi afiliasi",
+   "galangan kapal",
+   "tongkang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBSS_E019_116ca9a3-024d-4307-ad74-204c99b72730-20261230171500.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-ii-bssr-rp423-per-saham-cair-26-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim II BSSR Rp423 per Saham, [Cair] 26 Januari 2027",
+  "deck": "Baramulti Suksessarana (BSSR) membagikan dividen interim kedua tahun buku 2026 senilai US$60 juta, setara Rp423,27 per saham, dibayar 26 Januari 2027.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSSR",
+   "dividen interim",
+   "Baramulti Suksessarana",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BSSR_E007_bac92faf-4e9f-4e42-8310-7df152cc840c-20261230170342.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mppa-tambah-modal-twi-kepemilikan-naik-jadi-79-08",
+  "category": "Aksi Korporasi",
+  "title": "MPPA [Tambah Modal] TWI: Kepemilikan Naik jadi 79,08%",
+  "deck": "MPPA menyuntik tambahan modal Rp4,625 miliar ke anak usaha TWI pada 28 Desember 2026, menaikkan kepemilikannya dari 71,85% jadi 79,08%.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPPA",
+   "TWI",
+   "transaksi afiliasi",
+   "entitas anak"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MPPA_E019_444af7e1-28f2-4787-87fc-0b4e0b56bef8-20261230170314.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tpia-prajogo-pangestu-akuisisi-saham-thaioil-senilai-us-900-juta",
+  "category": "Aksi Korporasi",
+  "title": "TPIA: Prajogo Pangestu [Akuisisi] Saham ThaiOil Senilai US$900 Juta",
+  "deck": "Prajogo Pangestu membeli kepemilikan saham ThaiOil di Chandra Asri Pacific senilai US$900 juta, memperkuat posisinya di perusahaan petrokimia itu.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TPIA",
+   "Chandra Asri",
+   "Prajogo Pangestu",
+   "ThaiOil"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TPIA_E019_d5d92395-a47b-4319-8c53-2db2148e8691-20261230170150.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tpia-prajogo-pangestu-tambah-12-98-miliar-saham-jadi-20-03",
+  "category": "Aksi Korporasi",
+  "title": "TPIA: Prajogo Pangestu [Tambah] 12,98 Miliar Saham, Jadi 20,03%",
+  "deck": "Kepemilikan Prajogo Pangestu di Chandra Asri Pacific naik dari 5,03% menjadi 20,03%, bertambah sekitar 12,98 miliar saham dalam satu hari.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TPIA",
+   "Chandra Asri Pacific",
+   "Prajogo Pangestu",
+   "kepemilikan saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TPIA_E019_5793b2b6-283b-4d40-81fe-d304481cf84e-20261230170125.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6347,166 +6507,6 @@ var ARTICLES = [
    "Bumi Serpong Damai"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BSDE_E019_67ea342d-2f41-49cf-8b95-4be838637a32-20261218181103.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lpkr-pengurangan-modal-bei-setujui-penghapusan-20-7-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "LPKR [Pengurangan Modal]: BEI Setujui Penghapusan 20,7 Juta Saham",
-  "deck": "BEI menyetujui pembatalan pencatatan 20.700.600 saham treasuri LPKR, total saham beredar turun jadi 70.877.317.769 lembar.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LPKR",
-   "pengurangan modal",
-   "saham treasuri",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_LPKR_E019_77075c76-c870-4806-a366-987414835d3a-20261218180512.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bbmd-direktur-harun-ansari-lepas-100-saham-di-lbre-desember",
-  "category": "Aksi Korporasi",
-  "title": "BBMD: Direktur Harun Ansari [Lepas] 100 Saham di LBRE Desember",
-  "deck": "Laporan bulanan registrasi pemegang efek BBMD per 15 Desember 2026 mencatat kepemilikan Direktur Harun Ansari turun 100 lembar saham, sementara porsi saham publik tetap 9,07 persen.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBMD",
-   "struktur pemegang saham",
-   "free float",
-   "Bank Mestika Dharma"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBMD_E009_1122b69a-2ef2-4f5f-bec6-773826b5c122-20261218175244.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-emas-pinjaman-anak-usaha-capai-83-79-ekuitas",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi EMAS: [Pinjaman] Anak Usaha Capai 83,79% Ekuitas",
-  "deck": "EMAS mengamendemen tiga perjanjian utang US$300 juta ke anak usaha dan menambah pinjaman Rp3,6 triliun ke MMI, efektif 16 Desember 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EMAS",
-   "Transaksi Afiliasi",
-   "Transaksi Material",
-   "Merdeka Gold Resources"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_EMAS_E025B_53f9611d-5a54-43ed-808a-b41546cb4226-20261218174513.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pyfa-alihkan-97-842-saham-avch-ke-meranti-kepemilikan-jadi-8-97",
-  "category": "Aksi Korporasi",
-  "title": "PYFA Alihkan 97.842 Saham AVCH ke Meranti: [Kepemilikan] Jadi 8,97%",
-  "deck": "Pyridam Farma sepakati pengalihan 97.842 saham di anak usaha Singapura AVCH ke Meranti senilai Rp121,3 miliar, menggantikan kewajiban pelunasan transaksi Maret 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PYFA",
-   "Pyridam Farma",
-   "Asia Venture Capital Holdings",
-   "Meranti Global Investment"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PYFA_E019_27a5302a-c152-45cf-baf9-79d72f8d2a70-20261218174348.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-sukuk-inkp-rp1-32-t-tercatat-di-bei-mulai-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi-Sukuk INKP Rp1,32 T [Tercatat] di BEI Mulai 18 Desember",
-  "deck": "INKP mencatatkan tiga instrumen utang baru di BEI hari ini: obligasi dan sukuk senilai gabungan Rp1,32 triliun serta obligasi dolar US$5,49 juta.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "obligasi",
-   "sukuk",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_B011_korporasi_7045301b-969a-497c-8ed2-1239b5544191-20261218172959.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "koka-siapkan-kantor-cabang-di-sudan-registrasi-sudah-terbit",
-  "category": "Aksi Korporasi",
-  "title": "KOKA Siapkan Kantor Cabang di Sudan: [Registrasi] Sudah Terbit",
-  "deck": "KOKA menerima bukti registrasi kantor cabang di Sudan pada 17 Desember 2026, tapi operasional komersialnya belum dimulai.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KOKA",
-   "ekspansi usaha",
-   "kantor cabang",
-   "Sudan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KOKA_E019_07b20321-a738-4dc9-b984-fbc50df39e97-20261218171458.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-tambahan-srtg-rp147-47-saham-cair-13-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Tambahan SRTG Rp147,47/Saham, [Cair] 13 Januari 2027",
-  "deck": "RUPSLB SRTG 16 Desember 2026 menyetujui dividen tunai final tambahan Rp2 triliun atau Rp147,47 per saham, dibayarkan 13 Januari 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SRTG",
-   "dividen",
-   "RUPSLB",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SRTG_E0X3_f142ab0d-b6bd-4d69-aa2c-b7a446574a8b-20261218171325.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "koreksi-lrpd-mpro-dana-ipo-97-44-terserap-sisa-rp4-m",
-  "category": "Aksi Korporasi",
-  "title": "Koreksi LRPD MPRO: Dana IPO [97,44%] Terserap, Sisa Rp4 M",
-  "deck": "MPRO mengoreksi LRPD periode 30 Juni 2026: dari dana bersih IPO Rp156,35 miliar, sudah terealisasi Rp152,34 miliar (97,44%), sisa Rp4,01 miliar disimpan di deposito Bank Mayapada.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPRO",
-   "LRPD",
-   "penggunaan dana IPO",
-   "properti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MPRO_E022_36764da8-c851-4fc0-a431-825e87520296-20261218170225.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-bbri-rp140-efektif-4-jan",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen BBRI Rp140, Efektif 4 Jan",
-  "deck": "Maybank Sekuritas (ZP) menyesuaikan harga pelaksanaan dan rasio konversi waran BBRIZPCH7A dan BBRIZPCM7A menyusul dividen interim BBRI Rp140 per saham, efektif 4-7 Januari 2026.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "BBRI",
-   "waran terstruktur",
-   "dividen interim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ZP_E019_bd7fe116-0fc8-4d0c-a1b7-43b97f97320f-20261218170001.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-bmri-rp129-saham-waran-dr-disesuaikan-otomatis",
-  "category": "Aksi Korporasi",
-  "title": "Dividen BMRI Rp129/Saham, Waran DR [Disesuaikan] Otomatis",
-  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur BMRI menyusul dividen tunai BMRI Rp129 per saham senilai Rp12,04 triliun, dibayar 15 Januari 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "BMRI",
-   "dividen",
-   "waran terstruktur"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_d4828251-49b8-4388-a39b-4b926412ff74-20261218163854.pdf",
   "sourceLabel": "IDX"
  }
 ];

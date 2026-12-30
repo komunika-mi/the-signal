@@ -3,6 +3,174 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-bnba-8-februari-2027-recording-date-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BNBA 8 Februari 2027: [Recording Date] 13 Januari 2027",
+  "deck": "Bank Bumi Arta menjadwalkan RUPSLB pada 8 Februari 2027 di Jakarta, dengan recording date pemegang saham 13 Januari 2027 dan pemanggilan resmi 14 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T19:14:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BNBA_E019_ad1fc354-a93b-4d8c-99ba-16b75e958c5f-20261230191424.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNBA",
+  "tags": [
+   "BNBA",
+   "RUPSLB",
+   "Bank Bumi Arta",
+   "perbankan"
+  ],
+  "body": [
+   "PT Bank Bumi Arta Tbk (BNBA) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) di Jakarta pada Senin, 8 Februari 2027. Rapat akan berlangsung secara fisik sekaligus elektronik melalui fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Pemegang saham yang berhak hadir atau diwakili adalah mereka yang namanya tercatat di Daftar Pemegang Saham Perseroan atau di rekening efek KSEI hingga 13 Januari 2027 pukul 16.00 WIB, tanggal yang dikenal sebagai recording date.",
+   "Surat pemanggilan resmi yang memuat agenda lengkap rapat baru akan diterbitkan pada 14 Januari 2027 melalui situs web BEI, KSEI, dan situs resmi BNBA, mengacu pada POJK Nomor 15/2020 dan POJK Nomor 14/2025. Pemegang saham yang mewakili minimal 1/20 dari seluruh saham berhak suara, sendiri-sendiri atau bersama-sama, dapat mengusulkan mata acara tambahan secara tertulis kepada direksi paling lambat Kamis, 7 Januari 2027, disertai alasan dan bahan usulan.",
+   "Perseroan membuka dua jalur partisipasi bagi pemegang saham yang tidak hadir fisik: memberikan suara elektronik (e-voting) lewat aplikasi eASY.KSEI, atau memberi kuasa elektronik (e-proxy) kepada pihak independen yang ditunjuk perseroan maupun pihak lain. Fasilitas e-proxy ini dibuka sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, yaitu Kamis, 4 Februari 2027. Laporan ke OJK dan BEI ini sendiri merupakan bukti bahwa pengumuman RUPSLB telah dipublikasikan di situs BEI, KSEI, dan BNBA pada 30 Desember 2026."
+  ],
+  "fotoAdegan": "Empty hotel ballroom set up with rows of chairs facing a stage, prepared for a corporate shareholders meeting in Jakarta.",
+  "takeaway": "Laporan ini netral bagi BNBA: isinya baru sebatas jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa dinilai berdampak pada kinerja perusahaan. Yang tersentuh di sini hanya soal hak suara pemegang saham, yakni siapa yang berhak hadir dan mengusulkan agenda rapat, ditentukan lewat recording date 13 Januari 2027, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham. Yang perlu dicermati berikutnya adalah pemanggilan resmi pada 14 Januari 2027, karena di situlah agenda sebenarnya rapat ini baru akan terungkap, sebelum rapatnya sendiri digelar pada 8 Februari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Informasi atau Fakta Material lainnya Bukti Pengumuman Rapat Umum Pemegang Saham Luar Biasa PT Bank Bumi Arta Tbk.",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Batas akhir usul mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Recording date, batas pemegang saham berhak hadir di RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+   },
+   {
+    "tanggal": "2027-02-04",
+    "acara": "Batas akhir pemberian kuasa elektronik (e-proxy)"
+   },
+   {
+    "tanggal": "2027-02-08",
+    "acara": "Pelaksanaan RUPSLB di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "gzco-pinjaman-anak-usaha-tarik-rp120-miliar-dari-ksp-mcm",
+  "category": "Aksi Korporasi",
+  "title": "GZCO [Pinjaman]: Anak Usaha Tarik Rp120 Miliar dari KSP MCM",
+  "deck": "Anak usaha GZCO, PT Suryabumi Agrolanggeng, meminjam Rp120 miliar dari koperasi KSP MCM dengan bunga 13% untuk modal kerja kebun sawit.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T18:56:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GZCO_E019_6426108c-a9d6-4f74-a781-d0043b16f19e-20261230185626.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GZCO",
+  "tags": [
+   "GZCO",
+   "Pinjaman",
+   "Suryabumi Agrolanggeng",
+   "KSP MCM"
+  ],
+  "body": [
+   "Gozco Plantations Tbk (GZCO) melaporkan bahwa anak usahanya, PT Suryabumi Agrolanggeng, menandatangani perjanjian utang dengan Koperasi Simpan Pinjam Mitra Cipta Media (KSP MCM) senilai Rp120 miliar. Perjanjian tertuang dalam akta notaris Miryany Usman nomor 56 tanggal 23 Desember 2026. Pinjaman ini berjangka pendek, di bawah satu tahun, dengan bunga 13 persen yang dibayar sekaligus saat pelunasan pokok. Dana tersebut digunakan untuk kebutuhan operasional PT Suryabumi Agrolanggeng, perusahaan perkebunan kelapa sawit di Sumatera Selatan yang 99,9 persen sahamnya dimiliki Gozco.",
+   "Perjanjian ini sebelumnya sudah mendapat persetujuan rapat anggota KSP MCM pada 15 Desember 2026, dengan 61 dari total 108 anggota koperasi atau setara 56,48 persen suara yang menandatangani persetujuan. Laporan ditandatangani oleh Direktur Gozco, Marvin Herbert Wibisono, dan disampaikan ke OJK pada 30 Desember 2026 sebagai keterbukaan informasi karena transaksi ini menambah kewajiban Perseroan secara konsolidasi.",
+   "Dalam laporannya, manajemen Gozco menyatakan transaksi ini tidak akan mengganggu kelangsungan usaha Perseroan dan perusahaan akan mampu memenuhi kewajibannya kepada KSP MCM sesuai perjanjian yang disepakati."
+  ],
+  "fotoAdegan": "Workers loading freshly harvested oil palm fruit bunches onto a truck on a muddy plantation road, South Sumatra, overcast tropical sky",
+  "takeaway": "Laporan ini netral bagi Gozco: dananya dipakai untuk modal kerja kebun sawit anak usaha, tapi tanpa data pembanding total utang perseroan, sulit menilai apakah Rp120 miliar ini berat atau ringan bagi neraca perusahaan. Pos yang tersentuh adalah kewajiban konsolidasi, yakni total utang gabungan Gozco dan anak usahanya, yang bertambah Rp120 miliar, sementara beban bunga 13 persen baru akan tercatat dan menekan laba saat pokok pinjaman jatuh tempo dan dilunasi sekaligus. Bunga 13 persen untuk pinjaman di bawah setahun juga tergolong cukup tinggi dibanding bunga kredit bank umum, yang bisa menandakan sumber pembiayaan non-bank ini punya biaya modal lebih mahal. Yang perlu dipantau selanjutnya adalah realisasi penggunaan dana untuk operasional kebun di Sumatera Selatan serta kemampuan PT Suryabumi Agrolanggeng melunasi pokok dan bunga sebelum jatuh tempo pinjaman jangka pendek ini berakhir.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Transaksi Pinjaman PT Suryabumi Agrolanggeng dari KSP MMC"
+ },
+ {
+  "slug": "bike-akuisisi-tambang-nikel-set-rp0-utang-diambil-alih",
+  "category": "Aksi Korporasi",
+  "title": "BIKE Akuisisi Tambang Nikel SET [Rp0], Utang Diambil Alih",
+  "deck": "BIKE ambil alih 90% saham PT Sarana Eranas Tambang lewat anak usaha PNE seharga Rp0, dengan syarat menanggung seluruh utang SET. Laporan keuangan revisi molor ke pertengahan Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T18:10:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BIKE_E023A_b7d93556-c37e-47c9-936b-1ab73dfba2c3-20261230181028.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIKE",
+  "tags": [
+   "BIKE",
+   "akuisisi tambang nikel",
+   "restatement laporan keuangan",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) menyampaikan tanggapan tertulis atas surat permintaan penjelasan Bursa Efek Indonesia nomor S-16022/BEI.PP3/12-2026 tanggal 22 Desember 2026. Surat tanggapan itu ditandatangani Direktur I, Muhamad Kuswandi, dan menjawab dua hal: kelanjutan penyajian ulang (restatement) laporan keuangan interim per 30 September 2026, serta rincian akuisisi PT Sarana Eranas Tambang (SET), perusahaan tambang nikel di Morowali, Sulawesi Tengah.",
+   "Untuk soal restatement, Perseroan menyatakan belum bisa menyajikan angka final hasil penyajian ulang yang mengonsolidasikan penuh PT Mega Teknologi Investama (MTI) dan PT Fahreza Bumi Mega (FBM) sesuai standar akuntansi PSAK 103 dan PSAK 110, dengan alasan proses rekonsiliasi saldo antar-entitas dan penilaian nilai wajar aset yang belum rampung. Angka yang dilaporkan sebelum penyesuaian itu menunjukkan total aset Rp134,99 miliar, total liabilitas Rp126,01 miliar, dan ekuitas Rp8,98 miliar per 30 September 2026, dengan rugi periode berjalan sembilan bulan mencapai Rp75,71 miliar atau setara rugi Rp59 per saham. Perseroan menargetkan menyelesaikan dan mengunggah laporan hasil penyajian ulang itu ke sistem IDXnet selambat-lambatnya 15 Januari 2027.",
+   "Untuk akuisisi SET, Perseroan menjelaskan bahwa anak usahanya, PT Prambanan Nusantara Energi (PNE), mengambil alih 90% saham SET dari dua pemegang saham lama, Damsus Antameng (sebelumnya memegang 51%) dan Peter Arista Pramana (sebelumnya 49%), yang keduanya kini tidak lagi memegang saham SET sama sekali. Sisa 10% saham berpindah ke Yudhianto Mahardika. Harga akuisisi ditetapkan Rp0, dengan syarat PNE dan BIKE mengambil alih seluruh kewajiban utang SET, sehingga pengendali SET berpindah dari Damsus Antameng ke PNE/BIKE. Perseroan menegaskan transaksi ini bukan transaksi afiliasi dan dilakukan atas dasar negosiasi wajar, dengan mempertimbangkan izin usaha pertambangan nikel seluas 1.060 hektare di Kecamatan Bahodopi, Kabupaten Morowali, yang punya estimasi cadangan 41,01 juta WMT dan umur tambang sekitar 19 tahun 3 bulan. Uji tuntas hukum atas aset ini turut merujuk putusan PTUN Palu dan PT TUN Makassar terkait status perizinan tambang tersebut. Nilai aset bersih SET sendiri masih difinalisasi dan dijanjikan rampung selambat-lambatnya 31 Januari 2027."
+  ],
+  "fotoAdegan": "Heavy excavators loading reddish nickel ore onto dump trucks at an open-pit mine in Sulawesi, overcast tropical sky.",
+  "takeaway": "Laporan ini condong negatif karena yang disampaikan Perseroan hari ini adalah dua penundaan sekaligus: penyajian ulang keuangan yang molor dari jadwal, dan akuisisi tambang nikel seharga Rp0 yang justru membebani Perseroan dengan seluruh utang SET tanpa angka pasti. Yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang menjadi hak pemegang saham, karena ekuitas Perseroan per akhir September 2026 cuma tersisa Rp8,98 miliar, tergerus rugi periode berjalan Rp75,71 miliar, sementara angka itu sendiri belum memasukkan konsolidasi penuh dua anak usaha baru sehingga bisa berubah begitu hasil penyajian ulang keluar. Yang perlu dipantau adalah dua tenggat yang disebut Perseroan sendiri: penyelesaian dan pengunggahan laporan keuangan hasil penyajian ulang paling lambat 15 Januari 2027, serta pengumuman nilai aset bersih definitif SET paling lambat 31 Januari 2027. Jika kedua tenggat ini molor lagi, itu akan menambah keraguan atas keterbukaan informasi Perseroan ke pasar.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Target penyelesaian restatement laporan keuangan interim 30 Sep 2026"
+   },
+   {
+    "tanggal": "2027-01-31",
+    "acara": "Target pengumuman nilai aset bersih definitif akuisisi SET"
+   }
+  ]
+ },
+ {
+  "slug": "cbdk-suntik-modal-rp104-miliar-ke-ipn-kepemilikan-99-99",
+  "category": "Aksi Korporasi",
+  "title": "CBDK [Suntik Modal] Rp104 Miliar ke IPN, Kepemilikan 99,99%",
+  "deck": "IPN, anak usaha CBDK, menambah modal Rp103,955 miliar lewat saham baru yang seluruhnya disetor CBDK; porsi kepemilikan Perseroan tetap 99,99%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T18:10:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CBDK_E019_24208d9e-049c-44dd-ae28-5994ce61ef95-20261230181017.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBDK",
+  "tags": [
+   "CBDK",
+   "IPN",
+   "peningkatan modal",
+   "anak usaha"
+  ],
+  "body": [
+   "PT Bangun Kosambi Sukses Tbk (CBDK) melaporkan bahwa entitas anaknya, PT Industri Pameran Nusantara (IPN), menerbitkan 6.115.000 saham Seri B baru dengan nilai nominal Rp17.000 per saham, atau senilai total Rp103.955.000.000. Seluruh saham baru itu diambil bagian dan disetor oleh pemegang saham IPN, sesuai laporan keterbukaan informasi yang disampaikan ke Bursa Efek Indonesia pada 30 Desember 2026.",
+   "Sebelum penambahan modal, modal disetor IPN tercatat Rp2.645.706.486.000, dengan porsi CBDK sebesar Rp2.635.706.486.000 atau 99,99 persen dari total modal. Setelah penerbitan saham baru, modal disetor IPN naik menjadi Rp2.749.661.486.000, dan porsi kepemilikan CBDK naik menjadi Rp2.739.661.486.000, tetap setara 99,99 persen. Selisih kedua angka itu persis sama, yakni Rp103.955.000.000, yang berarti seluruh dana segar tersebut berasal dari kantong CBDK sendiri, sementara porsi pemegang saham lain di IPN tidak berubah secara nominal.",
+   "CBDK menyatakan transaksi ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan. Penambahan modal dilakukan untuk mendukung peningkatan kinerja usaha serta pengembangan kegiatan usaha IPN ke depan, tanpa mengubah pengendalian maupun struktur kepemilikan CBDK atas anak usaha tersebut. Laporan ini menyusul penambahan modal Rp490 miliar yang disuntikkan CBDK ke tiga anak usaha lain sehari sebelumnya, 29 Desember 2026."
+  ],
+  "fotoAdegan": "Workers assembling steel scaffolding on the facade of a large exhibition hall under construction, daylight",
+  "takeaway": "Laporan ini netral bagi CBDK karena seluruh dana suntikan berasal dari kas Perseroan sendiri, tidak mengubah persentase kepemilikan atau pengendalian atas IPN, dan Perseroan sendiri menegaskan tidak ada dampak material terhadap kondisi keuangannya. Yang tersentuh adalah arus kas dan struktur permodalan CBDK: dana sekitar Rp104 miliar yang keluar untuk disetor ke IPN tetap tercatat sebagai aset lewat kepemilikan saham di anak usaha, bukan hilang dari grup, tapi pelaku pasar tetap memperhatikan ke mana kas perusahaan dialirkan karena itu menunjukkan prioritas belanja modal. Yang perlu dipantau berikutnya adalah apakah dana ini benar dipakai IPN, yang bergerak di bidang pameran, untuk ekspansi usaha seperti disebut dalam dokumen, dan apakah rentetan suntikan modal ke anak usaha CBDK dalam dua hari terakhir, setelah Rp490 miliar ke tiga entitas pada 29 Desember, akan terlihat dampaknya pada laporan keuangan konsolidasi berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material sehubungan dengan Peningkatan Modal pada Entitas Anak, PT Industri Pameran Nusantara"
+ },
+ {
+  "slug": "life-jawab-bursa-soal-eksekusi-putusan-ma-nilai-belum-pasti",
+  "category": "Aksi Korporasi",
+  "title": "LIFE Jawab Bursa soal [Eksekusi] Putusan MA, Nilai Belum Pasti",
+  "deck": "LIFE menjawab permintaan penjelasan Bursa soal putusan PK Kedua MA atas gugatan wanprestasi 2022, menegaskan belum ada dampak material meski nilai eksekusi belum pasti.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T18:06:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_LIFE_E023A_cb759413-da17-44b8-90d0-5dab8c8a134b-20261230180629.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LIFE",
+  "tags": [
+   "LIFE",
+   "litigasi",
+   "Bursa Efek Indonesia",
+   "asuransi"
+  ],
+  "body": [
+   "PT MSIG Life Insurance Indonesia Tbk (LIFE) menanggapi surat permintaan penjelasan Bursa Efek Indonesia Nomor S-16214/BEI.PP3/12-2026 tanggal 28 Desember 2026, yang terbit menyusul surat Mahkamah Agung Nomor 2060/KPT.W19-U/HK2.4/X/2026 tanggal 16 Desember 2026. Bursa menyoroti dua penetapan eksekusi dari Pengadilan Negeri Manado, yakni Nomor 6/Pdt.Eks/2026/PN Mnd jo. 54/Pdt.G/2022/PN Mnd dan Nomor 7/Pdt.Eks/2026/PN Mnd jo. 61/Pdt.G/2022/PN Mnd. Kedua perkara berasal dari gugatan wanprestasi yang didaftarkan pada Januari 2022, masing-masing oleh Jimmy Lientungan, Liana Leuw, dan Andrew Lientungan, serta oleh Kiddy Christophel, Julius Kambuno, Bradly Kambuno, dan Grandly Christophel, dengan LIFE dan sejumlah pihak lain termasuk beberapa cabang Bank Rakyat Indonesia sebagai tergugat. Perkara ini sudah melalui banding di Pengadilan Tinggi Manado, kasasi yang diputus Maret 2024, serta Peninjauan Kembali pertama yang diputus November dan Desember 2025, sebelum masuk ke Peninjauan Kembali Kedua yang diputus Mahkamah Agung pada 13 November 2026.",
+   "Dalam jawabannya, LIFE menyatakan hingga saat ini belum menerima pemberitahuan resmi maupun salinan putusan Peninjauan Kembali Kedua tersebut dari pengadilan, sehingga belum bisa melaksanakan kewajiban eksekusi. Perseroan juga menyebut besaran nilai yang dimohonkan untuk dieksekusi belum bisa dipastikan, karena masih bergantung pada pelaksanaan putusan pidana terhadap mantan tenaga pemasar independen (bukan karyawan) perseroan, yang hasilnya juga belum dikonfirmasi secara resmi kepada LIFE. Perseroan sudah menyampaikan perkembangan kasus ini secara berkala ke OJK, termasuk lewat Prudential Meeting pada April 2026 dan surat tertanggal 2 Desember 2026, namun OJK belum memberikan tanggapan lebih lanjut atas surat tersebut.",
+   "Soal kondisi keuangan, LIFE mengklaim tetap sehat dengan ekuitas lebih dari Rp8 triliun berdasarkan standar akuntansi IFRS 17 dan rasio kecukupan modal (Risk-Based Capital) sebesar 1.189,78 persen per 30 September 2026, jauh di atas batas minimum OJK sebesar 120 persen. Sepanjang 2025 perseroan membayarkan klaim kesehatan dan meninggal dunia senilai Rp1,07 triliun, dan Rp848 miliar lagi sepanjang Januari hingga September 2026, yang menurut LIFE menunjukkan operasional dan kewajiban ke nasabah tetap berjalan normal. Poin yang disoroti perseroan adalah saham yang dimohonkan untuk disita dalam eksekusi tersebut, menurut LIFE bukan aset perseroan melainkan milik para pemegang saham sendiri. Untuk melindungi pemegang saham publik, perseroan menyebut akan mempertimbangkan mengirim surat ke lembaga peradilan terkait status kepemilikan saham itu, dan jika perlu mengajukan gugatan perlawanan eksekusi."
+  ],
+  "fotoAdegan": "Wooden gavel resting on a courtroom desk beside stacked case files, soft natural light through a window",
+  "takeaway": "Laporan ini condong negatif bagi LIFE, karena mengonfirmasi ada gugatan wanprestasi empat tahun yang sudah sampai tahap eksekusi putusan dengan nilai yang belum bisa dipastikan, sampai-sampai Bursa harus meminta penjelasan resmi, meski perseroan meyakinkan belum ada dampak material. Dua pos yang relevan di sini adalah ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi semua utang, dan rasio kecukupan modal asuransi (RBC), yaitu ukuran seberapa besar bantal modal dibanding risiko yang wajib ditanggung; keduanya disebut perseroan jauh di atas batas aman sehingga perusahaan punya ruang menyerap risiko hukum ini. Yang perlu dipantau berikutnya adalah kapan LIFE benar-benar menerima salinan resmi putusan Peninjauan Kembali Kedua yang sudah diputus Mahkamah Agung sejak 13 November 2026, serta kejelasan nilai eksekusi dari putusan pidana terhadap mantan tenaga pemasarnya, karena dua hal itu yang akan menentukan apakah saham milik pemegang saham publik benar-benar berisiko disita atau tidak.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "acst-pinjaman-afiliasi-rp800-miliar-dari-ksp-ekuitas-negatif",
   "category": "Aksi Korporasi",
   "title": "ACST Pinjaman [Afiliasi] Rp800 Miliar dari KSP, Ekuitas Negatif",
@@ -301,6 +469,165 @@ var ARTICLES = [
     "acara": "Masa berlaku peringkat idBBB+/Stable berakhir, evaluasi ulang PEFINDO"
    }
   ]
+ },
+ {
+  "slug": "mbss-teken-kontrak-afiliasi-rp750-32-m-bangun-92-tongkang",
+  "category": "Aksi Korporasi",
+  "title": "MBSS Teken Kontrak Afiliasi Rp750,32 M: [Bangun] 92 Tongkang",
+  "deck": "MBSS menandatangani kontrak pembangunan 92 unit kapal tongkang senilai Rp750,32 miliar dengan dua galangan kapal terafiliasi pengendali barunya, Wibowo Group Capital.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:14:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MBSS_E019_116ca9a3-024d-4307-ad74-204c99b72730-20261230171500.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MBSS",
+  "tags": [
+   "MBSS",
+   "transaksi afiliasi",
+   "galangan kapal",
+   "tongkang"
+  ],
+  "body": [
+   "PT Mitrabahtera Segara Sejati Tbk (MBSS) menandatangani dua perjanjian pembangunan kapal pada 30 Desember 2026. Dengan PT Gandasari Shipyard Bintan (GSB), MBSS memesan 32 unit tongkang senilai Rp270,04 miliar (Perjanjian No. 221/PKS/GSB-MBSS/XII/2026). Dengan PT Dok dan Perkapalan Gandasari Indonesia (DPGI), MBSS memesan 60 unit tongkang senilai Rp480,28 miliar (No. 352/PKS/DPGI-MBSS/XII/2026). Total nilai kedua kontrak Rp750,32 miliar, setara 18,30 persen dari ekuitas Perseroan per 30 Juni 2026 yang tercatat Rp4,10 triliun, sehingga menurut aturan OJK belum masuk kategori transaksi material. Ke-92 unit terdiri dari 38 tongkang 300ft Jumbo, 18 tongkang 330ft, dan 36 tongkang 330ft Jumbo, dibangun bertahap 2 sampai 5 unit per bulan mulai akhir Desember 2026 hingga April 2029.",
+   "Transaksi ini tergolong transaksi afiliasi karena GSB dan DPGI terafiliasi dengan PT Wibowo Group Capital (WGC), pemegang saham pengendali baru MBSS. WGC menggantikan PT Galley Adhika Amawama sebagai pengendali berdasarkan Akta No. 17 tanggal 17 September 2026 dengan kepemilikan awal 82,50 persen, yang kemudian naik menjadi 90,09 persen per 31 Oktober 2026 menurut catatan Biro Administrasi Efek. WGC juga menguasai 99,99 persen saham GSB dan 25 persen saham DPGI. Ada rangkap jabatan di antara pihak-pihak ini: Rina Yohana adalah Komisaris MBSS sekaligus Direktur GSB, David Rahadian menjabat Komisaris GSB, Komisaris DPGI, sekaligus Direktur WGC, dan Andy Wibowo menjabat Komisaris Utama WGC yang juga pemegang 0,01 persen saham GSB.",
+   "Kantor Jasa Penilai Publik Herman Meirizki dan Rekan (HMR), yang ditunjuk sebagai penilai independen, menyatakan harga kontrak ini wajar dan menilai transaksi dengan GSB dan DPGI justru lebih menghemat biaya bagi MBSS dibandingkan memakai galangan pihak ketiga, karena kepastian slot pengerjaan dan kesesuaian spesifikasi teknis. Perseroan menegaskan transaksi ini bukan transaksi benturan kepentingan dan tidak berpotensi mengganggu kelangsungan usaha."
+  ],
+  "fotoAdegan": "Shipyard workers welding steel barge hull sections in a dry dock, sparks flying, cranes under an overcast sky",
+  "takeaway": "Transaksi ini condong netral bagi MBSS, karena pada dasarnya ini belanja modal peremajaan armada yang sudah dilengkapi pendapat kewajaran independen yang menyatakan harganya lebih murah dibanding memakai galangan pihak ketiga, bukan indikasi mengalihkan untung ke kelompok usaha pengendali baru. Yang tersentuh adalah arus kas dan ekuitas Perseroan, sebab komitmen pembayaran Rp750,32 miliar ini setara 18,30 persen dari ekuitas per Juni 2026 dan akan keluar bertahap selama lebih dari dua tahun, sehingga pelaku pasar perlu tahu dari mana dana itu berasal, apakah kas internal atau utang baru. Yang perlu dipantau berikutnya adalah realisasi pembangunan 2 sampai 5 unit kapal per bulan sesuai jadwal hingga April 2029, serta apakah laporan keuangan mendatang mengungkap sumber pendanaannya, mengingat rangkap jabatan antara direksi dan komisaris MBSS dengan GSB dan DPGI membuat pengawasan independen atas realisasi proyek ini penting untuk terus diikuti.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Terkait Dengan Transaksi Afiliasi (KOREKSI)"
+ },
+ {
+  "slug": "dividen-interim-ii-bssr-rp423-per-saham-cair-26-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim II BSSR Rp423 per Saham, [Cair] 26 Januari 2027",
+  "deck": "Baramulti Suksessarana (BSSR) membagikan dividen interim kedua tahun buku 2026 senilai US$60 juta, setara Rp423,27 per saham, dibayar 26 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:03:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_BSSR_E007_bac92faf-4e9f-4e42-8310-7df152cc840c-20261230170342.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BSSR",
+  "tags": [
+   "BSSR",
+   "dividen interim",
+   "Baramulti Suksessarana",
+   "dividen tunai"
+  ],
+  "body": [
+   "Direksi dan Dewan Komisaris Baramulti Suksessarana Tbk (BSSR) pada 29 Desember 2026 menyetujui pembagian Dividen Interim II Tahun Buku 2026 senilai US$60 juta. Dividen ini dibagikan untuk 2.616.500.000 lembar saham yang telah ditempatkan dan disetor penuh, sehingga nilainya setara Rp423,26772 per saham, dihitung berdasarkan kurs tengah Bank Indonesia pada 29 Desember 2026 sebesar Rp18.458 per dolar AS.",
+   "Perseroan menetapkan jadwal pembagian sebagai berikut. Saham BSSR masih membawa hak dividen (cum dividen) di pasar reguler dan negosiasi hingga 12 Januari 2027, lalu berubah jadi tanpa hak dividen (ex dividen) mulai 13 Januari 2027. Di pasar tunai, batas cum dividen jatuh pada 14 Januari 2027 dan ex dividen mulai 15 Januari 2027. Pemegang saham yang berhak menerima dividen adalah mereka yang namanya tercatat di Daftar Pemegang Saham per 14 Januari 2027 pukul 16.00, dengan pembayaran dijadwalkan pada 26 Januari 2027 melalui KSEI ke rekening dana nasabah masing-masing.",
+   "Dasar pembagian dividen ini adalah laporan keuangan interim lain yang berakhir 30 November 2026. Dari laporan itu, laba bersih yang diatribusikan ke entitas induk tercatat US$158,99 juta, saldo laba ditahan yang tidak dibatasi penggunaannya US$226,14 juta, dan total ekuitas perusahaan US$302,36 juta. Perseroan juga mengingatkan bahwa pemegang saham wajib pajak luar negeri yang ingin memakai tarif pajak lebih rendah sesuai perjanjian penghindaran pajak berganda harus menyerahkan dokumen DGT atau Surat Keterangan Domisili ke KSEI sesuai tenggat yang akan diumumkan, atau dividennya dipotong pajak penghasilan 20 persen."
+  ],
+  "fotoAdegan": "Heavy haul trucks loaded with coal moving along a dusty open-pit mine road under bright midday sun.",
+  "takeaway": "Pembagian dividen interim kedua ini condong positif bagi pemegang saham BSSR, karena diambil dari laba bersih periode berjalan US$158,99 juta sementara saldo laba yang masih bisa dibagikan tersisa US$226,14 juta, jauh di atas nilai dividen US$60 juta yang dibagikan. Yang tersentuh di sini adalah kas dan ekuitas perusahaan, karena uang yang tadinya tercatat sebagai modal pemegang saham kini keluar sebagai pembayaran tunai, namun dengan total ekuitas US$302,36 juta perseroan masih menyisakan bantalan modal yang besar setelah pembayaran ini. Pelaku pasar biasanya membandingkan besar dividen dengan laba dan ekuitas seperti ini untuk menilai apakah kebijakan bagi-bagi laba perusahaan masih wajar atau justru menguras kas yang dibutuhkan untuk operasional. Yang perlu dipantau berikutnya adalah penutupan Daftar Pemegang Saham pada 14 Januari 2027 pukul 16.00 dan realisasi pembayaran pada 26 Januari 2027, serta apakah perseroan masih akan mengumumkan dividen final tambahan untuk menutup tahun buku 2026.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Cum dividen pasar tunai dan recording date pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-26",
+    "acara": "Pembayaran dividen interim II tahun buku 2026"
+   }
+  ]
+ },
+ {
+  "slug": "mppa-tambah-modal-twi-kepemilikan-naik-jadi-79-08",
+  "category": "Aksi Korporasi",
+  "title": "MPPA [Tambah Modal] TWI: Kepemilikan Naik jadi 79,08%",
+  "deck": "MPPA menyuntik tambahan modal Rp4,625 miliar ke anak usaha TWI pada 28 Desember 2026, menaikkan kepemilikannya dari 71,85% jadi 79,08%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:03:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MPPA_E019_444af7e1-28f2-4787-87fc-0b4e0b56bef8-20261230170314.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPPA",
+  "tags": [
+   "MPPA",
+   "TWI",
+   "transaksi afiliasi",
+   "entitas anak"
+  ],
+  "body": [
+   "Matahari Putra Prima Tbk (MPPA) melaporkan ke OJK dan BEI bahwa pada 28 Desember 2026 Perseroan menambah setoran modal sebesar Rp4,625 miliar ke PT Tomorrow World Internasional (TWI), yang merupakan entitas anak usahanya. Setoran ini membuat modal ditempatkan dan disetor TWI naik dari Rp13,375 miliar menjadi Rp18 miliar.",
+   "Dengan tambahan setoran itu, porsi kepemilikan MPPA di TWI naik dari 71,85% (setara Rp9,61 miliar) menjadi 79,08% atau setara Rp14,235 miliar. Sebaliknya, porsi mitra TWI, PT Esok Lebih Indah Internasional (ELII), tergerus dari 28,15% menjadi 20,92% karena nilai setoran ELII tetap di angka Rp3,765 miliar sementara total modal TWI membesar.",
+   "Perseroan menyebut transaksi ini sebagai transaksi afiliasi yang dikecualikan dari sejumlah kewajiban dalam POJK 42/2020, dan bukan transaksi benturan kepentingan karena tidak ada perbedaan kepentingan ekonomis antara Perseroan dengan direksi, komisaris, atau pemegang saham utama. MPPA menyatakan transaksi ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya. Laporan ditandatangani oleh Corporate Secretary MPPA, Detryanti Putri."
+  ],
+  "fotoAdegan": "Interior of a busy modern supermarket aisle with stocked shelves, shoppers browsing, bright overhead lighting",
+  "takeaway": "Laporan ini netral bagi fundamental MPPA: nilainya, Rp4,625 miliar, kecil dibanding skala bisnis ritel Perseroan, dan dananya berpindah dari kas MPPA ke entitas anak yang tetap terkonsolidasi ke laporan keuangan induk, jadi bukan dana yang hilang maupun dana segar dari luar. Yang tersentuh di sini cuma pos ekuitas, yakni nilai penyertaan MPPA di anak usahanya, tanpa menyentuh laba per saham atau arus kas Perseroan secara konsolidasi karena transaksi ini cuma geser porsi kepemilikan antara MPPA dan mitranya, ELII, di dalam TWI. Yang perlu dipantau adalah apakah ELII akan menambah setoran untuk mengimbangi penurunan porsinya ke 20,92%, sebab dalam sepekan terakhir sudah dua kali TWI mengalami perubahan komposisi modal, arahnya bahkan berbalik dari yang sebelumnya mendilusi MPPA ke 71,85% menjadi sekarang memperbesar kembali porsi MPPA ke 79,08%.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material Peningkatan modal ditempatkan dan disetor pada entitas anak Perseroan"
+ },
+ {
+  "slug": "tpia-prajogo-pangestu-akuisisi-saham-thaioil-senilai-us-900-juta",
+  "category": "Aksi Korporasi",
+  "title": "TPIA: Prajogo Pangestu [Akuisisi] Saham ThaiOil Senilai US$900 Juta",
+  "deck": "Prajogo Pangestu membeli kepemilikan saham ThaiOil di Chandra Asri Pacific senilai US$900 juta, memperkuat posisinya di perusahaan petrokimia itu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:01:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TPIA_E019_d5d92395-a47b-4319-8c53-2db2148e8691-20261230170150.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TPIA",
+  "tags": [
+   "TPIA",
+   "Chandra Asri",
+   "Prajogo Pangestu",
+   "ThaiOil"
+  ],
+  "body": [
+   "Pengusaha nasional Prajogo Pangestu mengakuisisi kepemilikan saham ThaiOil di PT Chandra Asri Pacific Tbk (TPIA) senilai US$900 juta. Chandra Asri Group mengumumkan transaksi ini melalui keterbukaan informasi ke Bursa Efek Indonesia pada 30 Desember 2026, menyebutnya sebagai penguatan komitmen Prajogo Pangestu terhadap industri nasional.",
+   "CEO sekaligus Presiden Direktur Chandra Asri Group, Erwin Ciputra, mengatakan investasi ini mencerminkan keyakinan Prajogo Pangestu terhadap Indonesia serta komitmen jangka panjangnya terhadap pembangunan industri nasional. Ia menyebut ekspansi internasional perusahaan, termasuk operasional Aster di sektor energi dan kimia terintegrasi di Singapura, bukan tujuan akhir, melainkan bagian dari strategi memperkuat kapabilitas grup, mendiversifikasi sumber pendapatan, dan membawa kembali nilai ekonomi ke Indonesia.",
+   "Dokumen keterbukaan ini tidak merinci jumlah lembar saham maupun persentase kepemilikan yang berpindah tangan dari ThaiOil ke Prajogo Pangestu, hanya menyebut nilai transaksi US$900 juta. Chandra Asri Group saat ini mengoperasikan naphtha cracker di Cilegon berkapasitas 0,9 juta ton ethylene per tahun, kilang berkapasitas lebih dari 300.000 barel per hari dan naphtha cracker 1,1 juta ton per tahun di Pulau Bukom, sekitar 2,5 juta ton aset kimia hilir di Pulau Jurong, fasilitas chlor-alkali dan ethylene dichloride baru di Cilegon, serta sekitar 60 SPBU Esso."
+  ],
+  "fotoAdegan": "Wide view of a large petrochemical plant with steel pipelines and storage tanks along a river, overcast Indonesian industrial coastline",
+  "takeaway": "Laporan ini condong positif bagi TPIA, karena yang terjadi adalah pemegang saham pengendali menambah kepemilikannya dengan nilai cukup besar, US$900 juta, yang biasanya dibaca pasar sebagai sinyal kepercayaan, bukan pelepasan oleh pihak dalam. Yang tersentuh di sini adalah struktur pemegang saham, bukan kas atau utang perusahaan, sebab ini transaksi jual beli saham yang sudah beredar antara ThaiOil dan Prajogo Pangestu, sehingga tidak otomatis menambah modal kerja Chandra Asri Pacific, tetapi bisa mengubah komposisi kepemilikan dan jumlah saham yang bebas diperdagangkan di pasar. Dokumen ini belum menyebut berapa persen saham yang berpindah tangan atau kapan transaksi itu rampung, jadi yang perlu dipantau berikutnya adalah keterbukaan informasi lanjutan dari Chandra Asri Pacific yang biasanya merinci perubahan persentase kepemilikan dan hak suara setelah transaksi semacam ini selesai.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers: Prajogo Pangestu Perkuat Komitmen terhadap Indonesia melalui Investasi Strategis Senilai US$900 Juta"
+ },
+ {
+  "slug": "tpia-prajogo-pangestu-tambah-12-98-miliar-saham-jadi-20-03",
+  "category": "Aksi Korporasi",
+  "title": "TPIA: Prajogo Pangestu [Tambah] 12,98 Miliar Saham, Jadi 20,03%",
+  "deck": "Kepemilikan Prajogo Pangestu di Chandra Asri Pacific naik dari 5,03% menjadi 20,03%, bertambah sekitar 12,98 miliar saham dalam satu hari.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T17:01:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TPIA_E019_5793b2b6-283b-4d40-81fe-d304481cf84e-20261230170125.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TPIA",
+  "tags": [
+   "TPIA",
+   "Chandra Asri Pacific",
+   "Prajogo Pangestu",
+   "kepemilikan saham"
+  ],
+  "body": [
+   "PT Chandra Asri Pacific Tbk (TPIA) melaporkan ke Otoritas Jasa Keuangan bahwa pada 30 Desember 2026 terjadi perubahan kepemilikan saham Prajogo Pangestu, yang berstatus pemegang saham perseroan. Kepemilikannya bertambah dari 4.354.382.164 saham atau setara 5,03% menjadi 17.331.113.924 saham atau setara 20,03%, sehingga ada tambahan sekitar 12,98 miliar saham dibanding posisi sebelumnya.",
+   "Laporan yang ditandatangani General Manager of Legal & Corporate Secretary TPIA, Erri Dewi Riani, disampaikan sesuai kewajiban keterbukaan informasi berdasarkan POJK Nomor 31/POJK.04/2015 dan Peraturan I-E Bursa Efek Indonesia. Dokumen tersebut tidak merinci mekanisme di balik pertambahan kepemilikan ini, apakah melalui pembelian di pasar, transaksi di luar bursa, atau cara lain, maupun dari pihak mana saham tersebut berpindah tangan.",
+   "Dalam surat itu, manajemen TPIA menyatakan bahwa perubahan kepemilikan ini tidak memiliki dampak material terhadap kegiatan operasional, kondisi keuangan, atau kelangsungan usaha perseroan. Direksi dan Dewan Komisaris TPIA turut menegaskan bahwa informasi dalam laporan ini benar dan tidak ada fakta material yang disembunyikan."
+  ],
+  "fotoAdegan": "Wide exterior view of a petrochemical plant complex with steel pipelines and storage tanks under an overcast sky",
+  "takeaway": "Laporan ini condong positif bagi TPIA, karena pemegang saham menambah kepemilikannya dalam jumlah besar, sekitar 12,98 miliar saham, yang biasanya dibaca pasar sebagai sinyal keyakinan terhadap prospek perusahaan ketimbang tanda pelepasan kendali. Yang tersentuh di sini bukan laporan keuangan perseroan, melainkan konsentrasi hak suara, porsi suara Prajogo Pangestu melonjak dari 5,03% menjadi 20,03%, sementara jumlah saham beredar TPIA sendiri tidak disebut berubah, sehingga laba per saham dan ekuitas perseroan tidak otomatis terpengaruh. Pelaku pasar tetap memperhatikan pergeseran semacam ini karena kepemilikan yang makin terkonsentrasi di satu pihak bisa mengurangi porsi saham yang beredar bebas di pasar, yang pada gilirannya memengaruhi likuiditas perdagangan saham TPIA sehari-hari. Yang perlu dipantau berikutnya adalah apakah Chandra Asri Pacific atau Prajogo Pangestu akan menjelaskan lebih lanjut sumber dan cara perolehan saham tambahan ini, mengingat dokumen keterbukaan yang ada belum merincinya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi sehubungan dengan Informasi atau Fakta Material Lainnya"
  },
  {
   "slug": "pemerintah-pastikan-chip-nvidia-di-ri-tak-diekspor-ulang",
@@ -24581,8 +24908,8 @@ var ARTICLES = [
  {
   "slug": "buyback-aces-rp200-miliar-berlangsung-14-des-12-maret-2027",
   "category": "Aksi Korporasi",
-  "title": "Buyback ACES Rp200 Miliar, [Berlangsung] 14 Des-12 Maret 2027",
-  "deck": "ACES merencanakan buyback saham senilai maksimal Rp200 miliar atau hingga 514 juta lembar (3 persen modal), berlangsung 14 Desember 2026 sampai 12 Maret 2027.",
+  "title": "Buyback ACES 30 Desember: [Realisasi] 79,4 Juta Saham, 15,44% Target",
+  "deck": "ACES membeli kembali 79,4 juta saham atau 15,44 persen dari target buyback Rp200 miliar hingga 30 Desember 2026, dengan sisa dana Rp170,2 miliar untuk periode sampai 12 Maret 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T16:46:15",
@@ -24592,24 +24919,20 @@ var ARTICLES = [
   "tags": [
    "ACES",
    "buyback",
-   "pasar modal",
-   "Aspirasi Hidup Indonesia"
+   "saham treasuri",
+   "pasar modal"
   ],
   "body": [
-   "PT Aspirasi Hidup Indonesia Tbk (ACES) menyampaikan rencana pembelian kembali saham (buyback) dengan nilai maksimal Rp200 miliar, termasuk biaya transaksi dan biaya lain, yang seluruhnya berasal dari kas internal perusahaan. Jumlah saham yang akan dibeli maksimal 514 juta lembar atau setara 3 persen dari modal ditempatkan dan disetor penuh perusahaan. Buyback akan dilaksanakan melalui Bursa Efek Indonesia selama periode 14 Desember 2026 hingga 12 Maret 2027, dengan PT Mandiri Sekuritas ditunjuk sebagai perantara pedagang efek yang mengeksekusi transaksi.",
-   "Rencana ini merujuk pada Peraturan OJK Nomor 13 Tahun 2023 tentang kebijakan buyback dalam kondisi pasar yang berfluktuasi secara signifikan, serta Surat OJK No. S-112/D.04/2026 tertanggal 9 September 2026. Skema ini memungkinkan emiten melakukan buyback tanpa lebih dulu meminta persetujuan RUPS, dengan syarat jumlah saham yang dibeli tidak melebihi 20 persen dari modal disetor. Perseroan tidak menetapkan batas harga pembelian dan akan membeli di harga yang dianggap wajar sesuai kondisi pasar saat transaksi berlangsung.",
-   "Berdasarkan laporan keuangan per 30 September 2026, manajemen memperkirakan total aset turun dari Rp8,41 triliun menjadi Rp8,21 triliun dan total ekuitas turun dari Rp6,67 triliun menjadi Rp6,47 triliun, masing-masing berkurang Rp200 miliar sesuai nilai buyback. Laba bersih diperkirakan turun dari Rp612,4 miliar menjadi Rp594,8 miliar, sehingga laba bersih per saham ikut turun dari Rp35,23 menjadi Rp34,39. Manajemen menyebut penurunan laba juga dipengaruhi oleh belum terpenuhinya ambang batas free float 40 persen yang disyaratkan untuk mendapat insentif tarif pajak badan, namun menegaskan hal itu tidak akan mengganggu kinerja bisnis maupun menunda rencana buyback, dan seluruh dananya berasal dari kas internal tanpa menambah utang baru."
+   "PT Aspirasi Hidup Indonesia Tbk (ACES) melaporkan hasil pelaksanaan pembelian kembali saham (buyback) per 30 Desember 2026. Sejak mulai berjalan 14 Desember 2026, perusahaan telah membeli 79.384.400 lembar saham, setara 15,44 persen dari target maksimal 514 juta lembar atau 3 persen modal disetor yang direncanakan dalam program senilai Rp200 miliar. Harga rata-rata pembelian bergerak di kisaran Rp368,85 hingga Rp378,19 per saham, dengan sisa anggaran buyback tercatat Rp170,19 miliar, yang berarti dana yang sudah terpakai sejauh ini sekitar Rp29,8 miliar.",
+   "Rencana buyback ini pertama kali diumumkan 11 Desember 2026, dibiayai seluruhnya dari kas internal tanpa menambah utang baru, dan dijalankan melalui Bursa Efek Indonesia dengan PT Mandiri Sekuritas sebagai perantara pedagang efek. Skema ini memakai jalur Peraturan OJK Nomor 13 Tahun 2023 yang memungkinkan emiten membeli kembali sahamnya tanpa persetujuan RUPS lebih dulu saat pasar berfluktuasi signifikan, selama jumlah saham yang dibeli tidak melebihi 20 persen dari modal disetor. Periode pembelian berlangsung 14 Desember 2026 sampai 12 Maret 2027.",
+   "Dalam pengumuman awal, manajemen membuat proyeksi dampak keuangan dengan asumsi seluruh dana Rp200 miliar terpakai: total ekuitas diperkirakan turun dari Rp6,67 triliun menjadi Rp6,47 triliun, dan laba bersih per saham turun dari Rp35,23 menjadi Rp34,39. Karena realisasi sampai 30 Desember 2026 baru mencapai sekitar Rp29,8 miliar atau 15,44 persen dari target, dampak riil terhadap ekuitas dan laba per saham saat ini jauh lebih kecil dari proyeksi penuh tersebut, dan baru akan terlihat jelas setelah periode buyback berakhir."
   ],
   "fotoAdegan": "Wide aisle inside a home improvement retail store, shelves of tools and housewares, customers browsing under bright fluorescent lighting",
-  "takeaway": "Rencana buyback ini tergolong netral bagi fundamental ACES: ukurannya cukup nyata tapi masih dalam batas wajar, dan dibiayai kas internal tanpa menambah utang baru. Ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi semua utang, akan berkurang Rp200 miliar karena sebagian kas dipakai membeli saham sendiri, bukan untuk ekspansi usaha. Laba per saham, yaitu laba bersih dibagi jumlah saham beredar yang biasa dipakai investor untuk menilai mahal-murahnya saham, dalam hitungan pro forma dokumen ini justru turun dari Rp35,23 menjadi Rp34,39, berbeda dari klaim manajemen bahwa buyback berpotensi mengangkat laba per saham ke depan. Yang perlu dipantau adalah realisasi pembelian sepanjang periode 14 Desember 2026 sampai 12 Maret 2027, berapa saham yang benar-benar terbeli dan laporan realisasi dananya setelah periode itu berakhir, serta kelanjutan status ambang batas free float 40 persen yang disebut memengaruhi insentif pajak badan perusahaan.",
+  "takeaway": "Laporan realisasi ini netral bagi fundamental ACES: dari rencana Rp200 miliar, baru sekitar Rp29,8 miliar atau 15,44 persen yang benar-benar terpakai sampai 30 Desember 2026, dan seluruhnya dari kas internal tanpa utang baru. Saham yang dibeli kembali ini masuk ke pos saham treasuri, yaitu saham yang ditarik perusahaan dari peredaran sehingga tidak lagi dihitung sebagai saham beredar publik; secara teori ini bisa mengerek laba per saham ke depan, tapi efeknya baru 15 persen dari target sehingga belum signifikan mengubah ekuitas maupun laba per saham dibanding skenario penuh yang diproyeksikan manajemen. Yang perlu dipantau adalah apakah ACES akan melanjutkan pembelian mendekati target 514 juta lembar sebelum periode berakhir 12 Maret 2027, serta laporan realisasi dana final setelah periode itu selesai.",
   "sentimen": "netral",
   "peristiwa": "buyback",
   "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
   "jadwal": [
-   {
-    "tanggal": "2026-12-11",
-    "acara": "Penyampaian keterbukaan informasi rencana buyback ke OJK dan BEI"
-   },
    {
     "tanggal": "2026-12-14",
     "acara": "Mulai periode pembelian kembali saham"
@@ -24618,7 +24941,16 @@ var ARTICLES = [
     "tanggal": "2027-03-12",
     "acara": "Berakhirnya periode pembelian kembali saham"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T18:06:08",
+    "ringkas": "ACES melaporkan realisasi buyback 79,4 juta saham (15,44% dari target) senilai sekitar Rp29,8 miliar per 30 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ACES_E019_084f82a7-7ac8-449e-93df-5a333b300f55-20261230180610.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Laporan Hasil Pelaksanaan Pembelian Kembali Saham PT Aspirasi Hidup Indonesia Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-30T18:06:08"
  },
  {
   "slug": "byan-ganti-direktur-utama-ary-bastari-gantikan-low-tuck-kwong",

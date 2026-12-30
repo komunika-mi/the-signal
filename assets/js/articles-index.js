@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "tldn-suntik-modal-rp65-3-miliar-ke-cdm-setoran-dana-ipo",
+  "category": "Aksi Korporasi",
+  "title": "TLDN Suntik Modal Rp65,3 Miliar ke CDM: [Setoran] Dana IPO",
+  "deck": "TLDN menambah setoran modal ke anak usahanya, PT Cipta Davia Mandiri, senilai Rp65,285 miliar, sebagian berasal dari dana hasil IPO.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLDN",
+   "transaksi afiliasi",
+   "penggunaan dana IPO",
+   "entitas anak"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TLDN_E019_884ed0e4-24e8-43dc-84c0-2d9e518640d2-20261230115417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "divestasi-ptpp-ppre-lepas-51-saham-lma-rp1-615-t",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi PTPP: PPRE Lepas 51% Saham [LMA] Rp1,615 T",
+  "deck": "PT PP Presisi Tbk, anak usaha PTPP, menjual seluruh 51% sahamnya di PT Lancarjaya Mandiri Abadi ke PT Lancarjaya Investama Abadi senilai Rp1,615 triliun.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "PPRE",
+   "divestasi saham",
+   "Lancarjaya Mandiri Abadi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PTPP_E019_35fb1e2c-0ce4-4536-856c-f264a82b122b-20261230111817.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pinjaman-ertx-us-12-juta-ke-usg-diperpanjang-hingga-2033",
+  "category": "Aksi Korporasi",
+  "title": "Pinjaman ERTX US$12 Juta ke USG [Diperpanjang] hingga 2033",
+  "deck": "ERTX memperpanjang jatuh tempo dua pinjaman afiliasi senilai total US$12 juta dari pemegang saham pengendali PT Ungaran Sari Garments, mundur dua tahun.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERTX",
+   "Eratex Djaja",
+   "transaksi afiliasi",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ERTX_E019_5c5f233a-4d3d-4086-ae6f-43290b2a71e2-20261230110230.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bunga-obligasi-post-23-desember-gagal-bayar-rp11-75-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Bunga Obligasi POST 23 Desember: [Gagal Bayar] Rp11,75 Miliar",
+  "deck": "PT Pos Indonesia (POST) tidak membayar bunga Obligasi I Seri B ke-16 senilai Rp11,75 miliar yang jatuh tempo 23 Desember 2026 karena kondisi kas belum memungkinkan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "obligasi",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_POST_E019_95a33c4f-8fb9-4751-be39-7d9a28faa4ef-20261230105417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "suspensi-nato-dpns-30-des-telat-submit-laporan-keuangan-q2",
   "category": "Aksi Korporasi",
   "title": "Suspensi NATO & DPNS 30 Des: [Telat] Submit Laporan Keuangan Q2",
@@ -5084,15 +5148,15 @@ var ARTICLES = [
  {
   "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",
   "category": "Aksi Korporasi",
-  "title": "PSDN Paparan Publik 29 Des: [Private Placement] 1,08 Miliar Saham",
-  "deck": "PSDN berencana menerbitkan 1,08 miliar saham baru tanpa HMETD untuk restrukturisasi utang, dibahas dalam paparan publik di Hotel Millennium Jakarta, 29 Desember 2026.",
+  "title": "Paparan Publik PSDN 29 Des: [Hasil] Pabrik Palembang Dijajaki Dijual",
+  "deck": "PSDN mengaku bebas utang bank dalam paparan publik 29 Desember 2026, sembari menjajaki penjualan pabrik karet Palembang dan menargetkan penjualan kopi 3.922 ton pada 2027.",
   "date": "21 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PSDN",
    "Paparan Publik",
-   "Restrukturisasi Utang",
-   "Private Placement"
+   "Private Placement",
+   "Restrukturisasi Utang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PSDN_E003_ccfd723b-5459-40f9-96e4-13e81819ce06-20261221134419.pdf",
   "sourceLabel": "IDX"
@@ -6443,70 +6507,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-bawa-delapan-eksportir-ke-hometable-deco-fair-2026-di-korea-selatan",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "apex-9m2026-laba-bersih-naik-ke-us-5-09-juta-pendapatan-turun-31",
-  "category": "Aksi Korporasi",
-  "title": "APEX 9M2026: [Laba Bersih] Naik ke US$5,09 Juta, Pendapatan Turun 31%",
-  "deck": "Pendapatan APEX turun 31% jadi US$43,71 juta dalam sembilan bulan 2026, tapi laba bersih melonjak ke US$5,09 juta dari US$1,52 juta seiring utang jangka panjang yang berkurang.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "APEX",
-   "Apexindo Pratama Duta",
-   "laporan keuangan",
-   "emiten migas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a886537f-1955-4b32-ac95-1f6e30ceb140-1/FinancialStatement-2026-III-APEX.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun",
-  "category": "Ketenagakerjaan",
-  "title": "BRI Salurkan BSU 2026 ke [3,25] Juta Pekerja, Rp1,96 Triliun",
-  "deck": "BRI menyalurkan bantuan subsidi upah 2026 senilai Rp1,96 triliun kepada 3,25 juta pekerja lewat ATM, agen, dan kantor cabangnya di seluruh Indonesia.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun.jpg",
-  "imageV": "mxsmg54q",
-  "tags": [
-   "BRI",
-   "BSU 2026",
-   "bank penyalur",
-   "subsidi upah"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484354-dukung-program-pemerintah-bri-salurkan-bsu-2026-senilai-rp196-triliun"
- },
- {
-  "slug": "dividen-interim-ipcm-rp4-40-saham-cair-15-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim IPCM Rp4,40/Saham: [Cair] 15 Januari 2027",
-  "deck": "IPCM akan membagikan dividen interim Rp4,40 per saham, total Rp23,25 miliar, dibayarkan 15 Januari 2027 kepada pemegang saham yang tercatat pada 6 Januari 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IPCM",
-   "dividen interim",
-   "Jasa Armada Indonesia",
-   "Pelindo Group"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IPCM_E007_b9bd618d-fb4f-46db-85fc-5509185bda41-20261218113330.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pefindo-tegaskan-peringkat-ida-obligasi-inkp-rp10-triliun",
-  "category": "Aksi Korporasi",
-  "title": "PEFINDO [Tegaskan] Peringkat idA+ Obligasi INKP Rp10 Triliun",
-  "deck": "PEFINDO menegaskan peringkat idA+ untuk tiga instrumen utang berkelanjutan INKP senilai total Rp10 triliun dan US$100 juta, berlaku hingga Desember 2027.",
-  "date": "18 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "PEFINDO",
-   "peringkat obligasi",
-   "sukuk mudharabah"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_245be57c-5c9a-497b-9eda-dbc378b878b5-20261218113042.pdf",
-  "sourceLabel": "IDX"
  }
 ];

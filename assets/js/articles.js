@@ -3,6 +3,126 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "tldn-suntik-modal-rp65-3-miliar-ke-cdm-setoran-dana-ipo",
+  "category": "Aksi Korporasi",
+  "title": "TLDN Suntik Modal Rp65,3 Miliar ke CDM: [Setoran] Dana IPO",
+  "deck": "TLDN menambah setoran modal ke anak usahanya, PT Cipta Davia Mandiri, senilai Rp65,285 miliar, sebagian berasal dari dana hasil IPO.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T11:54:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TLDN_E019_884ed0e4-24e8-43dc-84c0-2d9e518640d2-20261230115417.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLDN",
+  "tags": [
+   "TLDN",
+   "transaksi afiliasi",
+   "penggunaan dana IPO",
+   "entitas anak"
+  ],
+  "body": [
+   "PT Teladan Prima Agro Tbk (TLDN) melaporkan ke OJK dan Bursa Efek Indonesia bahwa anak usahanya, PT Cipta Davia Mandiri (CDM), resmi menaikkan modal ditempatkan dan disetor pada 28 Desember 2026, setelah Kementerian Hukum menerima pemberitahuan perubahan anggaran dasar CDM. CDM menerbitkan 1.305.700 saham baru dengan nilai nominal Rp50.000 per saham, dan seluruhnya diambil oleh TLDN senilai Rp65.285.000.000. Dengan tambahan ini, modal ditempatkan dan disetor CDM menjadi Rp973.145.000.000, naik dari posisi sebelumnya.",
+   "Setelah penambahan ini, susunan pemegang saham CDM adalah TLDN dengan 19.462.899 saham atau 99,99999 persen senilai Rp973.144.950.000, dan Ahmad Gunung dengan 1 saham atau 0,00001 persen senilai Rp50.000. Total saham CDM menjadi 19.462.900 lembar senilai Rp973.145.000.000. Komposisi kepemilikan ini praktis tidak berubah dari sebelumnya karena TLDN memang sudah menjadi pemegang saham pengendali hampir penuh di CDM.",
+   "Penambahan modal ini merupakan tindak lanjut dari uang muka setoran modal sebesar Rp65.280.326.848 yang dibayarkan TLDN ke CDM pada 29 Juni 2026, yang menjadi bagian dari realisasi penggunaan dana hasil penawaran umum perdana saham TLDN. Sisanya didanai dari kas internal perusahaan. TLDN menyatakan transaksi ini termasuk transaksi afiliasi sesuai Pasal 6 ayat 1 huruf b POJK 42/2020, tetapi bukan transaksi benturan kepentingan, dan tidak masuk kategori Transaksi Material menurut POJK 17/2020 karena nilainya berada di bawah ambang batas berdasarkan laporan keuangan audit terakhir perseroan."
+  ],
+  "fotoAdegan": "Rows of young oil palm trees on a plantation under overcast sky, workers tending seedlings in the distance",
+  "takeaway": "Laporan ini netral bagi pemegang saham TLDN, sebab dana Rp65.285.000.000 yang disetorkan ke CDM bukan dana segar baru bagi grup, melainkan pemindahan kas dari induk ke anak usaha yang sebagian besar memang sudah dialokasikan sejak uang muka Juni 2026 sebagai bagian dari rencana penggunaan dana IPO. Pos yang tersentuh adalah modal disetor, yaitu bagian neraca yang menunjukkan seberapa besar uang pemilik ditanam di perusahaan, dan di sini perubahannya terjadi di level CDM, bukan di level TLDN sebagai induk yang sahamnya diperdagangkan di bursa, sehingga dampaknya ke laporan keuangan konsolidasi TLDN minim. OJK dan bursa sendiri menegaskan transaksi ini bukan Transaksi Material karena nilainya di bawah ambang batas dari laporan keuangan audit terakhir perseroan, sehingga tidak memerlukan persetujuan pemegang saham tambahan. Yang perlu dipantau selanjutnya adalah laporan realisasi penggunaan dana IPO berikutnya dari TLDN, untuk melihat apakah sisa dana hasil penawaran umum sudah habis dialokasikan atau masih ada bagian yang tersisa untuk tahap berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Transaksi Afiliasi serta Informasi dan Fakta Material Perihal Peningkatan Setoran Modal kepada Entitas Anak",
+  "jadwal": [
+   {
+    "tanggal": "2026-06-29",
+    "acara": "Pembayaran uang muka setoran modal ke CDM"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Efektif peningkatan modal disetor CDM"
+   }
+  ]
+ },
+ {
+  "slug": "divestasi-ptpp-ppre-lepas-51-saham-lma-rp1-615-t",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi PTPP: PPRE Lepas 51% Saham [LMA] Rp1,615 T",
+  "deck": "PT PP Presisi Tbk, anak usaha PTPP, menjual seluruh 51% sahamnya di PT Lancarjaya Mandiri Abadi ke PT Lancarjaya Investama Abadi senilai Rp1,615 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T11:18:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PTPP_E019_35fb1e2c-0ce4-4536-856c-f264a82b122b-20261230111817.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPP",
+  "tags": [
+   "PTPP",
+   "PPRE",
+   "divestasi saham",
+   "Lancarjaya Mandiri Abadi"
+  ],
+  "body": [
+   "PT PP (Persero) Tbk (PTPP) menyampaikan bahwa anak usahanya, PT PP Presisi Tbk (PPRE), telah menjual seluruh kepemilikannya di PT Lancarjaya Mandiri Abadi (PT LMA), yaitu 51 persen saham, kepada PT Lancarjaya Investama Abadi (PT LIA). Transaksi ini dituangkan dalam Akta Pengambilalihan Nomor 17 tanggal 29 Desember 2026, dengan nilai keseluruhan transaksi mencapai Rp1,615 triliun.",
+   "Dalam surat keterbukaan informasi bernomor 3671/EXT/PP/DK/2026 yang disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 30 Desember 2026, manajemen PTPP menyebut pelaksanaan transaksi oleh PPRE diharapkan memberi dampak positif terhadap kondisi keuangan konsolidasian perseroan. Surat tersebut ditandatangani oleh Direktur Keuangan PTPP, Faizal Rahmad, namun tidak merinci jadwal pencairan dana dari PT LIA maupun rencana penggunaan hasil penjualan saham tersebut."
+  ],
+  "fotoAdegan": "Heavy yellow excavators and dump trucks lined up at an open quarry construction site, hazy afternoon light",
+  "takeaway": "Laporan ini condong positif bagi PTPP, sebab pelepasan 51% saham PT LMA oleh PPRE mendatangkan dana segar Rp1,615 triliun ke grup usaha, dan ukurannya cukup besar untuk benar-benar memengaruhi neraca konsolidasi, bukan sekadar transaksi kecil. Dua pos yang tersentuh adalah arus kas, karena dana besar ini akan tercatat sebagai kas masuk dari aktivitas investasi, dan ekuitas konsolidasian, sebab selama ini laporan keuangan PTPP menggabungkan aset dan utang PT LMA ke dalam neraca gabungan karena PPRE menguasai mayoritas sahamnya, dan begitu dijual maka aset serta utang itu tidak lagi ikut dihitung dalam laporan PTPP. Yang perlu dipantau berikutnya adalah realisasi penerimaan dana dari PT LIA dan ke mana dana itu dialokasikan, karena dokumen ini belum mencantumkan jadwal pembayarannya, padahal PTPP dalam beberapa hari terakhir juga tengah mengatur ulang kewajiban pembayaran bunga obligasi dan sukuknya.",
+  "sentimen": "positif",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi atau Fakta Material Divestasi Saham PT Lancarjaya Mandiri Abadi"
+ },
+ {
+  "slug": "pinjaman-ertx-us-12-juta-ke-usg-diperpanjang-hingga-2033",
+  "category": "Aksi Korporasi",
+  "title": "Pinjaman ERTX US$12 Juta ke USG [Diperpanjang] hingga 2033",
+  "deck": "ERTX memperpanjang jatuh tempo dua pinjaman afiliasi senilai total US$12 juta dari pemegang saham pengendali PT Ungaran Sari Garments, mundur dua tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T11:02:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ERTX_E019_5c5f233a-4d3d-4086-ae6f-43290b2a71e2-20261230110230.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERTX",
+  "tags": [
+   "ERTX",
+   "Eratex Djaja",
+   "transaksi afiliasi",
+   "restrukturisasi utang"
+  ],
+  "body": [
+   "PT Eratex Djaja Tbk (ERTX) pada 30 Desember 2026 menandatangani perubahan atas dua perjanjian kredit dengan pihak terafiliasi PT Ungaran Sari Garments (USG), pemegang saham pengendali perseroan. Pinjaman pertama senilai US$5 juta, yang awalnya diteken 30 Maret 2019, jatuh temponya digeser dari semula periode April 2027 sampai September 2031 menjadi April 2029 sampai September 2033. Pinjaman kedua senilai US$7 juta, yang awalnya diteken 30 Desember 2016 dengan PT Buana Indah Garments lalu dialihkan ke USG pada Juni 2021, jatuh temponya digeser dari Juli 2027-April 2030 menjadi Juli 2029-April 2032. Total kedua pinjaman yang diperpanjang ini mencapai US$12 juta.",
+   "Perseroan menjelaskan bahwa perubahan ini dibuat karena ekspansi agresif untuk menghadirkan otomatisasi dan menambah kapasitas produksi, yang membuat belanja modal untuk mesin menjadi tinggi dan menimbulkan kewajiban pembayaran signifikan. Kondisi ini, menurut dokumen, memberikan tekanan besar pada arus kas perusahaan sepanjang 2026 hingga 2028. Perubahan kali ini merupakan addendum kedua terhadap kedua perjanjian pinjaman tersebut, setelah addendum pertama baru diteken pada 24 Juni 2025.",
+   "Perseroan menyatakan telah memenuhi ketentuan Otoritas Jasa Keuangan soal transaksi afiliasi dan transaksi material dengan merujuk pada penilaian kewajaran dari KJPP Iskandar dan Rekan serta keterbukaan informasi kepada pemegang saham lewat iklan di harian Kontan, namun rujukan itu adalah opini kewajaran lama yang diperoleh saat kedua perjanjian pinjaman pertama kali diteken pada 2019 dan 2016, bukan opini baru untuk perpanjangan ini. Dampak yang disebutkan perseroan adalah pengalihan kewajiban pembayaran jangka pendek menjadi jangka panjang sehingga mengurangi beban keuangan, serta dinilai meningkatkan kelangsungan dan pengembangan usaha. Surat keterbukaan ini ditandatangani oleh Direktur Bejoy Balakrishnan."
+  ],
+  "fotoAdegan": "Workers tending rows of automated knitting and weaving machines on a textile factory floor under bright industrial lighting",
+  "takeaway": "Laporan ini condong negatif bagi fundamental Eratex, karena dokumennya sendiri mengakui belanja modal besar untuk otomatisasi pabrik telah menekan arus kas perusahaan sepanjang 2026-2028, sehingga dua pinjaman dari pemegang saham pengendali harus kembali diperpanjang, padahal addendum pertama baru diteken Juni 2025. Yang tersentuh adalah arus kas, yaitu uang tunai yang keluar masuk perusahaan setiap periode, dan beban keuangan berupa kewajiban membayar bunga dan cicilan utang; mengubah utang jangka pendek menjadi utang jangka panjang memang melonggarkan tekanan kas dalam waktu dekat, tapi jumlah utangnya sama sekali tidak berkurang. Sisi positifnya, dukungan ini datang dari pemegang saham pengendali sendiri, PT Ungaran Sari Garments, bukan kreditur luar, yang menunjukkan pemilik utama masih bersedia menahan tagihannya demi kelangsungan ekspansi perusahaan. Yang perlu dipantau berikutnya adalah laporan keuangan Eratex untuk 2026 sampai 2028, periode yang disebut dokumen ini sendiri sebagai masa tekanan arus kas tertinggi akibat investasi mesin, serta apakah perusahaan masih memerlukan perpanjangan serupa lagi menjelang jatuh tempo baru di April dan Juli 2029.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perpanjangan Pinjaman"
+ },
+ {
+  "slug": "bunga-obligasi-post-23-desember-gagal-bayar-rp11-75-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Bunga Obligasi POST 23 Desember: [Gagal Bayar] Rp11,75 Miliar",
+  "deck": "PT Pos Indonesia (POST) tidak membayar bunga Obligasi I Seri B ke-16 senilai Rp11,75 miliar yang jatuh tempo 23 Desember 2026 karena kondisi kas belum memungkinkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T10:54:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_POST_E019_95a33c4f-8fb9-4751-be39-7d9a28faa4ef-20261230105417.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POST",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "obligasi",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Pos Indonesia (Persero) atau POST mengaku tidak dapat membayar bunga Obligasi I Pos Indonesia Tahun 2022 Seri B ke-16 senilai Rp11.750.000.000 atau Rp11,75 miliar yang seharusnya dibayarkan paling lambat pukul 14.00 WIB pada 23 Desember 2026. Dalam surat kepada PT Kustodian Sentral Efek Indonesia (KSEI) tertanggal 27 Desember 2026, Direktur Keuangan Pos Indonesia, Fathul Anwar, menyampaikan permohonan maaf dan menyatakan kondisi kas serta likuiditas perseroan saat ini belum memungkinkan untuk melunasi kewajiban tersebut.",
+   "Surat itu merupakan jawaban atas permintaan KSEI Nomor KSEI-29983/JKU/1226 tanggal 11 Desember 2026 yang menagih kesiapan dana pembayaran bunga obligasi tersebut. Pos Indonesia menyebut akan terus melakukan optimalisasi arus kas dan penyediaan dana, serta menjalankan program transformasi dan perbaikan kinerja untuk memperkuat fundamental usaha dan kondisi keuangannya. Perseroan berkomitmen menyelesaikan kewajiban itu sesuai ketentuan yang berlaku, namun tidak menyebutkan tanggal pasti kapan pembayaran akan dilunasi.",
+   "Penundaan ini menambah rentetan masalah kewajiban utang Pos Indonesia dalam sepekan terakhir. Sebelumnya, Rapat Umum Pemegang Sukuk menyetujui penundaan pembayaran cicilan imbalan ijarah hingga 30 Juni 2027 setelah perseroan gagal bayar, dan Rapat Umum Pemegang Obligasi lanjutan dijadwalkan membahas agenda yang sama dengan yang sebelumnya ditolak oleh mayoritas pemegang obligasi."
+  ],
+  "fotoAdegan": "Postal workers sorting stacks of parcels on a conveyor belt inside a busy distribution warehouse, morning light through skylights.",
+  "takeaway": "Laporan ini jelas negatif bagi Pos Indonesia, karena perseroan secara terbuka mengakui gagal membayar bunga obligasi yang sudah jatuh tempo, bukan sekadar keterlambatan administratif. Yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar tersedia di kas perusahaan untuk menutup kewajiban yang jatuh tempo. Ketidakmampuan membayar kewajiban sebesar itu biasanya membuat pemegang obligasi dan lembaga pemeringkat lebih waspada terhadap kemampuan bayar perseroan ke depan. Yang perlu dipantau adalah apakah Pos Indonesia akan menempuh mekanisme serupa seperti yang terjadi pada sukuknya, yaitu meminta persetujuan pemegang obligasi lewat RUPO untuk menjadwalkan ulang pembayaran, mengingat pola gagal bayar serupa sudah terjadi pada instrumen utang lain perseroan.",
+  "sentimen": "negatif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Permohonan Penundaan Pembayaran Bunga Obligasi I Pos Indonesia Tahun 2022 Seri B ke-16 (enam belas)"
+ },
+ {
   "slug": "suspensi-nato-dpns-30-des-telat-submit-laporan-keuangan-q2",
   "category": "Aksi Korporasi",
   "title": "Suspensi NATO & DPNS 30 Des: [Telat] Submit Laporan Keuangan Q2",
@@ -10030,8 +10150,8 @@ var ARTICLES = [
  {
   "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",
   "category": "Aksi Korporasi",
-  "title": "PSDN Paparan Publik 29 Des: [Private Placement] 1,08 Miliar Saham",
-  "deck": "PSDN berencana menerbitkan 1,08 miliar saham baru tanpa HMETD untuk restrukturisasi utang, dibahas dalam paparan publik di Hotel Millennium Jakarta, 29 Desember 2026.",
+  "title": "Paparan Publik PSDN 29 Des: [Hasil] Pabrik Palembang Dijajaki Dijual",
+  "deck": "PSDN mengaku bebas utang bank dalam paparan publik 29 Desember 2026, sembari menjajaki penjualan pabrik karet Palembang dan menargetkan penjualan kopi 3.922 ton pada 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "21 Desember 2026",
   "isoDate": "2026-12-21T13:44:16",
@@ -10041,17 +10161,18 @@ var ARTICLES = [
   "tags": [
    "PSDN",
    "Paparan Publik",
-   "Restrukturisasi Utang",
-   "Private Placement"
+   "Private Placement",
+   "Restrukturisasi Utang"
   ],
   "body": [
-   "PT Prasidha Aneka Niaga Tbk (PSDN) mengungkapkan rencana menerbitkan 1,08 miliar saham baru tanpa hak memesan efek terlebih dahulu (HMETD), yaitu saham baru yang tidak ditawarkan lebih dulu ke pemegang saham lama, dalam rangka restrukturisasi utang perusahaan. Rencana ini disampaikan lewat materi paparan publik tahunan 2026 yang dijadwalkan digelar di Hotel Millennium, Jakarta, pada Selasa, 29 Desember 2026. Jika terlaksana sesuai rencana, jumlah saham PSDN yang beredar akan melonjak dari 1,44 miliar menjadi 2,52 miliar lembar, dan porsi kepemilikan pemegang saham yang ada otomatis berkurang sekitar 43 persen karena mereka tidak mendapat kesempatan membeli saham baru itu lebih dulu.",
-   "Dalam materi yang sama, PSDN memaparkan kinerja keuangan sembilan bulan pertama 2026. Total aset perusahaan tercatat Rp132,9 miliar per akhir September 2026, turun tipis dari Rp134,9 miliar pada periode yang sama tahun lalu. Ekuitas perusahaan naik menjadi Rp48,7 miliar dari Rp32,8 miliar, sementara perusahaan membukukan laba periode berjalan Rp46,2 miliar, berbalik dari rugi Rp13,7 miliar pada 2025. Lonjakan laba ini terutama berasal dari pos pendapatan dan beban operasi lain senilai Rp43,6 miliar yang menurut perseroan terkait penjualan aset di Lampung, bukan dari membaiknya penjualan biji kopi yang menjadi bisnis utama PSDN. Realisasi penjualan biji kopi sampai September 2026 baru mencapai 476 ton, jauh di bawah target setahun penuh sebesar 4.630 ton, meski penjualan itu tercatat tumbuh dibanding tahun lalu.",
-   "Berdasarkan materi itu, struktur pemegang saham PSDN saat ini terdiri dari PT Prasidha dengan 47 persen saham, Igianto Joe 18,92 persen, PT Aneka Bumi Prasidha 9,48 persen, PT Aneka Agroprasidha 7,92 persen, Agus Soegiarto 4,58 persen, dan sisanya 12,10 persen dimiliki publik dengan kepemilikan masing-masing di bawah 5 persen. Jajaran direksi dipimpin Presiden Direktur Jeffry Sanusi Soedargo dengan Didik Tandiono sebagai Wakil Presiden Direktur, sedangkan jajaran komisaris dipimpin Mansjur Tandiono sebagai Presiden Komisaris."
+   "PT Prasidha Aneka Niaga Tbk (PSDN) menggelar paparan publik tahunan 2026 pada Selasa, 29 Desember 2026, di Sumatera Room, Millennium Hotel Sirih, Jakarta, dihadiri 24 orang di luar jajaran direksi dan komisaris, termasuk empat wartawan. Dalam sesi tanya jawab, Wakil Presiden Direktur Didik Tandiono menyatakan perusahaan saat ini sudah tidak lagi memakai pinjaman bank untuk modal kerja, karena kebutuhan itu ditutup dari hasil penjualan aset, termasuk pabrik di Bandar Lampung yang sudah terjual. Perseroan juga mengaku tengah menjajaki penjualan pabrik karet di Palembang, atau alternatifnya mengembangkannya kembali bersama investor karet lain.",
+   "Dalam materi yang sama, manajemen memasang target penjualan biji kopi tahun 2027 sebanyak 3.922 ton senilai Rp274,5 miliar, sementara realisasi penjualan biji kopi sepanjang sembilan bulan pertama 2026 baru 476 ton, jauh dari target setahun penuh 4.630 ton. Manajemen beralasan realisasi belum optimal karena penjualan aset yang dipakai sebagai modal kerja baru terlaksana pertengahan tahun 2026.",
+   "Laporan hasil paparan publik ini tidak menyinggung kelanjutan rencana penerbitan 1,08 miliar saham baru tanpa hak memesan efek terlebih dahulu (HMETD) yang sebelumnya diumumkan untuk restrukturisasi utang. Rencana itu, jika terlaksana, akan menambah jumlah saham beredar PSDN dari 1,44 miliar menjadi 2,52 miliar lembar dan mendilusi kepemilikan pemegang saham lama sekitar 43 persen.",
+   "Secara keuangan, total aset PSDN per akhir September 2026 tercatat Rp132,9 miliar, turun tipis dari Rp134,9 miliar setahun sebelumnya. Ekuitas naik menjadi Rp48,7 miliar dari Rp32,8 miliar, dan rasio total liabilitas terhadap ekuitas turun menjadi 172,94 persen dari 311,56 persen, sejalan dengan laba periode berjalan Rp46,2 miliar yang sebagian besar berasal dari penjualan aset di Lampung, bukan dari membaiknya penjualan kopi. Struktur pemegang saham masih sama: PT Prasidha 47 persen, Igianto Joe 18,92 persen, PT Aneka Bumi Prasidha 9,48 persen, PT Aneka Agroprasidha 7,92 persen, Agus Soegiarto 4,58 persen, dan publik 12,10 persen. Jajaran komisaris kini diketahui lengkap: Presiden Komisaris Mansjur Tandiono, Wakil Presiden Komisaris Widyono Lianto, Komisaris Agus Soegiarto, serta dua Komisaris Independen Fery Yennoto dan Robertus Sukamto yang juga Ketua Komite Audit bersama anggota Henryanto Handhoko dan Kasmita Wijaya. Direksi terdiri dari Presiden Direktur Jeffry Sanusi Soedargo, Wakil Presiden Direktur Didik Tandiono, dan Direktur Moenardji Soedargo."
   ],
   "fotoAdegan": "Workers sorting raw coffee beans into burlap sacks inside a warehouse, morning light through open loading doors",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama PSDN, karena rencana penerbitan 1,08 miliar saham baru tanpa hak memesan efek terlebih dahulu akan mendilusi kepemilikan dan hak suara mereka hingga sekitar 43 persen, sementara lonjakan laba bersih sembilan bulan ke Rp46,2 miliar sebagian besar berasal dari keuntungan penjualan aset di Lampung, bukan dari membaiknya penjualan biji kopi yang justru masih jauh di bawah target. Yang perlu diperhatikan adalah jumlah saham beredar dan laba per saham: begitu saham baru ini resmi terbit, laba yang sama akan terbagi ke basis saham yang jauh lebih besar sehingga nilainya ikut mengecil, sementara di sisi lain beban utang perusahaan yang masih tinggi, sekitar 1,7 kali modal sendiri, bisa berkurang kalau saham baru ini memang dipakai untuk menukar utang ke kreditor. Yang perlu dipantau berikutnya adalah hasil final paparan publik di Hotel Millennium Jakarta pada 29 Desember 2026, termasuk rincian harga pelaksanaan, pihak yang menerima saham baru, dan proses persetujuan yang disyaratkan sebelum penerbitan ini bisa direalisasikan.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil paparan publik ini condong netral bagi PSDN: sinyal baiknya, manajemen menyatakan perusahaan kini tidak lagi memakai pinjaman bank karena modal kerja ditutup dari hasil penjualan aset, tapi sinyal itu diimbangi fakta bisnis inti kopi masih jauh dari target dan laporan ini sama sekali tidak menyinggung kelanjutan rencana penerbitan 1,08 miliar saham baru yang berpotensi mendilusi pemegang saham lama. Yang tersentuh di sini adalah arus kas dan beban bunga: tanpa pinjaman bank perusahaan terbebas dari kewajiban bunga, tapi itu juga berarti modal kerjanya kini bergantung sepenuhnya pada sisa hasil penjualan aset yang jumlahnya terbatas, bukan dari membaiknya penjualan kopi yang baru terealisasi 476 ton dari target 4.630 ton sepanjang 2026. Jumlah saham beredar dan laba per saham tetap jadi pos yang perlu diawasi, karena rencana private placement yang bisa mendilusi kepemilikan hingga 43 persen belum ada kabar lanjutannya. Yang perlu dipantau berikutnya adalah apakah rencana penjualan atau kerja sama pabrik karet Palembang ini terealisasi, apakah proyeksi penjualan biji kopi 3.922 ton senilai Rp274,5 miliar pada 2027 bisa tercapai, dan kapan kelanjutan rencana private placement 1,08 miliar saham akan diumumkan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -10059,7 +10180,16 @@ var ARTICLES = [
     "tanggal": "2026-12-29",
     "acara": "Paparan Publik Tahunan 2026 PSDN di Hotel Millennium Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T11:28:01",
+    "ringkas": "Hasil paparan publik PSDN 29 Desember 2026: manajemen akui bebas utang bank, tengah menjajaki penjualan pabrik karet di Palembang.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PSDN_E003_ebd85029-d1a0-4ad5-927e-56caaf228c50-20261230112805.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-30T11:28:01"
  },
  {
   "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
@@ -17848,8 +17978,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-mdrn-28-desember-penjualan-turun-20-9",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MDRN 28 Desember: [Penjualan] Turun 20,9%",
-  "deck": "Materi public expose MDRN untuk acara 28 Desember 2026 memuat penjualan sembilan bulan 2026 turun 20,9% jadi Rp22,4 miliar serta kerja sama strategis dengan Genertec China.",
+  "title": "Public Expose MDRN 28 Desember: [Capex] Nihil, Fokus Medis-CNC 2027",
+  "deck": "Hasil public expose 28 Desember: manajemen MDRN pastikan tak ada capex signifikan 2027, fokus ke proyek rumah sakit, CNC turnkey, dan layanan digital seperti manajemen dokumen serta keamanan siber.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T21:43:51",
@@ -17858,18 +17988,19 @@ var ARTICLES = [
   "emiten": "MDRN",
   "tags": [
    "MDRN",
-   "Modern Internasional",
-   "Genertec",
-   "Public Expose"
+   "Public Expose",
+   "Capex",
+   "Restrukturisasi Utang"
   ],
   "body": [
-   "PT Modern Internasional Tbk (MDRN) merilis materi public expose tahunan yang akan digelar 28 Desember 2026, berisi kinerja keuangan sembilan bulan pertama 2026 yang belum diaudit. Penjualan bersih Perseroan tercatat Rp22,4 miliar, turun 20,9 persen dari Rp28,3 miliar pada periode yang sama tahun 2025. Laba kotor ikut turun 18,0 persen, dari Rp20,6 miliar menjadi Rp16,9 miliar. Meski begitu, total laba komprehensif Perseroan justru naik dari Rp29,7 miliar menjadi Rp32,6 miliar.",
-   "Berdasarkan rincian divisi, penjualan produk pencitraan merek Ricoh yang dijalankan anak usaha PT Modern Data Solusi (MDS) menyumbang Rp21,0 miliar, turun 22,3 persen dari Rp27,0 miliar. MDS menyebut penurunan ini dipicu efisiensi anggaran sejumlah pelanggan, terutama instansi pemerintah, yang menunda belanja perangkat dan layanan kantor. Sebaliknya, divisi Industrial Machines tumbuh 29,8 persen menjadi Rp1,4 miliar dari Rp1,1 miliar, sementara divisi Medical tidak mencatat penjualan sama sekali setelah sebelumnya hanya Rp0,2 miliar. Perseroan menyatakan kegiatan restrukturisasi kewajiban kepada para krediturnya masih terus berjalan.",
-   "Di luar kinerja keuangan, Perseroan memaparkan kerja sama strategis dengan Genertec (General Technology of China), badan usaha milik negara China yang berkantor pusat di Beijing, melalui nota kesepahaman yang diteken pada 2025. Kerja sama ini mencakup pemasaran mesin CNC untuk manufaktur berteknologi tinggi, dengan calon pelanggan yang sudah dihubungkan Perseroan antara lain PT Dirgantara Indonesia, PT PAL Indonesia, dan sejumlah perusahaan manufaktur di kawasan Cikarang-Karawang. Di sektor kesehatan, Perseroan bersama mitra Genertec menjajaki penyediaan teknologi rumah sakit pintar, bedah robotik, serta alat pencitraan medis seperti CT-Scan, MRI, dan X-Ray digital, meski seluruh rencana ini masih berupa penjajakan tanpa nilai kontrak yang disebutkan."
+   "PT Modern Internasional Tbk (MDRN) melaporkan ke Bursa Efek Indonesia hasil public expose tahunan yang digelar Senin, 28 Desember 2026, lewat Zoom pukul 10.00 hingga 10.31 WIB. Acara dihadiri Direktur Utama Sungkono Honoris, Direktur Laurentius Linggodigdo, Komisaris Martino, Komisaris Independen IGN Alit Himawan, serta dua investor publik yang mengikuti sesi tanya jawab.",
+   "Dalam sesi tanya jawab, manajemen menyatakan tidak ada alokasi belanja modal atau capex yang signifikan untuk tahun 2027, sementara belanja operasional akan dikelola seefisien mungkin. Perseroan akan berkonsentrasi pada tiga lini usaha, yaitu mesin, teknologi, dan medis. Di sektor kesehatan, Perseroan membidik proyek pengadaan peralatan rumah sakit termasuk skema rancang bangun terpadu dan robotika bedah. Di sektor mesin CNC, Perseroan bergeser dari sekadar menjual mesin satuan menjadi menawarkan paket smart factory dan proyek turnkey, yakni beberapa unit mesin sekaligus dalam satu lini produksi, dilengkapi lini pendukung berupa tooling dan suku cadang.",
+   "Untuk mengimbangi tren digitalisasi yang mengurangi kebutuhan cetak dokumen fisik, anak usaha Perseroan mengembangkan aplikasi pengarsipan dokumen digital berbasis cloud serta menambah layanan keamanan siber. Anak usaha itu juga tengah memproses sertifikasi ISO 27001, standar internasional untuk pengelolaan keamanan data, guna memperkuat penjualan solusi pengarsipan dokumen tersebut.",
+   "Materi yang dipaparkan pada acara itu menunjukkan penjualan bersih sembilan bulan pertama 2026 sebesar Rp22,4 miliar, turun 20,9 persen dari Rp28,3 miliar pada periode sama 2025, terutama karena penjualan produk Ricoh lewat anak usaha PT Modern Data Solusi tertekan akibat sejumlah instansi pemerintah menunda belanja perangkat kantor. Laba kotor ikut turun 18,0 persen menjadi Rp16,9 miliar, sementara total laba komprehensif justru naik dari Rp29,7 miliar menjadi Rp32,6 miliar. Perseroan menyatakan proses restrukturisasi kewajiban kepada para krediturnya masih berjalan, dan kerja sama strategis dengan Genertec, badan usaha milik negara China, untuk pemasaran mesin CNC dan penjajakan teknologi rumah sakit juga masih berlanjut tanpa nilai kontrak yang disebutkan."
   ],
   "fotoAdegan": "Technician servicing a large multifunction office printer in a corporate workspace, toner cartridges and cables visible, daytime",
-  "takeaway": "Laporan ini condong negatif karena bisnis inti Perseroan, yakni distribusi produk kantor Ricoh lewat anak usaha PT Modern Data Solusi, masih menyusut dua digit sementara restrukturisasi utang ke kreditor belum juga tuntas. Yang berubah di sini adalah margin kotor, yaitu selisih antara harga jual dan biaya pokok barang, yang turun 18 persen karena penjualan Ricoh anjlok akibat instansi pemerintah menunda belanja perangkat kantor, sementara total laba komprehensif, yang mencakup pos di luar aktivitas usaha sehari-hari, justru naik jadi Rp32,6 miliar sehingga kenaikan itu belum tentu mencerminkan membaiknya bisnis utama. Yang perlu dipantau adalah pelaksanaan public expose pada 28 Desember 2026, saat Perseroan kemungkinan memberi kejelasan lebih jauh soal progres restrukturisasi kewajiban ke kreditor serta kelanjutan kerja sama dengan Genertec yang sejauh ini baru sebatas nota kesepahaman tanpa nilai kontrak pasti.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan ini condong netral karena tidak memuat angka keuangan baru, hanya penjelasan strategi manajemen untuk tahun depan yang sejauh ini masih sebatas rencana tanpa nilai proyek pasti. Yang tersentuh di sini adalah pos belanja modal atau capex, yaitu dana yang dipakai perusahaan untuk membeli aset jangka panjang seperti mesin dan peralatan, dan manajemen memastikan tidak ada capex signifikan pada 2027, yang berarti Perseroan menahan pengeluaran besar selama proses restrukturisasi utang ke krediturnya belum selesai. Langkah ini bisa dibaca sebagai upaya menjaga arus kas tetap aman, tetapi juga berarti belum ada investasi baru yang bisa mendongkrak pertumbuhan dalam waktu dekat. Yang perlu dipantau berikutnya adalah apakah proyek rumah sakit dan mesin CNC turnkey yang disebut manajemen berpotensi masuk benar-benar terealisasi menjadi kontrak dengan nilai jelas, serta kelanjutan restrukturisasi kewajiban Perseroan kepada krediturnya yang sampai laporan ini masih berjalan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -17877,7 +18008,16 @@ var ARTICLES = [
     "tanggal": "2026-12-28",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 MDRN"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-30T10:57:50",
+    "ringkas": "Hasil public expose 28 Desember: MDRN pastikan tanpa capex signifikan 2027, fokus proyek rumah sakit, CNC turnkey, dan layanan digital baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MDRN_E003_712297bc-ad4a-4221-9df7-22d014c2bbef-20261230105751.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-30T10:57:50"
  },
  {
   "slug": "awan-public-expose-21-desember-cloud-topang-laba-rp2-2-m",
@@ -59320,8 +59460,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-pola-28-desember-diminta-pemegang-saham-pengendali-72-61",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB POLA 28 Desember: Agenda [Ganti Nama] Perseroan Diumumkan",
-  "deck": "Pemanggilan resmi RUPSLB POLA 28 Desember mengungkap empat agenda: ganti nama perseroan, ubah susunan pengurus, kuasa remunerasi ke pengendali, dan revisi anggaran dasar direksi.",
+  "title": "RUPSLB POLA 28 Desember: [Ganti Nama] dan Direksi Baru Disetujui",
+  "deck": "RUPSLB POLA 28 Desember menyetujui direksi-komisaris baru, pelimpahan wewenang remunerasi ke pengendali, dan rencana ganti nama; nama baru belum diumumkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T10:59:10",
@@ -59331,32 +59471,24 @@ var ARTICLES = [
   "tags": [
    "POLA",
    "RUPSLB",
-   "Pool Advista Finance",
-   "tata kelola perusahaan"
+   "Pergantian Direksi-Komisaris",
+   "Ganti Nama Perseroan"
   ],
   "body": [
-   "PT Pool Advista Finance Tbk (POLA) pada Jumat, 4 Desember 2026, resmi mengirimkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Senin, 28 Desember 2026. Pemanggilan ini sekaligus mengumumkan empat agenda rapat untuk pertama kalinya: persetujuan perubahan susunan pengurus perseroan, pemberian kuasa kepada pemegang saham pengendali untuk menetapkan remunerasi direksi serta honorarium komisaris dan dewan pengawas syariah, persetujuan perubahan anggaran dasar terkait tugas, tanggung jawab, dan wewenang direksi, dan persetujuan perubahan nama perseroan.",
-   "RUPSLB ini digelar atas permintaan pemegang saham pengendali, PT Pool Advista Indonesia Tbk, yang menguasai 72,61% dari seluruh saham POLA dengan hak suara, melalui surat permintaan tertanggal 2 November 2026. Rapat akan berlangsung pukul 10.00 WIB di Aula Pertemuan PT Pool Advista Finance Tbk Lantai 2, Jl. Letjen Soepeno Blok CC6, Jakarta Selatan.",
-   "Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 3 Desember 2026. Perseroan menggelar rapat ini lewat sarana eASY.KSEI, sehingga pemegang saham bisa menyampaikan kehadiran, kuasa, atau pilihan suara secara elektronik selambatnya pukul 12.00 WIB satu hari kerja sebelum tanggal rapat. Bagi yang hadir langsung, wajib menunjukkan identitas asli sebelum mengisi daftar hadir.",
-   "Dokumen ini belum menyebutkan nama baru yang diusulkan untuk perseroan maupun susunan pengurus pengganti. Rincian itu kemungkinan baru terungkap setelah RUPSLB berlangsung dan hasilnya diumumkan ke Bursa Efek Indonesia."
+   "PT Pool Advista Finance Tbk (POLA) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 28 Desember 2026, dan menyetujui seluruh empat agenda dengan suara bulat. Rapat dihadiri pemegang saham yang mewakili 2.899.754.081 saham, atau 86,53 persen dari total 3.351.075.600 saham berhak suara.",
+   "Direksi dan Dewan Komisaris lama resmi berhenti. Ferianto Ferry Junarso diberhentikan dari jabatan Direktur Utama dan Nathan Junino Jahja dari jabatan Komisaris Utama, keduanya efektif sejak rapat ditutup. Sebagai pengganti, RUPSLB mengangkat Sis Apik Wijayanto sebagai Direktur Utama baru, Norita Ardiawati sebagai direktur baru, Teuku Johas Raffli sebagai Komisaris Utama baru, dan Juwiko Darmawan sebagai Komisaris Independen baru. Pengangkatan keempatnya baru berlaku efektif setelah mereka lolos uji kemampuan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan. Dengan susunan ini, jajaran pengurus POLA sampai penutupan RUPS Tahunan 2028 menjadi: Direksi terdiri dari Sis Apik Wijayanto, Norita Ardiawati, dan Nuryatun; Dewan Komisaris terdiri dari Teuku Johas Raffli, Juwiko Darmawan, dan Deassy Roosiana Tresna Handayani; Dewan Pengawas Syariah tetap diketuai Izzuddin Edi Siswanto dengan anggota Firmansyah.",
+   "RUPSLB juga menyetujui pelimpahan wewenang penetapan gaji dan tunjangan direksi, serta honorarium komisaris dan dewan pengawas syariah, kepada pemegang saham pengendali perseroan. Besaran gaji dan honor yang ditetapkan nanti akan diungkapkan dalam Laporan Tahunan POLA untuk tahun buku 2026. Rapat turut menyetujui perubahan Pasal 12 ayat 13 huruf b Anggaran Dasar, yang mengatur siapa yang berhak mewakili perseroan jika Direktur Utama berhalangan, serta menyetujui rencana perubahan nama dan logo perseroan. Dokumen ini belum mengungkap nama baru yang dipilih, karena nama tersebut baru berlaku setelah mendapat persetujuan instansi berwenang.",
+   "RUPSLB ini digelar atas permintaan pemegang saham pengendali, PT Pool Advista Indonesia Tbk, yang menguasai 72,61 persen saham POLA dengan hak suara, melalui surat permintaan tertanggal 2 November 2026. Keempat agenda ini pertama kali diumumkan lewat pemanggilan resmi pada 4 Desember 2026. Notaris Rosida Rajagukguk-Siregar menyatakan salinan akta berita acara rapat masih dalam proses penyelesaian, dan surat penerimaan pemberitahuan perubahan susunan pengurus serta anggaran dasar dari Kementerian Hukum diperkirakan rampung paling lambat 30 hari sejak surat keterangan notaris ini diterbitkan."
   ],
   "fotoAdegan": "Rows of empty chairs arranged in a corporate meeting hall before a shareholders gathering, soft morning light through windows",
-  "takeaway": "Pemanggilan ini netral bagi POLA karena keempat agenda RUPSLB, mulai dari pergantian nama perseroan hingga perubahan susunan pengurus, belum menyentuh permodalan atau arus kas secara langsung, meski satu agenda layak dicermati: pemberian kuasa kepada pemegang saham pengendali untuk menetapkan sendiri remunerasi direksi dan honorarium komisaris serta dewan pengawas syariah, yang berarti keputusan soal gaji dan honor pengurus tidak lagi dibahas bersama pemegang saham lain tapi diserahkan ke satu pihak yang sudah menguasai 72,61% hak suara. Pos yang tersentuh di sini bukan ekuitas atau laba per saham, melainkan tata kelola perusahaan, yakni cara wewenang dan pengawasan dibagi di dalam organisasi, karena perubahan anggaran dasar soal tugas dan wewenang direksi serta rencana ganti nama bisa mengubah cara perusahaan dikelola dan dikenali publik ke depan. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pada RUPSLB 28 Desember 2026, termasuk apakah nama baru perseroan disetujui dan disahkan, karena dokumen ini belum mengungkap nama pengganti yang diusulkan.",
+  "takeaway": "Hasil RUPSLB ini netral bagi fundamental POLA, karena seluruh keputusan menyangkut pergantian pengurus dan tata kelola, bukan permodalan, kas, atau utang perseroan, meski prosesnya menegaskan kendali penuh pemegang saham pengendali atas jajaran direksi dan komisaris baru. Pos yang tersentuh bukan ekuitas atau laba per saham, melainkan tata kelola, yakni siapa yang mengelola dan mengawasi perusahaan: direksi dan komisaris lama diganti seluruhnya, dan kewenangan menetapkan gaji direksi serta honor komisaris kini ada di tangan satu pihak, pemegang saham pengendali, bukan lagi dibahas bersama pemegang saham lain. Yang perlu dipantau berikutnya adalah keluarnya persetujuan Otoritas Jasa Keuangan atas uji kemampuan dan kepatutan bagi Sis Apik Wijayanto dan tiga pengurus baru lainnya, karena jabatan mereka baru efektif setelah itu, serta pengumuman nama baru perseroan yang sampai dokumen ini terbit belum diungkap meski perubahannya sudah disetujui rapat.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-12-03",
-    "acara": "Recording date pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-04",
-    "acara": "Pemanggilan resmi RUPSLB beserta agenda lengkap"
-   },
-   {
     "tanggal": "2026-12-28",
-    "acara": "Pelaksanaan RUPSLB POLA dengan empat agenda"
+    "acara": "RUPSLB POLA terlaksana, seluruh empat agenda disetujui"
    }
   ],
   "pembaruan": [
@@ -59365,9 +59497,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan RUPSLB POLA mengungkap empat agenda: ganti nama perseroan, ubah susunan pengurus, dan kuasa remunerasi direksi-komisaris ke pengendali.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_POLA_E002_f86164a8-0075-4728-8692-46035c3933eb-20261204143554.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-30T12:18:09",
+    "ringkas": "RUPSLB POLA 28 Desember menyetujui pergantian direksi-komisaris, pelimpahan wewenang remunerasi ke pengendali, dan rencana ganti nama perseroan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_POLA_E013_14fc1099-1508-4be5-b89c-efd02ff9b336-20261230121810.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-04T14:35:51"
+  "diperbarui": "2026-12-30T12:18:09"
  },
  {
   "slug": "rupslb-trio-28-desember-dps-pemegang-saham-per-3-desember",
@@ -62207,8 +62345,8 @@ var ARTICLES = [
  {
   "slug": "rupst-rupslb-tgra-28-desember-2026-jadwal-dps-1-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TGRA 28 Desember: [Private Placement] Gagal Kuorum, RUPS Kedua",
-  "deck": "RUPSLB TGRA 28 Desember gagal kuorum kehadiran sehingga private placement Rp210 miliar dan kenaikan modal dasar ditunda ke RUPS kedua; RUPST sepakat tak bagi dividen karena masih rugi.",
+  "title": "RUPSLB Kedua TGRA 11 Januari 2027: [Private Placement] Diajukan Lagi",
+  "deck": "RUPSLB kedua TGRA dijadwalkan 11 Januari 2027 setelah rapat pertama gagal kuorum; agenda private placement Rp210 miliar dan pergantian direksi-komisaris diajukan ulang.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T14:29:21",
@@ -62219,31 +62357,27 @@ var ARTICLES = [
    "TGRA",
    "RUPSLB",
    "Private Placement",
-   "RUPST"
+   "Kuorum"
   ],
   "body": [
-   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Terregra Asia Energy Tbk (TGRA) yang digelar 28 Desember 2026 gagal mencapai kuorum kehadiran, sehingga seluruh agendanya ditunda. Pemegang saham yang hadir hanya mewakili 1.626.236.730 saham atau 59,14% dari total saham dengan hak suara, padahal Anggaran Dasar perusahaan mensyaratkan kehadiran minimal dua pertiga bagian atau sekitar 66,67% agar rapat ini bisa mengambil keputusan. Akibatnya, rencana penambahan modal tanpa hak memesan efek terlebih dahulu (private placement) hingga Rp210 miliar, kenaikan modal dasar lewat penerbitan sebanyak-banyaknya 165 miliar saham seri B baru, perubahan susunan direksi dan komisaris, perubahan alamat perusahaan, serta penyesuaian kode klasifikasi usaha, semuanya belum diputuskan dan akan dibahas ulang pada RUPS kedua.",
-   "Pada hari yang sama, lebih dulu digelar Rapat Umum Pemegang Saham Tahunan (RUPST) yang dihadiri pemegang saham mewakili 51,89% saham. RUPST menyetujui laporan tahunan dan laporan keuangan 2025 yang telah diaudit dengan opini wajar tanpa pengecualian material, sekaligus membebaskan direksi dan komisaris dari tanggung jawab atas pengurusan dan pengawasan sepanjang tahun buku tersebut. Pemegang saham juga sepakat tidak membagikan dividen tunai karena perusahaan belum mencatat pendapatan dan masih mencatat kerugian, serta melimpahkan kewenangan penetapan gaji dan tunjangan direksi dan komisaris, maupun penunjukan akuntan publik untuk tahun buku 2026, kepada Dewan Komisaris.",
-   "Rencana private placement yang gagal diputuskan ini sebelumnya diumumkan lewat panggilan resmi RUPST-RUPSLB pada 2 Desember 2026. Perseroan mengusulkan penerbitan sebanyak-banyaknya 21 miliar saham biasa seri B dengan nilai nominal Rp5 per saham dan harga pelaksanaan Rp10 per saham, yang jika terserap penuh bisa mendatangkan dana hingga Rp210 miliar ke kas perusahaan untuk memperbaiki posisi keuangan. Karena RUPSLB tidak kuorum, rencana ini maupun perubahan direksi, komisaris, alamat, dan kode klasifikasi usaha yang diajukan dalam agenda yang sama, semuanya tertunda tanpa keputusan setuju maupun tidak setuju.",
-   "Karena RUPSLB tidak menghasilkan keputusan, susunan pengurus perusahaan untuk sementara tidak berubah. Direktur Utama dijabat Djani Sutedja dan Direktur dijabat Daniel Tagu Dedo, sedangkan Komisaris Utama dijabat Ngurah Adnyana dan Komisaris dijabat Roy Petrus Chalim, masing-masing menjabat hingga 20 September 2027."
+   "PT Terregra Asia Energy Tbk (TGRA) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Kedua pada Senin, 11 Januari 2027 pukul 14.00 WIB, di Ballroom Fairview Hotel by ARTOTEL, Jalan Radio Dalam Raya No.1, Cilandak, Jakarta Selatan. Pemanggilan ini menyusul gagalnya RUPSLB pertama pada 28 Desember 2026 mencapai kuorum kehadiran. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Rabu, 30 Desember 2026 pukul 16.00 WIB.",
+   "Agenda RUPSLB Kedua ini sama persis dengan yang gagal diputuskan sebelumnya. Lima mata acaranya adalah persetujuan perubahan anggaran dasar untuk menaikkan modal dasar lewat penerbitan sebanyak-banyaknya 165 miliar saham seri B baru, rencana penambahan modal tanpa hak memesan efek terlebih dahulu atau private placement, yaitu penjualan saham baru langsung ke pembeli tertentu tanpa menawarkannya dulu ke pemegang saham lama, sebanyak-banyaknya 21 miliar saham seri B dengan harga pelaksanaan Rp10 per saham yang bisa mendatangkan dana hingga Rp210 miliar untuk memperbaiki posisi keuangan perusahaan, perubahan susunan direksi dan komisaris, perubahan kedudukan dan alamat perusahaan, serta penyesuaian kode klasifikasi usaha mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 terbitan Badan Pusat Statistik.",
+   "RUPSLB pertama pada 28 Desember 2026 gagal mengambil keputusan karena pemegang saham yang hadir hanya mewakili 59,14% dari total saham dengan hak suara, padahal anggaran dasar perusahaan mensyaratkan kehadiran minimal sekitar 66,67% agar rapat bisa memutuskan. Pada hari yang sama, Rapat Umum Pemegang Saham Tahunan (RUPST) TGRA sudah lebih dulu selesai dan sah memutuskan untuk tidak membagikan dividen tunai karena perusahaan masih merugi dan belum mencatat pendapatan, keputusan yang tidak tersentuh oleh gagalnya RUPSLB dan tetap berlaku.",
+   "Karena RUPSLB belum juga menghasilkan keputusan, susunan pengurus perusahaan untuk sementara tidak berubah. Direktur Utama dijabat Djani Sutedja dan Direktur dijabat Daniel Tagu Dedo, sedangkan Komisaris Utama dijabat Ngurah Adnyana dan Komisaris dijabat Roy Petrus Chalim, masing-masing menjabat hingga 20 September 2027."
   ],
   "fotoAdegan": "Technicians inspecting rows of solar panels at a utility-scale solar farm under bright Indonesian daylight",
-  "takeaway": "Perkembangan ini netral bagi pemegang saham TGRA, karena rapat yang seharusnya memutuskan private placement Rp210 miliar justru gagal mencapai kuorum sehingga tidak ada keputusan, baik persetujuan maupun penolakan, yang diambil. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham, sebab rencana penerbitan hingga 21 miliar saham baru yang bisa menggerus porsi laba setiap saham kini tertunda, sementara di sisi lain dana segar Rp210 miliar yang disebut perusahaan untuk memperbaiki posisi keuangannya juga belum cair. RUPST pada hari yang sama memutuskan tidak membagikan dividen karena perusahaan masih merugi dan belum mencatat pendapatan, sehingga tidak ada tambahan hasil bagi pemegang saham dari laba tahun ini. Yang perlu dipantau berikutnya adalah penyelenggaraan RUPS kedua yang dijanjikan perusahaan untuk membahas ulang agenda private placement dan perubahan susunan direksi serta komisaris, karena dokumen ini belum menyebutkan jadwal pastinya.",
+  "takeaway": "Perkembangan ini netral bagi pemegang saham TGRA, sebab pemanggilan RUPSLB Kedua ini hanya mengulang jadwal setelah upaya pertama gagal kuorum, tanpa ada keputusan baru soal private placement maupun perubahan direksi dan komisaris. Pos yang tersentuh tetap jumlah saham beredar dan laba per saham, karena rencana penerbitan hingga 21 miliar saham baru yang masih menunggu persetujuan itu, kalau disetujui, akan menambah jumlah saham beredar sehingga porsi laba per saham pemegang saham lama berpotensi mengecil; di sisi lain dana segar hingga Rp210 miliar yang disebut perusahaan untuk memperbaiki posisi keuangannya juga belum cair selama rapat belum menghasilkan keputusan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB Kedua pada 11 Januari 2027, karena hasilnya, baik disetujui, ditolak, atau kembali gagal kuorum, akan menentukan apakah rencana private placement dan pergantian direksi-komisaris benar-benar terjadi.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan dan Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-12-01",
-    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPST/RUPSLB"
+    "tanggal": "2026-12-30",
+    "acara": "Batas Daftar Pemegang Saham (DPS) berhak hadir RUPSLB Kedua"
    },
    {
-    "tanggal": "2026-12-28",
-    "acara": "RUPST TGRA, pukul 10.00-11.30 WIB"
-   },
-   {
-    "tanggal": "2026-12-28",
-    "acara": "RUPSLB TGRA, pukul 13.30 WIB"
+    "tanggal": "2027-01-11",
+    "acara": "RUPSLB Kedua TGRA, pukul 14.00 WIB"
    }
   ],
   "pembaruan": [
@@ -62258,9 +62392,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB TGRA gagal kuorum sehingga private placement Rp210 miliar ditunda ke RUPS kedua; RUPST sepakat tak bagi dividen karena rugi.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261229_TGRA_E013_f244a527-d812-4aba-95d4-9659a957674f-20261229140637.pdf",
     "judulIdx": "Ringkasan Risalah RUPS"
+   },
+   {
+    "tanggal": "2026-12-30T11:45:12",
+    "ringkas": "RUPSLB Kedua TGRA dijadwalkan 11 Januari 2027, mengulang agenda private placement Rp210 miliar setelah rapat pertama gagal kuorum.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_TGRA_E002_49c558fb-b5f5-4e09-bf2f-a259d6a96515-20261230114515.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-12-29T14:06:35"
+  "diperbarui": "2026-12-30T11:45:12"
  },
  {
   "slug": "shid-semester-i-2026-rugi-menyempit-ke-rp15-07-miliar",
@@ -72380,8 +72520,8 @@ var ARTICLES = [
  {
   "slug": "heli-terbitkan-83-3-juta-saham-baru-tanpa-hmetd-danai-pear",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD HELI 30 Desember: [Dilusi] Startel ke 31,86%, Alta ke 22,63%",
-  "deck": "Keterbukaan informasi resmi PMTHMETD HELI merinci dilusi pemegang saham lama, Startel dari 35,05% jadi 31,86% dan Alta naik ke 22,63%; hasil pelaksanaan diumumkan 30 Desember.",
+  "title": "PMTHMETD HELI 30 Desember: [Rampung] Saham Beredar 916,14 Juta",
+  "deck": "Jaya Trishindo (HELI) resmi mengumumkan hasil pelaksanaan PMTHMETD: 83,28 juta saham baru untuk Alta Internasional tercatat di BEI 30 Desember 2026, saham beredar naik jadi 916,14 juta lembar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T15:22:37",
@@ -72391,17 +72531,17 @@ var ARTICLES = [
   "tags": [
    "HELI",
    "PMTHMETD",
-   "Dilusi Saham",
-   "RUPSLB"
+   "Jaya Trishindo",
+   "Alta Internasional"
   ],
   "body": [
-   "PT Jaya Trishindo Tbk (HELI) pada Senin, 21 Desember 2026, menerbitkan keterbukaan informasi resmi kepada pemegang saham sesuai Pasal 43A Peraturan OJK No. 32/POJK.04/2015, merinci dampak dilusi penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) bagi seluruh pemegang saham lama. Setelah penerbitan 83.280.000 saham baru kepada PT Alta Internasional Indonesia (Alta), porsi kepemilikan PT Startel Communication turun dari 35,05 persen menjadi 31,86 persen, PT Komala Tri Varia dari 25,87 persen menjadi 23,52 persen, dan PT Avia Nusantara Khatulistiwa dari 8,39 persen menjadi 7,63 persen. Pemegang saham publik yang masing-masing memegang di bawah 5 persen juga terdilusi, dari 15,79 persen menjadi 14,35 persen. Sebaliknya, kepemilikan Alta naik dari 14,90 persen menjadi 22,63 persen karena menyerap seluruh saham baru. Dokumen ini juga menegaskan pengumuman hasil pelaksanaan PMTHMETD dijadwalkan pada 30 Desember 2026, bersamaan dengan hari pencatatan saham baru di Bursa Efek Indonesia.",
-   "Harga pelaksanaan saham baru tetap Rp183 per saham, dengan total dana masuk Rp15,24 miliar. Sebagaimana sudah diumumkan sebelumnya, dana tersebut dipakai Rp14,4 miliar untuk membiayai pengambilalihan 60 persen saham PT Putra Elang Angkasaraya (PEAR) dari PT Multi Angkasa Indonesia, dan sisanya menjadi setoran modal kerja bagi entitas anak HELI, PT Komala Indonesia. Setelah pelaksanaan ini, jumlah saham HELI yang beredar naik dari 832.862.387 saham menjadi 916.142.387 saham.",
-   "Rencana ini merupakan tindak lanjut dari RUPSLB HELI pada 17 Desember 2026 yang menyetujui PMTHMETD dan akuisisi PEAR secara bulat tanpa penolakan atau abstain dari pemegang saham independen. Direksi menjadwalkan penerbitan dan distribusi saham baru pada 29 Desember 2026, diikuti pencatatan di Bursa Efek Indonesia sehari setelahnya.",
-   "Perseroan kembali menegaskan status Alta sebagai pihak terafiliasi karena adanya kesamaan anggota direksi antara Alta dan HELI. Karena itu, transaksi ini sebenarnya tunduk pada aturan transaksi afiliasi dalam Peraturan OJK No. 42/POJK.04/2020, tetapi dikecualikan berdasarkan pengecualian dalam Peraturan OJK No. 14/POJK.04/2019 karena berbentuk penambahan modal tanpa hak memesan efek terlebih dahulu. Pelaksanaan PMTHMETD ini tidak mengakibatkan perubahan pengendali perseroan."
+   "PT Jaya Trishindo Tbk (HELI) pada Rabu, 30 Desember 2026, resmi mengumumkan hasil pelaksanaan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Sebanyak 83.280.000 saham baru dengan nilai nominal Rp100 per saham diterbitkan dengan harga pelaksanaan Rp183 per saham, menghasilkan dana Rp15,24 miliar. Seluruh saham baru diserap PT Alta Internasional Indonesia (Alta), pihak terafiliasi HELI. Saham baru ini didistribusikan pada 29 Desember 2026 dan tercatat di Bursa Efek Indonesia pada 30 Desember 2026, setelah mendapat surat persetujuan pencatatan BEI No. S-16057/BEI.PP1/12-2026 tertanggal 22 Desember 2026. Dengan pelaksanaan ini, jumlah saham HELI yang beredar naik dari 832.862.387 saham menjadi 916.142.387 saham.",
+   "Dana hasil PMTHMETD dipakai Rp14,4 miliar untuk mengambil alih 60 persen saham PT Putra Elang Angkasaraya (PEAR) dari PT Multi Angkasa Indonesia, dan sisanya menjadi setoran modal kerja bagi entitas anak HELI, PT Komala Indonesia. Perseroan menegaskan pelaksanaan PMTHMETD ini tidak mengakibatkan perubahan pengendali perseroan.",
+   "Sesuai keterbukaan informasi yang diterbitkan HELI pada 21 Desember 2026, porsi kepemilikan pemegang saham lama ikut terdilusi akibat penambahan saham baru ini: PT Startel Communication turun dari 35,05 persen menjadi 31,86 persen, PT Komala Tri Varia dari 25,87 persen menjadi 23,52 persen, PT Avia Nusantara Khatulistiwa dari 8,39 persen menjadi 7,63 persen, dan pemegang saham publik di bawah 5 persen dari 15,79 persen menjadi 14,35 persen. Sebaliknya, kepemilikan Alta naik dari 14,90 persen menjadi 22,63 persen karena menyerap seluruh saham baru.",
+   "Rencana ini merupakan tindak lanjut dari RUPSLB HELI pada 17 Desember 2026 yang menyetujui PMTHMETD dan akuisisi PEAR secara bulat tanpa penolakan atau abstain dari pemegang saham independen. Status Alta sebagai pihak terafiliasi, karena kesamaan anggota direksi dengan HELI, membuat transaksi ini sebenarnya tunduk pada aturan transaksi afiliasi Peraturan OJK No. 42/POJK.04/2020, tetapi dikecualikan berdasarkan Peraturan OJK No. 14/POJK.04/2019 karena berbentuk penambahan modal tanpa hak memesan efek terlebih dahulu."
   ],
   "fotoAdegan": "A civilian helicopter parked on an airport apron at dusk, ground crew in reflective vests inspecting the rotor, hangar lights glowing",
-  "takeaway": "Keterbukaan informasi resmi ini tetap netral bagi HELI, sebab isinya hanya merinci konsekuensi dilusi yang sudah disetujui RUPSLB, tanpa mengubah jumlah dana masuk, harga pelaksanaan, atau status pengendali perseroan. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: dana Rp15,24 miliar dari Alta masuk sebagai modal tanpa menambah utang sehingga rasio utang terhadap modal membaik, tetapi saham beredar yang naik sekitar 10 persen bisa membuat laba yang dibagi per lembar saham mengecil kalau laba perusahaan tidak ikut tumbuh, dan empat pemegang saham lama selain Alta ikut tergerus porsinya karena tidak menyerap saham baru. Yang perlu dipantau berikutnya adalah penerbitan dan distribusi saham baru pada 29 Desember 2026, pencatatannya di Bursa Efek Indonesia pada 30 Desember 2026, pengumuman resmi hasil pelaksanaan PMTHMETD pada tanggal yang sama, serta kelanjutan rampungnya akuisisi PT Putra Elang Angkasaraya.",
+  "takeaway": "Pengumuman hasil pelaksanaan ini tetap netral bagi HELI, sebab hanya mengonfirmasi rencana yang sudah disetujui RUPSLB tanpa ada perubahan harga, jumlah dana, atau status pengendali perseroan. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: dana Rp15,24 miliar dari Alta masuk sebagai modal tanpa menambah utang sehingga rasio utang terhadap modal membaik, tetapi saham beredar yang naik dari 832,86 juta menjadi 916,14 juta lembar bisa membuat laba yang dibagi per saham mengecil kalau laba perusahaan tidak ikut tumbuh. Yang perlu dipantau berikutnya adalah rampungnya pengambilalihan 60 persen saham PT Putra Elang Angkasaraya senilai Rp14,4 miliar dan realisasi setoran modal kerja ke PT Komala Indonesia, karena dokumen ini belum menyebut tanggal penyelesaian kedua hal tersebut.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -72427,9 +72567,15 @@ var ARTICLES = [
     "ringkas": "Keterbukaan informasi resmi PMTHMETD HELI merinci dilusi seluruh pemegang saham lama dan menjadwalkan pengumuman hasil pelaksanaan pada 30 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_HELI_E008_ab40a411-65f8-4e84-bef7-c305c7f334a7-20261221115845.pdf",
     "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD"
+   },
+   {
+    "tanggal": "2026-12-30T12:26:21",
+    "ringkas": "HELI tuntaskan PMTHMETD, 83,28 juta saham baru untuk Alta resmi tercatat di BEI 30 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_HELI_E019_6d334d95-c59c-48d2-a034-58294efbc2a7-20261230122623.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Bukti Iklan PENGUMUMAN HASIL PELAKSANAAN PENAMBAHAN MODAL TANPA MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU (PMTHMETD) PT JAYA TRISHINDO Tbk (&#34;Perseroan&#34;)"
    }
   ],
-  "diperbarui": "2026-12-21T11:58:43",
+  "diperbarui": "2026-12-30T12:26:21",
   "jadwal": [
    {
     "tanggal": "2026-12-29",
@@ -72437,11 +72583,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-30",
-    "acara": "Pencatatan saham baru di Bursa Efek Indonesia"
-   },
-   {
-    "tanggal": "2026-12-30",
-    "acara": "Pengumuman hasil pelaksanaan PMTHMETD"
+    "acara": "Pencatatan saham baru PMTHMETD di Bursa Efek Indonesia"
    }
   ],
   "peristiwa": "right-issue"
@@ -152335,8 +152477,8 @@ var ARTICLES = [
  {
   "slug": "gsmf-tunda-jadwal-pmthmetd-tahap-ii-ke-kuartal-iv-2026",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD Tahap II GSMF: [Terbit] 193,2 Juta Saham pada 29 Desember",
-  "deck": "Equity Development Investment memastikan tanggal pelaksanaan PMTHMETD Tahap II pada 29 Desember 2026, menerbitkan 193.226.100 saham baru seharga Rp100 per saham dari penyetoran pengendali EGIL.",
+  "title": "PMTHMETD Tahap II GSMF 29 Desember: [Rampung] EGIL Kuasai 71,16%",
+  "deck": "GSMF merampungkan PMTHMETD Tahap II pada 29 Desember 2026: 193,2 juta saham baru terbit, kepemilikan EGIL naik ke 71,16%, total saham jadi 15,65 miliar lembar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "22 September 2026",
   "isoDate": "2026-09-22T18:18:03",
@@ -152345,18 +152487,17 @@ var ARTICLES = [
   "emiten": "GSMF",
   "tags": [
    "GSMF",
-   "PMTHMETD Tahap II",
-   "Penambahan Modal",
-   "Dilusi Saham"
+   "PMTHMETD",
+   "penambahan modal",
+   "EGIL"
   ],
   "body": [
-   "Equity Development Investment Tbk (GSMF) memastikan jadwal pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II pada 29 Desember 2026. Dalam keterbukaan informasi tertanggal 18 Desember 2026 yang ditandatangani Corporate Secretary Timothy Sulastyo, perseroan akan menerbitkan 193.226.100 saham baru dengan harga pelaksanaan Rp100 per saham, sama dengan nilai nominalnya.",
-   "Saham baru Tahap II ini bersumber dari Setoran Modal II senilai paling banyak Rp20 miliar yang disetor oleh Equity Global International Limited (EGIL), pemegang saham pengendali GSMF dengan kepemilikan 68,28% saat RUPSLB. Digabung dengan 1.226.415.100 saham yang sudah diterbitkan pada Tahap I (selesai 25 Juni 2026), jumlah saham baru dari seluruh PMTHMETD mencapai 1.419.641.200 saham atau 9,98% dari 14.230.399.705 saham yang beredar sebelum aksi ini, sehingga total saham perseroan setelah Tahap II menjadi 15.650.040.905 saham. Pemegang saham selain EGIL akan mengalami dilusi kepemilikan kumulatif paling banyak 9,07%.",
-   "Rencana PMTHMETD ini sudah disetujui dalam RUPSLB Independen pada 15 Juni 2026 dengan total nilai penyetoran modal Rp150 miliar yang dibagi dua tahap. Jadwal Tahap II sempat ditunda dari rencana semula akhir September 2026 menjadi kuartal IV 2026, sebagaimana diumumkan GSMF pada 22 September 2026, dan kini dipastikan jatuh pada 29 Desember 2026. Perseroan menyebut harga pelaksanaan Rp100 per saham lebih tinggi dari rata-rata harga penutupan saham GSMF selama 25 hari bursa sebelum pengajuan rencana ini.",
-   "Sesuai jadwal yang diumumkan, penerbitan sekaligus pencatatan saham baru Tahap II di Bursa Efek Indonesia dijadwalkan pada 29 Desember 2026, dan pengumuman hasil pelaksanaan menyusul sehari setelahnya."
+   "Equity Development Investment Tbk (GSMF) resmi merampungkan pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II pada 29 Desember 2026, dengan menerbitkan 193.226.100 saham baru seharga Rp100 per saham. Seluruh saham baru itu diserap oleh pemegang saham pengendali, Equity Global International Limited (EGIL), yang kepemilikannya kini naik menjadi 71,16 persen dari sebelumnya 68,28 persen saat RUPSLB menyetujui rencana ini. Bursa Efek Indonesia telah menyetujui pencatatan saham tambahan ini pada 21 Desember 2026, dan setelah penerbitan, total saham GSMF yang tercatat di bursa menjadi 15.650.040.905 lembar, naik dari 15.456.814.805 saham sebelumnya.",
+   "PMTHMETD Tahap II ini adalah tahap kedua dari rencana penambahan modal yang disetujui RUPSLB Independen pada 15 Juni 2026, dengan total nilai penyetoran modal Rp150 miliar yang dibagi dua tahap. Tahap I sudah selesai pada 25 Juni 2026, sehingga gabungan saham baru dari kedua tahap PMTHMETD mencapai 1.419.641.200 saham, setara 9,98 persen dari 14.230.399.705 saham yang beredar sebelum seluruh aksi ini dimulai. Dana dari Setoran Modal II senilai paling banyak Rp20 miliar seluruhnya berasal dari EGIL, bukan investor baru, dan menurut perseroan ditujukan untuk mempercepat pengembangan bisnis serta memperkuat struktur permodalan perseroan dan entitas anak.",
+   "Jadwal pelaksanaan Tahap II sempat ditunda dari rencana semula akhir September 2026 menjadi kuartal IV 2026, lalu dipastikan jatuh pada 29 Desember 2026 sebagaimana diumumkan GSMF pada 18 Desember 2026, dan kini terealisasi tepat sesuai jadwal tersebut. Biaya pencatatan saham tambahan yang dibayarkan perseroan ke Bursa Efek Indonesia tercatat Rp14.430.000. Akibat keseluruhan proses PMTHMETD ini, pemegang saham selain EGIL mengalami dilusi kepemilikan kumulatif hingga 9,07 persen dibanding posisi sebelum aksi korporasi ini berjalan."
   ],
   "fotoAdegan": "Wide view of glass office towers in Jakarta's financial district under a golden late afternoon sky, street traffic below",
-  "takeaway": "Laporan ini netral bagi GSMF karena hanya memastikan tanggal dan rincian teknis dari rencana yang sudah disetujui sejak Juni 2026, tanpa perubahan nilai penyetoran maupun pihak penyetor, dan seluruh dana tetap berasal dari komitmen pengendali EGIL, bukan investor baru. Yang tersentuh adalah jumlah saham beredar, yang bertambah hingga total 15,65 miliar saham sehingga laba per saham pemegang lama bisa terdilusi sampai 9,07%, sementara di sisi lain ekuitas perseroan bertambah karena ada dana segar Rp20 miliar yang masuk sebagai modal tanpa menambah utang. Harga pelaksanaan Rp100 per saham yang ditetapkan di atas rata-rata harga pasar 25 hari terakhir juga berarti dilusi dari sisi nilai transaksi lebih terkendali dibanding jika sahamnya dijual di bawah harga pasar. Yang perlu dipantau berikutnya adalah pengumuman hasil pelaksanaan PMTHMETD Tahap II pada 30 Desember 2026, untuk memastikan realisasi penyetoran modal dan jumlah saham yang benar-benar diterbitkan sesuai rencana ini.",
+  "takeaway": "Laporan ini netral bagi GSMF karena hanya merampungkan tahap akhir dari rencana yang sudah disetujui sejak Juni 2026, tanpa perubahan nilai penyetoran maupun sumber dana, yang tetap berasal dari komitmen pengendali EGIL dan bukan investor baru. Yang tersentuh adalah ekuitas perseroan, yang bertambah sekitar Rp20 miliar dana segar tanpa menambah utang, serta jumlah saham beredar yang naik jadi 15,65 miliar lembar sehingga laba per saham pemegang lama berpotensi terdilusi hingga 9,07 persen, sementara kepemilikan pengendali EGIL naik dari 68,28 persen menjadi 71,16 persen. Dengan seluruh proses PMTHMETD kini rampung dan saham baru sudah tercatat di BEI, hal yang perlu dicermati pemegang saham berikutnya adalah bagaimana dana Rp150 miliar dari dua tahap penambahan modal ini benar-benar tercermin dalam laporan keuangan dan rencana ekspansi bisnis perseroan ke depan.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -152364,9 +152505,15 @@ var ARTICLES = [
     "ringkas": "GSMF pastikan PMTHMETD Tahap II terbit 29 Desember 2026, 193,2 juta saham baru seharga Rp100 per saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GSMF_E019_9e87d618-f008-44da-8d18-aff7cad1ab0f-20261218170836.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Rencana Pelaksanaan Penambahan Modal Tanpa HMETD Tahap II"
+   },
+   {
+    "tanggal": "2026-12-30T11:46:31",
+    "ringkas": "PMTHMETD Tahap II GSMF rampung 29 Desember: 193,2 juta saham baru terbit, kepemilikan EGIL naik ke 71,16%, total saham jadi 15,65 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GSMF_E008_17243e71-3d01-44e1-8518-0f43166e0227-20261230114633.pdf",
+    "judulIdx": "Hasil Pelaksanaan Penambahan Modal Tanpa HMETD"
    }
   ],
-  "diperbarui": "2026-12-18T17:08:34",
+  "diperbarui": "2026-12-30T11:46:31",
   "jadwal": [
    {
     "tanggal": "2026-12-29",

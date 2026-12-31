@@ -2052,6 +2052,153 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "glob-laporkan-progres-pemulihan-suspensi-cicilan-rp7-955-miliar",
+  "category": "Aksi Korporasi",
+  "title": "GLOB Laporkan Progres Pemulihan Suspensi: [Cicilan] Rp7,955 Miliar",
+  "deck": "GLOB melaporkan progres pemulihan penyebab suspensi sahamnya ke BEI, termasuk cicilan utang ke Bank Mandiri yang sudah mencapai Rp7,955 miliar hingga November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:23:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GLOB_E019_95e9e6ff-c38e-471d-839f-a4b89f0c782f-20261230162330.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GLOB",
+  "tags": [
+   "GLOB",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "Bank Mandiri"
+  ],
+  "body": [
+   "PT Globe Kita Terang Tbk (GLOB) menyampaikan laporan perkembangan realisasi rencana pemulihan kondisi penyebab suspensi perdagangan sahamnya kepada Bursa Efek Indonesia pada 30 Desember 2026, mengacu pada Peraturan Bursa Nomor I-N tentang delisting dan relisting saham. Dalam laporan periode Desember 2026 itu, perseroan merinci bahwa pembayaran cicilan pokok ke kreditornya, Bank Mandiri, terus dilakukan secara rutin tiap bulan sesuai kemampuan keuangan perusahaan, dengan total realisasi pembayaran tercatat Rp7,955 miliar hingga November 2026.",
+   "Pada sisi bisnis, perseroan mengklaim progres strategi peningkatan penjualan sudah mencapai 75 persen dari target 2026, melalui tiga lini usaha: memperluas ekosistem bisnis kopi yang sudah berjalan, mengoptimalkan kinerja anak usaha Terokarios sebagai agensi pemasaran influencer, serta mempertahankan bisnis ekonomi hijau termasuk pengembangan bertahap program TOSS sesuai kapasitas perusahaan. Perseroan juga menyebut tetap menjalin komunikasi rutin dan terus memberi update perkembangan kepada Bank Mandiri.",
+   "Terkait kemungkinan dibukanya kembali suspensi, GLOB menyatakan tiga langkah yang sedang dijalankan: tetap fokus memperbaiki kinerja bisnis di semua lini, menindaklanjuti proses perpanjangan restrukturisasi fasilitas kredit dengan Bank Mandiri, dan terus aktif mencari investor baru. Laporan yang ditandatangani Direktur GLOB, Djoko Harijanto, ini tidak mencantumkan dampak kejadian terhadap operasional, hukum, atau kondisi keuangan perseroan, dan belum menyebut tanggal pasti kapan suspensi bisa dicabut."
+  ],
+  "fotoAdegan": "Workers roasting and packing coffee beans inside a small processing warehouse in Indonesia, morning light through open doors",
+  "takeaway": "Laporan ini netral karena sifatnya update rutin soal langkah pemulihan, bukan kepastian pencabutan suspensi; progres pembayaran utang dan bisnis yang disebut memang bergerak maju, tapi besar utang total ke Bank Mandiri tidak diungkap sehingga pasar belum bisa menilai seberapa jauh beban utang perseroan sudah mengecil. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang keluar masuk perusahaan, karena GLOB terus mengalokasikan dana segar untuk mencicil utang bank, dan berpotensi memengaruhi beban bunga ke depan tergantung hasil perpanjangan restrukturisasi kreditnya. Yang perlu dipantau selanjutnya adalah hasil proses perpanjangan restrukturisasi fasilitas kredit dengan Bank Mandiri serta perkembangan pencarian investor baru, karena dua hal itu yang disebut perseroan sebagai syarat sebelum suspensi bisa dipertimbangkan untuk dibuka, selain laporan progres berikutnya untuk melihat apakah realisasi strategi penjualan terus naik dari posisi 75 persen saat ini.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
+ {
+  "slug": "suspensi-almi-free-float-2-calon-investor-masih-negosiasi",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi ALMI: [Free Float] 2 Calon Investor Masih Negosiasi",
+  "deck": "ALMI melapor perkembangan upaya penuhi syarat free float usai sahamnya disuspensi bursa. Satu investor asal China, satu investor lokal, keduanya belum capai kesepakatan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:23:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ALMI_E019_b77456bf-d9dd-46f2-b4b5-cfb1c50e8751-20261230162309.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ALMI",
+  "tags": [
+   "ALMI",
+   "suspensi saham",
+   "free float",
+   "Alumindo"
+  ],
+  "body": [
+   "PT Alumindo Light Metal Industry Tbk (ALMI) menyampaikan laporan perkembangan rencana pemulihan kondisi yang menyebabkan suspensi perdagangan sahamnya kepada Bursa Efek Indonesia pada 30 Desember 2026. Perusahaan anggota Maspion Group ini masih berupaya memenuhi ketentuan free float, yaitu syarat jumlah saham yang beredar di tangan publik (bukan pengendali) sesuai Peraturan BEI Nomor I-A, yang menjadi penyebab sahamnya dihentikan sementara dari perdagangan.",
+   "Dalam laporan tersebut, ALMI merinci dua jalur negosiasi dengan calon investor. Pihak pertama adalah investor yang berminat dari Republik Rakyat Tiongkok, namun baru sampai pada tahap penjajakan awal dengan progres 40 persen. Pihak kedua adalah investor lokal yang sudah masuk ke tahap pembahasan dan negosiasi lanjutan sebagai calon investor strategis jangka panjang yang tidak terafiliasi dengan Perseroan, dengan progres 50 persen. Perseroan menyebut sejumlah pendekatan dengan investor lain belum membuahkan kesepakatan, sehingga Perseroan bersama pemegang saham pengendali masih memerlukan waktu tambahan untuk menemukan cara paling tepat memenuhi syarat free float.",
+   "ALMI menegaskan belum ada kesepakatan final dengan pihak mana pun hingga tanggal laporan ini. Perseroan berjanji akan segera menyampaikan keterbukaan informasi lanjutan dengan penjelasan rinci kepada OJK, BEI, dan publik begitu cara terbaik ditemukan. Dalam laporan ini, Perseroan menyatakan belum ada dampak terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha akibat proses tersebut."
+  ],
+  "fotoAdegan": "Workers maneuvering a forklift near stacked aluminum coil rolls inside a large industrial warehouse under bright overhead lighting",
+  "takeaway": "Laporan ini cenderung negatif bagi pemegang saham ALMI karena suspensi perdagangan sahamnya belum juga berakhir, sementara dua jalur negosiasi investor yang disebutkan, satu dari China dan satu investor lokal, masing-masing baru mencapai progres 40 dan 50 persen tanpa kepastian kesepakatan. Yang tersentuh di sini adalah jumlah saham beredar di publik atau free float, yakni porsi saham yang dipegang investor di luar pengendali perusahaan; bursa mensyaratkan porsi minimum ini supaya saham cukup likuid diperdagangkan banyak pihak, dan selama syaratnya belum terpenuhi saham ALMI tetap tidak bisa ditransaksikan di pasar. Yang perlu dipantau berikutnya adalah kapan ALMI mengumumkan kesepakatan definitif dengan salah satu calon investor tersebut dan kapan suspensi efeknya dicabut oleh bursa, karena dokumen ini sendiri tidak menyebut tenggat waktu pasti selain kata 'segera'.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi Mengenai Rencana Pemulihan Kondisi yang Menyebabkan Suspensi Efek"
+ },
+ {
+  "slug": "pack-jawab-bursa-soal-volatilitas-right-issue-tetap-jalan",
+  "category": "Aksi Korporasi",
+  "title": "PACK Jawab Bursa Soal Volatilitas: [Right Issue] Tetap Jalan",
+  "deck": "PACK menegaskan tak ada fakta material baru selain rencana rights issue yang sudah diumumkan, dan pengendali tetap pertahankan kendalinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:17:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PACK_E023A_2ae7f541-dfc9-49b7-beb5-e8da434538b4-20261230161719.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PACK",
+  "tags": [
+   "PACK",
+   "Right Issue",
+   "RUPSLB",
+   "Eco Energi Perkasa"
+  ],
+  "body": [
+   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menjawab surat permintaan penjelasan dari Bursa Efek Indonesia terkait volatilitas transaksi efeknya, Nomor S-13698/BEI.PP1/11-2026. Dalam surat bernomor 013/CORSEC-ANHI/XII/2026 tertanggal 30 Desember 2026 yang ditandatangani Corporate Secretary Calvin Setiawan, perseroan menyatakan tidak ada informasi material yang belum diungkapkan ke publik, kecuali rangkaian aksi korporasi yang memang sudah diberitahukan sebelumnya.",
+   "Rangkaian itu dimulai dari rapat umum pemegang saham luar biasa (RUPSLB) pada 16 Desember 2026 yang menyetujui rencana penambahan modal dengan hak memesan efek terlebih dahulu alias rights issue. Hasil RUPSLB dipublikasikan sehari setelahnya, lalu pada 21 Desember 2026 perseroan menerbitkan Informasi Penting mengenai pelaksanaan rights issue tersebut. Perseroan juga menggelar public expose tahunan pada 30 Desember 2026 yang memaparkan kondisi dan strategi perusahaan ke depan.",
+   "Soal rencana pemegang saham utama, PACK menyebut tidak ada perubahan kepemilikan yang direncanakan, kecuali PT Eco Energi Perkasa yang akan melaksanakan haknya dalam rights issue dan sekaligus bertindak sebagai pembeli siaga, yakni pihak yang akan menyerap sisa saham baru bila tidak semua pemegang saham lain ikut menebus haknya. Perseroan juga mengonfirmasi bahwa pihak pengendali tetap berkomitmen mempertahankan kendalinya atas perusahaan, dan tidak ada aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai aturan kepemilikan saham perusahaan terbuka."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's central business district, pedestrians walking past at midday",
+  "takeaway": "Laporan ini netral bagi PACK karena isinya hanya menegaskan ulang rencana yang sudah lebih dulu diumumkan, tanpa fakta atau angka baru yang mengubah gambaran perusahaan. Dua pos yang tersentuh adalah jumlah saham beredar, yang berpotensi bertambah begitu rights issue terlaksana sehingga laba per saham bisa terdilusi atau terbagi ke basis saham yang lebih besar, dan ekuitas, yang justru akan bertambah karena rights issue mendatangkan dana segar dari pemegang saham ke kas perusahaan. Kepastian bahwa PT Eco Energi Perkasa siap menjadi pembeli siaga membuat penyerapan dana dari rights issue ini relatif terjamin walau tidak semua pemegang saham lama menebus haknya. Yang perlu dipantau pembaca selanjutnya adalah detail teknis rights issue, seperti harga pelaksanaan dan jadwal periode perdagangan hak memesan efek, yang biasanya menyusul dalam keterbukaan informasi terpisah setelah pengumuman rencana ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pengambilalihan-aspi-resmi-diumumkan-pemilik-manfaat-gmp-terungkap",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan ASPI Resmi Diumumkan: [Pemilik Manfaat] GMP Terungkap",
+  "deck": "GMP Group Investama resmi mengumumkan pengambilalihan 51,18% saham ASPI senilai Rp34,99 miliar lewat koran Terbit, dan menyingkap Andy Wibowo sebagai pemilik manfaat pengendali baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:16:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ASPI_E019_654bfa18-29fc-4f3c-969e-dd9d386c123a-20261230161646.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASPI",
+  "tags": [
+   "ASPI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "body": [
+   "PT GMP Group Investama (GMP) mengumumkan pengambilalihan PT Andalan Sakti Primaindo Tbk (ASPI) melalui harian Terbit pada 30 Desember 2026, sebagai pemenuhan kewajiban Pasal 7 ayat (1) huruf a POJK No.9/POJK.04/2018 tentang Pengambilalihan Perusahaan Terbuka. Transaksinya sendiri sudah selesai lebih dulu: jual beli 349.995.000 saham atau 51,18% dari seluruh saham ASPI antara PT Andalan Sakti Inti (ASI) sebagai penjual dan GMP sebagai pembeli, dilaksanakan lewat crossing di pasar negosiasi Bursa Efek Indonesia pada 29 Desember 2026 dengan penyelesaian T+1, dengan harga Rp100 per saham atau total Rp34.999.500.000. Akibatnya, kepemilikan ASI di ASPI turun dari 51,18% menjadi nol persen, sementara GMP kini menjadi pengendali baru ASPI.",
+   "Dokumen ini juga membuka profil GMP sebagai pengendali baru. Direksi GMP dijabat Branco Rizky Sitepu sebagai Direktur dan Rina Yohana sebagai Komisaris, dengan modal dasar maupun modal ditempatkan dan disetor penuh sama-sama Rp100 miliar. Pemegang saham GMP adalah PT Andy Wibowo Investama sebesar 75% dan Andy Wibowo secara pribadi sebesar 25%, dengan pemilik manfaat akhir atas GMP tercatat atas nama Andy Wibowo. Bidang usaha GMP disebut sebagai aktivitas perusahaan induk atau holding, dan perusahaan ini menyatakan akan mendukung kelangsungan usaha ASPI yang sudah berjalan sekaligus mengkaji peluang pengembangan ASPI di bidang properti.",
+   "ASPI menyatakan tidak ada dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya akibat perpindahan kepemilikan ini. Sesuai POJK No.9/2018, GMP wajib melaksanakan penawaran tender wajib kepada pemegang saham publik ASPI, namun dokumen ini belum mencantumkan tanggal atau harga pelaksanaannya."
+  ],
+  "fotoAdegan": "Aerial view of a mid-rise residential housing complex under construction on the outskirts of Jakarta, cranes visible, late afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental ASPI, sebab yang berubah adalah pemilik dan pengendali perusahaan, bukan aset, pendapatan, atau arus kas ASPI sendiri, dan transaksinya murni jual beli saham lama sehingga jumlah saham beredar ASPI tidak bertambah. Yang bergeser hanya hak suara pengendali, dari semula di tangan PT Andalan Sakti Inti menjadi di tangan GMP Group Investama yang pada akhirnya dikendalikan oleh Andy Wibowo lewat PT Andy Wibowo Investama, sehingga neraca dan laba per saham ASPI tidak terpengaruh langsung oleh transaksi ini. Yang perlu dipantau berikutnya adalah pelaksanaan tender offer wajib oleh GMP, karena itulah kesempatan bagi pemegang saham publik ASPI untuk ikut menjual sahamnya, tetapi dokumen ini belum menyebut tanggal pelaksanaannya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Crossing jual beli 51,18% saham ASPI di pasar negosiasi BEI"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pengumuman pengambilalihan ASPI dimuat di harian Terbit"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-emin-3-november-direksi-berganti-saham-seu-dialihkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB EMIN 3 November: [Direksi] Berganti, Saham SEU Dialihkan",
+  "deck": "RUPSLB EMIN 3 November menyetujui Ferry Setiady gantikan Anthony Steven sebagai Direktur, dan pengalihan 13,49 juta saham PT Solar Energi Utama ke ARF2 Investment SPV3 Pte Ltd.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T16:16:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_EMIN_E036_90fc58a3-89c0-4b9f-9669-a56bd3c4e6f3-20261230161636.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EMIN",
+  "tags": [
+   "EMIN",
+   "RUPSLB",
+   "Pergantian Direksi",
+   "Divestasi Anak Usaha"
+  ],
+  "body": [
+   "PT Energi Mitra Investama (EMIN) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) secara video konferensi pada 3 November 2026. Rapat dihadiri pemegang 46.730 saham seri A dan 1.829.160 saham seri B, atau 95,11 persen dari total 50.000 saham seri A dan 1.922.351 saham seri B yang beredar, sehingga kuorum terpenuhi. Rapat mengambil dua keputusan utama: pergantian satu direktur dan persetujuan pengalihan saham anak usaha.",
+   "Dalam susunan direksi baru, Anthony Steven diberhentikan dari jabatan Direktur dan digantikan oleh Ferry Setiady. Direktur Utama Emmanuel Jefferson Kuesar, Direktur Verry Kristianto Soeswanto, dan Direktur Kiem An Andy diangkat kembali. Seluruh Dewan Komisaris juga diangkat kembali tanpa perubahan, yaitu Komisaris Utama Gandi Sulistiyanto S, Komisaris Oky Gunawan, Komisaris Bambang Setiawan, serta Komisaris Independen Handoko Satria Putra dan Irsan S. Brodjonegoro. Masa jabatan seluruh pengurus berlaku 3 November 2026 sampai 2 November 2031, dan RUPS memberikan pelunasan serta pembebasan tanggung jawab (acquit et decharge) kepada pengurus lama atas tindakan pengurusan selama masa jabatan mereka.",
+   "Keputusan kedua adalah persetujuan pengalihan 13.499.999 saham milik Perseroan di PT Solar Energi Utama (SEU), dengan nilai nominal seluruhnya Rp13.499.999.000, kepada ARF2 Investment SPV3 Pte. Ltd. (ARF). Dokumen tidak menyebutkan harga atau nilai transaksi pengalihan saham tersebut, maupun tanggal efektif pelaksanaannya. Keputusan rapat dituangkan dalam akta Pernyataan Keputusan Rapat Nomor 09 tanggal 15 Desember 2026 di hadapan Notaris Victoria, S.H., M.Kn."
+  ],
+  "fotoAdegan": "Workers inspecting solar panel arrays at a solar power plant under bright tropical sunlight in Indonesia",
+  "takeaway": "Laporan ini netral bagi pemegang saham EMIN: pergantian satu direktur karena mengundurkan diri dan pengangkatan kembali hampir seluruh direksi serta komisaris adalah hal rutin tata kelola, sementara pengalihan saham anak usaha PT Solar Energi Utama belum disertai harga transaksi sehingga dampaknya ke keuangan EMIN belum bisa dihitung. Yang tersentuh adalah struktur kepemilikan grup usaha, karena jika PT Solar Energi Utama benar keluar dari grup, pendapatan atau aset dari unit usaha itu tidak lagi tercatat dalam laporan konsolidasi EMIN ke depan. Investor perlu menunggu keterbukaan lanjutan soal nilai dan tujuan pengalihan saham ke ARF2 Investment SPV3 Pte Ltd, serta memantau kinerja direksi baru di bawah Ferry Setiady yang baru menjabat sejak 3 November 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
   "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
   "category": "Energi",
   "title": "Rangkap Jabatan Bahlil Dinilai [Perkuat] Koordinasi Energi",
@@ -2102,6 +2249,44 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan harga BBM-nya langsung, melainkan sinyal bahwa subsidi energi sudah jebol jauh dari rencana: anggaran awal sekitar Rp450-470 triliun, sementara dana yang sudah terpakai tahun ini tembus Rp800 triliun dan diperkirakan mencapai Rp850-900 triliun, hampir dua kali lipat dari rencana. Pembengkakan inilah yang mendorong Kementerian ESDM mengkaji ulang harga Pertalite dan Biosolar. Kalau harga ini akhirnya naik, yang paling terasa adalah pengguna harian kedua BBM itu, dari pengendara motor dan mobil, pelaku usaha kecil, sampai nelayan dan petani yang memakai Biosolar untuk mesin mereka. Bahlil belum memberi kepastian waktu, hanya menyebut keputusan tidak akan lama lagi, sehingga ada dua kemungkinan arah, yaitu kenaikan harga diumumkan dalam waktu dekat karena tekanan anggaran yang sudah terlalu berat, atau penyesuaian ditunda lebih dulu karena pemerintah ingin menjaga daya beli masyarakat. Yang akan memastikan arah mana yang diambil adalah pengumuman resmi hasil kajian ESDM itu sendiri.",
   "imageV": "mya4u0md"
+ },
+ {
+  "slug": "penjelasan-bei-crsn-kas-turun-38-9-utang-bank-naik-67-7",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan BEI CRSN: [Kas] Turun 38,9%, Utang Bank Naik 67,7%",
+  "deck": "Carsurin (CRSN) merespons permintaan penjelasan BEI: kas turun 38,9% jadi Rp9,37 miliar, utang bank jangka pendek naik 67,7% jadi Rp29,27 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 Desember 2026",
+  "isoDate": "2026-12-30T15:48:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CRSN_E023A_4a12db82-70cc-4b60-9d1d-a587c5b35dcb-20261230154850.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CRSN",
+  "tags": [
+   "CRSN",
+   "Carsurin",
+   "likuiditas",
+   "BEI"
+  ],
+  "body": [
+   "PT Carsurin Tbk (CRSN) menyampaikan tanggapan atas surat permintaan penjelasan dari Bursa Efek Indonesia (BEI) bernomor S-16173/BEI.PP1/12-2026 tertanggal 28 Desember 2026. Surat tersebut mempertanyakan sejumlah pos dalam laporan keuangan interim Carsurin per 30 September 2026, mulai dari saldo kas, piutang usaha, utang bank, hingga realisasi dana hasil penawaran umum saham. Tanggapan ditandatangani Ary Khristiani dan disampaikan perusahaan pada 30 Desember 2026.",
+   "Dalam suratnya, Carsurin mengonfirmasi saldo kas dan setara kasnya turun 38,91% menjadi Rp9,37 miliar per 30 September 2026, dari Rp15,33 miliar pada akhir 2025. Penurunan terbesar terjadi di rekening PT Bank Central Asia Tbk yang susut dari Rp8,55 miliar menjadi Rp4,90 miliar, rekening PT Bank Mandiri (Persero) Tbk dari Rp4,92 miliar menjadi Rp3,70 miliar, serta saldo dolar AS dari setara Rp1,66 miliar menjadi Rp476 juta. Perusahaan menyatakan tidak memiliki deposito berjangka maupun kas yang dijaminkan ke pihak lain, namun penjelasan rinci soal penyebab penurunan kas dan sumber penerimaan utama baru akan disampaikan ke BEI paling lambat 7 Januari 2027.",
+   "Di sisi piutang, piutang usaha bruto Carsurin tercatat Rp108,98 miliar, dengan 47,4% atau Rp51,70 miliar di antaranya sudah lewat jatuh tempo, termasuk Rp21,78 miliar yang menunggak 61-90 hari. Perusahaan sudah mencadangkan Rp20,07 miliar atau 18,4% dari piutang bruto sebagai potensi kerugian, dan rata-rata masa penagihan piutang membaik menjadi 49 hari dari 58 hari. Di saat bersamaan, utang bank jangka pendek melonjak 67,74% atau Rp11,82 miliar menjadi Rp29,27 miliar, seluruhnya berasal dari fasilitas PT Bank Central Asia Tbk. Fasilitas Kredit Lokal senilai Rp25,50 miliar dalam kelompok ini sebenarnya sudah jatuh tempo pada 29 Oktober 2026, dan Carsurin menyebut baru mendapat perpanjangan sementara hingga Januari 2027 karena proses administrasi dari BCA belum rampung, termasuk soal perubahan plafon, bunga, dan jaminan yang belum diketahui.",
+   "Utang usaha Carsurin juga naik 52,12% menjadi Rp17,45 miliar, terutama akibat pembelian aset dan bahan habis pakai operasional, sementara kewajiban kepada mitra Alteia SAS senilai Rp4,04 miliar sudah dilunasi penuh pada Januari 2026 dan kerja sama keduanya berlanjut hingga Desember 2027. Sejumlah pertanyaan BEI lain soal dampak kenaikan utang bank terhadap beban bunga dan laba, kepatuhan terhadap rasio keuangan dalam perjanjian kredit, serta rincian uang muka survei per proyek, juga baru akan dijawab Carsurin pada 7 Januari 2027."
+  ],
+  "fotoAdegan": "Surveyor in a hard hat inspecting cargo containers at a busy seaport, cranes in the background, overcast morning light",
+  "takeaway": "Laporan ini condong negatif bagi Carsurin, karena jawaban mereka ke BEI justru memperlihatkan tekanan likuiditas yang cukup nyata, bukan sekadar formalitas administratif. Yang tersentuh adalah kas dan setara kas, yaitu uang tunai dan simpanan bank yang bisa langsung dipakai perusahaan, yang susut hampir 39% dalam sembilan bulan, bersamaan dengan utang bank jangka pendek yang melonjak 67,74% dan piutang usaha yang hampir separuhnya sudah menunggak. Kombinasi ini penting diperhatikan pasar karena menunjukkan seberapa leluasa perusahaan membayar kewajiban yang jatuh tempo dalam waktu dekat tanpa harus menjual aset atau mencari utang baru. Yang perlu dipantau berikutnya adalah jawaban lengkap Carsurin ke BEI yang dijanjikan paling lambat 7 Januari 2027, termasuk kejelasan apakah fasilitas Kredit Lokal BCA Rp25,50 miliar yang sudah lewat jatuh tempo sejak 29 Oktober 2026 akan diperpanjang permanen atau justru harus dilunasi di tengah saldo kas yang menipis.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-29",
+    "acara": "Fasilitas Kredit Lokal BCA Rp25,5 miliar jatuh tempo"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Batas waktu Carsurin sampaikan jawaban lengkap ke BEI"
+   }
+  ]
  },
  {
   "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",

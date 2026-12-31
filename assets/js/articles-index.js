@@ -1035,6 +1035,86 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "glob-laporkan-progres-pemulihan-suspensi-cicilan-rp7-955-miliar",
+  "category": "Aksi Korporasi",
+  "title": "GLOB Laporkan Progres Pemulihan Suspensi: [Cicilan] Rp7,955 Miliar",
+  "deck": "GLOB melaporkan progres pemulihan penyebab suspensi sahamnya ke BEI, termasuk cicilan utang ke Bank Mandiri yang sudah mencapai Rp7,955 miliar hingga November 2026.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GLOB",
+   "suspensi saham",
+   "restrukturisasi utang",
+   "Bank Mandiri"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_GLOB_E019_95e9e6ff-c38e-471d-839f-a4b89f0c782f-20261230162330.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-almi-free-float-2-calon-investor-masih-negosiasi",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi ALMI: [Free Float] 2 Calon Investor Masih Negosiasi",
+  "deck": "ALMI melapor perkembangan upaya penuhi syarat free float usai sahamnya disuspensi bursa. Satu investor asal China, satu investor lokal, keduanya belum capai kesepakatan.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ALMI",
+   "suspensi saham",
+   "free float",
+   "Alumindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ALMI_E019_b77456bf-d9dd-46f2-b4b5-cfb1c50e8751-20261230162309.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pack-jawab-bursa-soal-volatilitas-right-issue-tetap-jalan",
+  "category": "Aksi Korporasi",
+  "title": "PACK Jawab Bursa Soal Volatilitas: [Right Issue] Tetap Jalan",
+  "deck": "PACK menegaskan tak ada fakta material baru selain rencana rights issue yang sudah diumumkan, dan pengendali tetap pertahankan kendalinya.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PACK",
+   "Right Issue",
+   "RUPSLB",
+   "Eco Energi Perkasa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_PACK_E023A_2ae7f541-dfc9-49b7-beb5-e8da434538b4-20261230161719.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pengambilalihan-aspi-resmi-diumumkan-pemilik-manfaat-gmp-terungkap",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan ASPI Resmi Diumumkan: [Pemilik Manfaat] GMP Terungkap",
+  "deck": "GMP Group Investama resmi mengumumkan pengambilalihan 51,18% saham ASPI senilai Rp34,99 miliar lewat koran Terbit, dan menyingkap Andy Wibowo sebagai pemilik manfaat pengendali baru.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASPI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_ASPI_E019_654bfa18-29fc-4f3c-969e-dd9d386c123a-20261230161646.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-emin-3-november-direksi-berganti-saham-seu-dialihkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB EMIN 3 November: [Direksi] Berganti, Saham SEU Dialihkan",
+  "deck": "RUPSLB EMIN 3 November menyetujui Ferry Setiady gantikan Anthony Steven sebagai Direktur, dan pengalihan 13,49 juta saham PT Solar Energi Utama ke ARF2 Investment SPV3 Pte Ltd.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EMIN",
+   "RUPSLB",
+   "Pergantian Direksi",
+   "Divestasi Anak Usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_EMIN_E036_90fc58a3-89c0-4b9f-9669-a56bd3c4e6f3-20261230161636.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "rangkap-jabatan-bahlil-dinilai-perkuat-koordinasi-energi",
   "category": "Energi",
   "title": "Rangkap Jabatan Bahlil Dinilai [Perkuat] Koordinasi Energi",
@@ -1067,6 +1147,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/486208-harga-bbm-subsidi-bakal-naik-menko-bahlil-kami-sedang-kaji"
+ },
+ {
+  "slug": "penjelasan-bei-crsn-kas-turun-38-9-utang-bank-naik-67-7",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan BEI CRSN: [Kas] Turun 38,9%, Utang Bank Naik 67,7%",
+  "deck": "Carsurin (CRSN) merespons permintaan penjelasan BEI: kas turun 38,9% jadi Rp9,37 miliar, utang bank jangka pendek naik 67,7% jadi Rp29,27 miliar.",
+  "date": "30 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CRSN",
+   "Carsurin",
+   "likuiditas",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_CRSN_E023A_4a12db82-70cc-4b60-9d1d-a587c5b35dcb-20261230154850.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "mbss-semester-i-2026-laba-bersih-turun-13-jadi-rp177-miliar",
@@ -6402,102 +6498,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx",
   "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik PSDN 29 Des: [Hasil] Pabrik Palembang Dijajaki Dijual",
-  "deck": "PSDN mengaku bebas utang bank dalam paparan publik 29 Desember 2026, sembari menjajaki penjualan pabrik karet Palembang dan menargetkan penjualan kopi 3.922 ton pada 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PSDN",
-   "Paparan Publik",
-   "Private Placement",
-   "Restrukturisasi Utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PSDN_E003_ccfd723b-5459-40f9-96e4-13e81819ce06-20261221134419.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
-  "category": "UMKM",
-  "title": "PNM Perkuat [Perlindungan] Data Nasabah KPPS 8%",
-  "deck": "PNM menegaskan komitmen menjaga data pribadi lebih dari 2 juta nasabah program pembiayaan perempuan prasejahtera KPPS bersuku bunga 8 persen, seiring penguatan tata kelola perusahaan.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/pnm-perkuat-perlindungan-data-nasabah-kpps-8.jpg",
-  "imageV": "mxwwo41i",
-  "tags": [
-   "PNM",
-   "KPPS",
-   "UMKM",
-   "data pribadi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484830-jaga-kepercayaan-jutaan-nasabah-kpps-8-pnm-perkuat-sistem-perlindungan-data"
- },
- {
-  "slug": "dooh-jawab-bursa-usai-saham-anjlok-22-55-right-issue-jalan-terus",
-  "category": "Aksi Korporasi",
-  "title": "DOOH Jawab Bursa Usai Saham Anjlok 22,55%: [Right Issue] Jalan Terus",
-  "deck": "DOOH menjelaskan ke BEI bahwa anjloknya saham 22,55% sejak 8 Desember bukan dipicu info tersembunyi; rencana right issue dan konversi utang SII tetap berjalan.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOOH",
-   "right issue",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOOH_E023A_fbc93476-9c44-459b-ba38-d53dc19373a2-20261221131856.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lmsh-fasilitas-kredit-maybank-diperpanjang-hingga-21-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "LMSH: Fasilitas Kredit Maybank [Diperpanjang] hingga 21 Januari 2027",
-  "deck": "Lionmesh Prima (LMSH) memperpanjang fasilitas kredit LC/SKBDN Rp20 miliar dan rekening koran Rp2 miliar dari Maybank selama satu bulan, berlaku sampai 21 Januari 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LMSH",
-   "Lionmesh Prima",
-   "kredit perbankan",
-   "Maybank"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_LMSH_E019_b5a08299-3774-4dbf-9963-826ea96cc6e5-20261221115616.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hbat-jawab-permintaan-bursa-tidak-ada-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "HBAT Jawab Permintaan Bursa: [Tidak Ada] Info Material Baru",
-  "deck": "PT Minahasa Membangun Hebat Tbk (HBAT) menegaskan tak ada informasi material yang disembunyikan maupun rencana aksi korporasi, menjawab permintaan penjelasan BEI atas volatilitas transaksi sahamnya.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HBAT",
-   "UMA",
-   "Bursa Efek Indonesia",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_HBAT_E023A_09935293-9499-4250-af2f-59639176bc16-20261221115435.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nsss-samuel-sekuritas-jual-383-13-juta-saham-hak-suara-ke-40-21",
-  "category": "Aksi Korporasi",
-  "title": "NSSS: Samuel Sekuritas [Jual] 383,13 Juta Saham, Hak Suara ke 40,21%",
-  "deck": "Samuel Sekuritas Indonesia, pelapor berstatus direksi NSSS, menjual 383,13 juta saham pada 18 Desember 2026 seharga Rp675 per saham untuk pencairan repo, hak suara turun ke 40,21%.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NSSS",
-   "kepemilikan saham",
-   "repo saham",
-   "Samuel Sekuritas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-8282-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

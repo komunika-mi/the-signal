@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "petrokimia-gresik-siagakan-532-ribu-ton-pupuk-subsidi",
+  "category": "BUMN",
+  "title": "Petrokimia Gresik Siagakan [532 Ribu] Ton Pupuk Subsidi",
+  "deck": "Petrokimia Gresik menutup 2026 dengan produksi pupuk tertinggi dalam lima tahun dan menyiapkan 531.850 ton pupuk bersubsidi untuk musim tanam 2027.",
+  "image": "assets/img/petrokimia-gresik-siagakan-532-ribu-ton-pupuk-subsidi.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T17:16:22+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486407-tutup-2026-produksi-optimal-petrokimia-gresik-siagakan-532-ribu-ton-pupuk",
+  "tags": [
+   "pupuk bersubsidi",
+   "Petrokimia Gresik",
+   "NPK",
+   "2027"
+  ],
+  "body": [
+   "PT Petrokimia Gresik mencatatkan kinerja produksi tertinggi dalam lima tahun terakhir sepanjang 2026, sekaligus menyiagakan ratusan ribu ton pupuk bersubsidi untuk memasuki musim tanam 2027. Pencapaian ini penting bagi petani penerima pupuk bersubsidi karena menyangkut kepastian pasokan di masa pergantian tahun, periode yang biasanya rawan kelangkaan pupuk di lapangan.",
+   "Berdasarkan prognosis akhir tahun, total produksi pupuk dan nonpupuk perusahaan diperkirakan mencapai 8,64 juta ton, atau 110,72 persen dari target perusahaan dan naik 9,85 persen dibandingkan realisasi 2025. Tiga produk utama turut mencetak rekor lima tahun terakhir: amonia 1,10 juta ton, urea 1,15 juta ton, dan NPK 3,54 juta ton, yang disebut perusahaan sebagai capaian tertinggi sepanjang sejarahnya. Jumlah hari operasi pabrik amonia, urea, dan NPK juga disebut menjadi yang terbanyak dalam lima tahun terakhir, menandakan pabrik beroperasi lebih stabil tanpa banyak gangguan produksi.",
+   "Untuk menjaga pasokan ke petani, Petrokimia Gresik menyiagakan 531.850 ton pupuk bersubsidi memasuki 2027, jumlah yang disebut telah melampaui ketentuan stok aman. Rinciannya per 28 Desember 2026: urea 71.160 ton, NPK Phonska 378.977 ton, pupuk organik Petroganik 52.555 ton, ZA 5.454 ton, dan SP-36 23.704 ton. Total stok itu setara 236 persen dari angka stok aman yang ditetapkan sebesar 225.158 ton, yang berarti persediaan di gudang lebih dari dua kali lipat batas minimum yang wajib dijaga perusahaan setiap saat.",
+   "Direktur Utama Petrokimia Gresik, Daconi Khotob, menyatakan capaian tahun ini merupakan hasil kerja bersama tim pabrik, pemasaran, penjualan, dan keuangan, dengan NPK disebut sebagai tantangan terbesar karena kekhawatiran Pupuk Indonesia Group atas produk tersebut sepanjang tahun. Kesiapan stok ini juga sejalan dengan arahan Pupuk Indonesia agar seluruh anggota holding menjaga kesinambungan produksi dan pelayanan kepada petani tetap optimal selama periode pergantian tahun."
+  ],
+  "fotoAdegan": "Stacks of fertilizer sacks inside a large warehouse, forklift moving pallets, industrial plant silhouette visible through open loading bay doors.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/31/6b362a533e0bd-petrokimia-gresik_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret adalah penyangga stok pupuk bersubsidi naik jauh di atas standar minimum, dari ketentuan 225.158 ton menjadi 531.850 ton, atau 236 persen dari batas aman, sementara produksi NPK sepanjang 2026 mencetak rekor tertinggi sepanjang sejarah perusahaan di 3,54 juta ton. Pihak yang langsung terdampak adalah petani penerima pupuk bersubsidi, karena stok besar di gudang berarti risiko kehabisan pupuk saat awal musim tanam 2027 lebih kecil, dan juga pekerja pabrik yang mengejar rekor hari operasi produksi. Pola produksi yang naik lima tahun berturut-turut sekaligus stok penyangga digenjot jauh di atas batas minimum ini mengarah ke strategi mengamankan pasokan di muka, bukan sekadar mengejar target produksi tahunan. Yang akan memastikan apakah stok sebesar ini benar sampai ke petani dan bukan menumpuk di gudang adalah data realisasi penyaluran pupuk bersubsidi pada awal 2027, saat musim tanam dimulai.",
+  "imageV": "mybgej0p"
+ },
+ {
   "slug": "wege-akuisisi-10-saham-wegesp-rp6-3-m-kepemilikan-jadi-100",
   "category": "Aksi Korporasi",
   "title": "WEGE [Akuisisi] 10% Saham WEGESP Rp6,3 M, Kepemilikan Jadi 100%",
@@ -284,7 +311,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah adalah angka realisasi investasi pariwisata yang sudah mencapai Rp53,72 triliun dalam sembilan bulan 2026, setara 85 persen dari target setahun dan sudah melewati total investasi sepanjang 2024. Pelaku usaha pariwisata skala kecil dan menengah, yang jumlahnya lebih dari 95 persen dari seluruh usaha di sektor ini, menjadi pihak yang paling banyak menampung lapangan kerja baru itu. Dampaknya juga sampai ke desa wisata, di mana pendapatan desa naik hampir 30 persen dan tenaga kerja lokal bertambah lebih dari separuh dalam setahun terakhir. Polanya menunjukkan pemerintah mengandalkan event besar, dari festival daerah sampai konser internasional dan MotoGP, untuk menarik investor menambah hotel dan fasilitas di kawasan tertentu seperti enam Kawasan Ekonomi Khusus Pariwisata, ketimbang menyebar investasi merata ke semua destinasi. Yang akan menentukan apakah pola ini berlanjut adalah apakah realisasi investasi sepanjang 2026 benar-benar menembus target penuh saat laporan akhir tahun keluar, serta kalender event besar yang disiapkan pemerintah untuk 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "program-kredit-rumah-pertama-untuk-kelas-menengah-bunga-6-7-persen",
@@ -312,7 +339,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah munculnya skema kredit rumah baru khusus untuk pekerja dan profesional berpenghasilan menengah, dengan batas gaji maksimal Rp20 juta sebulan untuk lajang atau Rp25 juta untuk pasangan, bunga dipatok tetap di 6 persen untuk rumah tapak dan 7 persen untuk rumah susun selama 15 tahun pertama, cicilan bisa sampai 30 tahun, dan setoran awal alias uang muka minimal cuma 1 persen dari harga rumah. Yang kena dampak adalah kelompok yang selama ini terjepit, penghasilannya terlalu tinggi untuk masuk subsidi rumah rakyat FLPP tapi belum tentu cukup untuk kredit rumah komersial biasa, serta bank-bank milik negara anggota Himbara yang akan jadi penyalur utamanya. Ke mana arahnya masih terbuka dua kemungkinan, sebab program ini ditargetkan mulai 1 Januari 2027, hanya tiga hari setelah rapat ini digelar, sementara aturan pelaksanaan dan kesiapan bank penyalur disebut masih disiapkan. Skenario pertama, program berjalan sesuai jadwal dan target 50 ribu unit tahun pertama tercapai; skenario kedua, peluncurannya berjalan lebih pelan di awal triwulan, mengingat program sejenis seperti FLPP saja baru terealisasi 257.464 unit sepanjang 2026 dari skala yang jauh lebih besar. Yang akan memastikan skenario mana yang terjadi adalah terbitnya aturan resmi PRP sebelum awal Januari serta hasil evaluasi triwulan pertama program ini.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "core-dukung-moratorium-smelter-nikel-setengah-jadi",

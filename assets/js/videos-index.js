@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "4nnLPWTosaM",
+  "title": "BBM Subsidi Dipastikan Aman hingga Akhir Tahun, Bagaimana 2027?",
+  "category": "Energi",
+  "program": "Kabar Petang",
+  "summary": "Menteri ESDM Bahlil menyatakan pasokan BBM bersubsidi aman hingga akhir tahun, sesuai arahan Presiden Prabowo Subianto agar kebutuhan BBM dalam negeri tetap terjaga memasuki 2027.",
+  "takeaway": "Kepastian stok dan subsidi BBM berpengaruh langsung pada daya beli masyarakat dan beban anggaran energi negara."
+ },
+ {
   "id": "umCvbfSuQGw",
   "title": "Lahan Bekas Rob Disulap Jadi Sawah Produktif dengan Teknologi Biosalin",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "tvOneNews",
   "summary": "Presiden Prabowo Subianto memimpin rapat bersama Wakil Presiden dan sejumlah menteri di Hambalang, Bogor, untuk memastikan kesiapan pasokan energi nasional menjelang libur Natal dan tahun baru.",
   "takeaway": "Penting bagi pembaca ekonomi karena kelancaran pasokan energi saat Nataru berpengaruh langsung pada stabilitas harga dan aktivitas ekonomi masyarakat."
- },
- {
-  "id": "4keGoNYSa4I",
-  "title": "Wamendag Pastikan Harga Bahan Pokok Terkendali",
-  "category": "Makroekonomi",
-  "program": "Kabar Merah Putih",
-  "summary": "Wakil Menteri Perdagangan memastikan harga bahan pokok tetap terkendali menjelang Natal dan tahun baru sebagai bagian dari upaya pemerintah menjaga stabilitas pasokan.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena stabilitas harga bahan pokok menjadi indikator daya beli masyarakat dan tekanan inflasi menjelang akhir tahun."
  }
 ];

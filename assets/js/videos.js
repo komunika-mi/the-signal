@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "4nnLPWTosaM",
+  "title": "BBM Subsidi Dipastikan Aman hingga Akhir Tahun, Bagaimana 2027?",
+  "category": "Energi",
+  "program": "Kabar Petang",
+  "summary": "Menteri ESDM Bahlil menyatakan pasokan BBM bersubsidi aman hingga akhir tahun, sesuai arahan Presiden Prabowo Subianto agar kebutuhan BBM dalam negeri tetap terjaga memasuki 2027.",
+  "takeaway": "Kepastian stok dan subsidi BBM berpengaruh langsung pada daya beli masyarakat dan beban anggaran energi negara.",
+  "terbit": "2026-12-31T10:38:55+00:00"
+ },
+ {
   "id": "umCvbfSuQGw",
   "title": "Lahan Bekas Rob Disulap Jadi Sawah Produktif dengan Teknologi Biosalin",
   "category": "Industri",

@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "petrokimia-gresik-siagakan-532-ribu-ton-pupuk-subsidi",
+  "category": "BUMN",
+  "title": "Petrokimia Gresik Siagakan [532 Ribu] Ton Pupuk Subsidi",
+  "deck": "Petrokimia Gresik menutup 2026 dengan produksi pupuk tertinggi dalam lima tahun dan menyiapkan 531.850 ton pupuk bersubsidi untuk musim tanam 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/petrokimia-gresik-siagakan-532-ribu-ton-pupuk-subsidi.jpg",
+  "imageV": "mybgej0p",
+  "tags": [
+   "pupuk bersubsidi",
+   "Petrokimia Gresik",
+   "NPK",
+   "2027"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486407-tutup-2026-produksi-optimal-petrokimia-gresik-siagakan-532-ribu-ton-pupuk"
+ },
+ {
   "slug": "wege-akuisisi-10-saham-wegesp-rp6-3-m-kepemilikan-jadi-100",
   "category": "Aksi Korporasi",
   "title": "WEGE [Akuisisi] 10% Saham WEGESP Rp6,3 M, Kepemilikan Jadi 100%",
@@ -6483,22 +6500,6 @@ var ARTICLES = [
    "pelunasan obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BCAP_E019_21cb754d-8b90-4ccc-ae00-66c2f4c9b619-20261221184755.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-iiff-22-desember-pelunasan-rp245-06-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi IIFF 22 Desember: [Pelunasan] Rp245,06 Miliar",
-  "deck": "Obligasi IIFF02BCN1 senilai Rp245,06 miliar jatuh tempo 22 Desember 2026. IIF akan melunasinya lewat refinancing atau fasilitas kredit cadangan.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IIFF",
-   "obligasi jatuh tempo",
-   "IIF",
-   "pasar obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IIFF_B012_91f24ae5-d452-4f7a-a45c-15a266a3cd39-20261221183148.pdf",
   "sourceLabel": "IDX"
  }
 ];

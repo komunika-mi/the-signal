@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Tipis ke Rp2.412.000 di Akhir 2026",
+  "deck": "Harga emas batangan Antam turun tipis ke Rp2.412.000 per gram pada 31 Desember 2026, sementara harga buyback turun lebih dalam ke Rp2.113.000 per gram.",
+  "image": "assets/img/harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T08:31:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486315-di-penghujung-tahun-2026-harga-emas-antam-hari-ini-31-desember-menurun-jadi-rp2412000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada penghujung tahun 2026, Rabu 31 Desember, tercatat Rp2.412.000 per gram, turun tipis Rp2.000 dibandingkan hari sebelumnya yang berada di Rp2.414.000 per gram. Pergerakan ini relevan bagi masyarakat yang berencana membeli atau menjual emas batangan menjelang pergantian tahun, karena emas masih jadi salah satu pilihan simpanan di luar instrumen keuangan konvensional.",
+   "Harga buyback, yaitu harga yang dibayar Antam saat membeli kembali emas dari masyarakat, justru turun lebih dalam, dari Rp2.120.000 menjadi Rp2.113.000 per gram, atau turun Rp7.000. Akibatnya, selisih antara harga jual Antam dan harga buyback melebar tipis, dari sekitar Rp294.000 menjadi Rp299.000 per gram, yang berarti jarak antara harga beli dan harga jual kembali sedikit lebih lebar dibanding sehari sebelumnya.",
+   "Data yang dirilis melalui laman resmi Logam Mulia juga menegaskan bahwa harga emas Antam bisa berubah sewaktu-waktu mengikuti pergerakan harga di pasar, sehingga angka yang tercatat pagi hari belum tentu sama dengan sore atau keesokan harinya."
+  ],
+  "fotoAdegan": "Stacks of small gold bars arranged inside a glass display counter at a precious metals shop, warm indoor lighting, close focus on texture",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini hanya pergerakan harga dalam rentang kecil, dengan harga jual turun Rp2.000 dan harga buyback turun lebih dalam, Rp7.000, sehingga selisih keduanya melebar sedikit menjadi Rp299.000 per gram. Perubahan ini terasa langsung bagi masyarakat yang berencana jual beli emas batangan dalam waktu dekat, karena menentukan berapa rupiah yang mereka terima atau keluarkan per gram. Namun pergerakan satu hari seperti ini belum cukup untuk menyimpulkan apakah harga emas Antam sedang menuju tren turun atau sekadar fluktuasi wajar menjelang pergantian tahun. Yang masih dibutuhkan adalah data harga beberapa hari ke depan, terutama begitu memasuki awal Januari 2027, untuk melihat apakah penurunan tipis ini berlanjut atau justru berbalik naik.",
+  "imageV": "myawe31x"
+ },
+ {
   "slug": "laba-dpns-kuartal-i-2026-anjlok-67-jadi-rp782-9-juta",
   "category": "Aksi Korporasi",
   "title": "Laba DPNS Kuartal I-2026 [Anjlok] 67% Jadi Rp782,9 Juta",
@@ -383,7 +409,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target: pemerintah mematok investasi Rp100 triliun di KEK Gresik sampai 2029, dengan mengandalkan proyeksi Rp88,49 triliun dari 2027 sampai 2029 ditambah realisasi Rp7,72 triliun yang sudah masuk sepanjang Januari sampai September 2026. Yang kena dampak langsung adalah tiga investor asal Tiongkok, yaitu Xinyi Group, STL, dan GEABH Joint Technology, serta pekerja dan pelaku usaha di Gresik yang diharapkan ikut terserap dalam rantai pasoknya. Yang perlu dicermati, realisasi sembilan bulan pertama 2026 hanya Rp7,72 triliun, sementara proyeksi tahun 2027 saja melonjak ke Rp27,17 triliun, hampir tiga kali lipat dari laju tahun ini. Artinya target Rp100 triliun masih bertumpu pada asumsi percepatan tajam yang belum terbukti, dan yang akan menunjukkan apakah lompatan itu nyata adalah angka realisasi investasi KEK Gresik yang dilaporkan sepanjang 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "wika-divestasi-saham-spi-rp207-miliar-ke-hin-restrukturisasi",

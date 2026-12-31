@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Tipis ke Rp2.412.000 di Akhir 2026",
+  "deck": "Harga emas batangan Antam turun tipis ke Rp2.412.000 per gram pada 31 Desember 2026, sementara harga buyback turun lebih dalam ke Rp2.113.000 per gram.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026.jpg",
+  "imageV": "myawe31x",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486315-di-penghujung-tahun-2026-harga-emas-antam-hari-ini-31-desember-menurun-jadi-rp2412000-per-gram"
+ },
+ {
   "slug": "laba-dpns-kuartal-i-2026-anjlok-67-jadi-rp782-9-juta",
   "category": "Aksi Korporasi",
   "title": "Laba DPNS Kuartal I-2026 [Anjlok] 67% Jadi Rp782,9 Juta",
@@ -6482,21 +6499,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-terbitkan-tiga-aturan-perubahan-ekspor-sda-strategis",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "bi-dan-hong-kong-resmikan-transaksi-rupiah-renminbi-langsung",
-  "category": "Moneter",
-  "title": "BI dan Hong Kong Resmikan Transaksi [Rupiah]-Renminbi Langsung",
-  "deck": "Bank Indonesia dan otoritas moneter Hong Kong meresmikan kerangka transaksi memakai Rupiah dan Renminbi offshore, melibatkan 17 bank di Indonesia dan 19 bank di Hong Kong.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "Bank Indonesia",
-   "Hong Kong Monetary Authority",
-   "Transaksi Mata Uang Lokal",
-   "QRIS"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx",
-  "sourceLabel": "Bank Indonesia"
  }
 ];

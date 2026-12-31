@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "suspensi-ptmr-negosiasi-pengambilalihan-lanjut-progres-80",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi PTMR: [Negosiasi] Pengambilalihan Lanjut, Progres 80%",
+  "deck": "PTMR melaporkan negosiasi pengambilalihan oleh Deep Source Pte Ltd mencapai progres 80% sejak September 2026, usai RUPSLB persetujuan transaksi dibatalkan pada Juni 2026.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTMR",
+   "suspensi",
+   "akuisisi",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PTMR_E019_ec742481-aff7-49a9-9994-835b74820de6-20261231141106.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ikpm-tak-ada-fakta-material-di-balik-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "IKPM: [Tak Ada] Fakta Material di Balik Volatilitas Saham",
+  "deck": "IKPM menegaskan ke BEI tidak ada fakta material di balik lonjakan transaksi sahamnya, dan pemegang saham utama belum berencana mengubah kepemilikannya.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IKPM",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_IKPM_E023A_084f202e-b529-4f70-8c36-f7eb57f755a6-20261231140802.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "perubahan-pengurus-agrs-martin-resmi-direktur-komisaris-bertahan",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Pengurus AGRS: [Martin] Resmi Direktur, Komisaris Bertahan",
+  "deck": "RUPS AGRS 30 November 2026 mengangkat R. Martin T. N. Setjadiningrat sebagai direktur baru mulai 28 Desember, dan mempertahankan tiga komisaris independen hingga 2030.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AGRS",
+   "Bank IBK Indonesia",
+   "perubahan pengurus",
+   "komisaris independen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_AGRS_E036_4b486f61-b9b1-475a-87b9-aef45c791922-20261231140606.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-smcb-29-des-sib-sbb-rci-gabung-ke-vub-64-17",
+  "category": "Aksi Korporasi",
+  "title": "Merger SMCB 29 Des: SIB-SBB-RCI Gabung ke VUB [64,17%]",
+  "deck": "SMCB merampungkan merger SIB, SBB, dan RCI ke VUB senilai Rp199,8 miliar, efektif 29 Desember 2026. SBI kini pegang 64,17% saham VUB, namun kendali tetap di SIG.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMCB",
+   "merger",
+   "transaksi afiliasi",
+   "anak usaha beton"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SMCB_E025A_050cd756-b972-4a92-a353-8888d3f399b3-20261231135649.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cmpp-masih-kaji-opsi-pemulihan-ekuitas-suspensi-berlanjut",
+  "category": "Aksi Korporasi",
+  "title": "CMPP Masih Kaji Opsi Pemulihan Ekuitas, [Suspensi] Berlanjut",
+  "deck": "AirAsia Indonesia (CMPP) belum memutuskan opsi perbaikan ekuitas negatif penyebab suspensi sahamnya; implementasi ditarget 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CMPP",
+   "AirAsia Indonesia",
+   "suspensi saham",
+   "rights issue"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_CMPP_E019_1fc0150f-362a-4aa6-8544-aaf8d80ffdd7-20261231133854.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-awasi-rantai-pasok-6-komoditas-pokok-jelang-2027",
   "category": "Bisnis",
   "title": "KPPU [Awasi] Rantai Pasok 6 Komoditas Pokok Jelang 2027",
@@ -19,6 +99,70 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/kppu-cermati-potensi-perilaku-antipersaingan-dalam-rantai-pasok-bapokting-jelang-2027",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "wins-dirikan-entitas-anak-digitech-kepemilikan-99",
+  "category": "Aksi Korporasi",
+  "title": "WINS Dirikan [Entitas Anak] Digitech, Kepemilikan 99%",
+  "deck": "Wintermar Offshore Marine (WINS) mendirikan anak usaha PT Digitech Innovation Systems dengan kepemilikan 99%, fokus aplikasi maritim, disahkan 29 Desember 2026.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINS",
+   "Wintermar Offshore Marine",
+   "Entitas Anak",
+   "Transformasi Digital"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_2a5bc609-18f7-446b-a100-61c62811a817-20261231122810.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-laju-laba-bersih-q3-2026-naik-ke-rp7-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose LAJU: [Laba Bersih] Q3 2026 Naik ke Rp7,6 Miliar",
+  "deck": "Dalam Public Expose Tahunan 2026, LAJU melaporkan laba bersih kuartal ketiga melonjak ke Rp7,6 miliar dari Rp530 juta, sudah melampaui proyeksi laba setahun penuh.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LAJU",
+   "Public Expose",
+   "kinerja keuangan",
+   "logistik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_LAJU_E003_5d00257a-1427-4584-b181-8e458385bc0e-20261231121623.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-mtps-penjualan-aset-kantor-rampung-tender-pln-35",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi MTPS: [Penjualan] Aset Kantor Rampung, Tender PLN 35%",
+  "deck": "MTPS laporkan progres pemulihan suspensi: penjualan gedung kantor di Jatinegara rampung, tender PLN dan Pertamina baru 30-35 persen.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTPS",
+   "suspensi saham",
+   "rencana pemulihan",
+   "penjualan aset"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_MTPS_E019_0635b497-2d47-4127-8d43-7a519f88c56b-20261231121222.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-brrc-kas-tertekan-aksi-korporasi-masih-dikaji",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BRRC: Kas Tertekan, [Aksi Korporasi] Masih Dikaji",
+  "deck": "Public Expose Tahunan BRRC 29 Desember 2026: kas masih tertekan hingga akhir kuartal III 2026, aksi korporasi dengan Triple B sebagai lead counsel masih dikaji.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BRRC",
+   "Public Expose",
+   "Aksi Korporasi",
+   "Kas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_BRRC_E003_ceb60105-9535-4b8a-849c-fde2f3cc2ad4-20261231114253.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "realisasi-dana-obligasi-asdf-rp2-54-triliun-terserap-100",
@@ -2933,15 +3077,15 @@ var ARTICLES = [
  {
   "slug": "rupslb-womf-22-desember-paulus-presiden-direktur-johan-direktur",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB WOMF 22 Desember: Paulus [Presiden Direktur], Johan Direktur",
-  "deck": "RUPSLB WOMF 22 Desember 2026 menyetujui Ir. Paulus Cholot Janala naik dari Direktur menjadi Presiden Direktur, efektif setelah izin OJK, dan mengangkat Johan Halim sebagai direktur baru hingga 2029.",
+  "title": "Direktur WOMF Cincin Lisa Hadi [Mundur], Efektif 31 Maret 2027",
+  "deck": "Direktur WOMF Cincin Lisa Hadi mengundurkan diri pada 31 Desember 2026, efektif 31 Maret 2027, menyusul RUPSLB 22 Desember yang mempromosikan Paulus Cholot Janala jadi Presiden Direktur.",
   "date": "28 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "WOMF",
-   "RUPSLB",
-   "Direksi",
-   "Pergantian Direksi"
+   "direksi",
+   "pengunduran diri direktur",
+   "WOM Finance"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WOMF_E019_59e9bf6c-502d-40aa-8722-5944f3eca017-20261228174824.pdf",
   "sourceLabel": "IDX"
@@ -6354,150 +6498,6 @@ var ARTICLES = [
    "properti"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-90154418-60b2-43e8-82a2-8ff802770bf6-1/FinancialStatement-2026-III-HRME.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "arko-teken-pinjaman-rp50-miliar-dari-bank-permata-modal-kerja",
-  "category": "Aksi Korporasi",
-  "title": "ARKO Teken Pinjaman Rp50 Miliar dari Bank Permata [Modal Kerja]",
-  "deck": "Arkora Hydro menandatangani perjanjian pembiayaan senilai Rp50 miliar dengan Bank Permata untuk modal kerja, efektif 21 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "Arkora Hydro",
-   "pinjaman",
-   "Bank Permata"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ARKO_E019_b370efb9-18dd-4cdd-8ed6-848cedc0bcca-20261221171204.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "r-i-pertahankan-peringkat-utang-indonesia-di-bbb",
-  "category": "Makroekonomi",
-  "title": "R&I Pertahankan Peringkat Utang Indonesia di [BBB+]",
-  "deck": "Lembaga pemeringkat R&I asal Jepang mempertahankan peringkat utang Indonesia di BBB+, outlook stabil, di tengah proyeksi defisit transaksi berjalan yang melebar karena harga minyak dunia naik.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/jalan-tol-konstruksi.jpg",
-  "tags": [
-   "R&I",
-   "peringkat kredit",
-   "Bank Indonesia",
-   "BBB+"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "paparan-publik-cnma-28-desember-laba-bersih-9m26-turun-17-4",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik CNMA: [Free Float] Cuma 8%, Syarat 12,5%",
-  "deck": "Hasil Paparan Publik CNMA 28 Desember mengungkap porsi saham publik perseroan baru 8%, di bawah syarat minimum 12,5% yang berlaku Maret 2027, tanpa kejelasan langkah penyelesaian.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CNMA",
-   "Cinema XXI",
-   "Free Float",
-   "Paparan Publik"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CNMA_E003_4eec27c9-9f9e-4ba4-b8ed-37aa9372a2fa-20261221165139.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pico-akuisisi-aset-rp30-3-miliar-kapasitas-drum-plastik-bertambah",
-  "category": "Aksi Korporasi",
-  "title": "PICO Akuisisi Aset Rp30,3 Miliar: [Kapasitas] Drum Plastik Bertambah",
-  "deck": "PICO membeli mesin blow moulding, moulding, dan bangunan pabrik senilai total Rp30,3 miliar dari dua pemasok, salah satunya distributor afiliasi, untuk menambah kapasitas produksi drum plastik.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PICO",
-   "Pembelian Aset",
-   "Transaksi Afiliasi",
-   "Kapasitas Produksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PICO_E019_30085e5b-dc50-4aba-8430-b384a52dee40-20261221164615.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penurunan-modal-dmlp-rp40-miliar-best-terima-rp4-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Penurunan Modal DMLP Rp40 Miliar: BEST [Terima] Rp4 Miliar",
-  "deck": "DMLP memangkas modal disetor dari Rp857,76 miliar menjadi Rp817,76 miliar. BEST yang memegang 10% saham menerima pengembalian Rp4 miliar tanpa ada perubahan porsi kepemilikan.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEST",
-   "DMLP",
-   "penurunan modal",
-   "fakta material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BEST_E019_0656578b-d675-4556-9dd3-5cade70db5f8-20261221163112.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ship-jawab-permintaan-bursa-17-desember-tak-ada-fakta-material",
-  "category": "Aksi Korporasi",
-  "title": "SHIP Jawab Permintaan Bursa 17 Desember: [Tak Ada] Fakta Material",
-  "deck": "Manajemen SHIP menyatakan tidak ada fakta material atau rencana aksi korporasi yang memicu lonjakan volatilitas transaksi sahamnya, merespons permintaan penjelasan BEI tertanggal 17 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SHIP",
-   "volatilitas saham",
-   "keterbukaan informasi",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SHIP_E023A_f8af7f73-cfee-4046-8df9-8c3b8a79b0ed-20261221161425.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmhmetd-i-inet-target-ftth-mundur-ke-akhir-2031",
-  "category": "Aksi Korporasi",
-  "title": "PMHMETD I INET: Target FTTH [Mundur] ke Akhir 2031",
-  "deck": "INET menggeser target penyelesaian jaringan FTTH 2 juta homepass di Bali dan Lombok dari akhir 2027 menjadi akhir 2031, akibat kendala pengadaan perangkat.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INET",
-   "PMHMETD I",
-   "FTTH",
-   "realisasi dana"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_9791faa4-0d1c-43cc-8e43-4ab56e17dab3-20261221161126.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
-  "category": "Aksi Korporasi",
-  "title": "SRTG: Edwin Soeryadjaya [Tambah] 3,1 Juta Saham, Suara Jadi 36,23%",
-  "deck": "Komisaris SRTG Edwin Soeryadjaya membeli 3.100.800 saham lewat dua transaksi tidak langsung pada 17-18 Desember 2026, hak suaranya naik jadi 36,2262%.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SRTG",
-   "Saratoga Investama Sedaya",
-   "Edwin Soeryadjaya",
-   "laporan kepemilikan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-7569-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tapg-george-oetomo-tambah-150-000-saham-suara-jadi-0-2713",
-  "category": "Aksi Korporasi",
-  "title": "TAPG: George Oetomo [Tambah] 150.000 Saham, Suara Jadi 0,2713%",
-  "deck": "Direksi TAPG George Oetomo membeli 150.000 saham tidak langsung pada 16 Desember 2026 seharga Rp1.645 per saham, hak suara naik tipis ke 0,2713%.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAPG",
-   "Triputra Agro Persada",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-3090-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

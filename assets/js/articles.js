@@ -1,6 +1,169 @@
-// Rangkuman editorial The Signal dari tvOneNews.com/ekonomi. Bukan salinan artikel asli.
-// Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
+// Rangkuman editorial The Signal. Berita dari tvOneNews.com/ekonomi,
+// aksi korporasi dari keterbukaan informasi IDX. Bukan salinan sumber asli.
+// Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
+ {
+  "slug": "suspensi-ptmr-negosiasi-pengambilalihan-lanjut-progres-80",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi PTMR: [Negosiasi] Pengambilalihan Lanjut, Progres 80%",
+  "deck": "PTMR melaporkan negosiasi pengambilalihan oleh Deep Source Pte Ltd mencapai progres 80% sejak September 2026, usai RUPSLB persetujuan transaksi dibatalkan pada Juni 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T14:11:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PTMR_E019_ec742481-aff7-49a9-9994-835b74820de6-20261231141106.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTMR",
+  "tags": [
+   "PTMR",
+   "suspensi",
+   "akuisisi",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Master Print Tbk (PTMR) menyampaikan laporan perkembangan realisasi rencana pemulihan kondisi penyebab suspensi efeknya per 31 Desember 2026, sebagai tanggapan atas surat pengingat Bursa Efek Indonesia tertanggal 23 Desember 2026. Perseroan menyebut negosiasi antara pihak penjual, yaitu PT Mitra Pack Tbk dan Ardi Kusuma yang juga menjabat Direktur Utama PTMR, dengan calon pengendali baru Deep Source Pte Ltd mengenai tindak lanjut rencana pengambilalihan masih berlangsung. Progres negosiasi tercatat 80 persen untuk periode 14 September 2026 hingga tanggal laporan, naik dari 75 persen pada 18 Juni 2026.",
+   "Rencana pengambilalihan ini bermula dari penandatanganan Perjanjian Jual Beli Saham Bersyarat (CSPA) pada 11 November 2025, yang kemudian diubah melalui empat addendum berturut-turut pada 22 Januari, 26 Februari, 27 Maret, dan 6 Mei 2026. Perseroan sempat mengumumkan RUPSLB untuk menyetujui rencana transaksi pada 11 Mei 2026 dan memanggil rapat tersebut pada 26 Mei 2026. Namun, melalui surat tanggal 8 dan 15 Juni 2026, OJK menyatakan RUPSLB belum dapat dilaksanakan, sehingga Perseroan mengumumkan pembatalan rapat tersebut pada 17 Juni 2026.",
+   "Sejak pembatalan RUPSLB itu, para penjual dan calon pembeli kembali bernegosiasi mengenai kelanjutan rencana transaksi, yang juga mencakup kewajiban PT Mitra Pack Tbk dan Perseroan terkait transaksi material serta perubahan kegiatan usaha sesuai POJK 17/2020. Perseroan menyatakan belum ada jadwal RUPSLB baru dan akan menyampaikan informasi lebih lanjut jika terdapat perkembangan material sesuai ketentuan yang berlaku."
+  ],
+  "fotoAdegan": "Rows of industrial packaging and labelling machines in a warehouse, workers inspecting shrink-wrap equipment under fluorescent light",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham karena proses pengambilalihan yang semestinya menjadi jalan keluar dari suspensi justru berlarut-larut lebih dari setahun sejak perjanjian pertama diteken, RUPSLB sempat batal karena belum disetujui OJK, dan hingga kini belum ada jadwal RUPSLB baru meski negosiasi disebut sudah mencapai progres 80 persen. Yang tersentuh adalah status pengendali Perseroan, karena pengambilalihan ini akan memindahkan kendali dan hak suara mayoritas dari Ardi Kusuma dan PT Mitra Pack Tbk ke Deep Source Pte Ltd, sekaligus likuiditas investor publik yang sahamnya tetap tidak bisa diperdagangkan selama suspensi berlangsung. Yang perlu dipantau berikutnya adalah apakah negosiasi antara penjual dan calon pembeli ini akhirnya menghasilkan kesepakatan baru yang memungkinkan RUPSLB dijadwalkan ulang, sebelum bursa kembali mengirim surat peringatan seperti yang terjadi pada 23 Desember 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
+ {
+  "slug": "ikpm-tak-ada-fakta-material-di-balik-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "IKPM: [Tak Ada] Fakta Material di Balik Volatilitas Saham",
+  "deck": "IKPM menegaskan ke BEI tidak ada fakta material di balik lonjakan transaksi sahamnya, dan pemegang saham utama belum berencana mengubah kepemilikannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T14:08:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_IKPM_E023A_084f202e-b529-4f70-8c36-f7eb57f755a6-20261231140802.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IKPM",
+  "tags": [
+   "IKPM",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Ikapharmindo Putramas Tbk (IKPM) menjawab surat permintaan penjelasan dari Bursa Efek Indonesia Nomor S-16319/BEI.PP3/12-2026 tertanggal 30 Desember 2026 soal volatilitas transaksi efek perseroan. Jawaban disampaikan lewat surat Nomor 59/DIR/XII/26 tertanggal 31 Desember 2026 yang ditandatangani Ayi Saepudin selaku Direktur dan Corporate Secretary IKPM.",
+   "Dalam suratnya, IKPM menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 maupun ketentuan III.2.1 Peraturan Nomor I-E BEI. Perseroan juga menyebut belum ada rencana aksi korporasi dalam waktu dekat yang bisa memengaruhi status pencatatan sahamnya di bursa, setidaknya untuk tiga bulan ke depan, serta tidak mengetahui adanya aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 4 Tahun 2024.",
+   "Bursa juga meminta IKPM mengonfirmasi rencana pemegang saham utama terkait kepemilikan sahamnya. Setelah Corporate Secretary menanyakan langsung, pemegang saham utama menjawab tidak memiliki rencana apa pun atas kepemilikan sahamnya di perseroan saat ini."
+  ],
+  "fotoAdegan": "Technicians in white coats inspecting pharmaceutical production line equipment inside a clean factory, soft overhead lighting",
+  "takeaway": "Penjelasan ini netral bagi pemegang saham karena isinya hanya menegaskan ketiadaan fakta baru, bukan kabar yang mengubah kondisi keuangan atau operasional perseroan. Yang disinggung di sini soal kepemilikan saham, sebab BEI secara khusus menanyakan rencana pemegang saham utama, dan pasar memperhatikan hal ini karena perubahan kepemilikan pemegang saham utama bisa mengubah peta kendali perusahaan dan jumlah saham yang beredar bebas di pasar. Pemegang saham utama IKPM menjawab tidak ada rencana apa pun atas sahamnya, sehingga belum ada indikasi perubahan kendali dalam waktu dekat. Yang perlu dipantau selanjutnya adalah apakah volatilitas harga saham IKPM mereda atau berlanjut, karena BEI bisa kembali meminta penjelasan jika pola transaksi tidak wajar itu terus terjadi, sementara perseroan sendiri belum menetapkan tanggal untuk tindakan korporasi apa pun dalam tiga bulan ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "perubahan-pengurus-agrs-martin-resmi-direktur-komisaris-bertahan",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Pengurus AGRS: [Martin] Resmi Direktur, Komisaris Bertahan",
+  "deck": "RUPS AGRS 30 November 2026 mengangkat R. Martin T. N. Setjadiningrat sebagai direktur baru mulai 28 Desember, dan mempertahankan tiga komisaris independen hingga 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T14:06:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_AGRS_E036_4b486f61-b9b1-475a-87b9-aef45c791922-20261231140606.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AGRS",
+  "tags": [
+   "AGRS",
+   "Bank IBK Indonesia",
+   "perubahan pengurus",
+   "komisaris independen"
+  ],
+  "body": [
+   "PT Bank IBK Indonesia Tbk (AGRS) melaporkan hasil Rapat Umum Pemegang Saham (RUPS) tanggal 30 November 2026 yang mengubah susunan direksi dan dewan komisaris. Di jajaran direksi, R. Martin Tandya Nugraha Setjadiningrat resmi diangkat sebagai Direktur baru, dengan masa jabatan efektif mulai 28 Desember 2026 hingga 30 Juni 2031. Tiga direktur lain tetap menjabat: Alexander Frans Rori diangkat kembali untuk periode ketiganya hingga 30 Juni 2030, Andreas Mikhael Sumual melanjutkan jabatannya sejak 15 September 2025 hingga 30 Juni 2030, dan Lee Seongyoon menjabat sejak 3 Juni 2026 hingga 30 Juni 2031.",
+   "Di dewan komisaris, Taufik Hakim diangkat kembali sebagai Komisaris Utama untuk periode keduanya hingga 30 Juni 2030. Dua komisaris lain, Damal Bayu Utama dan Joni Swastanto, juga diangkat kembali dengan masa jabatan yang sama hingga 30 Juni 2030, dan ketiganya berstatus komisaris independen. Ko Dae Jin tetap menjabat sebagai komisaris berstatus non-independen, melanjutkan masa jabatan yang sudah berjalan sejak 3 September 2024 hingga berakhir 30 Juni 2027. Dokumen ini ditandatangani secara elektronik oleh Dian Azizah atas nama manajemen Bank IBK Indonesia.",
+   "Perubahan direksi ini melanjutkan pengumuman sebelumnya yang sudah menyebutkan masuknya direktur baru di jajaran Bank IBK Indonesia. Laporan terbaru ini menambahkan rincian resmi berupa tanggal efektif jabatan serta status pengangkatan tiap direktur dan komisaris, termasuk konfirmasi bahwa tiga dari empat komisaris berstatus independen."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's business district, employees walking in during morning rush hour",
+  "takeaway": "Laporan ini netral bagi AGRS karena hanya menuntaskan proses administratif pasca RUPS, tanpa menyentuh modal, utang, atau kinerja keuangan bank. Yang berubah hanya komposisi pengawas: tiga komisaris, Taufik Hakim, Damal Bayu Utama, dan Joni Swastanto, diangkat kembali untuk periode hingga 30 Juni 2030 dengan status independen, sementara Ko Dae Jin tetap menjabat komisaris non-independen hingga 30 Juni 2027. Komposisi independen versus non-independen ini penting karena menentukan seberapa leluasa pengawas mengawasi kinerja direksi, apalagi bagi bank yang diatur ketat oleh OJK. Dokumen ini juga melengkapi pengumuman direksi baru yang sudah diberitakan sebelumnya dengan tanggal efektif pastinya, yakni R. Martin Tandya Nugraha Setjadiningrat mulai menjabat direktur sejak 28 Desember 2026. Yang perlu dipantau berikutnya adalah berakhirnya masa jabatan Ko Dae Jin pada 30 Juni 2027, saat AGRS harus kembali memutuskan susunan komisarisnya lewat RUPS.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "RUPS menetapkan perubahan susunan direksi dan komisaris"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Awal masa jabatan direktur baru R. Martin Tandya Nugraha Setjadiningrat"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Berakhirnya masa jabatan komisaris Ko Dae Jin"
+   }
+  ]
+ },
+ {
+  "slug": "merger-smcb-29-des-sib-sbb-rci-gabung-ke-vub-64-17",
+  "category": "Aksi Korporasi",
+  "title": "Merger SMCB 29 Des: SIB-SBB-RCI Gabung ke VUB [64,17%]",
+  "deck": "SMCB merampungkan merger SIB, SBB, dan RCI ke VUB senilai Rp199,8 miliar, efektif 29 Desember 2026. SBI kini pegang 64,17% saham VUB, namun kendali tetap di SIG.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T13:56:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SMCB_E025A_050cd756-b972-4a92-a353-8888d3f399b3-20261231135649.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMCB",
+  "tags": [
+   "SMCB",
+   "merger",
+   "transaksi afiliasi",
+   "anak usaha beton"
+  ],
+  "body": [
+   "PT Solusi Bangun Indonesia Tbk (SMCB) menggabungkan tiga anak usaha beton, yaitu PT Semen Indonesia Beton (SIB), PT Solusi Bangun Beton (SBB), dan PT Readymix Concrete Indonesia (RCI), ke dalam PT Varia Usaha Beton (VUB) sebagai perusahaan penerima penggabungan. Nilai transaksi penggabungan SBB dan RCI ke VUB tercatat Rp199.815.446.836, atau sekitar Rp199,8 miliar, setara 1,52 persen dari total ekuitas SBI per 30 Juni 2026 yang sebesar Rp13,17 triliun. Karena di bawah ambang batas 20 persen yang ditetapkan OJK, transaksi ini tergolong tidak material meski tetap wajib diumumkan sebagai transaksi afiliasi. Penggabungan resmi berlaku atau efektif pada 29 Desember 2026, setelah Menteri Hukum menerbitkan persetujuan perubahan anggaran dasar VUB, menyusul Akta Penggabungan No. 64 tanggal 23 Desember 2026.",
+   "Sebelum penggabungan, VUB dikendalikan secara tidak langsung oleh PT Semen Indonesia (Persero) Tbk (SIG), induk usaha SBI, melalui SIB (50,90 persen) dan PT Semen Indonesia Logistik atau SILOG (49,10 persen). Setelah penggabungan, SBI justru tercatat sebagai pemegang saham mayoritas VUB dengan porsi 64,1710 persen. Namun pengendalian operasional VUB tetap berada di tangan SIG, berdasarkan Perjanjian Pemegang Saham antara SIG, SBI, SILOG, Koperasi Konsumen Warga Semen Gresik (KWSG), dan PT Kokar Mitra Usaha (KMU) tertanggal 21 Agustus 2026 yang sudah diubah lewat dua amendemen pada 29 September dan 9 Desember 2026. Perusahaan menyebut transaksi ini sebagai bagian dari program penyederhanaan struktur usaha dan transformasi Grup SIG, sejalan dengan arahan PT Danantara Asset Management selaku induk holding operasional BUMN untuk mengonsolidasikan sektor usaha beton yang dinilai masih terfragmentasi.",
+   "KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai Danar Wihandoyo, menyimpulkan nilai transaksi SBB (Rp141,1 miliar) dan RCI (Rp58,71 miliar) persis sama dengan nilai pasar hasil penilaian, sehingga selisihnya nol persen dan transaksi dinyatakan wajar. Akibat SBB dan RCI keluar dari konsolidasi SBI, kas dan bank perusahaan turun Rp30,09 miliar menjadi Rp147,17 miliar, aset tetap turun Rp333,55 miliar menjadi Rp14,93 triliun, dan utang usaha pihak ketiga turun Rp252,72 miliar. Sebagai gantinya, SBI mencatat investasi baru pada entitas asosiasi senilai Rp23,31 miliar dari saham VUB yang diterima sebagai konversi kepemilikan lama di SBB dan RCI. SBI dan VUB juga sudah meneken Perjanjian Kerja Sama Maklon tertanggal 14 Desember 2026 untuk pengolahan dan pengiriman produk agregat dan beton dari VUB ke SBI."
+  ],
+  "fotoAdegan": "Ready-mix concrete trucks parked in a row at an industrial batching plant yard under an overcast sky",
+  "takeaway": "Transaksi ini terbilang netral bagi pemegang saham SMCB: nilainya cuma 1,52 persen dari total ekuitas perusahaan, dan penilai independen menyatakan harganya pas dengan nilai pasar tanpa selisih, jadi tidak ada indikasi SBI dirugikan atau diuntungkan secara harga oleh pihak terafiliasi. Yang tersentuh adalah pos aset tetap dan kas di neraca SBI, karena begitu SBB dan RCI tidak lagi dikonsolidasikan, aset dan utang keduanya hilang dari buku SBI, digantikan pos investasi pada entitas asosiasi, yaitu kepemilikan saham di perusahaan lain yang tidak dikendalikan penuh tapi porsinya cukup besar untuk tetap dicatat nilainya. Yang menarik, meski SBI jadi pemegang saham mayoritas VUB dengan porsi 64,17 persen, kendali atas jalannya perusahaan gabungan itu tetap dipegang SIG lewat perjanjian pemegang saham, jadi besarnya kepemilikan tidak serta merta berarti SBI yang mengatur. Yang perlu dipantau berikutnya adalah realisasi kerja sama maklon antara SBI dan VUB yang diteken 14 Desember 2026, serta apakah proyeksi tambahan pendapatan dividen dari VUB benar-benar muncul di laporan keuangan SBI pada periode mendatang.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Akta Penggabungan SIB, SBB, RCI ke VUB ditandatangani"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Penggabungan resmi berlaku (Tanggal Efektif)"
+   }
+  ]
+ },
+ {
+  "slug": "cmpp-masih-kaji-opsi-pemulihan-ekuitas-suspensi-berlanjut",
+  "category": "Aksi Korporasi",
+  "title": "CMPP Masih Kaji Opsi Pemulihan Ekuitas, [Suspensi] Berlanjut",
+  "deck": "AirAsia Indonesia (CMPP) belum memutuskan opsi perbaikan ekuitas negatif penyebab suspensi sahamnya; implementasi ditarget 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T13:38:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_CMPP_E019_1fc0150f-362a-4aa6-8544-aaf8d80ffdd7-20261231133854.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CMPP",
+  "tags": [
+   "CMPP",
+   "AirAsia Indonesia",
+   "suspensi saham",
+   "rights issue"
+  ],
+  "body": [
+   "PT AirAsia Indonesia Tbk (CMPP) menyampaikan perkembangan rencana pemulihan kondisi ekuitas negatif yang menjadi dasar suspensi perdagangan sahamnya oleh Bursa Efek Indonesia (BEI). Dalam surat bertanggal 31 Desember 2026 yang ditandatangani Liza Nur Azizah, Head of Legal & Corporate Secretary, perusahaan menyatakan masih mengevaluasi langkah perbaikan struktur permodalan bersama pemegang saham mayoritas dan penasihat eksternal, dan belum mengambil keputusan final mengenai opsi mana yang akan dijalankan.",
+   "Tiga alternatif yang sedang dikaji adalah: pertama, mengubah utang dagang dan/atau liabilitas sewa kepada entitas pengendali dan pemegang saham menjadi instrumen berkarakter perpetual atau semi ekuitas; kedua, menambah modal lewat rights issue dengan memberi hak memesan efek terlebih dahulu (PMHMETD) kepada pemegang saham yang ada; dan ketiga, menambah modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Perseroan menyebut pemilihan opsi akan mempertimbangkan kondisi keuangan, kebutuhan pendanaan, kelayakan pelaksanaan, kondisi pasar, serta aturan yang berlaku.",
+   "Saham CMPP disuspensi BEI sejak 30 Juni 2026 berdasarkan Peraturan BEI Nomor I-X tentang penempatan efek bersifat ekuitas di Papan Pemantauan Khusus, menyusul posisi ekuitas negatif perseroan. Perusahaan sebelumnya sudah menyampaikan rencana pemulihan lewat surat tertanggal 30 September 2026, dan surat terbaru ini menegaskan kajian masih berlangsung sambil menargetkan salah satu aksi korporasi di atas dapat terlaksana pada tahun 2027."
+  ],
+  "fotoAdegan": "A commercial airplane taxiing on an airport apron at dusk, ground crew signaling nearby, runway lights glowing",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham, sebab enam bulan setelah suspensi, AirAsia Indonesia masih belum punya keputusan final soal cara menambal ekuitas negatifnya, dan dua dari tiga opsi yang disebut yaitu rights issue atau penambahan modal tanpa hak memesan efek berpotensi menambah jumlah saham beredar perusahaan. Yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang sudah negatif sehingga BEI menahan perdagangan sahamnya; penambahan jumlah saham lewat rights issue bisa membuat laba per saham makin kecil kalau laba perusahaan tidak tumbuh secepat jumlah saham barunya, sementara opsi mengubah utang jadi instrumen perpetual akan mengubah struktur kewajiban perusahaan ke pemegang saham pengendalinya. Yang perlu dipantau berikutnya adalah keputusan final soal opsi mana yang dipilih serta apakah aksi korporasi itu benar terlaksana sepanjang 2027 seperti ditargetkan, karena sampai saat itu saham CMPP kemungkinan tetap tidak bisa diperdagangkan di bursa.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perkembangan mengenai Rencana Pemulihan Kondisi Penyebab Suspensi"
+ },
  {
   "slug": "kppu-awasi-rantai-pasok-6-komoditas-pokok-jelang-2027",
   "category": "Bisnis",
@@ -27,6 +190,135 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan daftar incar: KPPU menyebut enam komoditas secara eksplisit, yaitu minyak goreng MinyaKita, beras, gula, telur, daging, dan LPG 3 kilogram, serta lima pola perilaku yang dicurigai, dari kesepakatan harga antarpedagang sampai pemaksaan membeli produk lain untuk mendapatkan barang yang dicari. Yang berpotensi kena dampak adalah distributor, agen, dan pedagang di rantai pasok keenam barang itu, terutama yang menerapkan syarat kuota atau jumlah pembelian minimum kepada pedagang kecil. Siaran ini sendiri tidak menyebut satu pun temuan konkret atau pihak yang sedang diperiksa, jadi sifatnya masih peringatan dini jelang pergantian tahun, bukan tindakan penegakan. Yang akan menentukan apakah ini berlanjut jadi pemeriksaan sungguhan adalah apakah KPPU mengumumkan penyelidikan atau perkara baru pada komoditas-komoditas itu pada triwulan I 2027, saat proyeksi kecukupan stok pangan nasional yang disebut KPPU sendiri juga akan teruji di lapangan."
+ },
+ {
+  "slug": "wins-dirikan-entitas-anak-digitech-kepemilikan-99",
+  "category": "Aksi Korporasi",
+  "title": "WINS Dirikan [Entitas Anak] Digitech, Kepemilikan 99%",
+  "deck": "Wintermar Offshore Marine (WINS) mendirikan anak usaha PT Digitech Innovation Systems dengan kepemilikan 99%, fokus aplikasi maritim, disahkan 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T12:28:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_2a5bc609-18f7-446b-a100-61c62811a817-20261231122810.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WINS",
+  "tags": [
+   "WINS",
+   "Wintermar Offshore Marine",
+   "Entitas Anak",
+   "Transformasi Digital"
+  ],
+  "body": [
+   "Wintermar Offshore Marine Tbk (WINS) mendirikan entitas anak baru bernama PT Digitech Innovation Systems, dengan kepemilikan saham langsung sebesar 99%. Pendirian ini telah disahkan oleh Menteri Hukum Republik Indonesia pada 29 Desember 2026, berdasarkan Surat Keputusan Nomor AHU-0102960.AH.01.01.TAHUN 2026.",
+   "Anak usaha ini bergerak di bidang teknologi informasi, khususnya pengembangan aplikasi untuk industri maritim. Selain mengembangkan aplikasinya sendiri, perusahaan ini juga berpeluang menanamkan modal di perusahaan teknologi informasi lain yang bergerak di sektor aplikasi maritim yang sama.",
+   "Manajemen WINS menyatakan pendirian anak usaha ini mendukung transformasi digital perseroan, dengan harapan meningkatkan efisiensi operasional dan membuka sumber pendapatan baru dari layanan teknologi digital bagi industri maritim. Perseroan menegaskan tidak ada dampak negatif material terhadap aspek hukum, kondisi keuangan, atau kelangsungan usaha akibat aksi ini. Dokumen yang dipublikasikan tidak menyebutkan nilai modal yang disetorkan ke anak usaha baru tersebut."
+  ],
+  "fotoAdegan": "Offshore support vessel moored at a busy Indonesian port, deck crew checking mooring lines under overcast morning sky",
+  "takeaway": "Laporan ini netral karena WINS memang melebarkan sayap ke lini bisnis baru, tetapi dokumen tidak menyebutkan nilai modal yang disetor atau proyeksi pendapatan, sehingga besarannya belum bisa dibaca sebagai sinyal kuat ke arah manapun. Pos yang berpotensi tersentuh ke depan adalah arus kas, yaitu uang yang keluar masuk kas perusahaan, dan ekuitas WINS di neraca, sebab kepemilikan 99% berarti hampir seluruh kinerja anak usaha ini akan digabungkan ke laporan keuangan induk begitu mulai beroperasi. Pelaku pasar biasanya mencermati pos ini karena anak usaha baru bisa menambah beban biaya di awal sebelum menghasilkan pendapatan. Yang perlu dipantau berikutnya adalah laporan keuangan WINS pada periode mendatang, untuk melihat apakah anak usaha ini sudah mulai menyumbang pendapatan dari layanan aplikasi maritim atau justru masih berupa beban investasi awal, karena dokumen ini belum mengungkapkan nilai investasi maupun target waktu operasionalnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian PT Digitech Innovation Systems"
+ },
+ {
+  "slug": "public-expose-laju-laba-bersih-q3-2026-naik-ke-rp7-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose LAJU: [Laba Bersih] Q3 2026 Naik ke Rp7,6 Miliar",
+  "deck": "Dalam Public Expose Tahunan 2026, LAJU melaporkan laba bersih kuartal ketiga melonjak ke Rp7,6 miliar dari Rp530 juta, sudah melampaui proyeksi laba setahun penuh.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T12:16:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_LAJU_E003_5d00257a-1427-4584-b181-8e458385bc0e-20261231121623.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LAJU",
+  "tags": [
+   "LAJU",
+   "Public Expose",
+   "kinerja keuangan",
+   "logistik"
+  ],
+  "body": [
+   "PT Jasa Berdikari Logistics Tbk (LAJU) menggelar Public Expose Tahunan 2026 pada Rabu, 30 Desember 2026, pukul 11.00 WIB melalui video conference Zoom, dihadiri 12 peserta publik di luar jajaran manajemen dan karyawan perusahaan. Dalam paparan itu, manajemen yang terdiri dari Direktur Utama James Budiarto Tjandrakesuma dan Chief Financial Officer Deasy, dengan Corporate Secretary Lucky F.V Walo sebagai moderator, membuka data kinerja keuangan perusahaan hingga kuartal ketiga 2026.",
+   "Perseroan membukukan pendapatan Rp154,6 miliar hingga September 2026. Beban pokok pendapatan tercatat Rp121,1 miliar, turun 9,66 persen dari Rp134 miliar pada periode yang sama tahun 2025. Laba usaha naik 180,6 persen dari Rp6 miliar menjadi Rp16,8 miliar, yang menurut manajemen didorong oleh pergeseran operasional ke wilayah dengan peluang bisnis dan margin yang lebih baik. Hasil akhirnya, laba bersih melonjak dari Rp530 juta pada kuartal ketiga 2025 menjadi Rp7,6 miliar pada kuartal ketiga 2026, dengan laba per saham naik dari Rp0,15 menjadi Rp3,56. Manajemen menyebut capaian sembilan bulan ini sudah melampaui proyeksi laba bersih setahun penuh 2026 sebesar Rp5,6 miliar yang tercantum dalam laporan tahunan 2025.",
+   "Di luar angka keuangan, manajemen juga memaparkan strategi keberlanjutan berbasis tiga pilar Profit, Planet, dan People, termasuk komitmen memperluas penggunaan kendaraan niaga listrik sebagai bagian dari program green logistics untuk menekan emisi karbon dan biaya operasional. Sesi tanya jawab dibuka untuk peserta melalui kolom komentar Zoom, namun tidak ada pertanyaan yang diajukan dalam sesi tersebut sebelum acara ditutup dengan ucapan terima kasih dari direksi."
+  ],
+  "fotoAdegan": "Workers loading cargo pallets onto an electric delivery truck at a logistics warehouse yard, daytime",
+  "takeaway": "Laporan ini condong positif bagi LAJU karena laba bersih kuartal ketiga 2026 melonjak lebih dari 14 kali lipat dibanding periode yang sama tahun lalu, dan perusahaan mengklaim sudah melampaui target laba setahun penuh yang dipasang dalam laporan tahunan 2025. Pos yang tersentuh adalah laba bersih dan laba per saham, yaitu bagian keuntungan yang secara teoritis menjadi hak tiap lembar saham beredar, dua angka yang biasa dipakai pelaku pasar untuk menilai apakah bisnis perusahaan makin efisien menghasilkan untung. Kenaikan ini lebih banyak didorong oleh penurunan beban pokok dan pergeseran ke wilayah bermargin lebih baik ketimbang lonjakan pendapatan, sehingga sifatnya efisiensi biaya, bukan ekspansi besar-besaran. Yang perlu dipantau berikutnya adalah apakah tren efisiensi ini bertahan sampai laporan keuangan audit untuk tahun penuh 2026 terbit, karena capaian sembilan bulan belum tentu mencerminkan hasil akhir setahun penuh.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+ },
+ {
+  "slug": "suspensi-mtps-penjualan-aset-kantor-rampung-tender-pln-35",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi MTPS: [Penjualan] Aset Kantor Rampung, Tender PLN 35%",
+  "deck": "MTPS laporkan progres pemulihan suspensi: penjualan gedung kantor di Jatinegara rampung, tender PLN dan Pertamina baru 30-35 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T12:12:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_MTPS_E019_0635b497-2d47-4127-8d43-7a519f88c56b-20261231121222.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTPS",
+  "tags": [
+   "MTPS",
+   "suspensi saham",
+   "rencana pemulihan",
+   "penjualan aset"
+  ],
+  "body": [
+   "PT Meta Epsi Tbk (MTPS) menyampaikan laporan perkembangan realisasi rencana pemulihan kondisi penyebab suspensi sahamnya untuk periode Desember 2026, mengacu pada Peraturan BEI Nomor I-N tentang Delisting dan Relisting ketentuan III.5.2.3. Laporan yang ditandatangani Direktur Francis Indarto ini disampaikan pada 30 Desember 2026, menyusul surat pengingat BEI Nomor S-16095/BEI.PLP/12-2026 tanggal 23 Desember 2026 yang meminta perseroan melaporkan kemajuan rencana pemulihannya.",
+   "Dari empat agenda pemulihan yang dilaporkan, dua di antaranya sudah rampung 100 persen. Untuk memperoleh modal kerja operasional, Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) independen ketiga digelar 3 November 2026 dan menyetujui transaksi penjualan aset pada 27 November 2026, dan penjualan aset tersebut disebutkan sudah terealisasi. Transaksi ini berkaitan dengan agenda komunikasi pemangku kepentingan, yang menghasilkan keputusan untuk menjual aset berupa tanah beserta gedung kantor dan sarana pelengkapnya di Jalan D.I. Panjaitan Kaveling II, Rawa Bunga, Jatinegara, Jakarta Timur, yaitu lokasi kantor pusat MTPS sendiri.",
+   "Dua agenda pemulihan lain masih berjalan. Perseroan mencatat progres 35 persen untuk partisipasi dalam tender proyek strategis PT PLN (Persero), berupa pengumpulan informasi dan dokumen serta pemantauan platform e-procurement PLN, dan progres 30 persen untuk mencari peluang tender di PT Pertamina (Persero) lewat pengumpulan dokumen dan koordinasi dengan pihak terkait. Kedua agenda ini ditargetkan rampung pada kuartal IV 2026, namun perseroan masih berada pada tahap pengumpulan syarat tender."
+  ],
+  "fotoAdegan": "Moving truck parked beside a multistory Jakarta office building, workers carrying boxes, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi MTPS: ada kemajuan nyata berupa penjualan aset gedung kantor yang sudah rampung, tetapi dua agenda pemulihan paling krusial, yakni ikut tender proyek PLN dan Pertamina, baru di tahap pengumpulan dokumen dengan progres 35 persen dan 30 persen, sementara status suspensi sahamnya sendiri belum berubah. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar masuk ke kas perusahaan, dalam hal ini dari penjualan tanah dan gedung kantornya di Jatinegara, dana segar ini penting karena perseroan butuh modal kerja untuk kembali beroperasi normal setelah lama tersuspensi. Di sisi lain, melepas gedung kantor sendiri juga berarti aset tetap perusahaan berkurang, jadi dana yang didapat lebih tepat dilihat sebagai talangan jangka pendek, bukan pertambahan kekayaan. Yang perlu dipantau berikutnya adalah kelanjutan proses tender PLN dan Pertamina yang ditargetkan rampung pada kuartal IV 2026, serta laporan perkembangan pemulihan bulan berikutnya yang wajib disampaikan MTPS ke BEI menyusul surat pengingat tertanggal 23 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perkembangan Realisasi Rencana Pemulihan Kondisi atau Penyebab Suspensi PT Meta Epsi Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-03",
+    "acara": "RUPSLB independen ketiga membahas rencana penjualan aset"
+   },
+   {
+    "tanggal": "2026-11-27",
+    "acara": "RUPSLB menyetujui transaksi penjualan aset"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Surat BEI mengingatkan laporan perkembangan rencana pemulihan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "MTPS menyampaikan laporan perkembangan pemulihan ke BEI"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-brrc-kas-tertekan-aksi-korporasi-masih-dikaji",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BRRC: Kas Tertekan, [Aksi Korporasi] Masih Dikaji",
+  "deck": "Public Expose Tahunan BRRC 29 Desember 2026: kas masih tertekan hingga akhir kuartal III 2026, aksi korporasi dengan Triple B sebagai lead counsel masih dikaji.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T11:42:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_BRRC_E003_ceb60105-9535-4b8a-849c-fde2f3cc2ad4-20261231114253.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BRRC",
+  "tags": [
+   "BRRC",
+   "Public Expose",
+   "Aksi Korporasi",
+   "Kas"
+  ],
+  "body": [
+   "PT Raja Roti Cemerlang Tbk (BRRC) menggelar Public Expose Tahunan 2026 secara daring melalui Zoom pada Selasa, 29 Desember 2026, pukul 15.00 sampai 16.00 WIB. Acara dihadiri Direktur Utama Ari Sudarsono dan Direktur sekaligus Corporate Secretary Nurjihan Khairunisa, dengan seluruh materi, mulai dari profil perusahaan, produk dan layanan, kinerja keuangan, hingga prospek industri, dipaparkan oleh Nurjihan Khairunisa. Di luar jajaran manajemen dan karyawan, acara ini diikuti 15 peserta yang terdiri dari publik, anggota bursa, investor, dan media.",
+   "Dalam sesi tanya jawab, manajemen mengakui posisi kas dan bank Perseroan pada akhir kuartal III 2026 berada di bawah tekanan akibat kondisi makroekonomi yang mendongkrak beban operasional. Sebagai respons, Perseroan telah melepas sejumlah aset tetap sebagai langkah mendisiplinkan struktur beban operasional sekaligus mendukung pemulihan margin laba kotor ke kisaran 15 persen sampai 19 persen pada 2027, lewat efisiensi input, optimalisasi rantai pasok, dan pemanfaatan empat lokasi produksi yang dimiliki Perseroan. Untuk menghadapi kenaikan harga gandum dan pelemahan kurs rupiah terhadap dolar Amerika, Perseroan menempuh efisiensi internal, negosiasi ulang dengan pemasok utama, serta penyesuaian harga jual secara bertahap di segmen B2B maupun ritel.",
+   "Soal rencana aksi korporasi yang disebut telah menunjuk Triple B sebagai lead counsel atau penasihat hukum utama, manajemen menyatakan skemanya masih dalam tahap pengkajian internal dan belum ada keputusan final, termasuk soal peluang masuknya investor strategis baru yang disebut tetap terbuka namun akan dikaji lebih dulu sebelum dieksekusi. Terkait dividen untuk tahun buku 2026, Perseroan menyebut keputusannya akan bergantung pada arus kas aktual, kebutuhan modal kerja untuk produksi, serta persetujuan pemegang saham dalam RUPS Tahunan."
+  ],
+  "fotoAdegan": "Bakery workers moving trays of fresh bread loaves along a conveyor belt inside an industrial factory, warm lighting",
+  "takeaway": "Laporan ini condong negatif karena mengonfirmasi bahwa tekanan pada kas Perseroan belum mereda sampai akhir kuartal III 2026, melanjutkan sorotan arus kas yang sebelumnya sempat anjlok tajam. Pos yang tersentuh adalah arus kas, yaitu uang tunai dan simpanan bank yang dipakai membiayai operasional sehari-hari, serta margin laba kotor yang menunjukkan berapa bagian dari penjualan yang benar-benar tersisa sebagai untung sebelum dipotong biaya lain, dua hal yang selalu diperhatikan pasar karena menandakan daya tahan bisnis. Penjualan aset tetap yang disebut manajemen bisa mendatangkan dana segar jangka pendek, tapi targetnya baru mengembalikan margin ke 15-19 persen pada 2027, sehingga perbaikannya belum tercermin di angka saat ini. Yang perlu dipantau selanjutnya adalah kejelasan skema aksi korporasi yang sudah menggandeng Triple B sebagai penasihat hukum, serta keputusan dividen tahun buku 2026 yang baru akan diambil dalam RUPS Tahunan, karena dokumen ini belum mencantumkan tanggal pastinya.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Laporan Hasil Public Expose - Tahunan"
  },
  {
   "slug": "realisasi-dana-obligasi-asdf-rp2-54-triliun-terserap-100",
@@ -5898,8 +6190,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-womf-22-desember-paulus-presiden-direktur-johan-direktur",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB WOMF 22 Desember: Paulus [Presiden Direktur], Johan Direktur",
-  "deck": "RUPSLB WOMF 22 Desember 2026 menyetujui Ir. Paulus Cholot Janala naik dari Direktur menjadi Presiden Direktur, efektif setelah izin OJK, dan mengangkat Johan Halim sebagai direktur baru hingga 2029.",
+  "title": "Direktur WOMF Cincin Lisa Hadi [Mundur], Efektif 31 Maret 2027",
+  "deck": "Direktur WOMF Cincin Lisa Hadi mengundurkan diri pada 31 Desember 2026, efektif 31 Maret 2027, menyusul RUPSLB 22 Desember yang mempromosikan Paulus Cholot Janala jadi Presiden Direktur.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "28 Desember 2026",
   "isoDate": "2026-12-28T17:48:23",
@@ -5908,20 +6200,39 @@ var ARTICLES = [
   "emiten": "WOMF",
   "tags": [
    "WOMF",
-   "RUPSLB",
-   "Direksi",
-   "Pergantian Direksi"
+   "direksi",
+   "pengunduran diri direktur",
+   "WOM Finance"
   ],
   "body": [
-   "PT Wahana Ottomitra Multiartha Tbk (WOMF) mengumumkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar pada 22 Desember 2026. Pemegang saham menyetujui promosi Ir. Paulus Cholot Janala, yang sebelumnya menjabat Direktur, menjadi Presiden Direktur perusahaan. Jabatan itu berlaku efektif sejak penutupan rapat, tetapi baru benar-benar berjalan setelah Otoritas Jasa Keuangan (OJK) memberikan persetujuan. Selama izin OJK belum turun, Paulus tetap menjabat sebagai Direktur biasa, dan jika OJK akhirnya tidak menyetujui pengangkatannya sebagai Presiden Direktur, ia akan tetap menjabat Direktur hingga penutupan RUPS Tahunan perusahaan pada 2029.",
-   "Selain promosi Paulus, RUPSLB juga mengangkat Johan Halim, S.E. sebagai direktur baru, dengan masa jabatan terhitung sejak penutupan rapat hingga penutupan RUPS Tahunan 2029. Dengan perubahan ini, susunan Direksi WOM Finance menjadi: Ir. Paulus Cholot Janala sebagai Presiden Direktur, Cincin Lisa Hadi sebagai Direktur, Hendrik Progo sebagai Direktur, dan Johan Halim sebagai Direktur.",
-   "Dalam keterbukaan informasi itu, manajemen menyatakan perubahan susunan pengurus ini tidak memiliki dampak material terhadap kegiatan operasional maupun kelangsungan usaha perusahaan."
+   "PT Wahana Ottomitra Multiartha Tbk (WOMF) mengumumkan bahwa Direktur Cincin Lisa Hadi mengajukan surat pengunduran diri pada 31 Desember 2026. Pengunduran diri itu akan berlaku efektif mulai 31 Maret 2027, sesuai aturan Otoritas Jasa Keuangan (OJK) soal direksi dan komisaris emiten. Perusahaan menyatakan langkah ini tidak berdampak material terhadap kegiatan operasional maupun kelangsungan usahanya.",
+   "Pengunduran diri ini menyusul RUPSLB WOMF pada 22 Desember 2026, yang menyetujui promosi Ir. Paulus Cholot Janala dari Direktur menjadi Presiden Direktur. Jabatan baru Paulus itu baru benar-benar berlaku setelah mendapat persetujuan OJK, dan RUPSLB yang sama juga mengangkat Johan Halim sebagai direktur baru dengan masa jabatan hingga RUPS Tahunan 2029.",
+   "Dengan pengunduran diri Cincin Lisa Hadi, susunan Direksi WOM Finance akan berubah lagi setelah 31 Maret 2027. Sampai tanggal itu, Cincin Lisa Hadi masih tercatat sebagai Direktur, mendampingi Paulus Cholot Janala (menjabat Presiden Direktur begitu izin OJK terbit, sebelum itu tetap sebagai Direktur), Hendrik Progo, dan Johan Halim."
   ],
   "fotoAdegan": "Glass office tower facade in Jakarta's financial district, motorcycles parked on the street below, bright midday light",
-  "takeaway": "Perubahan ini netral bagi WOM Finance, karena yang terjadi adalah promosi pejabat lama yang sudah menjabat direktur, ditambah satu direktur baru, bukan masuknya orang luar atau pergantian mendadak yang biasanya memicu kekhawatiran soal arah strategi. Pergantian direksi semacam ini tidak langsung menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham, tetapi tetap penting diperhatikan investor karena kestabilan tim manajemen memengaruhi konsistensi strategi pembiayaan dan pengelolaan risiko kredit perusahaan ke depan. Yang perlu dipantau berikutnya adalah persetujuan fit and proper test dari OJK atas pengangkatan Paulus sebagai Presiden Direktur, karena status itu menentukan kapan jabatan barunya benar-benar efektif. Sebelum izin itu turun, ia masih tercatat sebagai Direktur biasa, bukan Presiden Direktur.",
+  "takeaway": "Pengunduran diri ini netral bagi WOM Finance, karena perusahaan memberi masa transisi tiga bulan sebelum efektif dan menyatakan tidak ada dampak material, berbeda dari pengunduran mendadak yang biasanya memicu kekhawatiran pasar. Perubahan direksi semacam ini tidak langsung menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham, tetapi tetap relevan bagi investor karena kestabilan tim manajemen memengaruhi konsistensi strategi pembiayaan dan pengelolaan risiko kredit WOM Finance ke depan. Yang perlu dipantau berikutnya ada dua hal, persetujuan OJK atas promosi Paulus Cholot Janala menjadi Presiden Direktur yang sejak RUPSLB 22 Desember belum diumumkan, dan siapa yang akan mengisi kursi Direktur yang ditinggalkan Cincin Lisa Hadi sebelum efektif pada 31 Maret 2027.",
   "sentimen": "netral",
   "peristiwa": "pengurus",
-  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T13:28:19",
+    "ringkas": "Direktur WOMF Cincin Lisa Hadi mengundurkan diri efektif 31 Maret 2027, surat diajukan 31 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WOMF_E019_191f751d-7053-4ff0-91c8-9c7236889cb0-20261231132821.pdf",
+    "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+   }
+  ],
+  "diperbarui": "2026-12-31T13:28:19",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Surat pengunduran diri Direktur Cincin Lisa Hadi diterima"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Efektif pengunduran diri Direktur Cincin Lisa Hadi"
+   }
+  ]
  },
  {
   "slug": "rupslb-womf-22-desember-presiden-direktur-tunggu-ojk",
@@ -19860,8 +20171,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-enak-25-januari-2027-dps-pemegang-saham-30-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ENAK 25 Januari 2027: [DPS] Pemegang Saham 30 Desember",
-  "deck": "ENAK menetapkan 30 Desember 2026 sebagai batas pencatatan pemegang saham berhak hadir di RUPSLB 25 Januari 2027 yang akan memutuskan penambahan modal tanpa hak memesan efek terlebih dahulu hingga 10 persen.",
+  "title": "RUPSLB ENAK 25 Januari 2027: [Panggilan] Resmi Diterbitkan",
+  "deck": "ENAK menerbitkan pemanggilan resmi RUPSLB 25 Januari 2027, menegaskan agenda PMTHMETD dan tambahan agenda persetujuan perubahan Anggaran Dasar terkait peningkatan modal ditempatkan dan disetor.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T15:55:29",
@@ -19871,37 +20182,46 @@ var ARTICLES = [
   "tags": [
    "ENAK",
    "RUPSLB",
-   "PMTHMETD",
-   "Champ Resto"
+   "PMTHMETD"
   ],
   "body": [
-   "PT Champ Resto Indonesia Tbk (ENAK) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 25 Januari 2027 pukul 14.00 WIB di Jakarta Selatan. Rapat ini meminta persetujuan Pemegang Saham Independen atas rencana Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD), yaitu penerbitan saham baru kepada pembeli tertentu tanpa menawarkannya lebih dulu ke pemegang saham lama. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham hingga Rabu, 30 Desember 2026 pukul 16.00 WIB yang berhak hadir atau diwakili dalam rapat ini, dan pemanggilan resmi rapat akan diumumkan melalui situs KSEI, BEI, dan Perseroan pada Kamis, 31 Desember 2026.",
-   "Perseroan berencana menerbitkan saham baru sebanyak-banyaknya 216.666.680 lembar bernilai nominal Rp10 per saham, atau setara maksimal 10 persen dari total saham yang sudah beredar sebanyak 2.166.666.800 saham. Harga pelaksanaan saham baru akan ditetapkan paling rendah 90 persen dari rata-rata harga penutupan saham ENAK selama 25 hari bursa berturut-turut di pasar reguler sebelum pengajuan pencatatan saham tambahan ke BEI, namun investor dan harga pastinya belum diumumkan. Dana yang terkumpul rencananya dipakai sebagai modal kerja, termasuk untuk kebutuhan operasional gerai yang direnovasi dan gerai baru seperti pembelian bahan baku dan kemasan. Perseroan juga menyebut langkah ini bisa membantu memenuhi syarat free float minimum BEI, yakni 50 juta saham dan 15 persen dari saham tercatat, mengingat porsi saham publik ENAK per 30 November 2026 baru 9,713 persen.",
-   "Pemegang saham yang tidak hadir fisik dapat memberikan suara lewat sistem elektronik eASY.KSEI atau memberi kuasa elektronik (e-Proxy) ke PT Sinartama Gunita selaku Biro Administrasi Efek, paling lambat Jumat, 22 Januari 2027. Keputusan RUPSLB sah jika disetujui lebih dari separuh saham dengan hak suara milik Pemegang Saham Independen yang hadir. Berdasarkan susunan pemegang saham per 30 November 2026, Barokah Melayu Foods Pte. Ltd. tetap menjadi pengendali dengan 54,516 persen saham, disusul Ali Gunawan Budiman 14,293 persen, PT Alba Cipta Rasa 13,586 persen, dan PT Cipta Rasa Juara 7,544 persen, sementara publik memegang 9,713 persen dan saham treasuri 0,332 persen."
+   "PT Champ Resto Indonesia Tbk (ENAK) resmi menerbitkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 31 Desember 2026, mengonfirmasi rapat akan digelar Senin, 25 Januari 2027 pukul 14.00 WIB di Ruang Anggrek, North Tower, Sampoerna Strategic Square, Jakarta Selatan. Pemanggilan ini menyebutkan dua agenda: pertama, persetujuan rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD); kedua, persetujuan perubahan Anggaran Dasar terkait peningkatan modal ditempatkan dan disetor Perseroan, sekaligus pemberian kewenangan kepada Dewan Komisaris untuk menyatakan realisasi peningkatan modal itu dalam akta notaris.",
+   "Agenda pertama hanya bisa dihadiri dan diputuskan oleh Pemegang Saham Independen, yaitu pemegang saham yang bukan pihak terafiliasi dengan Perseroan, direksi, komisaris, pemegang saham utama, atau pengendali. Mereka wajib mengisi Formulir Pernyataan Pemegang Saham Independen sebelum rapat dimulai. Agenda kedua terbuka untuk seluruh pemegang saham yang tercatat dalam Daftar Pemegang Saham (DPS) pada Rabu, 30 Desember 2026 pukul 16.00 WIB, yang juga menjadi batas pencatatan untuk agenda pertama.",
+   "Rencana PMTHMETD sendiri adalah penerbitan saham baru sebanyak-banyaknya 216.666.680 lembar, setara maksimal 10 persen dari total saham beredar sebanyak 2.166.666.800 saham, dengan harga pelaksanaan minimal 90 persen dari rata-rata harga penutupan saham ENAK selama 25 hari bursa sebelum pengajuan pencatatan saham tambahan ke BEI. Investor dan harga pasti belum diumumkan. Dana yang terkumpul rencananya dipakai sebagai modal kerja operasional gerai, dan juga disebut bisa membantu memenuhi syarat free float minimum BEI, mengingat porsi saham publik ENAK per 30 November 2026 baru 9,713 persen.",
+   "Pemegang saham yang berhalangan hadir fisik dapat memberi suara lewat eASY.KSEI atau memberi kuasa elektronik (e-Proxy) ke PT Sinartama Gunita selaku Biro Administrasi Efek. Kehadiran fisik dibatasi maksimal 15 orang secara first come first served melalui tautan pendaftaran resmi. Surat kuasa fisik yang sudah ditandatangani harus diterima BAE paling lambat Jumat, 22 Januari 2027 pukul 12.00 WIB. Berdasarkan susunan pemegang saham per 30 November 2026, Barokah Melayu Foods Pte. Ltd. tetap menjadi pengendali dengan 54,516 persen saham, disusul Ali Gunawan Budiman 14,293 persen, PT Alba Cipta Rasa 13,586 persen, dan PT Cipta Rasa Juara 7,544 persen, sementara publik memegang 9,713 persen dan saham treasuri 0,332 persen."
   ],
   "fotoAdegan": "Restaurant kitchen staff in aprons arranging fresh ingredients and trays in a renovated seafood dining outlet, warm lighting",
-  "takeaway": "Dokumen ini kami nilai netral karena baru menegaskan jadwal dan mekanisme dari rencana PMTHMETD yang sudah diumumkan sebelumnya, tanpa kejelasan harga akhir atau siapa investor yang akan membeli saham baru itu. Yang tersentuh adalah jumlah saham beredar, sebab penerbitan hingga 216,666,680 saham baru atau 10 persen dari saham yang sudah ada akan memperbesar jumlah saham di pasar dan bisa mengecilkan proporsi kepemilikan pemegang saham lama yang tidak ikut membeli, sekaligus berpotensi menggerus laba per saham ke depan. Di sisi lain, dana yang masuk dicatat akan menambah modal kerja Perseroan untuk operasional gerai yang direnovasi dan gerai baru, jadi ada sisi pendanaan yang perlu ditimbang juga. Yang perlu dipantau berikutnya adalah hasil persetujuan RUPSLB pada 25 Januari 2027, batas pemberian kuasa elektronik pada 22 Januari 2027, serta pengumuman lanjutan soal harga pelaksanaan dan pihak yang membeli saham baru setelah rapat disetujui.",
+  "takeaway": "Pemanggilan ini kami nilai netral karena sekadar memformalkan jadwal dan agenda PMTHMETD yang sudah diumumkan dua minggu lalu, tanpa kejelasan harga pelaksanaan atau siapa investor yang akan membeli saham baru itu. Yang tersentuh tetap jumlah saham beredar dan ekuitas, sebab penerbitan hingga 216.666.680 saham baru atau 10 persen dari saham yang sudah ada akan memperbesar jumlah saham di pasar, bisa mengecilkan proporsi kepemilikan pemegang saham lama yang tidak ikut membeli, dan berpotensi menggerus laba per saham ke depan. Tambahan agenda kedua soal perubahan Anggaran Dasar sendiri bersifat administratif, sekadar memberi Dewan Komisaris wewenang mencatatkan realisasi modal baru lewat akta notaris begitu PMTHMETD terlaksana, bukan keputusan substansi baru. Yang perlu dipantau berikutnya adalah hasil pemungutan suara Pemegang Saham Independen dalam RUPSLB pada 25 Januari 2027, batas penyerahan surat kuasa pada 22 Januari 2027 pukul 12.00 WIB, serta pengumuman lanjutan soal harga pelaksanaan dan pihak pembeli saham baru setelah rapat disetujui.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
     "tanggal": "2026-12-30",
-    "acara": "Batas pencatatan pemegang saham berhak hadir di RUPSLB"
+    "acara": "Batas pencatatan pemegang saham berhak hadir di RUPSLB (DPS)"
    },
    {
     "tanggal": "2026-12-31",
-    "acara": "Pemanggilan RUPSLB melalui situs KSEI, BEI, dan Perseroan"
+    "acara": "Pemanggilan resmi RUPSLB diterbitkan ke OJK, BEI, dan pemegang saham"
    },
    {
     "tanggal": "2027-01-22",
-    "acara": "Batas akhir pemberian kuasa elektronik (e-Proxy) sebelum RUPSLB"
+    "acara": "Batas akhir penyampaian surat kuasa ke BAE, pukul 12.00 WIB"
    },
    {
     "tanggal": "2027-01-25",
-    "acara": "RUPSLB memutuskan persetujuan rencana PMTHMETD"
+    "acara": "RUPSLB memutuskan persetujuan PMTHMETD dan perubahan Anggaran Dasar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T11:51:36",
+    "ringkas": "Pemanggilan resmi RUPSLB ENAK 25 Januari 2027 terbit, menambah agenda persetujuan perubahan Anggaran Dasar terkait PMTHMETD.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ENAK_E002_194efd09-c193-4955-a8e1-6304f97760fe-20261231115138.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-31T11:51:36"
  },
  {
   "slug": "investasi-rp114-5-triliun-mengalir-ke-industropolis-batang",
@@ -107254,8 +107574,8 @@ var ARTICLES = [
  {
   "slug": "indf-siapkan-rp750-miliar-untuk-buyback-saham",
   "category": "Aksi Korporasi",
-  "title": "INDF Siapkan Rp750 Miliar untuk [Buyback] Saham",
-  "deck": "Indofood menyiapkan dana internal hingga Rp750 miliar untuk membeli kembali sahamnya sendiri lewat bursa mulai 26 Oktober hingga 31 Desember 2026, memanfaatkan aturan OJK soal volatilitas pasar.",
+  "title": "Buyback INDF Rampung 31 Desember: [Realisasi] 2,16 Juta Saham",
+  "deck": "Indofood menutup periode buyback pada 31 Desember 2026 dengan realisasi 2.165.700 saham dibeli kembali, jauh di bawah pagu maksimal Rp750 miliar yang diumumkan Oktober lalu.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T18:33:48",
@@ -107269,19 +107589,35 @@ var ARTICLES = [
    "pasar modal"
   ],
   "body": [
-   "Indofood Sukses Makmur (INDF) menyampaikan rencana pembelian kembali saham (buyback) dengan merujuk pada Peraturan OJK No. 13 Tahun 2023 tentang kebijakan menjaga kinerja dan stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan, serta Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026. Perseroan akan mengalokasikan dana kas internal maksimal Rp750 miliar untuk membeli kembali sahamnya sendiri di Bursa Efek Indonesia, mulai 26 Oktober hingga 31 Desember 2026. Jumlah saham yang dibeli kembali dibatasi hingga 20 persen dari modal disetor perseroan, dengan tetap memperhatikan aturan free float, yakni porsi saham yang beredar bebas di tangan publik.",
-   "Berdasarkan proforma laporan keuangan per 30 Juni 2026, jika seluruh dana Rp750 miliar terpakai, total ekuitas perseroan turun dari Rp124,71 triliun menjadi Rp123,96 triliun, dan total aset turun dari Rp231,25 triliun menjadi Rp230,50 triliun. Laba bersih yang dapat diatribusikan kepada pemilik entitas induk tetap di angka Rp4,72 triliun, namun karena jumlah saham yang beredar di publik berkurang, laba bersih per saham diperkirakan naik dari Rp538 menjadi Rp545 per lembar. Manajemen menyatakan pembelian kembali ini tidak akan menurunkan pendapatan perseroan maupun berdampak negatif material terhadap kondisi keuangan dan kelangsungan usahanya.",
-   "Mekanisme pembelian dilakukan lewat satu anggota bursa yang akan ditunjuk perseroan, tanpa batas volume transaksi harian, dengan harga yang dianggap wajar oleh manajemen sesuai aturan yang berlaku. Selama periode buyback berlangsung, komisaris, direktur, karyawan, pemegang saham utama, dan pihak yang memiliki akses informasi orang dalam dilarang bertransaksi atas saham perseroan, termasuk pada hari yang sama dengan penjualan kembali saham hasil buyback melalui bursa."
+   "Indofood Sukses Makmur (INDF) menyampaikan kepada OJK, Bursa Efek Indonesia, dan KSEI bahwa periode pembelian kembali sahamnya telah berakhir pada 31 Desember 2026, sesuai jadwal yang diumumkan sebelumnya. Selama periode tersebut, total saham yang benar-benar dibeli kembali perseroan adalah 2.165.700 lembar saham. Perseroan menyatakan pengalihan saham hasil buyback ini akan dilaksanakan sesuai ketentuan yang berlaku, tanpa menyebut tanggal pastinya.",
+   "Rencana buyback ini pertama diumumkan pada 23 Oktober 2026, merujuk pada Peraturan OJK No. 13 Tahun 2023 tentang kebijakan menjaga stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan, serta Surat OJK No. S-112/D.04/2026. Saat itu Indofood mengalokasikan dana kas internal hingga Rp750 miliar untuk membeli kembali sahamnya di bursa mulai 26 Oktober hingga 31 Desember 2026, dengan batas pembelian hingga 20 persen dari modal disetor perseroan.",
+   "Proforma yang disampaikan Oktober lalu memperkirakan, jika seluruh dana Rp750 miliar terpakai, ekuitas perseroan akan turun dari Rp124,71 triliun menjadi Rp123,96 triliun dan laba bersih per saham naik dari Rp538 menjadi Rp545. Namun dengan realisasi pembelian yang hanya 2.165.700 lembar saham, jauh di bawah skenario dana terpakai penuh tersebut, dampak riil terhadap ekuitas maupun laba per saham kemungkinan jauh lebih kecil dari proyeksi awal itu."
   ],
   "fotoAdegan": "Workers in hairnets monitoring an automated instant noodle production line inside a bright Indonesian factory",
-  "takeaway": "Rencana buyback ini condong positif bagi Indofood, meski skalanya kecil, sebab dana maksimal Rp750 miliar hanya setara sekitar 0,6 persen dari total ekuitas perusahaan per Juni 2026, sehingga dampaknya pada kesehatan keuangan nyaris tidak terasa. Yang tersentuh adalah ekuitas, yang berkurang karena kas dipakai membeli saham sendiri, dan laba per saham, yang naik tipis dari Rp538 menjadi Rp545 karena jumlah saham yang beredar di pasar berkurang sementara laba total tidak berubah, dan pelaku pasar memperhatikan laba per saham karena itu angka yang biasa dipakai membandingkan nilai satu lembar saham antarperiode. Yang perlu dipantau berikutnya adalah pelaksanaan nyata buyback ini sepanjang 26 Oktober sampai 31 Desember 2026, termasuk apakah seluruh jatah Rp750 miliar benar-benar terpakai, karena program akan berhenti lebih cepat begitu dana itu habis meski periode belum berakhir.",
-  "sentimen": "positif"
+  "takeaway": "Laporan penyelesaian buyback ini condong netral bagi Indofood, sebab jumlah saham yang benar-benar dibeli kembali, 2.165.700 lembar, jauh lebih kecil dibanding potensi maksimal Rp750 miliar atau 20 persen modal disetor yang diumumkan Oktober lalu, sehingga dampaknya terhadap kesehatan keuangan nyaris tidak terasa. Pos yang tersentuh tetap ekuitas dan laba per saham, yakni keuntungan yang dibagi rata ke tiap lembar saham beredar, tetapi karena realisasi pembelian jauh di bawah proyeksi awal, perubahan riil pada dua pos itu kemungkinan juga jauh lebih kecil dari perkiraan semula yang disusun berdasarkan skenario dana terpakai penuh. Yang perlu dipantau berikutnya adalah proses pengalihan saham hasil buyback ini, yang menurut perseroan akan dilaksanakan sesuai ketentuan yang berlaku, meski dokumen belum mencantumkan tanggal pastinya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T14:12:27",
+    "ringkas": "Buyback INDF rampung 31 Desember 2026, hanya 2.165.700 saham terealisasi, jauh di bawah pagu Rp750 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_INDF_E019_6bdebc80-14e9-4afb-963f-a1d89dee0cfc-20261231141228.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi PT Indofood Sukses Makmur Tbk sehubungan dengan Penyelesaian Transaksi Pembelian Kembali Saham dalam Kondisi Pasar yang Berfluktuasi secara Signifikan"
+   }
+  ],
+  "diperbarui": "2026-12-31T14:12:27",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Periode pembelian kembali saham berakhir"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "icbp-siapkan-buyback-rp750-miliar-di-tengah-pasar-bergejolak",
   "category": "Aksi Korporasi",
-  "title": "ICBP Siapkan Buyback [Rp750 Miliar] di Tengah Pasar Bergejolak",
-  "deck": "Indofood CBP Sukses Makmur menyiapkan pembelian kembali saham senilai maksimal Rp750 miliar dari kas internal, berlaku 26 Oktober hingga 31 Desember 2026 sesuai aturan OJK soal pasar bergejolak.",
+  "title": "Buyback ICBP 31 Desember: [Realisasi] Cuma 858.000 Saham",
+  "deck": "Indofood CBP Sukses Makmur menutup periode buyback kondisi pasar bergejolak pada 31 Desember 2026 dengan realisasi hanya 858.000 lembar saham, jauh di bawah anggaran maksimal Rp750 miliar yang disiapkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T18:32:58",
@@ -107290,18 +107626,34 @@ var ARTICLES = [
   "emiten": "ICBP",
   "tags": [
    "ICBP",
-   "buyback saham",
-   "Indofood CBP",
-   "pasar modal"
+   "buyback",
+   "pasar modal",
+   "OJK"
   ],
   "body": [
-   "PT Indofood CBP Sukses Makmur Tbk (ICBP) mengumumkan rencana pembelian kembali (buyback) sahamnya sendiri berdasarkan Peraturan OJK No. 13 Tahun 2023 dan Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026, aturan yang memperbolehkan emiten melakukan buyback tanpa harus menunggu persetujuan rapat pemegang saham saat kondisi pasar modal sedang bergejolak. Perseroan menganggarkan dana maksimal Rp750 miliar dari kas internal, belum termasuk biaya transaksi dan biaya perantara perdagangan. Jumlah saham yang dibeli kembali dibatasi tidak lebih dari 20 persen dari modal disetor perusahaan, dengan tetap memperhatikan aturan batas minimum saham yang beredar bebas di publik (free float). Pembelian akan berjalan mulai 26 Oktober 2026 sampai 31 Desember 2026, atau berhenti lebih cepat begitu dana Rp750 miliar itu habis terpakai.",
-   "Berdasarkan laporan keuangan per 30 Juni 2026, perusahaan menghitung dampak proforma dari buyback ini. Total aset turun dari Rp143.985.924 juta menjadi Rp143.235.924 juta, dan total ekuitas turun dari Rp75.272.636 juta menjadi Rp74.522.636 juta, keduanya berkurang sebesar Rp750 miliar sesuai dana yang dipakai untuk membeli saham. Laba bersih yang bisa diatribusikan ke pemilik perusahaan tetap di angka Rp3.702.564 juta, namun karena jumlah saham yang dihitung berkurang setelah sebagian dibeli kembali, laba bersih per saham naik dari Rp317 menjadi Rp321.",
-   "Pembelian akan dilakukan lewat perdagangan di Bursa Efek Indonesia melalui satu anggota bursa yang akan ditunjuk perusahaan, tanpa batasan volume transaksi harian, dengan harga yang dianggap wajar oleh perusahaan sesuai aturan yang berlaku. Selama periode buyback berjalan, komisaris, direktur, pegawai, pemegang saham utama, dan pihak yang punya akses informasi orang dalam dilarang bertransaksi atas saham ICBP, termasuk pada hari yang sama dengan penjualan kembali saham hasil buyback. Manajemen menyatakan aksi ini tidak akan menurunkan pendapatan perusahaan maupun berdampak negatif material terhadap kondisi keuangan, karena permodalan dan arus kas perusahaan dinilai masih memadai untuk mendukung kegiatan usaha."
+   "PT Indofood CBP Sukses Makmur Tbk (ICBP) menyatakan periode pembelian kembali (buyback) sahamnya dalam kondisi pasar bergejolak resmi berakhir pada 31 Desember 2026. Selama periode tersebut, perusahaan hanya membeli kembali 858.000 lembar saham, jauh di bawah anggaran maksimal Rp750 miliar dan batas 20 persen modal disetor yang sebelumnya diizinkan. Saham hasil pembelian kembali ini akan dialihkan sesuai ketentuan yang berlaku, tanpa rincian waktu atau mekanisme pengalihannya dalam dokumen ini.",
+   "Rencana buyback ini awalnya diumumkan pada 23 Oktober 2026, berlandaskan Peraturan OJK No. 13 Tahun 2023 dan Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026, yang mengizinkan emiten melakukan buyback tanpa persetujuan rapat pemegang saham saat pasar modal dinilai sedang bergejolak. Perusahaan saat itu menyiapkan dana maksimal Rp750 miliar dari kas internal, berjalan mulai 26 Oktober hingga 31 Desember 2026.",
+   "Dalam pengumuman awal, manajemen juga menghitung dampak proforma seandainya seluruh dana Rp750 miliar terpakai, yakni total aset dan ekuitas sama-sama turun Rp750 miliar, sementara laba bersih per saham naik dari Rp317 menjadi Rp321 karena jumlah saham beredar yang dihitung berkurang. Dengan realisasi pembelian yang ternyata hanya 858.000 lembar, jauh di bawah skenario penuh itu, dampak nyata terhadap ekuitas, kas, dan laba per saham perusahaan praktis jauh lebih kecil dari proyeksi awal tersebut."
   ],
   "fotoAdegan": "Workers packaging instant noodles on a fast-moving conveyor belt inside a bright snack factory in Indonesia",
-  "takeaway": "Rencana buyback ini condong positif bagi pemegang saham karena laba per saham diperkirakan naik, meski skalanya kecil dibanding ukuran perusahaan. Dana yang dipakai maksimal Rp750 miliar hanya sekitar satu persen dari total ekuitas perusahaan yang sebesar Rp75,3 triliun, sehingga aksi ini tidak menggerus kekuatan modal secara berarti, sementara laba bersih per saham naik dari Rp317 menjadi Rp321 karena jumlah saham yang dihitung jadi lebih sedikit setelah sebagian dibeli dan disimpan sebagai saham treasuri (saham milik perusahaan sendiri yang tidak lagi dihitung sebagai saham beredar di publik). Kas perusahaan akan berkurang sejumlah dana yang dipakai, tapi manajemen menyebut arus kas dan permodalan masih cukup untuk menjalankan bisnis sehari hari. Buyback ini memakai aturan khusus OJK yang hanya aktif saat pasar modal dinilai bergejolak, sehingga kemunculannya juga menandakan regulator melihat kondisi pasar belakangan ini cukup bergejolak untuk mengaktifkan kebijakan tersebut. Yang perlu dipantau adalah apakah anggaran Rp750 miliar itu benar benar terpakai habis sebelum periode pembelian berakhir pada 31 Desember 2026.",
-  "sentimen": "positif"
+  "takeaway": "Laporan penutupan buyback ini bersifat netral bagi pemegang saham, karena realisasi pembelian jauh meleset dari rencana awal sehingga dampaknya ke fundamental nyaris tidak terasa. Jumlah yang dibeli hanya 858.000 lembar saham, dibandingkan total saham beredar ICBP yang berkisar belasan miliar lembar berdasarkan perhitungan dari laba bersih dan laba per saham yang pernah dilaporkan, sehingga pengaruhnya terhadap ekuitas, kas, dan laba per saham jauh lebih kecil dari proyeksi kenaikan EPS ke Rp321 yang sempat disampaikan saat rencana ini diumumkan. Yang perlu dipantau selanjutnya adalah bagaimana dan kapan ICBP mengalihkan saham hasil buyback ini, apakah disimpan sebagai saham treasuri atau dijual kembali ke pasar, karena dokumen ini belum menyebut jadwal atau mekanisme pastinya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T14:03:48",
+    "ringkas": "Periode buyback ICBP berakhir 31 Desember 2026 dengan realisasi hanya 858.000 saham, jauh di bawah anggaran Rp750 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ICBP_E019_9bb7a073-e081-4a15-bdf0-0bc3417ffc20-20261231140349.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi PT Indofood CBP Sukses Makmur Tbk sehubungan dengan Penyelesaian Transaksi Pembelian Kembali Saham dalam Kondisi Pasar yang Berfluktuasi secara Signifikan"
+   }
+  ],
+  "diperbarui": "2026-12-31T14:03:48",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Periode buyback berakhir, realisasi 858.000 saham"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "enrg-hak-suara-maybank-sekuritas-terdilusi-ke-6-95",

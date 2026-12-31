@@ -3,6 +3,77 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-pgas-29-desember-kerja-sama-it-pertamina-rp75-m",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi PGAS 29 Desember: [Kerja Sama IT] Pertamina Rp75 M",
+  "deck": "PGN meneken perjanjian jasa shared services dan IT dengan Pertamina senilai Rp75 miliar untuk periode 2027-2030, dinilai wajar oleh penilai independen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T21:28:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PGAS_E025A_00c44481-2ca9-46f5-be25-48aeacc24484-20261231212825.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PGAS",
+  "tags": [
+   "PGAS",
+   "Pertamina",
+   "transaksi afiliasi",
+   "shared services"
+  ],
+  "body": [
+   "PT Perusahaan Gas Negara (Persero) Tbk (PGAS) menandatangani Perjanjian Kerja Sama Jasa Layanan Shared Services & Enterprise IT dengan PT Pertamina (Persero) pada 29 Desember 2026. Perjanjian ini berlaku untuk periode 2027 sampai 2030 dengan nilai transaksi Rp75 miliar, belum termasuk PPN. Transaksi ini masuk kategori transaksi afiliasi karena Pertamina adalah pemegang saham utama PGN dengan kepemilikan 56,96 persen dari 24,24 miliar total saham beredar PGN.",
+   "Lewat kerja sama ini, Pertamina sebagai holding akan menyediakan layanan Shared Services Center dan Enterprise IT kepada PGN, sementara PGN membayar sesuai syarat dalam perjanjian. Tujuannya disebutkan untuk mengoptimalkan pemanfaatan teknologi informasi, mendukung integrasi operasional dengan holding, serta mempercepat proses layanan internal lewat pemanfaatan teknologi bersama. Berdasarkan laporan penilai, nilai transaksi Rp75 miliar ini hanya setara 0,12 persen dari ekuitas PGN per 30 Juni 2026, sehingga jauh di bawah ambang 20 persen ekuitas yang membuat suatu transaksi dikategorikan sebagai transaksi material menurut POJK 17/2020.",
+   "Kantor Jasa Penilai Publik Amin, Nirwan, Alfiantori dan Rekan (KJPP ANA & Rekan), melalui penilai Syaiful Hasan, menerbitkan pendapat kewajaran atas transaksi ini pada 10 Desember 2026 dengan kesimpulan bahwa transaksi tersebut wajar. Penilai menyatakan transaksi ini bukan transaksi benturan kepentingan karena tidak ada perbedaan kepentingan ekonomis antara PGN dengan direksi, komisaris, maupun Pertamina selaku pemegang saham utama yang bisa merugikan PGN."
+  ],
+  "fotoAdegan": "Technician checking cables and server racks in a dim data center aisle, blue indicator lights glowing",
+  "takeaway": "Laporan ini netral bagi PGN, bukan sinyal positif atau negatif yang berarti, karena nilainya terlalu kecil untuk mengubah kondisi keuangan perusahaan. Yang tersentuh di sini adalah beban operasional PGN, yaitu biaya yang dikeluarkan untuk membayar jasa IT dan layanan bersama ke Pertamina, bukan ekuitas atau laba per saham, dan Rp75 miliar untuk kontrak empat tahun itu hanya 0,12 persen dari ekuitas PGN sehingga dampaknya ke kinerja keuangan nyaris tidak terasa. Karena transaksi ini tidak tergolong material, PGN tidak perlu meminta persetujuan RUPS, cukup dengan keterbukaan informasi seperti ini. Yang perlu dipantau selanjutnya adalah bagaimana implementasi kerja sama ini berjalan mulai 2027, termasuk rencana migrasi sistem perencanaan sumber daya perusahaan PGN ke platform SAP yang disebut sebagai bagian dari latar belakang kerja sama ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Penandatanganan Perjanjian Kerja Sama SSEIT PGN-Pertamina"
+   }
+  ]
+ },
+ {
+  "slug": "merger-anak-usaha-tlkm-akta-diteken-efektif-1-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Merger Anak Usaha TLKM: Akta Diteken, [Efektif] 1 Januari 2027",
+  "deck": "Telkom Akses dan Telkominfra menandatangani akta penggabungan pada 31 Desember 2026, dengan target efektif 1 Januari 2027 sebagai bagian penyederhanaan anak usaha TelkomGroup.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T21:13:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TLKM_E019_2a86cfcc-045a-4aa1-98c0-966cab4441d6-20261231211304.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLKM",
+  "tags": [
+   "TLKM",
+   "merger",
+   "Telkom Akses",
+   "Telkominfra"
+  ],
+  "body": [
+   "PT Telkom Akses dan PT Infrastruktur Telekomunikasi Indonesia (Telkominfra), dua anak usaha PT Telkom Indonesia (Persero) Tbk, resmi menandatangani Akta Penggabungan pada 31 Desember 2026. Akta diteken oleh Direktur Utama Telkom Akses Irphan Wijaya dan Direktur Utama Telkominfra Marfani, disaksikan oleh Direktur Utama Telkom Nanang Hendarno, Direktur Strategic Business Development & Portfolio Telkom Seno Soemadji, serta PGS Direktur Keuangan dan Manajemen Risiko Telkom Willy Saelan. Telkom Akses bertindak sebagai perseroan penerima penggabungan, sehingga setelah proses ini rampung, Telkominfra akan melebur ke dalam Telkom Akses. Rencana penggabungan ini sebelumnya sudah diumumkan ke publik pada 30 Oktober 2026, dan penandatanganan akta ini menjadi tahap lanjutannya.",
+   "Secara bisnis, kedua perusahaan punya keahlian yang saling melengkapi. Telkom Akses selama ini menangani pembangunan, pengoperasian, dan pemeliharaan jaringan akses serta jalur utama serat optik. Telkominfra menangani infrastruktur menara telekomunikasi, BTS, radio IP, kabel komunikasi bawah laut, dan sistem catu daya. Dengan digabung, Telkom Akses diharapkan bisa menawarkan layanan infrastruktur yang lebih lengkap, dari jaringan darat sampai kabel laut dan jaringan seluler, kepada operator seluler, penyedia internet, dan pelanggan korporasi lewat satu pintu layanan.",
+   "Dari sisi operasional, Telkom menyebut penggabungan ini berpotensi menghemat biaya lewat penyatuan proses pengadaan, pengelolaan mitra kerja, dan koordinasi proyek, karena fungsi yang tadinya dobel di dua perusahaan tidak perlu lagi dijalankan terpisah. Proses ini dijalankan bertahap mengikuti kajian dan aturan tata kelola masing-masing perusahaan, dengan target efektif pada 1 Januari 2027, tergantung pemenuhan seluruh persetujuan dan ketentuan yang disyaratkan dalam Akta Penggabungan. Kedua perusahaan menyatakan akan tetap menjaga kesinambungan layanan ke pelanggan dan mitra bisnis selama masa transisi ini."
+  ],
+  "fotoAdegan": "Technicians splicing fiber optic cables inside a roadside telecom utility cabinet, tropical daylight, tools and cable spools nearby",
+  "takeaway": "Laporan ini netral bagi Telkom karena penggabungan dua anak usaha ini tidak mengubah jumlah saham beredar, utang, atau kas di tingkat induk TLKM, sehingga dampaknya ke laporan keuangan konsolidasi minim dalam waktu dekat. Yang tersentuh justru pos beban operasional, yakni biaya rutin menjalankan bisnis seperti pengadaan dan pengelolaan mitra kerja, yang menurut dokumen ini berpotensi lebih efisien karena dua tim yang tadinya terpisah kini digabung dalam satu struktur. Penggabungan semacam ini lazim disebut perampingan grup usaha, dan pelaku pasar memperhatikannya karena struktur yang lebih ramping bisa menekan biaya tanpa perlu suntikan modal baru, meski hasilnya baru akan terlihat di laporan keuangan beberapa kuartal ke depan. Yang perlu dipantau adalah apakah target efektif penggabungan pada 1 Januari 2027 tercapai, serta apakah seluruh persetujuan dan ketentuan yang disyaratkan dalam Akta Penggabungan terpenuhi tepat waktu.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Akta Penggabungan PT Telkom Akses (“Telkom Akses”) dan PT Infrastruktur Telekomunikasi Indonesia (“Telkominfra”)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Penandatanganan Akta Penggabungan Telkom Akses-Telkominfra"
+   },
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Target efektif penggabungan Telkominfra ke Telkom Akses"
+   }
+  ]
+ },
+ {
   "slug": "cabai-rp75-000-bulog-pastikan-stok-beras-aman-di-banjarmasin",
   "category": "BUMN",
   "title": "Cabai Rp75.000, BULOG Pastikan Stok [Beras] Aman di Banjarmasin",
@@ -112,6 +183,109 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah skala: dari 1.500 titik budi daya yang sudah dibangun di Jawa dan Lampung sepanjang 2026, pemerintah menargetkan lompatan ke 20.000 titik pada 2027 dan 40.000 titik pada 2029, dengan melibatkan 9.190 unit BUM Desa yang sudah punya kegiatan perikanan. Yang terdampak langsung adalah pengurus dan pekerja BUM Desa di titik-titik itu, serta penerima program Makan Bergizi Gratis dan jaringan Koperasi Desa Merah Putih yang nantinya menyalurkan hasil ikan tersebut. Lompatan dari 1.500 ke 20.000 titik dalam satu tahun, atau lebih dari tiga belas kali lipat, menunjukkan pemerintah mengejar percepatan skala besar ketimbang ekspansi bertahap. Yang akan menunjukkan apakah percepatan ini berjalan sesuai rencana adalah data realisasi di akhir 2027, yaitu seberapa dekat jumlah titik yang benar-benar beroperasi dengan angka 20.000 yang ditargetkan.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "rupslb-arci-9-februari-2027-surat-utang-us-350-juta-direncanakan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARCI 9 Februari 2027: [Surat Utang] US$350 Juta Direncanakan",
+  "deck": "ARCI berencana menerbitkan surat utang hingga US$350 juta yang dijamin dua anak usaha tambangnya, menunggu persetujuan RUPSLB 9 Februari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T20:21:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ARCI_E019_8822adac-9891-4c49-81db-55b6a8c30700-20261231202133.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARCI",
+  "tags": [
+   "ARCI",
+   "surat utang",
+   "RUPSLB",
+   "obligasi"
+  ],
+  "body": [
+   "PT Archi Indonesia Tbk (ARCI) mengajukan keterbukaan informasi soal rencana menerbitkan surat utang berbunga tetap senilai sebanyak-banyaknya US$350 juta. Surat utang ini akan ditawarkan di luar Indonesia lewat skema Rule 144A dan Regulation S, serta dicatatkan di Bursa Singapura (SGX-ST), bukan ditawarkan ke investor domestik Indonesia. Nilai rencana penerbitan ini setara 79,09 persen dari ekuitas ARCI yang tercatat US$442,52 juta berdasarkan laporan keuangan per 30 September 2026, sehingga masuk kategori transaksi material yang wajib diumumkan ke pemegang saham sesuai aturan OJK soal transaksi material.",
+   "Surat utang ini direncanakan dijamin penuh, tanpa syarat dan tidak bisa ditarik kembali, oleh dua anak usaha pertambangan ARCI, yaitu PT Meares Soputan Mining (MSM) dan PT Tambang Tondano Nusajaya (TTN), dengan nilai jaminan sama besar dengan pokok utang. ARCI menguasai 99,5 persen saham MSM dan TTN secara langsung serta 0,5 persen secara tidak langsung, sehingga transaksi penjaminan ini dikecualikan dari kategori transaksi afiliasi bermasalah menurut aturan OJK. Dana hasil penerbitan rencananya dipakai untuk memenuhi kebutuhan pendanaan, memperkuat struktur modal, dan mendukung kebutuhan korporasi lain ARCI dan anak usahanya, termasuk kemungkinan dipinjamkan lagi ke beberapa anak perusahaan yang belum ditentukan.",
+   "Identitas pembeli surat utang ini belum diketahui saat dokumen ini terbit. ARCI berjanji akan mengumumkan siapa pembelinya, ringkasan penilaian independen soal kewajaran nilai transaksi, serta struktur final surat utang seperti jumlah dana yang benar-benar terserap, tingkat suku bunga, dan nilai jaminan, paling lambat dua hari kerja setelah surat utang ini resmi diterbitkan. Rencana ini masih harus mendapat persetujuan pemegang saham dalam RUPSLB yang akan digelar secara elektronik pada 9 Februari 2027 pukul 14.00 WIB."
+  ],
+  "fotoAdegan": "Workers in hard hats operating heavy excavators at a tropical open-pit gold mine in early morning haze",
+  "takeaway": "Kami menilai rencana ini netral bagi ARCI: menambah utang baru hingga US$350 juta memang bisa memperkuat kas dan fleksibilitas pendanaan perusahaan, tapi karena suku bunga final dan calon pembeli belum ditentukan, belum bisa dipastikan apakah beban bunga ke depan akan ringan atau berat. Transaksi ini tidak menerbitkan saham baru, jadi laba per saham pemegang saham lama tidak langsung terdilusi, tapi ekuitas perusahaan jadi patokan risiko karena nilai utang ini mencapai 79 persen darinya, rasio yang cukup tinggi dan membuat arus kas ke depan perlu menanggung bunga tetap sampai jatuh tempo tanpa cicilan pokok di tengah jalan. Yang perlu dipantau berikutnya adalah hasil RUPSLB elektronik pada 9 Februari 2027 yang menentukan apakah pemegang saham menyetujui rencana ini, serta pengumuman identitas pembeli dan struktur final bunga serta jaminan paling lambat dua hari kerja setelah surat utang benar-benar diterbitkan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi terkait Rencana Aksi Korporasi",
+  "jadwal": [
+   {
+    "tanggal": "2027-02-09",
+    "acara": "RUPSLB elektronik menyetujui rencana penerbitan surat utang"
+   }
+  ]
+ },
+ {
+  "slug": "coco-mundur-komisaris-dan-direktur-rups-maksimal-90-hari",
+  "category": "Aksi Korporasi",
+  "title": "COCO: [Mundur] Komisaris dan Direktur, RUPS Maksimal 90 Hari",
+  "deck": "Komisaris Heru Winanto dan Direktur Triyanto Sulistyono mengajukan pengunduran diri pada 31 Desember 2026, efektif setelah disetujui RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T19:55:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_COCO_E019_d9aecd08-3ef5-4c9a-90bd-b27b62852653-20261231195522.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COCO",
+  "tags": [
+   "COCO",
+   "pengunduran diri",
+   "komisaris",
+   "direksi"
+  ],
+  "body": [
+   "PT Wahana Interfood Nusantara Tbk (COCO) melaporkan bahwa pada 31 Desember 2026 perseroan menerima surat permohonan pengunduran diri dari Heru Winanto selaku anggota Dewan Komisaris dan Triyanto Sulistyono, IR, selaku anggota Direksi dengan jabatan Direktur. Pengunduran diri keduanya baru berlaku efektif setelah disahkan dalam Rapat Umum Pemegang Saham (RUPS) terdekat, bukan seketika saat surat diterima.",
+   "Mengacu pada Pasal 8 ayat (3) POJK 33/2014, perseroan wajib menggelar RUPS paling lambat 90 hari kalender sejak surat pengunduran diri itu diterima, yaitu sejak 31 Desember 2026. Perseroan menyatakan proses ini akan mengikuti POJK 33/2014, POJK 15/2020 tentang penyelenggaraan RUPS perusahaan terbuka, dan Anggaran Dasar perseroan. Dalam laporannya, manajemen menyebut tidak ada dampak material signifikan terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha akibat pengunduran diri ini.",
+   "Selain meminta persetujuan atas pengunduran diri Heru Winanto dan Triyanto Sulistyono, RUPS yang sama juga akan dimintai persetujuan untuk usulan pengangkatan pengganti di kursi Dewan Komisaris dan Direksi yang kosong tersebut. Siapa nama calon penggantinya belum diungkapkan dalam laporan ini."
+  ],
+  "fotoAdegan": "Factory workers inspecting cacao beans beside stainless steel chocolate processing machinery under bright industrial lighting",
+  "takeaway": "Laporan ini netral bagi COCO: pengunduran diri diajukan sendiri oleh yang bersangkutan, bukan pemecatan akibat masalah tertentu, dan manajemen menegaskan tidak ada dampak material ke operasional maupun keuangan perseroan. Perubahan ini menyentuh struktur tata kelola, yakni siapa yang mengawasi (komisaris) dan siapa yang menjalankan (direksi) perusahaan sehari-hari, bukan angka di laporan keuangan seperti ekuitas atau laba per saham, sehingga dampaknya ke kinerja baru akan terlihat lewat kebijakan siapa pun yang menggantikan kedua posisi ini. Yang perlu dipantau adalah RUPS yang wajib digelar paling lambat 90 hari kalender sejak 31 Desember 2026, karena di situlah pengunduran diri ini resmi disahkan sekaligus nama pengganti untuk kursi komisaris dan direktur diumumkan.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+ },
+ {
+  "slug": "rupo-wika-30-des-restrukturisasi-obligasi-i-tahap-i-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Des: [Restrukturisasi] Obligasi I Tahap I ke 2036",
+  "deck": "RUPO Obligasi Berkelanjutan I Tahap I WIKA setujui penundaan bunga ke-24, kupon turun jadi 5%, jatuh tempo mundur ke 2036.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T19:42:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_249d5403-3882-4935-b3ad-3f2852a97b3c-20261231194257.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "restrukturisasi utang",
+   "RUPO"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk menggelar Rapat Umum Pemegang Obligasi (RUPO) atas Obligasi Berkelanjutan I WIKA Tahap I Tahun 2020 pada Rabu, 30 Desember 2026, pukul 17.59 sampai 19.04 WIB di WIKA Tower 2, Jakarta Timur. Rapat menyetujui penundaan pembayaran bunga ke-24 Obligasi Seri A, Seri B, dan Seri C yang semula jatuh tempo 18 Desember 2026, menjadi dibayarkan 25 Januari 2027. Pemegang obligasi juga menyetujui pengesampingan pelanggaran atas keterlambatan itu, dengan denda keterlambatan sebesar Rp4,41 juta untuk 12 hari kalender yang turut dibayarkan pada 25 Januari 2027.",
+   "Selain penundaan bunga, RUPO menyetujui perubahan jatuh tempo pokok obligasi Seri A, B, dan C dari semula 18 Desember 2028 menjadi 30 Desember 2036, mundur delapan tahun lebih. Sebagai kompensasinya, tingkat bunga diturunkan tajam: Seri A dari 8,60 persen menjadi 5,0 persen, Seri B dari 9,25 persen menjadi 5,0 persen, dan Seri C dari 9,85 persen menjadi 5,0 persen per tahun, berlaku sejak bunga ke-24 hingga jatuh tempo baru. Perjanjian perwaliamanatan juga diperbarui dengan syarat keuangan baru: rasio aset lancar terhadap liabilitas lancar minimal 100 persen mulai tahun buku 2030, ekuitas wajib tetap positif, dan rasio utang berbunga terhadap ekuitas (gearing ratio) harus di bawah 6,5 kali.",
+   "Rapat dihadiri pemegang obligasi yang mewakili Rp1,186 triliun dari total Rp1,365 triliun obligasi beredar di luar afiliasi, atau kuorum 86,953 persen, dari total emisi Rp1,4 triliun dikurangi Rp35 miliar yang dipegang afiliasi emiten. Dalam pemungutan suara tertulis, 54,465 persen suara (Rp646,45 miliar) menyatakan setuju, 13,969 persen (Rp165,8 miliar) menolak, dan 31,566 persen (Rp374,66 miliar) abstain. Mengacu POJK Nomor 14 Tahun 2025, suara abstain dihitung mengikuti suara mayoritas yang bukan abstain, sehingga total suara setuju final menjadi 86,031 persen atau Rp1,021 triliun, cukup untuk memenuhi syarat persetujuan tiga perempat suara yang hadir. WIKA diwakili Direktur Keuangan Mulyadi, Senior Vice President Finance Division Farid Nur Aidy, dan Sadono Iswahyudi dari PT Perusahaan Pengelola Aset (Persero) selaku konsultan, dengan PT Bank Mega Tbk bertindak sebagai wali amanat."
+  ],
+  "fotoAdegan": "Construction workers inspecting steel reinforcement bars at a large infrastructure site in Jakarta, late afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi WIKA, karena ini adalah RUPO restrukturisasi lain dalam rentetan gagal bayar bunga obligasi dan sukuk perseroan sepanjang pekan ini, kali ini pada tranche Tahap I dari Obligasi Berkelanjutan I. Yang tersentuh adalah beban bunga dan arus kas: kupon diturunkan dari kisaran 8,6 sampai 9,85 persen menjadi 5 persen, yang meringankan kewajiban bunga tahunan ke depan, tapi jatuh tempo pokok justru mundur delapan tahun ke 2036, artinya utang ini akan membebani neraca perseroan lebih lama dari rencana semula. Pelaku pasar memperhatikan pos ini karena kombinasi kupon lebih rendah dengan tenor lebih panjang biasanya menandakan emiten sedang menjaga likuiditas jangka pendek dengan mengorbankan fleksibilitas jangka panjang. Yang perlu dipantau berikutnya adalah realisasi pembayaran bunga ke-24 beserta dendanya pada 25 Januari 2027, sebagai uji pertama apakah jadwal baru ini benar-benar dipatuhi.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPO atas Obligasi Berkelanjutan I Wijaya Karya Tahap I Tahun 2020",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bunga ke-24 dan denda keterlambatan Obligasi I Tahap I"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku kewajiban rasio keuangan baru (current ratio minimal 100%)"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru pokok Obligasi I Tahap I Seri A, B, dan C"
+   }
+  ]
  },
  {
   "slug": "refleksi-2026-pertamina-pacu-kemandirian-energi",
@@ -50304,7 +50478,7 @@ var ARTICLES = [
   "category": "Energi",
   "title": "KPPU Duga Geo Energy [Terlambat] Lapor Akuisisi Golden Eagle",
   "deck": "KPPU menduga PT Geo Energy Investama terlambat 41 hari kerja melaporkan pengambilalihan 58,65 persen saham PT Golden Eagle Energy Tbk; sidang lanjutan dijadwalkan 15 Desember 2026.",
-  "image": "assets/img/panel-surya-atap.jpg",
+  "image": "assets/img/spbu-bbm.jpg",
   "date": "27 November 2026",
   "isoDate": "2026-11-27T03:41:28.360Z",
   "sourceUrl": "https://kppu.go.id/berita/kppu-duga-geo-energy-investama-terlambat-41-hari-kerja-laporkan-akuisisi-golden-eagle-energy",
@@ -66648,7 +66822,7 @@ var ARTICLES = [
   "category": "Energi",
   "title": "Indonesia Pacu Target [100 GW] Surya di Forum AZEC Manila",
   "deck": "Menko Airlangga mewakili Presiden Prabowo Subianto dalam pertemuan AZEC 2.0 di Manila, memaparkan sejumlah proyek dan target energi bersih berikut tenggatnya.",
-  "image": "assets/img/sawit-biodiesel.jpg",
+  "image": "assets/img/panel-surya-atap.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T07:09:05.183Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7228/indonesia-dorong-penguatan-kerja-sama-transisi-energi-kawasan-melalui-azec-20-di-pertemuan-4th-azec-leaders-meeting",
@@ -72117,8 +72291,8 @@ var ARTICLES = [
  {
   "slug": "rupo-adhi-11-desember-2026-obligasi-tahap-iii-2022-dibahas",
   "category": "Aksi Korporasi",
-  "title": "RUPO Kedua ADHI 29 Desember: [Perubahan] Jatuh Tempo Obligasi",
-  "deck": "ADHI menjadwalkan RUPO Kedua Obligasi Tahap III 2022 pada 29 Desember 2026, setelah RUPO pertama gagal kuorum untuk membahas pengesampingan utang serta perubahan jatuh tempo dan bunga obligasi.",
+  "title": "RUPO Kedua ADHI 29 Desember: [Jatuh Tempo] Obligasi Mundur ke 2036",
+  "deck": "RUPO Kedua ADHI 29 Desember 2026 sah dengan kuorum 92,85%, menyetujui jatuh tempo obligasi mundur ke 2036, bunga turun jadi 5%, dan membatalkan tagihan pelunasan langsung Rp2,46 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T21:16:47",
@@ -72129,26 +72303,35 @@ var ARTICLES = [
    "ADHI",
    "RUPO",
    "Obligasi",
-   "Restrukturisasi Utang"
+   "Restrukturisasi"
   ],
   "body": [
-   "PT Adhi Karya (Persero) Tbk (ADHI) menjadwalkan Rapat Umum Pemegang Obligasi (RUPO) Kedua untuk Obligasi Berkelanjutan III Tahap III Tahun 2022 pada Selasa, 29 Desember 2026, pukul 10.00 WIB di ADHI Tower, Jakarta Timur. Panggilan resmi RUPO Kedua ini dimuat wali amanat PT Bank Mega Tbk di surat kabar nasional pada Kamis, 17 Desember 2026. Agar sah, RUPO Kedua ini harus dihadiri pemegang obligasi yang mewakili minimal tiga perempat dari total Rp2,4638 triliun obligasi yang belum dilunasi, ambang yang lebih tinggi dari kehadiran 68,96 persen yang tercapai pada RUPO pertama.",
-   "RUPO pertama pada 11 Desember 2026 dinyatakan tidak sah karena kuorum kehadiran tidak terpenuhi, meski dihadiri pemegang obligasi yang mewakili Rp1,6991 triliun atau 68,96 persen dari total obligasi beredar. Agenda yang dibahas tetap sama untuk RUPO Kedua, yaitu pengesampingan kewajiban membayar jumlah terhutang obligasi ini sesuai keputusan RUPO 30 Oktober 2026, serta persetujuan perubahan jatuh tempo, tingkat bunga, dan tata cara maupun jadwal pembayaran bunga Obligasi Berkelanjutan III Tahap III 2022.",
-   "Rangkaian ini bermula dari pengumuman rencana RUPO pada 12 November 2026, sehari setelah ADHI mengoreksi laporan keuangannya dan mencatat rugi bersih Rp19,18 miliar pada semester pertama 2026, dengan kas perusahaan yang menyusut lebih dari separuh menjadi Rp813 miliar dalam enam bulan. Panggilan resmi untuk RUPO pertama dimuat di surat kabar nasional pada 27 November 2026."
+   "PT Adhi Karya (Persero) Tbk (ADHI) mendapat restu pemegang Obligasi Berkelanjutan III Tahap III 2022 untuk merestrukturisasi utang obligasinya senilai Rp2,4638 triliun, setelah Rapat Umum Pemegang Obligasi (RUPO) Kedua pada Selasa, 29 Desember 2026, mencapai kuorum kehadiran 92,853 persen, jauh di atas syarat minimal tiga perempat. Dalam rapat di ADHI Tower itu, pemegang obligasi menyetujui dua agenda sekaligus: membatalkan tagihan pelunasan segera yang sebelumnya diputuskan dalam RUPO 30 Oktober 2026, serta mengubah jatuh tempo, tingkat bunga, dan jadwal pembayaran bunga obligasi Seri B dan Seri C.",
+   "Pada agenda pertama, 97,35 persen suara (setelah suara abstain dihitung mengikuti suara mayoritas sesuai POJK No. 14/2025) menyetujui pengesampingan kewajiban ADHI membayar langsung Jumlah Terhutang Obligasi, yang terdiri dari pokok Rp2,4638 triliun (Seri B Rp667,5 miliar dan Seri C Rp1,7963 triliun) ditambah bunga dan denda keterlambatan. Dengan persetujuan ini, keputusan RUPO 30 Oktober 2026 yang mewajibkan ADHI melunasi seluruh utang itu paling lambat 30 hari kalender sejak ditagih wali amanat, resmi tidak berlaku lagi.",
+   "Pada agenda kedua, 93,20 persen suara menyetujui perubahan jatuh tempo Obligasi Seri B dan Seri C, yang semula jatuh tempo masing-masing pada 24 Mei 2027 dan 24 Mei 2029, menjadi sama-sama 24 November 2036. Tingkat bunga juga dipangkas, Seri B dari 9 persen menjadi 5 persen per tahun dan Seri C dari 10,2 persen menjadi 5 persen per tahun, berlaku sejak 29 Desember 2026. Bunga ke-17 dan ke-18 yang sempat tertunda sejak Agustus dan November 2026 dijadwalkan ulang menjadi cicilan bulanan mulai 25 Januari 2027.",
+   "Rangkaian ini bermula dari RUPO 30 Oktober 2026 yang memutuskan ADHI harus melunasi seluruh utang obligasi ini segera, menyusul laporan keuangan semester pertama 2026 yang dikoreksi dan mencatat rugi bersih Rp19,18 miliar serta kas yang menyusut lebih dari separuh menjadi Rp813 miliar. RUPO pertama untuk membahas hal ini, pada 11 Desember 2026, gagal mencapai kuorum meski dihadiri pemegang obligasi yang mewakili 68,96 persen dari total obligasi beredar, sehingga RUPO Kedua dengan syarat kuorum lebih tinggi harus digelar."
   ],
   "fotoAdegan": "Exterior view of a tall modern office tower in a Jakarta business district, construction cranes faintly visible, late afternoon light",
-  "takeaway": "Penilaian saya tetap condong negatif, karena pemberitahuan ini hanya memastikan RUPO Kedua akan digelar 29 Desember 2026 tanpa menyelesaikan ketidakpastian soal kemampuan ADHI merundingkan ulang utang obligasinya, bahkan ambang kuorum RUPO Kedua yang disyaratkan, yaitu minimal tiga perempat dari total obligasi yang belum dilunasi, lebih tinggi dari kehadiran 68,96 persen yang tercapai pada RUPO pertama. Pos yang tersentuh tetap arus kas, yaitu uang tunai yang keluar masuk kas perusahaan, dan beban bunga, yaitu kewajiban membayar bunga ke pemegang obligasi, karena ADHI baru saja mencatat rugi bersih dan kas yang menyusut lebih dari separuh dalam laporan keuangan semester pertama 2026. Pelaku pasar memperhatikan rapat ini karena hasilnya menentukan apakah ADHI mendapat keringanan membayar Rp2,46 triliun obligasi yang jatuh tempo, atau tetap terikat jadwal dan bunga lama yang membebani kasnya. Yang perlu dipantau selanjutnya adalah pelaksanaan RUPO Kedua pada Selasa, 29 Desember 2026 pukul 10.00 WIB di ADHI Tower, karena di situlah baru bisa dipastikan apakah kuorum tercapai dan apakah perubahan jatuh tempo serta bunga disetujui.",
-  "sentimen": "negatif",
+  "takeaway": "Penilaian saya berbalik positif dari laporan-laporan sebelumnya, karena RUPO Kedua ini justru menyelesaikan risiko gagal bayar yang sempat mengancam ADHI: bunga obligasi dipangkas hampir separuh dan jatuh tempo mundur sembilan tahun, sehingga kewajiban bayar yang tadinya mendesak kini tersebar panjang. Pos yang tersentuh adalah beban bunga, yakni biaya yang wajib dibayar emiten ke pemegang obligasi tiap tahun, dan arus kas, yakni uang yang keluar masuk kas perusahaan, karena penurunan bunga dari 9-10,2 persen menjadi 5 persen serta pencicilan bunga yang tertunda akan meringankan tekanan pembayaran tunai ADHI dalam waktu dekat. Meski begitu, persetujuan ini juga menegaskan bahwa ADHI sebelumnya memang tidak sanggup membayar sesuai jadwal dan bunga awal, sehingga kelonggaran ini mencerminkan masih lemahnya kondisi keuangan perusahaan konstruksi pelat merah ini. Yang perlu dipantau berikutnya adalah pembayaran cicilan pertama bunga ke-17 dan ke-18 pada 25 Januari 2027, serta apakah ADHI mampu menjaga arus kasnya sesuai jadwal baru ini tanpa gagal bayar lagi.",
+  "sentimen": "positif",
   "peristiwa": "rupo",
   "judulIdx": "Pemberitahuan Rencana RUPO PT Adhi Karya (Persero) Tbk.",
   "jadwal": [
    {
-    "tanggal": "2026-12-17",
-    "acara": "Panggilan resmi RUPO Kedua dimuat di surat kabar nasional"
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran cicilan pertama bunga ke-17 dan ke-18 yang tertunda"
    },
    {
-    "tanggal": "2026-12-29",
-    "acara": "RUPO Kedua Obligasi Berkelanjutan III Tahap III 2022 digelar"
+    "tanggal": "2027-08-24",
+    "acara": "Pelunasan cicilan terakhir bunga ke-17 Seri B dan Seri C"
+   },
+   {
+    "tanggal": "2027-11-24",
+    "acara": "Pelunasan cicilan terakhir bunga ke-18 Seri B dan Seri C"
+   },
+   {
+    "tanggal": "2036-11-24",
+    "acara": "Jatuh tempo baru Obligasi Seri B dan Seri C"
    }
   ],
   "pembaruan": [
@@ -72163,9 +72346,15 @@ var ARTICLES = [
     "ringkas": "ADHI menjadwalkan RUPO Kedua pada 29 Desember 2026, dengan syarat kuorum kehadiran naik jadi tiga perempat total obligasi belum dilunasi.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADHI_E019_7a0a23ea-8316-4dde-ab20-bfc090514592-20261217215851.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Pemanggilan Rapat Umum Pemegang Obligasi Kedua PT ADHI KARYA (Persero) Tbk"
+   },
+   {
+    "tanggal": "2026-12-31T21:24:35",
+    "ringkas": "RUPO Kedua ADHI capai kuorum 92,85%, setujui pembatalan tagihan segera dan jatuh tempo obligasi mundur ke 2036 dengan bunga turun jadi 5%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ADHI_E019_d45f5463-aef7-46ef-b364-0f0ebbafdd7a-20261231212437.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Ringkasan Risalah Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan III PT ADHI KARYA (Persero) Tahap III Tahun 2022"
    }
   ],
-  "diperbarui": "2026-12-17T21:58:49"
+  "diperbarui": "2026-12-31T21:24:35"
  },
  {
   "slug": "public-expose-mdia-rugi-bersih-melebar-ke-rp32-3-miliar-di-6m2026",

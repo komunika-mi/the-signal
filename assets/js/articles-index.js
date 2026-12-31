@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-pgas-29-desember-kerja-sama-it-pertamina-rp75-m",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi PGAS 29 Desember: [Kerja Sama IT] Pertamina Rp75 M",
+  "deck": "PGN meneken perjanjian jasa shared services dan IT dengan Pertamina senilai Rp75 miliar untuk periode 2027-2030, dinilai wajar oleh penilai independen.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PGAS",
+   "Pertamina",
+   "transaksi afiliasi",
+   "shared services"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PGAS_E025A_00c44481-2ca9-46f5-be25-48aeacc24484-20261231212825.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-anak-usaha-tlkm-akta-diteken-efektif-1-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Merger Anak Usaha TLKM: Akta Diteken, [Efektif] 1 Januari 2027",
+  "deck": "Telkom Akses dan Telkominfra menandatangani akta penggabungan pada 31 Desember 2026, dengan target efektif 1 Januari 2027 sebagai bagian penyederhanaan anak usaha TelkomGroup.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLKM",
+   "merger",
+   "Telkom Akses",
+   "Telkominfra"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TLKM_E019_2a86cfcc-045a-4aa1-98c0-966cab4441d6-20261231211304.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "cabai-rp75-000-bulog-pastikan-stok-beras-aman-di-banjarmasin",
   "category": "BUMN",
   "title": "Cabai Rp75.000, BULOG Pastikan Stok [Beras] Aman di Banjarmasin",
@@ -70,6 +102,54 @@ var ARTICLES = [
    "budi daya ikan"
   ],
   "sourceUrl": "https://www.tvonenews.com/ekonomi/486438-kemendes-pdt-gandeng-10-asosiasi-desa-sukseskan-budi-daya-ikan-tematik"
+ },
+ {
+  "slug": "rupslb-arci-9-februari-2027-surat-utang-us-350-juta-direncanakan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARCI 9 Februari 2027: [Surat Utang] US$350 Juta Direncanakan",
+  "deck": "ARCI berencana menerbitkan surat utang hingga US$350 juta yang dijamin dua anak usaha tambangnya, menunggu persetujuan RUPSLB 9 Februari 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARCI",
+   "surat utang",
+   "RUPSLB",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ARCI_E019_8822adac-9891-4c49-81db-55b6a8c30700-20261231202133.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "coco-mundur-komisaris-dan-direktur-rups-maksimal-90-hari",
+  "category": "Aksi Korporasi",
+  "title": "COCO: [Mundur] Komisaris dan Direktur, RUPS Maksimal 90 Hari",
+  "deck": "Komisaris Heru Winanto dan Direktur Triyanto Sulistyono mengajukan pengunduran diri pada 31 Desember 2026, efektif setelah disetujui RUPS.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COCO",
+   "pengunduran diri",
+   "komisaris",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_COCO_E019_d9aecd08-3ef5-4c9a-90bd-b27b62852653-20261231195522.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-wika-30-des-restrukturisasi-obligasi-i-tahap-i-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Des: [Restrukturisasi] Obligasi I Tahap I ke 2036",
+  "deck": "RUPO Obligasi Berkelanjutan I Tahap I WIKA setujui penundaan bunga ke-24, kupon turun jadi 5%, jatuh tempo mundur ke 2036.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "restrukturisasi utang",
+   "RUPO"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_249d5403-3882-4935-b3ad-3f2852a97b3c-20261231194257.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "refleksi-2026-pertamina-pacu-kemandirian-energi",
@@ -6420,88 +6500,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484930-harga-emas-antam-hari-ini-22-desember-2026-tak-bergerak-tetap-di-angka-rp2458000-per-gram"
- },
- {
-  "slug": "harga-pangan-jelang-natal-telur-rp30-600-per-kg",
-  "category": "Makroekonomi",
-  "title": "Harga Pangan Jelang Natal, Telur [Rp30.600] per Kg",
-  "deck": "PIHPS Nasional Bank Indonesia mencatat harga telur ayam ras Rp30.600 dan bawang merah Rp42.500 per kilogram pada 22 Desember 2026, jelang Natal.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/harga-pangan-jelang-natal-telur-rp30-600-per-kg.jpg",
-  "imageV": "mxy3k1t5",
-  "tags": [
-   "harga pangan",
-   "PIHPS",
-   "Natal 2026",
-   "harga telur"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484927-harga-pangan-hari-ini-22-desember-2026-jelang-natal-telur-rp30600-per-kilogram-hingga-bawang-merah-rp42500-per-kilogram"
- },
- {
-  "slug": "runs-direksi-suhartono-jual-6-66-juta-saham-hak-suara-0-61",
-  "category": "Aksi Korporasi",
-  "title": "RUNS: Direksi Suhartono [Jual] 6,66 Juta Saham, Hak Suara 0,61%",
-  "deck": "Direktur RUNS Suhartono melepas 6.665.400 saham seharga Rp50 per lembar, menurunkan hak suaranya dari 1,29% menjadi 0,61%.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RUNS",
-   "Global Sukses Solusi",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-22122026-9401-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya",
-  "category": "Industri",
-  "title": "Harga Tapioka [Mahal], Zulhas Janji Normal Usai Panen Raya",
-  "deck": "Lonjakan harga tepung tapioka dipicu kelangkaan singkong akibat kemarau panjang. Menko Pangan Zulkifli Hasan memperkirakan harga kembali normal dalam satu hingga dua bulan begitu panen raya tiba.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya.jpg",
-  "imageV": "mxxtv4w3",
-  "tags": [
-   "tapioka",
-   "singkong",
-   "zulkifli hasan",
-   "amran sulaiman"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484901-harga-tapioka-meroket-menko-pangan-ungkap-penyebabnya"
- },
- {
-  "slug": "investasi-kek-tembus-rp382-triliun-serap-330-ribu-pekerja",
-  "category": "Industri",
-  "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
-  "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
-  "tags": [
-   "KEK",
-   "Investasi",
-   "Hilirisasi",
-   "IEU-CEPA"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7315/perkuat-pemerataan-ekonomi-dan-daya-saing-industri-pemerintah-dorong-akselerasi-investasi-di-kek",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil",
-  "category": "Industri",
-  "title": "Udang Impor Ekuador Tekan Petambak Babel, Harga Diminta [Stabil]",
-  "deck": "Banjir udang impor Ekuador sejak 2025 menekan harga udang lokal di Bangka Belitung, memaksa sebagian tambak berhenti beroperasi akibat biaya produksi yang tak lagi tertutup.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil.jpg",
-  "imageV": "mxxj0asd",
-  "tags": [
-   "udang",
-   "Bangka Belitung",
-   "impor",
-   "petambak"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484891-petambak-babel-minta-pemerintah-stabilkan-harga-udang"
  }
 ];

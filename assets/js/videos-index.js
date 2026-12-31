@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "fvTSV06hdUU",
+  "title": "Presiden Trump Larang Mobil China Masuk AS 15 Tahun",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Presiden Trump resmi menandatangani undang-undang yang melarang kendaraan buatan China dipasarkan di Amerika Serikat hingga 15 tahun ke depan sebagai bentuk proteksi bagi industri otomotif domestik.",
+  "takeaway": "Kebijakan proteksionis ini layak disimak pembaca ekonomi karena berpotensi mengubah peta perdagangan dan persaingan industri otomotif global, termasuk produsen kendaraan listrik China."
+ },
+ {
   "id": "4nnLPWTosaM",
   "title": "BBM Subsidi Dipastikan Aman hingga Akhir Tahun, Bagaimana 2027?",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "Wakil Presiden Andi Amran Sulaiman meminta Perum Bulog dan Kementerian Pertanian menjaga pasokan dan stabilitas harga pangan menjelang Natal 2026 dan Tahun Baru 2027.",
   "takeaway": "Stabilitas harga pangan jelang Nataru jadi penanda penting bagi inflasi dan daya beli masyarakat yang relevan dipantau pelaku usaha."
- },
- {
-  "id": "6trsEyWhrKk",
-  "title": "Presiden Prabowo Pastikan Pasokan Energi Aman Jelang Nataru",
-  "category": "Energi",
-  "program": "tvOneNews",
-  "summary": "Presiden Prabowo Subianto memimpin rapat bersama Wakil Presiden dan sejumlah menteri di Hambalang, Bogor, untuk memastikan kesiapan pasokan energi nasional menjelang libur Natal dan tahun baru.",
-  "takeaway": "Penting bagi pembaca ekonomi karena kelancaran pasokan energi saat Nataru berpengaruh langsung pada stabilitas harga dan aktivitas ekonomi masyarakat."
  }
 ];

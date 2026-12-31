@@ -94,13 +94,15 @@ var ARTICLES = [
   "title": "Kemendes PDT Rangkul 10 Asosiasi Desa Genjot [Budi Daya] Ikan",
   "deck": "Kemendes PDT menggandeng 10 asosiasi desa dan ribuan BUM Desa mempercepat budi daya ikan tematik, program prioritas menuju kemandirian pangan hingga 2029.",
   "date": "31 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/kemendes-pdt-rangkul-10-asosiasi-desa-genjot-budi-daya-ikan.jpg",
+  "imageV": "mybrfrf5",
   "tags": [
    "Kemendes PDT",
    "kemandirian pangan",
    "Prabowo Subianto",
    "budi daya ikan"
   ],
+  "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/486438-kemendes-pdt-gandeng-10-asosiasi-desa-sukseskan-budi-daya-ikan-tematik"
  },
  {

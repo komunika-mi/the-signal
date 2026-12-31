@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "fvTSV06hdUU",
+  "title": "Presiden Trump Larang Mobil China Masuk AS 15 Tahun",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Presiden Trump resmi menandatangani undang-undang yang melarang kendaraan buatan China dipasarkan di Amerika Serikat hingga 15 tahun ke depan sebagai bentuk proteksi bagi industri otomotif domestik.",
+  "takeaway": "Kebijakan proteksionis ini layak disimak pembaca ekonomi karena berpotensi mengubah peta perdagangan dan persaingan industri otomotif global, termasuk produsen kendaraan listrik China.",
+  "terbit": "2026-12-31T14:00:26+00:00"
+ },
+ {
   "id": "4nnLPWTosaM",
   "title": "BBM Subsidi Dipastikan Aman hingga Akhir Tahun, Bagaimana 2027?",
   "category": "Energi",

@@ -162,7 +162,7 @@ var ARTICLES = [
   "category": "Industri",
   "title": "Kemendes PDT Rangkul 10 Asosiasi Desa Genjot [Budi Daya] Ikan",
   "deck": "Kemendes PDT menggandeng 10 asosiasi desa dan ribuan BUM Desa mempercepat budi daya ikan tematik, program prioritas menuju kemandirian pangan hingga 2029.",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/kemendes-pdt-rangkul-10-asosiasi-desa-genjot-budi-daya-ikan.jpg",
   "date": "31 Desember 2026",
   "isoDate": "2026-12-31T20:32:21+07:00",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/486438-kemendes-pdt-gandeng-10-asosiasi-desa-sukseskan-budi-daya-ikan-tematik",
@@ -179,10 +179,10 @@ var ARTICLES = [
    "Hasil produksi ikan dari program ini rencananya diintegrasikan dengan program Makan Bergizi Gratis (MBG) sebagai sumber lauk, serta disalurkan lewat jaringan Koperasi Desa/Kelurahan Merah Putih (KDKMP). Jika seluruh target operasional tercapai, Indonesia diproyeksikan mampu memproduksi 1,2 juta ton ikan per tahun, sekaligus membuka sumber pendapatan baru bagi ekonomi desa."
   ],
   "fotoAdegan": "Workers checking water pumps and pipes at small round fish tanks in a rural Indonesian village, cloudy morning light",
-  "fotoSumber": "",
-  "kreditFoto": "",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/31/6b3658ae63afc-akselerasi-budi-daya-ikan-tematik-kemendes-pdt-gandeng-10-asosiasi-desa-untuk-wujudkan-kemandirian-pangan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret adalah skala: dari 1.500 titik budi daya yang sudah dibangun di Jawa dan Lampung sepanjang 2026, pemerintah menargetkan lompatan ke 20.000 titik pada 2027 dan 40.000 titik pada 2029, dengan melibatkan 9.190 unit BUM Desa yang sudah punya kegiatan perikanan. Yang terdampak langsung adalah pengurus dan pekerja BUM Desa di titik-titik itu, serta penerima program Makan Bergizi Gratis dan jaringan Koperasi Desa Merah Putih yang nantinya menyalurkan hasil ikan tersebut. Lompatan dari 1.500 ke 20.000 titik dalam satu tahun, atau lebih dari tiga belas kali lipat, menunjukkan pemerintah mengejar percepatan skala besar ketimbang ekspansi bertahap. Yang akan menunjukkan apakah percepatan ini berjalan sesuai rencana adalah data realisasi di akhir 2027, yaitu seberapa dekat jumlah titik yang benar-benar beroperasi dengan angka 20.000 yang ditargetkan.",
-  "fotoGagal": 1
+  "imageV": "mybrfrf5"
  },
  {
   "slug": "rupslb-arci-9-februari-2027-surat-utang-us-350-juta-direncanakan",
@@ -854,7 +854,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah adalah angka realisasi investasi pariwisata yang sudah mencapai Rp53,72 triliun dalam sembilan bulan 2026, setara 85 persen dari target setahun dan sudah melewati total investasi sepanjang 2024. Pelaku usaha pariwisata skala kecil dan menengah, yang jumlahnya lebih dari 95 persen dari seluruh usaha di sektor ini, menjadi pihak yang paling banyak menampung lapangan kerja baru itu. Dampaknya juga sampai ke desa wisata, di mana pendapatan desa naik hampir 30 persen dan tenaga kerja lokal bertambah lebih dari separuh dalam setahun terakhir. Polanya menunjukkan pemerintah mengandalkan event besar, dari festival daerah sampai konser internasional dan MotoGP, untuk menarik investor menambah hotel dan fasilitas di kawasan tertentu seperti enam Kawasan Ekonomi Khusus Pariwisata, ketimbang menyebar investasi merata ke semua destinasi. Yang akan menentukan apakah pola ini berlanjut adalah apakah realisasi investasi sepanjang 2026 benar-benar menembus target penuh saat laporan akhir tahun keluar, serta kalender event besar yang disiapkan pemerintah untuk 2027.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "program-kredit-rumah-pertama-untuk-kelas-menengah-bunga-6-7-persen",
@@ -882,7 +882,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah munculnya skema kredit rumah baru khusus untuk pekerja dan profesional berpenghasilan menengah, dengan batas gaji maksimal Rp20 juta sebulan untuk lajang atau Rp25 juta untuk pasangan, bunga dipatok tetap di 6 persen untuk rumah tapak dan 7 persen untuk rumah susun selama 15 tahun pertama, cicilan bisa sampai 30 tahun, dan setoran awal alias uang muka minimal cuma 1 persen dari harga rumah. Yang kena dampak adalah kelompok yang selama ini terjepit, penghasilannya terlalu tinggi untuk masuk subsidi rumah rakyat FLPP tapi belum tentu cukup untuk kredit rumah komersial biasa, serta bank-bank milik negara anggota Himbara yang akan jadi penyalur utamanya. Ke mana arahnya masih terbuka dua kemungkinan, sebab program ini ditargetkan mulai 1 Januari 2027, hanya tiga hari setelah rapat ini digelar, sementara aturan pelaksanaan dan kesiapan bank penyalur disebut masih disiapkan. Skenario pertama, program berjalan sesuai jadwal dan target 50 ribu unit tahun pertama tercapai; skenario kedua, peluncurannya berjalan lebih pelan di awal triwulan, mengingat program sejenis seperti FLPP saja baru terealisasi 257.464 unit sepanjang 2026 dari skala yang jauh lebih besar. Yang akan memastikan skenario mana yang terjadi adalah terbitnya aturan resmi PRP sebelum awal Januari serta hasil evaluasi triwulan pertama program ini.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "core-dukung-moratorium-smelter-nikel-setengah-jadi",

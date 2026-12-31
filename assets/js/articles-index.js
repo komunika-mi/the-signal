@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-awasi-rantai-pasok-6-komoditas-pokok-jelang-2027",
+  "category": "Bisnis",
+  "title": "KPPU [Awasi] Rantai Pasok 6 Komoditas Pokok Jelang 2027",
+  "deck": "KPPU memantau potensi praktik anti persaingan di rantai pasok minyak goreng, beras, gula, telur, daging, dan LPG 3 kg menjelang pergantian tahun 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "Persaingan Usaha",
+   "Bapokting",
+   "MinyaKita"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-cermati-potensi-perilaku-antipersaingan-dalam-rantai-pasok-bapokting-jelang-2027",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
   "slug": "realisasi-dana-obligasi-asdf-rp2-54-triliun-terserap-100",
   "category": "Aksi Korporasi",
   "title": "Realisasi Dana Obligasi ASDF Rp2,54 Triliun: [Terserap] 100%",
@@ -83,6 +99,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASII_E019_a356da56-440d-4e5a-9572-d272277dffae-20261231095359.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "program-kpps-jangkau-lebih-dari-2-juta-perempuan-prasejahtera",
+  "category": "UMKM",
+  "title": "Program [KPPS] Jangkau Lebih dari 2 Juta Perempuan Prasejahtera",
+  "deck": "Lebih dari 2 juta perempuan pelaku usaha ultra mikro menikmati bunga pinjaman 8 persen flat lewat program KPPS yang disalurkan PNM sepanjang 2026, melampaui target awal 1,7 juta nasabah.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/program-kpps-jangkau-lebih-dari-2-juta-perempuan-prasejahtera.jpg",
+  "imageV": "myb4yzw8",
+  "tags": [
+   "KPPS",
+   "PNM Mekaar",
+   "UMKM perempuan",
+   "subsidi bunga"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486321-menutup-2026-lebih-dari-2-juta-perempuan-prasejahtera-nikmati-program-kpps-8-pe"
  },
  {
   "slug": "harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026",
@@ -3207,7 +3240,7 @@ var ARTICLES = [
   "title": "KPPU Kaltim Proses Kemitraan [Grab] dan Maxim dengan Pengemudi",
   "deck": "KPPU Wilayah V Samarinda menangani 12 perkara sepanjang 2026, dua di antaranya dugaan pelanggaran kemitraan Grab dan Maxim dengan mitra pengemudi roda empat di Kalimantan Timur.",
   "date": "28 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "Grab",
@@ -4164,7 +4197,7 @@ var ARTICLES = [
   "title": "RI-Tiongkok Teken Protokol Ekspor Durian [Segar] Utuh",
   "deck": "Indonesia dan Tiongkok menandatangani protokol yang membuka akses ekspor durian segar utuh ke pasar Tiongkok, melengkapi akses durian beku yang sudah berjalan sejak Mei 2025.",
   "date": "23 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "durian",
    "ekspor",
@@ -6465,38 +6498,6 @@ var ARTICLES = [
    "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-3090-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sukuk-ijarah-inet-target-ftth-mundur-dari-2027-ke-2031",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi I INET: Target [FTTH] Juga Mundur ke Akhir 2031",
-  "deck": "INET menegaskan penundaan target 800.000 homepass FTTH di Kalimantan Barat dari akhir 2027 ke akhir 2031 turut berlaku atas dana hasil Obligasi I, setelah sebelumnya dilaporkan untuk Sukuk Ijarah I.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INET",
-   "Obligasi I",
-   "Sukuk Ijarah",
-   "FTTH"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_3846fdfc-6841-4317-bb1f-f0af06944f88-20261221155501.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "epmt-jawab-bursa-harga-turun-4-53-opsi-free-float-dikaji",
-  "category": "Aksi Korporasi",
-  "title": "EPMT Jawab Bursa: Harga Turun [4,53%], Opsi Free Float Dikaji",
-  "deck": "Saham EPMT turun ke Rp2.530 di tengah lonjakan transaksi pada 17 Desember, emiten sebut tak ada info material baru dan masih mengkaji opsi aksi korporasi untuk penuhi aturan free float.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EPMT",
-   "Enseval Putera Megatrading",
-   "Free Float",
-   "Volatilitas Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_EPMT_E023A_b7cea85d-1da1-49a2-9325-7133d13b4288-20261221154141.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -881,7 +881,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah adalah angka realisasi investasi pariwisata yang sudah mencapai Rp53,72 triliun dalam sembilan bulan 2026, setara 85 persen dari target setahun dan sudah melewati total investasi sepanjang 2024. Pelaku usaha pariwisata skala kecil dan menengah, yang jumlahnya lebih dari 95 persen dari seluruh usaha di sektor ini, menjadi pihak yang paling banyak menampung lapangan kerja baru itu. Dampaknya juga sampai ke desa wisata, di mana pendapatan desa naik hampir 30 persen dan tenaga kerja lokal bertambah lebih dari separuh dalam setahun terakhir. Polanya menunjukkan pemerintah mengandalkan event besar, dari festival daerah sampai konser internasional dan MotoGP, untuk menarik investor menambah hotel dan fasilitas di kawasan tertentu seperti enam Kawasan Ekonomi Khusus Pariwisata, ketimbang menyebar investasi merata ke semua destinasi. Yang akan menentukan apakah pola ini berlanjut adalah apakah realisasi investasi sepanjang 2026 benar-benar menembus target penuh saat laporan akhir tahun keluar, serta kalender event besar yang disiapkan pemerintah untuk 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "program-kredit-rumah-pertama-untuk-kelas-menengah-bunga-6-7-persen",
@@ -909,7 +910,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah munculnya skema kredit rumah baru khusus untuk pekerja dan profesional berpenghasilan menengah, dengan batas gaji maksimal Rp20 juta sebulan untuk lajang atau Rp25 juta untuk pasangan, bunga dipatok tetap di 6 persen untuk rumah tapak dan 7 persen untuk rumah susun selama 15 tahun pertama, cicilan bisa sampai 30 tahun, dan setoran awal alias uang muka minimal cuma 1 persen dari harga rumah. Yang kena dampak adalah kelompok yang selama ini terjepit, penghasilannya terlalu tinggi untuk masuk subsidi rumah rakyat FLPP tapi belum tentu cukup untuk kredit rumah komersial biasa, serta bank-bank milik negara anggota Himbara yang akan jadi penyalur utamanya. Ke mana arahnya masih terbuka dua kemungkinan, sebab program ini ditargetkan mulai 1 Januari 2027, hanya tiga hari setelah rapat ini digelar, sementara aturan pelaksanaan dan kesiapan bank penyalur disebut masih disiapkan. Skenario pertama, program berjalan sesuai jadwal dan target 50 ribu unit tahun pertama tercapai; skenario kedua, peluncurannya berjalan lebih pelan di awal triwulan, mengingat program sejenis seperti FLPP saja baru terealisasi 257.464 unit sepanjang 2026 dari skala yang jauh lebih besar. Yang akan memastikan skenario mana yang terjadi adalah terbitnya aturan resmi PRP sebelum awal Januari serta hasil evaluasi triwulan pertama program ini.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "core-dukung-moratorium-smelter-nikel-setengah-jadi",

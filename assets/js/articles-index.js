@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "realisasi-dana-obligasi-asdf-rp2-54-triliun-terserap-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Obligasi ASDF Rp2,54 Triliun: [Terserap] 100%",
+  "deck": "PT Astra Sedaya Finance melaporkan seluruh dana bersih Rp2,54 triliun dari Obligasi Berkelanjutan VII Tahap IV sudah terpakai penuh, laporan ini jadi laporan realisasi terakhir untuk emisi tersebut.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASDF",
+   "Astra Sedaya Finance",
+   "obligasi",
+   "penggunaan dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASDF_E022_05421a12-72e4-498a-b862-ad93e64f41b4-20261231113016.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupst-ship-agenda-dividen-dan-jaminan-aset-di-atas-50-ekuitas",
+  "category": "Aksi Korporasi",
+  "title": "RUPST SHIP 6 Mei 2026: Agenda Dividen dan [Jaminan Aset]",
+  "deck": "RUPST SHIP dipastikan digelar 6 Mei 2026 di Jakarta, dengan pemegang saham berhak hadir dicatat per 13 April dan pemanggilan resmi terbit 14 April 2026.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SHIP",
+   "RUPST",
+   "Dividen",
+   "Jaminan Aset"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SHIP_E002_489b852a-b052-4abf-9222-8e982c0a1235-20261231110158.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemulihan-suspensi-pool-kepengurusan-lengkap-audit-70",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi POOL: [Kepengurusan] Lengkap, Audit 70%",
+  "deck": "POOL laporkan ke BEI progres pemulihan penyebab suspensi sejak 2020: direksi-komisaris lengkap, laporan keuangan 2022 disahkan, audit 2023-2025 capai 70 persen.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POOL",
+   "suspensi saham",
+   "RUPSLB",
+   "POLA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_POOL_E019_b389373a-9999-4f2b-93b9-a80d99155741-20261231101141.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hdfa-komisaris-utama-gottfried-tampubolon-mundur",
+  "category": "Aksi Korporasi",
+  "title": "HDFA: Komisaris Utama Gottfried Tampubolon [Mundur]",
+  "deck": "Ir Gottfried Tampubolon mengundurkan diri sebagai Komisaris Utama merangkap Komisaris Independen HDFA, kelanjutannya akan diputuskan dalam RUPS.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HDFA",
+   "pengunduran diri komisaris",
+   "tata kelola perusahaan",
+   "Radana Finance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_HDFA_E019_4c5f5da9-09d1-4fd3-8a0b-130cd5abf290-20261231095921.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "asii-umumkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ASII Umumkan Dematerialisasi Saham Warkat: [Tenggat] 6 Mei 2030",
+  "deck": "Pemegang saham ASII yang masih memegang saham fisik (warkat) wajib mengonversinya menjadi scripless paling lambat 6 Mei 2030, atau berisiko sahamnya ditetapkan OJK sebagai aset tak diklaim.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASII",
+   "Astra International",
+   "Dematerialisasi Saham",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASII_E019_a356da56-440d-4e5a-9572-d272277dffae-20261231095359.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Turun] Tipis ke Rp2.412.000 di Akhir 2026",
@@ -4792,15 +4872,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-iotf-pendapatan-naik-16-utang-turun-75",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IOTF: Pendapatan Naik 16%, [Utang] Turun 75%",
-  "deck": "Materi Public Expose IOTF ungkap pendapatan 9M 2026 tumbuh 16% dan utang susut 75%, tapi beban operasional melonjak hingga memangkas laba usaha hampir separuh.",
+  "title": "Public Expose IOTF: [Margin] Masih Tertekan, Akuisisi Gaia Batal",
+  "deck": "Hasil Public Expose IOTF 30 Desember: manajemen pastikan belum ada aksi korporasi besar untuk 2027, meski tetap terbuka pada investor strategis baru.",
   "date": "23 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "IOTF",
    "Public Expose",
-   "kinerja keuangan",
-   "Fox Logger"
+   "Fox Logger",
+   "Akuisisi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_IOTF_E003_2356677d-3e57-42f1-b373-f69514760642-20261223110013.pdf",
   "sourceLabel": "IDX"
@@ -6418,86 +6498,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_EPMT_E023A_b7cea85d-1da1-49a2-9325-7133d13b4288-20261221154141.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "wbsa-suntik-modal-rp82-5-miliar-ke-bil-lanjut-ke-bmi-rp80-m",
-  "category": "Aksi Korporasi",
-  "title": "WBSA [Suntik Modal] Rp82,5 Miliar ke BIL, Lanjut ke BMI Rp80 M",
-  "deck": "WBSA menambah penyertaan modal Rp82,5 miliar ke anak usaha PT BIL, yang kemudian menyuntik Rp80 miliar ke PT BMI untuk memperkuat modal kerja keduanya.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WBSA",
-   "penyertaan modal",
-   "anak usaha",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_WBSA_E019_36a97982-d634-4e9f-9afb-e4388715a5b7-20261221152836.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doid-rencana-tambang-2027-187-juta-bcm-produksi-pulih-75",
-  "category": "Aksi Korporasi",
-  "title": "DOID: Rencana Tambang 2027 187 Juta Bcm, [Produksi] Pulih 75%",
-  "deck": "BUMA menetapkan Rencana Tambang 2027 sekitar 187 juta bcm ekuivalen, target semester I 2027 naik 12,3 persen dari 2026, seiring pemulihan produksi kuartal IV 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BUMA Internasional Grup",
-   "rencana tambang 2027",
-   "pertambangan batu bara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E019_a671605a-0886-48b7-b690-74e79d0aab73-20261221143043.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inai-jelaskan-ke-bursa-free-float-turun-haiyanto-8-96",
-  "category": "Aksi Korporasi",
-  "title": "INAI Jelaskan ke Bursa: [Free Float] Turun, Haiyanto 8,96%",
-  "deck": "INAI menjelaskan ke BEI bahwa saham beredar bebas turun karena reklasifikasi kepemilikan Haiyanto 8,96%, dan mengoreksi laporan bulanan Maret-Oktober 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INAI",
-   "free float",
-   "kepemilikan saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INAI_E023A_70d42b49-1df8-4ef9-83a5-711252b9e39c-20261221142545.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-perkuat-peran-mantri-untuk-umkm-di-usia-ke-131",
-  "category": "UMKM",
-  "title": "BRI Perkuat Peran [Mantri] untuk UMKM di Usia ke-131",
-  "deck": "Di usia ke-131, BRI memperkuat peran Mantri sebagai ujung tombak pembiayaan mikro, seiring kredit UMKM tembus Rp1.250 triliun atau 75,9 persen dari total kredit per September 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/bri-perkuat-peran-mantri-untuk-umkm-di-usia-ke-131.jpg",
-  "imageV": "mxx48ecy",
-  "tags": [
-   "BRI",
-   "UMKM",
-   "Mantri",
-   "kredit mikro"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484834-131-tahun-melayani-masyarakat-bri-tingkatkan-peran-mantri-untuk-kemajuan-umkm"
- },
- {
-  "slug": "ekspor-batu-bara-sawit-paduan-besi-wajib-lapor-via-nadi",
-  "category": "Bisnis",
-  "title": "Ekspor Batu Bara, Sawit, Paduan Besi Wajib Lapor via [NADI]",
-  "deck": "Kemendag mewajibkan eksportir batu bara, sawit, dan paduan besi melapor lewat Portal NADI mulai 1 Januari 2027, dengan Danantara sebagai perantara tunggal ekspor.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
-  "tags": [
-   "Kemendag",
-   "Ekspor SDA",
-   "Portal NADI",
-   "Danantara"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-terbitkan-tiga-aturan-perubahan-ekspor-sda-strategis",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

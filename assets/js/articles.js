@@ -1,6 +1,207 @@
-// Rangkuman editorial The Signal dari tvOneNews.com/ekonomi. Bukan salinan artikel asli.
-// Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
+// Rangkuman editorial The Signal. Berita dari tvOneNews.com/ekonomi,
+// aksi korporasi dari keterbukaan informasi IDX. Bukan salinan sumber asli.
+// Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
+ {
+  "slug": "realisasi-dana-obligasi-asdf-rp2-54-triliun-terserap-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Obligasi ASDF Rp2,54 Triliun: [Terserap] 100%",
+  "deck": "PT Astra Sedaya Finance melaporkan seluruh dana bersih Rp2,54 triliun dari Obligasi Berkelanjutan VII Tahap IV sudah terpakai penuh, laporan ini jadi laporan realisasi terakhir untuk emisi tersebut.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T11:30:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASDF_E022_05421a12-72e4-498a-b862-ad93e64f41b4-20261231113016.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASDF",
+  "tags": [
+   "ASDF",
+   "Astra Sedaya Finance",
+   "obligasi",
+   "penggunaan dana"
+  ],
+  "body": [
+   "PT Astra Sedaya Finance (ASDF) melaporkan realisasi penggunaan dana hasil Obligasi Berkelanjutan VII Tahap IV Tahun 2026, yang efektif sejak 21 September 2026. Dari total dana yang dihimpun sebesar Rp2,55 triliun, setelah dikurangi biaya penawaran umum Rp5,83 miliar, dana bersih yang diterima perusahaan adalah Rp2.544.165.710.281. Seluruh dana bersih itu, menurut laporan, sudah terpakai 100 persen sesuai rencana di prospektus tanpa ada deviasi maupun sisa dana yang mengendap, dengan target penyelesaian pada 31 Desember 2026. Laporan ini ditandatangani oleh Ikhsan Abdillah dan dinyatakan sebagai laporan realisasi penggunaan dana (LRPD) terakhir untuk emisi obligasi tahap ini.",
+   "Dari total biaya penawaran umum Rp5,83 miliar, porsi terbesar adalah biaya jasa manajemen penawaran umum (management fee) sebesar Rp3,06 miliar atau 52,45 persen dari total biaya. Disusul biaya jasa pemeringkat efek Rp707,6 juta (12,13 persen), biaya jasa penjaminan (underwriting fee) dan biaya jasa penjualan (selling fee) masing-masing Rp637,5 juta (10,93 persen), biaya wali amanat Rp277,5 juta (4,76 persen), biaya konsultan hukum Rp264,18 juta (4,53 persen), biaya notaris Rp110 juta (1,89 persen), biaya pencatatan di Bursa Efek Indonesia Rp69,375 juta (1,19 persen), biaya percetakan dan audit penjatahan Rp63,2 juta (1,08 persen), serta biaya KSEI Rp7,4 juta (0,13 persen).",
+   "Rekening penampungan dana milik ASDF mencatat dana masuk dari enam perusahaan sekuritas penjamin emisi pada 18 September 2026, yaitu Mandiri Sekuritas, DBS Vickers Sekuritas Indonesia, Trimegah Sekuritas Indonesia, BRI Danareksa Sekuritas, Indo Premier Sekuritas, dan Mega Capital Sekuritas, dengan saldo sempat mencapai Rp2,545 triliun pada hari yang sama. Dana itu kemudian ditransfer keluar secara bertahap antara 18 hingga 28 September 2026, hingga saldo rekening kembali ke nol pada 28 September 2026, sejalan dengan klaim bahwa seluruh dana sudah terserap penuh untuk kebutuhan pembiayaan perusahaan."
+  ],
+  "fotoAdegan": "Rows of parked cars at an auto financing company's vehicle storage lot, Jakarta, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi pemegang saham maupun pemegang obligasi ASDF, karena isinya sekadar memastikan kepatuhan rutin bahwa dana Rp2,54 triliun dari obligasi sudah terpakai sesuai rencana di prospektus, tanpa penyimpangan maupun kejutan. Yang tersentuh di sini adalah arus kas dan beban bunga perusahaan: dana obligasi sempat membuat kas masuk besar dalam hitungan jam lalu langsung tersalur ke pos pembiayaan, sementara di sisi lain perusahaan kini menanggung beban bunga tahunan atas pokok Rp2,55 triliun yang harus dibayar sampai jatuh tempo. Karena ini obligasi, bukan saham, penerbitannya tidak menambah jumlah saham beredar maupun mengubah hak suara pemegang saham ASDF. Dokumen ini juga menegaskan dirinya sebagai laporan realisasi terakhir (LRPD) untuk emisi tahap IV ini, sehingga tidak akan ada laporan susulan soal penggunaan dana; yang perlu dipantau selanjutnya adalah kemampuan ASDF membayar kupon dan pokok obligasi ini ke depan, meski dokumen tidak mencantumkan jadwal pembayarannya.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2026-09-21",
+    "acara": "Tanggal efektif Obligasi Berkelanjutan VII Tahap IV"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Target penyelesaian penggunaan dana, laporan dinyatakan final"
+   }
+  ]
+ },
+ {
+  "slug": "rupst-ship-agenda-dividen-dan-jaminan-aset-di-atas-50-ekuitas",
+  "category": "Aksi Korporasi",
+  "title": "RUPST SHIP 6 Mei 2026: Agenda Dividen dan [Jaminan Aset]",
+  "deck": "RUPST SHIP dipastikan digelar 6 Mei 2026 di Jakarta, dengan pemegang saham berhak hadir dicatat per 13 April dan pemanggilan resmi terbit 14 April 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T11:01:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SHIP_E002_489b852a-b052-4abf-9222-8e982c0a1235-20261231110158.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SHIP",
+  "tags": [
+   "SHIP",
+   "RUPST",
+   "Dividen",
+   "Jaminan Aset"
+  ],
+  "body": [
+   "PT Sillo Maritime Perdana Tbk (SHIP) memastikan jadwal pelaksanaan Rapat Umum Pemegang Saham Tahunan (RUPST) pada Rabu, 6 Mei 2026 pukul 10.00 WIB, bertempat di GHJ Suite Lantai 3, Jl. Tanah Abang III No. 18, Petojo Selatan, Jakarta Pusat. Kepastian ini tertuang dalam pengumuman rencana RUPST bernomor 011/SMP/CORSEC/III/2026 tertanggal 30 Maret 2026, yang merujuk pemberitahuan rencana RUPST sebelumnya pada 16 Maret 2026. Dalam pengumuman itu, Perseroan juga menetapkan bahwa pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per 13 April 2026, dengan pemanggilan resmi RUPST dijadwalkan terbit 14 April 2026.",
+   "Pemanggilan RUPST yang kemudian terbit pada 14 April 2026, lewat surat bernomor 017/SMP/CORSEC/IV/2026, memuat tujuh mata acara yang dimintakan persetujuan pemegang saham. Selain pengesahan laporan tahunan dan laporan keuangan 2025, agenda mencakup persetujuan penggunaan laba bersih 2025 untuk dividen tunai, penunjukan akuntan publik untuk tahun buku 2026, pengangkatan atau perubahan susunan direksi dan dewan komisaris, serta penetapan remunerasi kedua organ tersebut. Agenda paling material tetap sama, yakni permintaan persetujuan penjaminan sebagian besar atau seluruh aset Perseroan, termasuk jaminan perusahaan (corporate guarantee), untuk menjamin fasilitas pinjaman bank dengan nilai lebih dari 50 persen kekayaan bersih Perseroan dalam satu tahun buku.",
+   "Perseroan akan menyelenggarakan RUPST lewat sarana Easy KSEI E-Proxy dan E-Voting, sistem milik Kustodian Sentral Efek Indonesia yang memungkinkan pemegang saham memberi kuasa dan memberi suara secara elektronik tanpa hadir fisik. Fasilitas e-proxy ini tersedia sejak tanggal pemanggilan sampai satu hari kerja sebelum rapat, yaitu 5 Mei 2026 pukul 12.00 WIB. Pemegang saham yang mewakili minimal 1/20 bagian dari total saham dengan hak suara sah juga berhak mengusulkan mata acara tambahan, dengan batas pengajuan usulan paling lambat 7 April 2026.",
+   "Nilai nominal dividen yang akan dibagikan, nama calon akuntan publik, serta susunan direksi dan komisaris yang diusulkan belum disebutkan baik dalam pengumuman rencana ini maupun dalam pemanggilan RUPST. Angka-angka itu baru akan diketahui dari hasil resmi RUPST pada 6 Mei 2026 mendatang."
+  ],
+  "fotoAdegan": "A tugboat guiding a cargo ship through calm harbor waters at a busy Indonesian port, dockside cranes in the distance, early morning light",
+  "takeaway": "Pengumuman ini netral bagi investor karena baru memastikan jadwal dan mekanisme RUPST, bukan keputusan dividen atau persetujuan jaminan aset itu sendiri. Dua pos yang berpotensi tersentuh dari agenda yang sudah diketahui adalah kas perusahaan, yang berkurang kalau dividen tunai 2025 jadi dibagikan, dan beban bunga ke depan, yang bisa naik kalau pemegang saham menyetujui penjaminan aset di atas 50 persen kekayaan bersih sebagai agunan utang baru ke bank. Penjaminan aset dalam skala sebesar itu juga berarti perusahaan membuka opsi menambah utang yang cukup besar dibanding ukurannya saat ini. Yang perlu dipantau berikutnya adalah pelaksanaan RUPST pada Rabu, 6 Mei 2026, termasuk apakah agenda dividen dan penjaminan aset itu benar-benar disahkan, serta risalah rapat yang biasanya terbit tidak lama setelahnya.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T10:47:05",
+    "ringkas": "RUPST SHIP dipastikan digelar 6 Mei 2026 di Jakarta, dengan DPS 13 April dan pemanggilan resmi 14 April 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SHIP_E001_8439c196-5b38-4547-bd89-b8e6ff352365-20261231104707.pdf",
+    "judulIdx": "Pengumuman RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-31T10:47:05",
+  "jadwal": [
+   {
+    "tanggal": "2026-04-07",
+    "acara": "Batas usul mata acara RUPST oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-04-13",
+    "acara": "Tanggal DPS, pencatatan pemegang saham berhak hadir"
+   },
+   {
+    "tanggal": "2026-04-14",
+    "acara": "Pemanggilan resmi RUPST diumumkan"
+   },
+   {
+    "tanggal": "2026-05-05",
+    "acara": "Batas akhir penggunaan fasilitas e-proxy, pukul 12.00 WIB"
+   },
+   {
+    "tanggal": "2026-05-06",
+    "acara": "Pelaksanaan RUPST SHIP"
+   }
+  ]
+ },
+ {
+  "slug": "pemulihan-suspensi-pool-kepengurusan-lengkap-audit-70",
+  "category": "Aksi Korporasi",
+  "title": "Pemulihan Suspensi POOL: [Kepengurusan] Lengkap, Audit 70%",
+  "deck": "POOL laporkan ke BEI progres pemulihan penyebab suspensi sejak 2020: direksi-komisaris lengkap, laporan keuangan 2022 disahkan, audit 2023-2025 capai 70 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T10:11:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_POOL_E019_b389373a-9999-4f2b-93b9-a80d99155741-20261231101141.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POOL",
+  "tags": [
+   "POOL",
+   "suspensi saham",
+   "RUPSLB",
+   "POLA"
+  ],
+  "body": [
+   "Pool Advista Indonesia Tbk (POOL) melaporkan ke Bursa Efek Indonesia progres pemulihan atas kondisi yang menyebabkan sahamnya disuspensi sejak 10 Juni 2020. Dalam surat tertanggal 30 Desember 2026, manajemen menyebut kepengurusan perseroan sudah lengkap kembali melalui Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) 22 September 2026, yang dihadiri 65,77 persen saham berhak suara dan menyetujui susunan direksi serta dewan komisaris baru dengan dukungan 91,427 persen suara yang hadir. Susunan terbaru terdiri dari Marang sebagai Komisaris Utama, Hamdriyanto sebagai Komisaris Independen, Teuku Johas Raffli sebagai Direktur Utama, serta Teuku Rahmatsyah dan Ferdiansyah Siregar sebagai Direktur.",
+   "Soal laporan keuangan yang sempat tertunda, laporan tahun buku 2022 sudah diaudit oleh KAP Heliantono & Rekan dengan opini wajar dengan pengecualian karena keraguan atas kelangsungan usaha grup, dan disahkan RUPS Tahunan 20 Juli 2026 dengan persetujuan 92,346 persen suara. Dewan Komisaris lalu menunjuk Akuntan Publik Yansyafrin dari KAP Djoko Sidik & Indra pada Oktober 2026 untuk mengaudit tahun buku 2023 hingga 2025, yang kini berjalan paralel dengan progres 70 persen. Dari tiga anak usaha yang menjadi pemicu suspensi, PT Asuransi Jiwa Advista sudah dijual ke PT Wahana Mandiri Sentosa pada Maret 2021 dan PT Pool Advista Sekuritas ke Antai Securities Ltd pada November 2023. Anak usaha ketiga, PT Pool Advista Aset Manajemen, masih menanggung kasus Jiwasraya yang telah berkekuatan hukum tetap dengan kewajiban denda dan uang pengganti Rp18,33 miliar, sementara pembacaan putusan kasus ASABRI ditunda dari semula 17 Desember 2026 menjadi Januari 2027.",
+   "Dari sisi likuiditas, Perseroan merealisasikan penjualan 335.107.560 saham atau 10 persen kepemilikan di PT Pool Advista Finance Tbk (POLA) kepada Cicil Technologies Private Limited seharga Rp50 per saham atau total Rp16,76 miliar pada 16 November 2026, dengan dana dipakai untuk modal kerja dan portofolio investasi. Perseroan juga memperoleh pembiayaan Rp30 miliar dari Everrise Asset Management (HK) Limited melalui skema jual dan beli kembali 1.095.744.681 saham POLA atau 32,70 persen, yang wajib diselesaikan 26 Mei 2027 dengan imbal hasil 12 persen per tahun, serta pinjaman Rp5 miliar dari Prodana Indo Investa, pihak terafiliasi, dengan jaminan 125 juta saham POLA atau 3,73 persen, untuk membiayai kewajiban kepatuhan seperti biaya audit serta iuran OJK dan Bursa. Dengan memperhitungkan saham dalam skema beli kembali itu, kepentingan Perseroan di POLA menjadi 66,34 persen dan Perseroan tetap menjadi pengendali. Per 30 September 2026, POLA tercatat memiliki aset Rp223,47 miliar dan ekuitas Rp220,02 miliar.",
+   "Soal pengendalian Perseroan sendiri, PT Prodana Indo Investa telah mengajukan diri sebagai calon pemegang saham pengendali baru, dan prosesnya masih berjalan. Prioritas utama Perseroan selanjutnya adalah menuntaskan audit laporan keuangan yang tertunggak, menggelar RUPS Tahunan, lalu mengajukan pembukaan suspensi ke Bursa, dan perseroan telah meminta audiensi dengan otoritas bursa untuk membahas syaratnya."
+  ],
+  "fotoAdegan": "Modern glass office tower exterior in a South Jakarta business district, pedestrians walking past at midday",
+  "takeaway": "Laporan ini netral bagi pemegang saham: kemajuan administratif memang nyata, seperti kepengurusan yang sudah lengkap dan laporan keuangan 2022 yang sudah disahkan, tapi inti masalah yakni suspensi perdagangan sejak Juni 2020 belum tuntas. Yang tersentuh adalah likuiditas dan risiko utang di anak usaha POLA: dari Rp35 miliar pembiayaan yang didapat, Rp30 miliar berasal dari Everrise Asset Management dengan jaminan 32,70 persen saham POLA yang wajib dibeli kembali pada 26 Mei 2027 dengan imbal hasil 12 persen setahun, ditambah Rp5 miliar pinjaman dari Prodana, pihak terafiliasi karena direktur utamanya sama dengan direktur utama Perseroan, dengan jaminan 3,73 persen saham POLA lainnya. Investor juga perlu mencermati bahwa Prodana sedang mengajukan diri sebagai calon pemegang saham pengendali baru Perseroan, sementara anak usaha PAAM masih punya kewajiban hukum dari kasus Jiwasraya yang sudah final senilai Rp18,33 miliar dan kasus ASABRI yang putusannya masih ditunggu. Yang perlu dipantau berikutnya: pembacaan putusan ASABRI yang dijadwalkan Januari 2027, batas pembelian kembali saham POLA pada 26 Mei 2027, dan rampungnya audit laporan keuangan 2023-2025 yang baru mencapai 70 persen, sebagai syarat sebelum Perseroan bisa mengajukan pembukaan suspensi ke Bursa.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Realisasi Rencana Pemulihan Kondisi Penyebab Suspensi",
+  "jadwal": [
+   {
+    "tanggal": "2027-05-26",
+    "acara": "Batas pembelian kembali saham POLA oleh Everrise"
+   }
+  ]
+ },
+ {
+  "slug": "hdfa-komisaris-utama-gottfried-tampubolon-mundur",
+  "category": "Aksi Korporasi",
+  "title": "HDFA: Komisaris Utama Gottfried Tampubolon [Mundur]",
+  "deck": "Ir Gottfried Tampubolon mengundurkan diri sebagai Komisaris Utama merangkap Komisaris Independen HDFA, kelanjutannya akan diputuskan dalam RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T09:59:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_HDFA_E019_4c5f5da9-09d1-4fd3-8a0b-130cd5abf290-20261231095921.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HDFA",
+  "tags": [
+   "HDFA",
+   "pengunduran diri komisaris",
+   "tata kelola perusahaan",
+   "Radana Finance"
+  ],
+  "body": [
+   "PT Radana Bhaskara Finance Tbk (HDFA) menyampaikan keterbukaan informasi bahwa pada 31 Desember 2026 perusahaan menerima surat pengunduran diri dari Ir Gottfried Tampubolon, yang menjabat Komisaris Utama merangkap Komisaris Independen sekaligus anggota komite di perusahaan pembiayaan tersebut. Dalam surat pengunduran dirinya, Gottfried menyebut pengunduran diri ini mengikuti prosedur sesuai anggaran dasar perusahaan dan ketentuan pasar modal, serta mengucapkan terima kasih kepada pemegang saham atas kepercayaan selama masa jabatannya.",
+   "Perusahaan menegaskan bahwa hal-hal lanjutan terkait pengunduran diri ini, termasuk kapan efektif berlaku dan siapa penggantinya, baru akan diputuskan dalam Rapat Umum Pemegang Saham (RUPS). Keterbukaan informasi ini disampaikan sesuai Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik. Surat resmi kepada OJK dan Bursa Efek Indonesia ditandatangani oleh Direktur Utama HDFA, Lim Eng Khim, yang menyatakan bahwa kejadian ini tidak membawa dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan."
+  ],
+  "fotoAdegan": "Empty boardroom chairs around a polished conference table in a modern Jakarta office tower, soft morning light through glass windows",
+  "takeaway": "Laporan ini netral bagi HDFA, karena pengunduran diri disampaikan sendiri oleh yang bersangkutan tanpa indikasi sengketa atau pelanggaran, dan perusahaan sendiri menyatakan tidak ada dampak material terhadap operasional maupun keuangannya. Yang tersentuh di sini bukan angka keuangan seperti laba atau arus kas, melainkan komposisi pengawasan perusahaan, sebab komisaris independen bertugas mengawasi kinerja direksi secara independen dan menjaga kepentingan pemegang saham minoritas, sehingga kekosongan posisi ini sementara mengurangi unsur pengawasan tersebut sampai ada pengganti. Yang perlu dipantau selanjutnya adalah RUPS yang akan memutuskan efektif atau tidaknya pengunduran diri ini serta siapa yang akan menggantikan posisi Komisaris Utama merangkap Komisaris Independen, meski dokumen ini belum mencantumkan tanggal RUPS tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+ },
+ {
+  "slug": "asii-umumkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ASII Umumkan Dematerialisasi Saham Warkat: [Tenggat] 6 Mei 2030",
+  "deck": "Pemegang saham ASII yang masih memegang saham fisik (warkat) wajib mengonversinya menjadi scripless paling lambat 6 Mei 2030, atau berisiko sahamnya ditetapkan OJK sebagai aset tak diklaim.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T09:53:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASII_E019_a356da56-440d-4e5a-9572-d272277dffae-20261231095359.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASII",
+  "tags": [
+   "ASII",
+   "Astra International",
+   "Dematerialisasi Saham",
+   "OJK"
+  ],
+  "body": [
+   "PT Astra International Tbk mengumumkan kepada pemegang saham yang masih memegang saham dalam bentuk warkat (surat kolektif saham fisik) agar segera mengonversinya menjadi bentuk scripless atau tanpa warkat. Pengumuman ini merujuk pada Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset yang Tidak Diklaim di Pasar Modal, serta sosialisasi PT Kustodian Sentral Efek Indonesia (KSEI) pada 26 November 2026 soal Rekening Titipan di sistem KSEI. Pemegang saham yang belum punya Sub Rekening Efek wajib menghubungi biro administrasi efek ASII, yaitu PT Raya Saham Registra (RSR), dengan menyerahkan surat kolektif saham asli, salinan KTP ber-NIK, NPWP, serta data kontak, dan membayar biaya konversi. Dalam dua hari kerja setelah dokumen lengkap diterima, RSR akan menerbitkan Single Investor Identification dan konfirmasi keabsahan kepemilikan saham yang dicatat dalam Rekening Titipan di sistem KSEI.",
+   "Proses konversi ini punya batas waktu jelas. Periode Dematerialisasi Saham berlangsung sampai 6 Mei 2030, dan setelah itu masih ada masa perpanjangan lima tahun hingga sekitar 6 Mei 2035. Selama masa perpanjangan itu, saham dalam bentuk warkat tidak bisa diperjualbelikan baik di Bursa Efek Indonesia maupun di luar bursa sampai pemiliknya menuntaskan konversi. Jika sampai masa perpanjangan itu berakhir pemegang saham tetap tidak melakukan dematerialisasi, OJK akan menetapkan saham tersebut sebagai aset tidak diklaim (unclaimed asset) dan menyerahkannya ke pengelola yang ditunjuk OJK selama 30 tahun. Pemegang saham atau ahli warisnya baru bisa mengajukan penarikan aset tersebut dalam jendela waktu 6 Mei 2035 sampai 5 Mei 2065, dengan menyerahkan surat kolektif saham asli, KTP atau paspor, NPWP, dan formulir penarikan kepada RSR.",
+   "Astra juga menegaskan bahwa saham yang sudah masuk Rekening Titipan KSEI belum otomatis bisa ditransaksikan di bursa. Pemegang saham masih perlu membuka Sub Rekening Efek di perusahaan efek atau bank kustodian sebelum saham tersebut bisa diperdagangkan. Surat pemberitahuan ini ditandatangani Corporate Secretary ASII, Gita Tiffany Boer, dan disampaikan ke OJK serta dimuat bersamaan di situs web perseroan dan harian Bisnis Indonesia."
+  ],
+  "fotoAdegan": "A registrar clerk assisting a customer with bundles of aged paper share certificates at an office counter, documents angled away and blurred",
+  "takeaway": "Pengumuman ini netral bagi kondisi keuangan ASII karena isinya murni kewajiban administratif mengikuti aturan OJK yang berlaku untuk seluruh emiten, bukan cerminan kinerja atau keputusan bisnis perusahaan. Yang tersentuh hanya catatan kepemilikan saham milik individu pemegang warkat, bukan jumlah saham beredar atau laba per saham ASII secara keseluruhan, sebab dematerialisasi cuma mengubah bentuk dokumen kepemilikan dari sertifikat kertas menjadi catatan elektronik di sistem KSEI. Bagi pemegang saham yang masih menyimpan sertifikat fisik, risikonya nyata: begitu masa dematerialisasi dan perpanjangannya lewat, saham mereka bisa ditetapkan OJK sebagai aset tak diklaim dan baru bisa ditarik lagi lewat proses klaim panjang. Yang perlu dipantau pemegang saham warkat ASII adalah tenggat 6 Mei 2030, karena setelah lewat tanggal itu saham dalam bentuk warkat tidak bisa lagi diperjualbelikan baik di bursa maupun di luar bursa sampai proses konversi selesai.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman kepada Pemegang Saham PT Astra International Tbk yang Masih Memiliki Saham dalam Bentuk Warkat",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Akhir periode dematerialisasi saham tahap pertama"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Akhir perpanjangan periode dematerialisasi, mulai pengajuan klaim unclaimed asset"
+   },
+   {
+    "tanggal": "2065-05-05",
+    "acara": "Batas akhir pengajuan penarikan unclaimed asset"
+   }
+  ]
+ },
  {
   "slug": "harga-emas-antam-turun-tipis-ke-rp2-412-000-di-akhir-2026",
   "category": "Pasar Modal",
@@ -9432,8 +9633,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-iotf-pendapatan-naik-16-utang-turun-75",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IOTF: Pendapatan Naik 16%, [Utang] Turun 75%",
-  "deck": "Materi Public Expose IOTF ungkap pendapatan 9M 2026 tumbuh 16% dan utang susut 75%, tapi beban operasional melonjak hingga memangkas laba usaha hampir separuh.",
+  "title": "Public Expose IOTF: [Margin] Masih Tertekan, Akuisisi Gaia Batal",
+  "deck": "Hasil Public Expose IOTF 30 Desember: manajemen pastikan belum ada aksi korporasi besar untuk 2027, meski tetap terbuka pada investor strategis baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Desember 2026",
   "isoDate": "2026-12-23T11:00:11",
@@ -9443,20 +9644,29 @@ var ARTICLES = [
   "tags": [
    "IOTF",
    "Public Expose",
-   "kinerja keuangan",
-   "Fox Logger"
+   "Fox Logger",
+   "Akuisisi"
   ],
   "body": [
-   "PT Sumber Sinergi Makmur Tbk (IOTF), pemilik merek Fox Logger, menyampaikan materi Public Expose Tahunan 2026 pada 23 Desember 2026, merujuk pada rencana yang sudah diumumkan lewat surat tanggal 14 Desember 2026. Dalam materi itu, manajemen memaparkan kinerja keuangan perseroan hingga September 2026 (9M 2026): pendapatan tumbuh hampir 16 persen dibanding periode yang sama tahun sebelumnya, didorong permintaan GPS tracker dari sektor logistik korporat dan penyewaan kendaraan. Laba kotor tumbuh lebih cepat, 17,11 persen, yang berarti perseroan masih bisa menjaga efisiensi produksi di tengah tekanan kurs dolar AS dan kenaikan harga komponen elektronik.",
-   "Namun beban usaha melonjak 24,64 persen menjadi Rp20,56 miliar, seiring ekspansi bisnis dan investasi transformasi berbasis kecerdasan buatan (AI) di internal perseroan. Kenaikan beban ini membuat laba usaha turun hampir separuh dibanding periode sebelumnya. Di sisi neraca, total liabilitas turun tajam 75,56 persen dari Rp24,35 miliar menjadi Rp5,95 miliar, terutama karena pelunasan utang bank. Total ekuitas relatif stabil di kisaran Rp156,86 miliar, naik tipis 0,22 persen, sehingga sebagian besar aset perseroan kini dibiayai modal sendiri, bukan utang.",
-   "Dari sisi arus kas, penerimaan dari pelanggan naik menjadi Rp51,29 miliar, tetapi pembayaran kas ke pemasok melonjak menjadi Rp46,05 miliar dari sebelumnya Rp5,95 miliar pada 9M 2025, karena manajemen memilih membeli persediaan dalam jumlah besar di awal tahun untuk mengantisipasi kenaikan kurs. Akibatnya, arus kas dari kegiatan operasi minus Rp12,40 miliar. Perseroan juga membayar pokok pinjaman bank Rp15,79 miliar tanpa menarik pinjaman baru. Kombinasi keduanya menggerus kas bersih Rp28,06 miliar, sehingga posisi kas dan setara kas per 30 September 2026 tersisa Rp2,60 miliar.",
-   "Manajemen menyatakan lonjakan beban operasional ini diharapkan bersifat sementara dan tidak akan menekan margin bersih pada kuartal maupun tahun berikutnya, sembari terus mengembangkan fitur berbasis AI seperti deteksi kantuk pengemudi dan perawatan prediktif kendaraan untuk mendongkrak margin pendapatan ke depan."
+   "PT Sumber Sinergi Makmur Tbk (IOTF), pemilik merek Fox Logger, melaporkan hasil pelaksanaan Public Expose Tahunan 2026 yang digelar secara virtual lewat Zoom pada Senin, 30 Desember 2026 pukul 09.00 sampai 09.30 WIB. Acara dihadiri 6 peserta eksternal yang terdiri dari investor dan wakil media, dengan paparan disampaikan Komisaris Utama Gracia Puspita Suciono, Direktur Utama Alamsyah, dan Direktur Tommy Indra Anggara, serta dipandu moderator Amelia Ayu Rezika.",
+   "Dalam sesi tanya jawab, Direktur Utama Alamsyah mengakui kenaikan beban operasional memang menggerus margin bersih perseroan, sejalan dengan temuan laporan keuangan 9M 2026 sebelumnya. Menjawab pertanyaan soal batalnya rencana akuisisi IOTF oleh Gaia Artha Dynamic, manajemen menyatakan tetap terbuka pada investor strategis baru, namun belum punya rencana aksi korporasi besar untuk 2027 dan untuk saat ini fokus pada kampanye pemasaran serta peluncuran produk baru.",
+   "Soal operasional, manajemen menyebut porsi pelanggan individu masih berkisar 30 sampai 40 persen secara data kasar, dengan jumlah unit terpasang sudah melampaui 800 ribu unit hingga November 2026. Segmen non kendaraan, seperti pelacak personel dan perangkat portabel semacam mesin kopi dan freezer, baru menyumbang di bawah 5 persen dari total pendapatan, sementara penjualan lewat e-commerce berkontribusi sekitar 10 sampai 20 persen dan perseroan berencana membangun platform e-commerce sendiri. Manajemen juga menyebut terus melakukan pembelian stok lebih awal untuk mengantisipasi pelemahan kurs rupiah yang sempat disebut berada di level Rp18.415 per dolar AS, serta menyatakan akan patuh bila tarif PPN impor dinaikkan sesuai target APBN 2027 yang mengarah ke kenaikan 30,81 persen.",
+   "Laporan ini melanjutkan materi Public Expose yang sebelumnya disampaikan 23 Desember 2026, yang mengungkap pendapatan 9M 2026 tumbuh hampir 16 persen dan laba kotor naik 17,11 persen, tetapi beban usaha melonjak 24,64 persen menjadi Rp20,56 miliar sehingga laba usaha turun hampir separuh. Total liabilitas perseroan turun tajam 75,56 persen menjadi Rp5,95 miliar berkat pelunasan utang bank, ekuitas relatif stabil di Rp156,86 miliar, sementara arus kas operasi tercatat minus Rp12,40 miliar dan kas akhir September 2026 tersisa Rp2,60 miliar."
   ],
   "fotoAdegan": "A technician installing a compact GPS tracking device under a delivery van's dashboard inside an auto workshop, daylight",
-  "takeaway": "Laporan ini condong negatif bagi fundamental IOTF: meski pendapatan dan laba kotor tumbuh dua digit, beban operasional yang melonjak hingga memangkas laba usaha hampir separuh, ditambah arus kas operasi yang minus Rp12,40 miliar, membuat kas perseroan menipis ke hanya Rp2,60 miliar per akhir September 2026. Ada tiga pos yang tersentuh di sini: beban operasional (biaya menjalankan usaha sehari-hari di luar produksi, seperti gaji dan pemasaran, yang kalau naik lebih cepat dari laba kotor langsung menggerus untung bersih), arus kas operasi (uang tunai yang benar-benar keluar masuk dari kegiatan usaha, beda dari laba di atas kertas yang bisa terlihat bagus meski kasnya seret), dan total liabilitas alias utang (turun tajam 75,56 persen berkat pelunasan pinjaman bank, yang baik karena mengurangi beban bunga ke depan dan membuat struktur modal makin kokoh karena hampir seluruh aset kini dibiayai modal sendiri). Yang perlu dipantau pemegang saham selanjutnya adalah apakah lonjakan beban operasional ini benar-benar sementara seperti diklaim manajemen, dan apakah kas yang kini tersisa Rp2,60 miliar cukup menopang operasional sampai laporan keuangan kuartal berikutnya terbit.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil Public Expose ini condong netral bagi IOTF: tidak ada angka keuangan baru yang berubah, dan kabar soal batalnya rencana akuisisi oleh Gaia Artha Dynamic ternyata sudah diketahui pasar sebelum acara ini, sementara manajemen hanya memastikan belum ada aksi korporasi besar pengganti untuk tahun depan. Pos yang tersentuh tetap sama dengan laporan sebelumnya, yaitu beban operasional, biaya menjalankan usaha sehari-hari seperti gaji dan pemasaran, yang diakui sendiri oleh direksi sebagai penyebab tergerusnya margin bersih, ditambah komposisi pendapatan yang perlahan bergeser ke segmen non kendaraan dan penjualan daring meski porsinya masih kecil. Tidak ada perubahan pada jumlah saham beredar atau struktur pengendali dalam laporan ini, karena wacana investor strategis baru yang disebut direksi masih sebatas niat tanpa kesepakatan konkret. Yang perlu dipantau pemegang saham selanjutnya adalah apakah klaim manajemen bahwa lonjakan beban operasional hanya sementara benar-benar terbukti di laporan keuangan kuartal berikutnya, serta apakah wacana investor strategis baru ini akhirnya berlanjut menjadi aksi korporasi konkret di 2027.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T10:50:27",
+    "ringkas": "Hasil Public Expose 30 Desember: manajemen pastikan belum ada aksi korporasi besar untuk 2027 dan konfirmasi akuisisi oleh Gaia Artha Dynamic batal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_IOTF_E003_faf3944c-53ec-4b4b-959c-ac535b5ba39e-20261231105029.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-31T10:50:27"
  },
  {
   "slug": "ggrm-suntik-ssat-rp100-miliar-untuk-tol-kediri-tulungagung",
@@ -19883,8 +20093,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mpow-dijadwalkan-27-januari-2027-pemanggilan-4-januari",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MPOW 27 Januari: [Pemanggilan] Dipercepat ke 31 Desember",
-  "deck": "MPOW mengubah tanggal pemanggilan resmi RUPSLB dari rencana semula 4 Januari 2027 menjadi 31 Desember 2026. RUPSLB sendiri tetap digelar 27 Januari 2027 di Jakarta.",
+  "title": "RUPSLB MPOW 27 Januari: [Agenda] Rombak Direksi dan Komisaris",
+  "deck": "MPOW menerbitkan pemanggilan resmi RUPSLB pada 31 Desember 2026, mengungkap agenda tunggal rapat 27 Januari 2027: perubahan dan/atau pengangkatan kembali susunan Direksi dan Dewan Komisaris.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T13:35:08",
@@ -19894,17 +20104,17 @@ var ARTICLES = [
   "tags": [
    "MPOW",
    "RUPSLB",
-   "Megapower Makmur",
-   "Keterbukaan Informasi"
+   "Direksi",
+   "Komisaris"
   ],
   "body": [
-   "PT Megapower Makmur Tbk (MPOW) mengirimkan ralat pengumuman kepada Otoritas Jasa Keuangan (OJK) yang mengubah tanggal pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) tahun 2027. Semula pemanggilan dijadwalkan 4 Januari 2027, kini dimajukan menjadi 31 Desember 2026. Ralat ini disampaikan lewat surat nomor 0155/MPOW-OJK/PRUPSLB/XII-2026 tertanggal 30 Desember 2026, merujuk pada surat sebelumnya nomor 0152.",
-   "Jadwal pelaksanaan RUPSLB sendiri tidak berubah, tetap digelar Rabu, 27 Januari 2027 pukul 11.00 WIB di Jakarta. Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat di Daftar Pemegang Saham atau di rekening efek Kustodian Sentral Efek Indonesia (KSEI) per 30 Desember 2026 pukul 16.00 WIB. Rapat tetap akan digelar lewat sarana eASY.KSEI, dengan opsi hadir elektronik, kuasa lewat e-Proxy, atau kuasa manual.",
-   "Agenda resmi rapat sampai saat ini belum diumumkan. Agenda itu baru akan terbuka lewat surat pemanggilan resmi, yang kini terbit lebih cepat, yaitu 31 Desember 2026, bukan lagi 4 Januari 2027 seperti pengumuman awal. Karena batas waktu bagi pemegang saham untuk mengusulkan mata acara rapat dihitung dari tanggal pemanggilan itu, majunya tanggal ini turut memajukan jendela waktu pengusulan agenda oleh pemegang saham, meski dokumen tidak menyebut tanggal pastinya.",
-   "Perseroan menegaskan hal-hal lain dalam iklan pengumuman rapat yang dimuat di Harian LinkBisnis pada 16 Desember 2026 tidak berubah dan tetap berlaku. Ralat ini ditandatangani oleh Gina Aftiani selaku Corporate Secretary MPOW."
+   "PT Megapower Makmur Tbk (MPOW) resmi menerbitkan surat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 31 Desember 2026, sesuai jadwal yang sebelumnya dipercepat. Pemanggilan ini sekaligus membuka agenda rapat yang sebelumnya belum diketahui publik: satu-satunya mata acara adalah persetujuan perubahan dan/atau pengangkatan kembali susunan Direksi dan Dewan Komisaris Perseroan.",
+   "RUPSLB akan digelar Rabu, 27 Januari 2027 pukul 11.00 WIB di Hydro Meeting Room, kompleks kantor MPOW di Jalan Pantai Indah Utara II, Jakarta Utara. Tanggal pelaksanaan rapat ini tidak berubah sejak awal, yang bergeser hanya tanggal penerbitan surat pemanggilannya, dari rencana semula 4 Januari 2027 menjadi 31 Desember 2026.",
+   "Pemegang saham yang berhak hadir dan memberi suara adalah mereka yang tercatat di Daftar Pemegang Saham atau di rekening efek Kustodian Sentral Efek Indonesia (KSEI) per 30 Desember 2026 pukul 16.00 WIB. Rapat dapat diikuti lewat aplikasi eASY.KSEI, baik hadir elektronik maupun memberi kuasa. Surat kuasa asli wajib disampaikan ke Biro Administrasi Efek, PT Electronic Data Interchange Indonesia, paling lambat Jumat, 20 Januari 2027.",
+   "Bagi pemegang saham atau kuasanya yang ingin hadir langsung, registrasi di lokasi rapat ditutup 30 menit sebelum acara dimulai, yaitu pukul 09.30 WIB. Perseroan tidak menyediakan bahan mata acara rapat dalam bentuk cetak, hanya bisa diperoleh saat rapat berlangsung."
   ],
   "fotoAdegan": "Empty boardroom with rows of chairs arranged for a shareholders meeting, blank blurred screen, soft morning light through windows",
-  "takeaway": "Ralat ini netral bagi pemegang saham, karena isinya murni soal jadwal administratif, yaitu memajukan tanggal pemanggilan, bukan keputusan yang mengubah kinerja atau struktur permodalan Perseroan. Yang tersentuh hanya mekanisme hak suara dan jendela waktu pengusulan agenda oleh pemegang saham, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, karena agenda rapat yang sesungguhnya memuat dampak itu belum terbuka. Substansi RUPSLB, misalnya apakah nanti memuat rencana penerbitan saham baru yang bisa mendilusi laba per saham pemegang lama, baru bisa dinilai setelah surat pemanggilan terbit. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 31 Desember 2026 yang akan mengungkap agenda rapat, serta pelaksanaan RUPSLB itu sendiri pada 27 Januari 2027.",
+  "takeaway": "Pemanggilan resmi ini netral bagi pemegang saham, karena baru membuka agenda rapat tanpa mengubah satu pun angka keuangan Perseroan. Yang tersentuh adalah tata kelola, yaitu siapa yang nanti duduk di kursi Direksi dan Dewan Komisaris, bukan pos seperti ekuitas, arus kas, atau laba per saham, sebab dokumen ini belum menyebut nama calon maupun agenda lain semacam penerbitan saham baru yang bisa mendilusi kepemilikan pemegang lama. Perubahan direksi dan komisaris tetap berpotensi memengaruhi arah strategi Perseroan ke depan, tergantung siapa yang terpilih dan rencana kerja yang mereka bawa. Yang perlu dipantau berikutnya adalah batas penyerahan surat kuasa pada Jumat, 20 Januari 2027, dan hasil pemungutan suara pada RUPSLB itu sendiri tanggal 27 Januari 2027 yang akan menentukan susunan direksi dan komisaris MPOW ke depan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -19915,7 +20125,11 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-31",
-    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat (dipercepat dari 4 Januari)"
+    "acara": "Pemanggilan resmi RUPSLB terbit, memuat agenda direksi dan komisaris"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Batas penyerahan surat kuasa asli ke Biro Administrasi Efek"
    },
    {
     "tanggal": "2027-01-27",
@@ -19928,9 +20142,15 @@ var ARTICLES = [
     "ringkas": "MPOW memajukan tanggal pemanggilan resmi RUPSLB dari 4 Januari 2027 menjadi 31 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_MPOW_E001_c408c29e-5875-4b0b-98d4-b18154ffc213-20261230172208.pdf",
     "judulIdx": "Perubahan dan Pengumuman RUPS"
+   },
+   {
+    "tanggal": "2026-12-31T10:54:55",
+    "ringkas": "Pemanggilan resmi RUPSLB MPOW terbit 31 Desember 2026, mengungkap agenda tunggal: perubahan susunan direksi dan komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_MPOW_E019_f3c95652-e486-4fc4-afc9-db43dc3d31c3-20261231105457.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Bukti Pemanggilan Rencana Pelaksanaan RUPS Luar Biasa PT Megapower Makmur Tbk. (“Perseroan”)"
    }
   ],
-  "diperbarui": "2026-12-30T17:22:07"
+  "diperbarui": "2026-12-31T10:54:55"
  },
  {
   "slug": "public-expose-ikai-laba-operasi-rp38-9-m-2027-ditarget-rp48-8-m",
@@ -53431,8 +53651,8 @@ var ARTICLES = [
  {
   "slug": "buyback-gpra-rp40-miliar-beli-maksimal-333-3-juta-saham",
   "category": "Aksi Korporasi",
-  "title": "Buyback GPRA Rp40 Miliar: [Koreksi] Free Float Awal 26%, Bukan 28,23%",
-  "deck": "GPRA mengoreksi keterbukaan informasi buyback-nya: porsi saham publik (free float) sebelum pembelian kembali direvisi jadi 26%, dari sebelumnya tercatat 28,23%. Nilai dan jadwal buyback Rp40 miliar tidak berubah.",
+  "title": "Buyback GPRA: [Realisasi] 120 Juta Saham Terbeli per Desember 2026",
+  "deck": "GPRA melaporkan realisasi pembelian kembali saham sepanjang Desember 2026: sedikitnya 120,1 juta lembar saham terbeli di kisaran harga Rp88-Rp92, sekitar 36 persen dari target maksimal 333,33 juta saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T14:25:41",
@@ -53441,26 +53661,22 @@ var ARTICLES = [
   "emiten": "GPRA",
   "tags": [
    "GPRA",
-   "buyback saham",
-   "free float",
-   "keterbukaan informasi"
+   "buyback",
+   "realisasi buyback",
+   "pasar modal"
   ],
   "body": [
-   "PT Perdana Gapuraprima Tbk (GPRA) mengoreksi keterbukaan informasi rencana buyback sahamnya yang terbit 23 November 2026. Koreksi ini mengubah satu data, yaitu porsi saham publik yang beredar bebas atau free float per 31 Oktober 2026, dari sebelumnya dilaporkan 28,23 persen menjadi 26 persen dari total saham tercatat. Perkiraan free float setelah buyback selesai tetap diproyeksikan sekitar 20,44 persen, masih di atas batas minimum 15 persen yang disyaratkan Bursa Efek Indonesia.",
-   "Seluruh rencana inti buyback tidak berubah. GPRA tetap berencana membeli kembali sebanyak-banyaknya 333.333.333 saham, atau 7,79 persen dari total 4.276.655.336 saham yang beredar, dengan dana maksimal Rp40 miliar dan batas harga beli Rp120 per saham. Pembelian dilakukan lewat Bursa Efek Indonesia dengan perantara Henan Putihrai Sekuritas, dalam periode 23 November 2026 sampai 23 Februari 2027.",
-   "Dasar hukum rencana ini juga tetap sama, yakni POJK 13/2023 dan POJK 29/2023 tentang kebijakan menjaga stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan. OJK memperpanjang masa berlaku kebijakan ini melalui surat tertanggal 25 Oktober 2026, dari semula berakhir 31 Desember 2026 menjadi 30 Juni 2027, sehingga GPRA bisa melakukan buyback tanpa persetujuan RUPS, cukup dengan menyampaikan keterbukaan informasi ke OJK dan BEI.",
-   "Dana buyback tetap berasal seluruhnya dari kas internal perusahaan, bukan dari pinjaman maupun sisa dana hasil penawaran umum, sehingga tidak menambah beban bunga. Berdasarkan laporan keuangan interim sembilan bulan 2026, laba bersih yang dapat diatribusikan ke pemilik entitas induk tercatat Rp47,43 miliar dan tidak berubah akibat buyback ini. Nilai nominal maksimal saham yang dibeli kembali adalah Rp33,33 miliar, masih di bawah batas 20 persen modal disetor."
+   "PT Perdana Gapuraprima Tbk (GPRA) melaporkan hasil pelaksanaan pembelian kembali sahamnya untuk periode sampai 31 Desember 2026. Berdasarkan rincian transaksi dalam laporan, perusahaan membeli kembali sahamnya pada beberapa hari di Desember 2026, yaitu 4, 8, 10, 16, 28, dan 29 Desember, dengan harga yang tertera berkisar Rp88 sampai Rp92 per saham. Dari transaksi yang angkanya terbaca jelas, jumlah saham yang sudah dibeli kembali mencapai sedikitnya sekitar 120,1 juta lembar, atau sekitar 36 persen dari batas maksimal 333.333.333 saham yang direncanakan. Sebagian kecil angka dalam dokumen ini berasal dari hasil pindaian yang kurang jelas, sehingga total persis bisa saja sedikit lebih tinggi dari angka tersebut.",
+   "Rencana inti buyback ini tidak berubah dari pengumuman awal 23 November 2026: GPRA berencana membeli kembali sebanyak-banyaknya 333.333.333 saham atau 7,79 persen dari total 4.276.655.336 saham beredar, dengan dana maksimal Rp40 miliar dan batas harga beli Rp120 per saham. Harga pembelian aktual yang tercatat sejauh ini, sekitar Rp88 hingga Rp92 per saham, masih jauh di bawah batas harga tersebut. Pembelian dilakukan di Bursa Efek Indonesia melalui perantara Henan Putihrai Sekuritas, dalam periode pelaksanaan 23 November 2026 sampai 23 Februari 2027.",
+   "Sebelumnya, pada akhir November 2026, GPRA juga sempat mengoreksi satu data dalam keterbukaan informasi awal buyback ini, yaitu porsi saham publik (free float) sebelum pembelian kembali, dari semula dilaporkan 28,23 persen menjadi 26 persen. Proyeksi free float setelah buyback selesai tetap di sekitar 20,44 persen, masih di atas batas minimum 15 persen yang disyaratkan BEI.",
+   "Dasar hukum buyback ini tetap POJK 13/2023 dan POJK 29/2023 tentang kebijakan stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan, yang masa berlakunya diperpanjang OJK dari semula berakhir 31 Desember 2026 menjadi 30 Juni 2027. Dana buyback berasal seluruhnya dari kas internal perusahaan, bukan dari pinjaman, sehingga tidak menambah beban bunga. Laba bersih yang dapat diatribusikan ke pemilik entitas induk berdasarkan laporan keuangan interim sembilan bulan 2026 tercatat Rp47,43 miliar."
   ],
   "fotoAdegan": "Construction workers on scaffolding at a mid-rise residential building site in Jakarta, midday sunlight, no signage visible.",
-  "takeaway": "Koreksi ini sendiri netral bagi GPRA, karena hanya memperbaiki satu angka dasar, yaitu porsi saham publik sebelum buyback, tanpa mengubah nilai dana, harga, atau jadwal pembelian yang sudah diumumkan sebelumnya. Yang tersentuh adalah data free float, yakni porsi saham perusahaan yang beredar bebas di tangan publik dan tidak dikuasai pemegang saham pengendali, karena angka ini menentukan apakah saham GPRA masih cukup likuid diperdagangkan setelah buyback sesuai aturan BEI. Menariknya, meski titik awalnya direvisi dari 28,23 persen menjadi 26 persen, proyeksi free float akhir setelah buyback tetap sama di sekitar 20,44 persen, jadi kesimpulan soal kepatuhan terhadap batas minimum 15 persen tidak berubah. Secara keseluruhan rangkaian rencana buyback ini tetap condong positif, karena dibiayai kas internal tanpa utang untuk membeli kembali hampir 8 persen saham beredar di tengah penilaian manajemen bahwa harganya di bursa belum mencerminkan nilai fundamental. Yang perlu dipantau berikutnya adalah berakhirnya periode pembelian pada 23 Februari 2027, saat GPRA wajib melaporkan realisasi buyback, yakni berapa saham yang benar-benar terbeli dan berapa dana yang terpakai.",
-  "sentimen": "netral",
+  "takeaway": "Laporan realisasi ini condong positif bagi GPRA, karena perusahaan benar-benar menjalankan rencananya dengan harga beli yang tercatat di kisaran Rp88-Rp92 per saham, jauh di bawah batas maksimal Rp120 yang mereka tetapkan sendiri, dan seluruhnya dibiayai kas internal tanpa menambah utang. Yang tersentuh adalah jumlah saham beredar dan laba per saham, karena setiap saham yang dibeli kembali keluar dari peredaran sehingga porsi laba yang dibagi ke tiap saham tersisa sedikit membesar, sementara arus kas dan beban bunga tidak terganggu karena tidak memakai dana pinjaman. Realisasi sejauh ini, sekitar 120 juta dari target maksimal 333,33 juta saham, menunjukkan pembelian baru mencapai kurang dari separuh rencana, jadi masih ada ruang besar sebelum pagu dana Rp40 miliar atau batas saham terpakai. Yang perlu dipantau berikutnya adalah berakhirnya periode pelaksanaan buyback pada 23 Februari 2027, saat GPRA wajib menyampaikan laporan hasil akhir yang merekap total saham dan dana yang benar-benar terpakai selama seluruh periode.",
+  "sentimen": "positif",
   "peristiwa": "buyback",
   "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
   "jadwal": [
-   {
-    "tanggal": "2026-11-23",
-    "acara": "Keterbukaan informasi buyback ke OJK, BEI, dan publik"
-   },
    {
     "tanggal": "2026-11-23",
     "acara": "Mulai periode pelaksanaan buyback saham"
@@ -53476,9 +53692,15 @@ var ARTICLES = [
     "ringkas": "GPRA mengoreksi data free float awal sebelum buyback jadi 26%, dari sebelumnya dilaporkan 28,23%; proyeksi akhir tetap sekitar 20,44%.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GPRA_E006_0ddcbc34-f2a3-4cd9-805d-e6704f80480b-20261204112359.pdf",
     "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-31T09:31:34",
+    "ringkas": "GPRA melaporkan realisasi buyback: sedikitnya 120,1 juta saham terbeli hingga 31 Desember 2026, sekitar 36 persen dari target maksimal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_GPRA_E019_748a709d-d237-44dd-ba98-38befa3cc0c6-20261231093136.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Laporan Hasil Pelaksanaan Pembelian Kembali Saham"
    }
   ],
-  "diperbarui": "2026-12-04T11:23:56"
+  "diperbarui": "2026-12-31T09:31:34"
  },
  {
   "slug": "ades-presiden-komisaris-mundur-efektif-usai-rupslb-16-des",
@@ -68498,8 +68720,8 @@ var ARTICLES = [
  {
   "slug": "sukuk-mudharabah-boga-rp400-miliar-refinancing-utang-bri-rp200-m",
   "category": "Aksi Korporasi",
-  "title": "Sukuk Mudharabah BOGA Rp400 Miliar: [Refinancing] Utang BRI Rp200 M",
-  "deck": "Apollo Global Interactive (BOGA) menerbitkan sukuk mudharabah tahap I senilai Rp400 miliar, Rp200 miliar untuk melunasi utang bank ke BRI dan sisanya modal kerja.",
+  "title": "Sukuk Mudharabah BOGA Rp400 M: [Jadwal] Mundur ke 12 Januari 2027",
+  "deck": "Jadwal sukuk mudharabah BOGA Rp400 miliar mundur sebulan: efektif 30 Desember 2026, pencatatan di BEI 12 Januari 2027, nilai dan dana tetap sama.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T20:33:58",
@@ -68508,54 +68730,64 @@ var ARTICLES = [
   "emiten": "BOGA",
   "tags": [
    "BOGA",
-   "sukuk mudharabah",
-   "surat utang syariah",
+   "Sukuk Mudharabah",
+   "Obligasi Syariah",
    "Apollo Global Interactive"
   ],
   "body": [
-   "PT Apollo Global Interactive Tbk (BOGA), yang sebelumnya bernama PT Bintang Oto Global Tbk, mengumumkan Prospektus Ringkas untuk penawaran umum berkelanjutan sukuk mudharabah, yakni surat utang berbasis syariah dengan skema bagi hasil usaha, tahap pertama. Perseroan menargetkan total dana Rp1 triliun dari seluruh program berkelanjutan ini, dan tahap pertama yang ditawarkan sekarang senilai Rp400 miliar, terbagi dalam dua seri. Seri A senilai Rp200 miliar dengan indikasi bagi hasil setara 9,75 persen per tahun dan jangka waktu 370 hari kalender, sementara Seri B senilai Rp200 miliar dengan indikasi bagi hasil setara 10,50 persen per tahun dan jangka waktu tiga tahun.",
-   "Dari dana yang terkumpul, Rp200 miliar akan digunakan untuk melunasi seluruh pokok utang Perseroan ke PT Bank Rakyat Indonesia (Persero) Tbk yang berasal dari fasilitas kredit modal kerja. Sisanya dipakai sebagai modal kerja, antara lain untuk membeli persediaan kendaraan bermotor, suku cadang, biaya pemeliharaan kendaraan, pembayaran pajak dan perizinan kendaraan, premi asuransi, serta gaji karyawan. Sukuk ini memperoleh peringkat irA-sy (Single A Minus Syariah) dari PT Kredit Rating Indonesia, dengan PT Bank KB Indonesia Tbk sebagai wali amanat dan PT Pacific Sekuritas Indonesia sebagai penjamin pelaksana emisi dengan skema kesanggupan penuh.",
-   "Sesuai jadwal indikatif, tanggal efektif penawaran umum ini adalah 30 November 2026, masa penawaran berlangsung 1 sampai 3 Desember 2026, dan sukuk dijadwalkan tercatat di Bursa Efek Indonesia pada 9 Desember 2026. Pembayaran bagi hasil pertama dijadwalkan 8 Maret 2027, sedangkan pelunasan Seri A jatuh pada 18 Desember 2027 dan pelunasan Seri B pada 8 Desember 2029. Perseroan juga berencana menerbitkan tahap kedua pada 2027 dan tahap ketiga pada 2028, masing-masing senilai Rp300 miliar, untuk melengkapi target total program Rp1 triliun."
+   "PT Apollo Global Interactive Tbk (BOGA) menerbitkan Prospektus Ringkas resmi untuk sukuk mudharabah tahap I senilai Rp400 miliar pada 31 Desember 2026, dengan jadwal baru yang mundur dari rencana indikatif sebelumnya. Tanggal efektif kini 30 Desember 2026, masa penawaran umum berlangsung 31 Desember 2026 sampai 6 Januari 2027, penjatahan pada 7 Januari 2027, dan pencatatan di Bursa Efek Indonesia pada 12 Januari 2027, mundur sekitar sebulan dari rencana awal yang menargetkan pencatatan 9 Desember 2026.",
+   "Besaran dan struktur sukuk tidak berubah. Dana tetap terbagi dua seri, masing-masing Rp200 miliar. Seri A berjangka 370 hari kalender dengan indikasi bagi hasil setara 9,75 persen per tahun, Seri B berjangka tiga tahun dengan indikasi bagi hasil setara 10,50 persen per tahun. Rp200 miliar dari dana ini tetap dipakai untuk melunasi fasilitas kredit modal kerja Perseroan ke PT Bank Rakyat Indonesia (Persero) Tbk. Sukuk ini tetap mengantongi peringkat irA-sy dari PT Kredit Rating Indonesia, dengan PT Bank KB Indonesia Tbk sebagai wali amanat dan PT Pacific Sekuritas Indonesia sebagai penjamin pelaksana emisi dengan skema kesanggupan penuh.",
+   "Prospektus Ringkas ini juga merinci penggunaan sisa dana yang sebelumnya hanya disebut sebagai modal kerja secara umum. Dana akan disalurkan ke entitas anak melalui akad mudharabah lapis kedua, yaitu untuk belanja modal pembelian kendaraan sewa oleh PT Bintang Artha Global, serta modal kerja pembelian persediaan kendaraan oleh PT Bintang Artha Guna, PT Bintang Dewata Abadi, PT Bintang Perkasa Mobilindo, PT Surya Anugrah Gempita, dan PT Sejahtera Bersama Motor. Nisbah bagi hasil untuk pemegang sukuk ditetapkan 30,86 persen dari pendapatan yang dibagihasilkan untuk Seri A dan 33,24 persen untuk Seri B.",
+   "Jadwal pembayaran kewajiban kepada pemegang sukuk juga ikut mundur. Pembayaran bagi hasil pertama kini dijadwalkan 11 April 2027, bukan 8 Maret 2027 seperti rencana awal. Pelunasan Seri A dijadwalkan 21 Januari 2028 dan Seri B pada 11 Januari 2030. Perseroan juga berhak membeli kembali (buyback) sebagian atau seluruh sukuk ini mulai satu tahun setelah tanggal penjatahan, dan tetap merencanakan penerbitan tahap II pada 2027 serta tahap III pada 2028, masing-masing Rp300 miliar, untuk melengkapi target total program Rp1 triliun."
   ],
   "fotoAdegan": "Workers polishing rows of parked cars at a vehicle dealership lot under afternoon sun in an Indonesian city",
-  "takeaway": "Laporan ini netral bagi fundamental Apollo Global Interactive, karena sukuk Rp400 miliar ini pada dasarnya menggantikan sumber pembiayaan, dari utang bank menjadi utang berbasis syariah ke pemegang sukuk, bukan menambah beban utang secara drastis. Yang tersentuh adalah beban bagi hasil yang harus dibayar setiap tiga bulan dengan indikasi setara 9,75 sampai 10,50 persen per tahun, mirip beban bunga pada obligasi konvensional, serta arus kas perusahaan yang menerima dana masuk sekaligus harus mengalokasikan sebagian besar untuk melunasi utang ke BRI. Yang perlu dipantau adalah realisasi masa penawaran pada 1 sampai 3 Desember 2026, pencatatan di Bursa Efek Indonesia pada 9 Desember 2026, dan kemampuan Perseroan membayar bagi hasil pertama pada 8 Maret 2027 sebagai indikator awal kelancaran kewajiban ini. Perseroan juga sudah menyiapkan tahap kedua dan ketiga pada 2027 dan 2028, masing-masing Rp300 miliar, yang berarti total kewajiban sukuk ini akan terus bertambah hingga mencapai Rp1 triliun dalam beberapa tahun ke depan.",
+  "takeaway": "Laporan ini netral bagi Apollo Global Interactive, karena yang berubah hanya jadwal penerbitan sukuk mundur sekitar sebulan, bukan besaran dana atau bentuk pembiayaannya. Yang tersentuh adalah arus kas perusahaan, karena pencairan dana Rp400 miliar dan pelunasan utang ke BRI jadi tertunda ke pertengahan Januari 2027, serta jadwal beban bagi hasil yang kini dimulai 11 April 2027, meski besaran bagi hasilnya tetap sama yaitu setara 9,75 persen untuk Seri A dan 10,50 persen untuk Seri B. Dokumen ini juga membuka rincian baru bahwa sebagian dana akan mengalir ke enam entitas anak untuk membeli kendaraan sewa dan menambah persediaan, sehingga pengelolaan dana ikut menyebar ke tingkat anak usaha. Yang perlu dipantau berikutnya adalah tanggal efektif pada 30 Desember 2026, masa penawaran 31 Desember 2026 sampai 6 Januari 2027, dan pencatatan di Bursa Efek Indonesia pada 12 Januari 2027 sebagai konfirmasi bahwa jadwal baru ini benar terlaksana.",
   "sentimen": "netral",
   "peristiwa": "obligasi",
   "judulIdx": "Pemberitahuan atas Prospektus Ringkas dalam rangka Penawaran Umum Berkelanjutan Kepada Pemodal Profesional Sukuk Mudharabah Berkelanjutan I Bintang Oto GlobalTahap I Tahun 2026",
   "jadwal": [
    {
-    "tanggal": "2026-11-30",
+    "tanggal": "2026-12-30",
     "acara": "Tanggal efektif penawaran umum sukuk"
    },
    {
-    "tanggal": "2026-12-01",
+    "tanggal": "2026-12-31",
     "acara": "Mulai masa penawaran umum sukuk"
    },
    {
-    "tanggal": "2026-12-03",
+    "tanggal": "2027-01-06",
     "acara": "Akhir masa penawaran umum sukuk"
    },
    {
-    "tanggal": "2026-12-04",
+    "tanggal": "2027-01-07",
     "acara": "Tanggal penjatahan sukuk"
    },
    {
-    "tanggal": "2026-12-09",
+    "tanggal": "2027-01-12",
     "acara": "Pencatatan sukuk di Bursa Efek Indonesia"
    },
    {
-    "tanggal": "2027-03-08",
+    "tanggal": "2027-04-11",
     "acara": "Pembayaran bagi hasil pertama"
    },
    {
-    "tanggal": "2027-12-18",
+    "tanggal": "2028-01-21",
     "acara": "Pelunasan Sukuk Seri A"
    },
    {
-    "tanggal": "2029-12-08",
+    "tanggal": "2030-01-11",
     "acara": "Pelunasan Sukuk Seri B"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T09:40:47",
+    "ringkas": "Jadwal sukuk mudharabah BOGA mundur sebulan, pencatatan di BEI kini 12 Januari 2027, bukan 9 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_BOGA_E019_5b57595f-3520-40b8-a020-9a32bade8a85-20261231094049.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan atas Prospektus Ringkas dalam rangka Penawaran Umum Berkelanjutan Kepada Pemodal Profesional Sukuk Mudharabah Berkelanjutan I Apollo Global Interactive Tahap I Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-31T09:40:47"
  },
  {
   "slug": "smsm-klarifikasi-ke-bei-kas-turun-rp137-m-piutang-naik-11",
@@ -71866,8 +72098,8 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-ptpp-11-november-restrukturisasi-ditolak",
   "category": "Aksi Korporasi",
-  "title": "RUPO PTPP 30 Desember: [Tiga] Surat Utang Baru Menyusul Gagal Bayar",
-  "deck": "PTPP memanggil RUPO dan RUPSu baru pada 30 Desember 2026 untuk tiga surat utang lain, menyusul rapat 29 Desember yang membahas kelalaian bunga pada tiga instrumen sebelumnya.",
+  "title": "RUPO/RUPSu PTPP 30 Desember: [Restrukturisasi] 1 dari 3 Disetujui",
+  "deck": "Dari tiga rapat utang PTPP pada 30 Desember, hanya restrukturisasi Obligasi Tahap III 2023 yang disetujui pemegang obligasi; dua sukuk mudharabah lainnya menolak proposal serupa.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T09:20:50",
@@ -71878,16 +72110,17 @@ var ARTICLES = [
    "PTPP",
    "RUPO",
    "RUPSu",
-   "gagal bayar"
+   "restrukturisasi obligasi"
   ],
   "body": [
-   "PT PP (Persero) Tbk memanggil Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Mudharabah (RUPSu) baru yang akan digelar Rabu, 30 Desember 2026 di Park Hotel Jakarta. Rapat ini mencakup tiga surat utang yang berbeda dari rapat sehari sebelumnya, yaitu Sukuk Mudharabah Berkelanjutan I PTPP Tahap II Tahun 2022 Seri B, Obligasi Berkelanjutan III PTPP Tahap III Tahun 2023, dan Sukuk Mudharabah Berkelanjutan I PTPP Tahap III Tahun 2023. Agendanya sama seperti rapat-rapat sebelumnya, yakni pembahasan dan pengambilan keputusan pemegang obligasi atau sukuk atas kelalaian PTPP membayar bunga obligasi atau bagi hasil sukuk.",
-   "Ketiga rapat ini juga dijadwalkan berurutan di hari yang sama: RUPSu Sukuk Tahap II 2022 Seri B pukul 08.30-10.00 WIB, RUPO Obligasi Tahap III 2023 pukul 10.30-12.00 WIB, dan RUPSu Sukuk Tahap III 2023 pukul 13.30-15.00 WIB. Wali amanatnya tetap PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (bank bjb), dengan syarat yang sama seperti rapat-rapat PTPP sebelumnya, yaitu kuorum kehadiran minimal dua pertiga dari total surat utang yang belum dilunasi dan keputusan sah jika disetujui minimal separuh suara yang hadir.",
-   "Dengan tambahan ini, total ada enam instrumen utang PTPP yang kini menunggu keputusan pemegang obligasi atau sukuk soal kelalaian pembayaran. Tiga instrumen pertama, yaitu Obligasi Berkelanjutan III Tahap I 2021 Seri B, Sukuk Mudharabah Berkelanjutan I Tahap I 2021 Seri B, dan Obligasi Berkelanjutan III Tahap II 2022 Seri B, dijadwalkan rapat lebih dulu pada 29 Desember 2026 di tempat yang sama.",
-   "Untuk Obligasi Tahap I 2021 Seri B, RUPO sebelumnya pada 11 November 2026 sudah menolak keempat usulan restrukturisasi setelah bunga ke-21 telat dibayar. Usulan waiver dan penundaan bunga sampai jatuh tempo 2027 ditolak 97,59 persen suara, usulan pembayaran 1 persen per tahun untuk bunga ke-22 sampai ke-24 ditolak 50,03 persen, dan pemberian kuasa kepada wali amanat untuk mengubah perjanjian ditolak 50,90 persen suara."
+   "PT PP (Persero) Tbk menyampaikan hasil rapat umum pemegang obligasi dan sukuk untuk tiga surat utang yang digelar Rabu, 30 Desember 2026, di Park Hotel Jakarta. Hasilnya tidak seragam: pemegang Obligasi Berkelanjutan III Tahap III 2023 menyetujui keempat usulan restrukturisasi dengan dukungan sekitar 82 persen suara, sementara pemegang Sukuk Mudharabah Berkelanjutan I Tahap II 2022 Seri B menolak keempat usulan serupa dengan lebih dari 98 persen suara, dan pemegang Sukuk Mudharabah Berkelanjutan I Tahap III 2023 menolak dua usulan utama sehingga dua usulan turunannya ikut batal.",
+   "Untuk Obligasi Tahap III 2023, rapat dihadiri pemegang yang mewakili Rp474 miliar dari total Rp503,725 miliar obligasi yang belum dilunasi, atau 94,10 persen suara. Keempat usulan, yaitu pemberian waktu tiga bulan untuk menghitung ulang skema restrukturisasi, pencicilan kupon tertunggak selama 12 bulan, pemberian kuasa kepada wali amanat untuk mengubah perjanjian perwaliamanatan, dan pembebasan wali amanat dari tuntutan di kemudian hari, semuanya disetujui dengan dukungan 82,07 sampai 82,28 persen suara.",
+   "Untuk Sukuk Tahap II 2022 Seri B, kuorum kehadiran mencapai 95,25 persen dari total Rp295 miliar sukuk yang belum dilunasi. Namun keempat usulan yang sama ditolak, dengan suara tidak setuju 98,58 sampai 99,29 persen. Untuk Sukuk Tahap III 2023, kuorum 93,79 persen dari total Rp108,754 miliar sukuk. Usulan pemberian waktu tiga bulan dan usulan pencicilan bagi hasil sama-sama ditolak dengan suara tidak setuju 50,98 persen, sehingga dua usulan turunannya soal kuasa wali amanat dan pembebasan tuntutan, meski sempat disetujui 55,88 persen suara, dinyatakan tidak berlaku karena bergantung pada dua usulan pertama.",
+   "Rapat 30 Desember ini merupakan bagian dari rangkaian enam instrumen utang PTPP yang berstatus gagal bayar bunga obligasi atau bagi hasil sukuk. Tiga instrumen lain, yaitu Obligasi Berkelanjutan III Tahap I 2021 Seri B, Sukuk Mudharabah Berkelanjutan I Tahap I 2021 Seri B, dan Obligasi Berkelanjutan III Tahap II 2022 Seri B, lebih dulu menggelar rapat pada 29 Desember 2026 di tempat yang sama, namun hasilnya belum diumumkan dalam dokumen ini.",
+   "Pola penolakan usulan restrukturisasi di dua surat utang ini sejalan dengan RUPO Obligasi Berkelanjutan III Tahap I 2021 Seri B pada 11 November 2026, yang juga menolak keempat usulan serupa, termasuk usulan waiver dan penundaan bunga sampai jatuh tempo 2027 yang ditolak 97,59 persen suara."
   ],
   "fotoAdegan": "Construction workers on scaffolding at a tall building site in Jakarta, cranes against an overcast sky.",
-  "takeaway": "Rangkaian panggilan rapat utang PTPP ini tetap negatif, karena kini enam instrumen utang, bukan tiga, berstatus bermasalah dan menunggu keputusan pemegang obligasi atau sukuk. Yang tersentuh adalah arus kas dan beban bunga perseroan, sebab setiap instrumen yang gagal mencapai kesepakatan restrukturisasi berarti PTPP tetap wajib membayar bunga atau bagi hasil sesuai jadwal awal, sehingga kebutuhan dana tunai perseroan bertambah seiring bertambahnya jumlah surat utang yang dipanggil rapatnya. Yang perlu dipantau berikutnya adalah hasil dua rangkaian rapat berturut-turut di Park Hotel Jakarta, yaitu RUPO dan RUPSu untuk tiga instrumen pertama pada 29 Desember 2026 dan untuk tiga instrumen baru pada 30 Desember 2026, karena keduanya bersama-sama akan menentukan berapa besar total utang PTPP yang akhirnya direstrukturisasi atau tetap ditagih penuh.",
+  "takeaway": "Hasil rapat 30 Desember ini campuran tapi secara keseluruhan masih condong negatif, karena dua dari tiga surat utang menolak usulan restrukturisasi dan hanya Obligasi Tahap III 2023 yang disetujui pemegang obligasi. Yang tersentuh adalah arus kas dan beban bunga PTPP: untuk Obligasi Tahap III 2023, perseroan mendapat ruang waktu tiga bulan menghitung ulang skema cicilan sehingga sebagian tekanan kas mereda, tetapi untuk dua sukuk yang ditolak, PTPP tetap wajib membayar bagi hasil tertunggak sesuai jadwal awal sehingga kebutuhan dana tunai jangka pendek tidak berkurang. Yang perlu dipantau berikutnya adalah hasil RUPO dan RUPSu untuk tiga instrumen lain yang digelar 29 Desember 2026, yang belum diumumkan dalam dokumen ini, serta langkah PTPP selanjutnya untuk dua sukuk yang usulan restrukturisasinya baru saja ditolak.",
   "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Pemberitahuan Hasil RUPO PP (Persero) Tbk",
@@ -71909,9 +72142,15 @@ var ARTICLES = [
     "ringkas": "PTPP memanggil RUPO dan RUPSu baru 30 Desember untuk tiga surat utang lain yang turut gagal bayar bunga dan bagi hasil.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PTPP_E019_cc094763-3fbb-4ffb-ae2f-355ef9f98836-20261216104646.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Panggilan Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk"
+   },
+   {
+    "tanggal": "2026-12-31T09:31:26",
+    "ringkas": "Hasil rapat 30 Desember: restrukturisasi Obligasi Tahap III 2023 disetujui, dua sukuk mudharabah lain ditolak pemegang surat utang.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PTPP_E019_083cb0e8-826b-4667-9bbf-695f28ce9618-20261231093128.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Risalah Hasil Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk"
    }
   ],
-  "diperbarui": "2026-12-16T10:46:44",
+  "diperbarui": "2026-12-31T09:31:26",
   "jadwal": [
    {
     "tanggal": "2026-12-29",

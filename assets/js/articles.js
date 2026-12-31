@@ -3,6 +3,204 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bris-ojk-restui-dua-komisaris-baru-efektif-31-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "BRIS: OJK Restui Dua Komisaris Baru, [Efektif] 31 Desember 2026",
+  "deck": "OJK menyetujui Sigit Pramono sebagai Komisaris dan Muhammad Cholil Nafis sebagai Komisaris Independen BRIS, keduanya mulai menjabat 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T18:30:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_BRIS_E019_e0b565d5-0b35-43a9-a351-c7445b5f9d8a-20261231183022.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BRIS",
+  "tags": [
+   "BRIS",
+   "Bank Syariah Indonesia",
+   "Dewan Komisaris",
+   "OJK"
+  ],
+  "body": [
+   "PT Bank Syariah Indonesia (Persero) Tbk (BRIS) menyampaikan bahwa Otoritas Jasa Keuangan (OJK) telah menyetujui pengangkatan dua anggota baru Dewan Komisaris perseroan. Melalui surat nomor SR-706/PB.13/2026 tertanggal 30 Desember 2026, OJK menyatakan Sigit Pramono lolos uji kemampuan dan kepatutan untuk menjabat sebagai Komisaris, sementara Muhammad Cholil Nafis disetujui sebagai Komisaris Independen. Berdasarkan laporan yang disampaikan BRIS ke Departemen Pengawasan Bank Syariah OJK, keduanya efektif menjabat sejak 31 Desember 2026, sehari setelah surat persetujuan OJK terbit.",
+   "Pengangkatan ini merupakan tindak lanjut dari keputusan Rapat Umum Pemegang Saham Tahunan (RUPST) yang digelar 5 Mei 2026, yang saat itu sudah menetapkan perubahan susunan Dewan Komisaris BRIS. Antara keputusan RUPST dan efektifnya jabatan terdapat jeda hampir delapan bulan, karena calon komisaris di bank harus lebih dulu lolos uji kelayakan dan kepatutan OJK sebelum resmi menjabat.",
+   "Perseroan menegaskan bahwa peristiwa ini tidak memiliki dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha BRIS. Dokumen yang diterbitkan hari ini juga berstatus koreksi atas surat keterbukaan informasi sebelumnya dengan nomor referensi yang sama, yang sama-sama terbit pada 31 Desember 2026."
+  ],
+  "fotoAdegan": "Empty formal boardroom with a long polished table and leather chairs, large windows overlooking a Jakarta skyline, soft daylight",
+  "takeaway": "Laporan ini netral bagi investor karena hanya menuntaskan proses administratif pengangkatan komisaris yang keputusannya sudah diambil RUPST sejak Mei 2026, bukan perubahan arah bisnis atau kebijakan baru. Yang tersentuh bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, melainkan struktur pengawasan perusahaan: Dewan Komisaris bertugas mengawasi kerja direksi, jadi komposisi baru ini lebih berpengaruh ke kualitas tata kelola jangka panjang ketimbang laporan keuangan yang berjalan saat ini. Dokumen ini tidak menyebutkan agenda atau tenggat lanjutan, sehingga yang perlu dicermati berikutnya adalah bagaimana kinerja pengawasan kedua komisaris baru ini tercermin pada laporan tata kelola dan RUPS BRIS selanjutnya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi Efektif Pengangkatan Anggota Dewan Komisaris Perseroan (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-05-05",
+    "acara": "RUPST menyetujui perubahan susunan Dewan Komisaris BRIS"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Pengangkatan Sigit Pramono dan Cholil Nafis sebagai Komisaris BRIS efektif"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-wika-30-desember-restrukturisasi-obligasi-iii-disetujui-93",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Desember: [Restrukturisasi] Obligasi III Disetujui 93%",
+  "deck": "RUPO Obligasi Berkelanjutan III WIKA Tahap I 2022 menyetujui restrukturisasi dengan 93% suara setuju, menunda bunga ke-16 ke 25 Januari 2027 dan memundurkan jatuh tempo ke 2036.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T18:29:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_75e11020-993c-43d6-8a0d-13dfe8251838-20261231182947.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "restrukturisasi obligasi",
+   "RUPO",
+   "gagal bayar"
+  ],
+  "body": [
+   "Pemegang Obligasi Berkelanjutan III Wijaya Karya Tahap I Tahun 2022 menyetujui restrukturisasi penuh atas Seri A, Seri B, dan Seri C obligasi tersebut dalam rapat umum pemegang obligasi (RUPO) yang digelar Rabu, 30 Desember 2026, di WIKA Tower 2, Jakarta Timur. Persetujuan diberikan oleh 91,6 persen suara yang hadir, dan setelah suara abstain sebesar 1,416 persen dihitung searah mayoritas sesuai aturan OJK, total dukungan naik menjadi 93,016 persen. Suara yang menolak proposal restrukturisasi tercatat 6,984 persen, mewakili obligasi senilai Rp74 miliar.",
+   "Keputusan RUPO ini berangkat dari gagal bayarnya WIKA atas bunga ke-16 Obligasi Seri A, Seri B, dan Seri C yang semestinya dibayar pada 3 November 2026. Sebagai jalan keluar, jatuh tempo Seri A dan Seri B yang semula 3 November 2028 serta Seri C yang semula 3 November 2029 sama-sama digeser menjadi 30 Desember 2036, mundur sekitar tujuh hingga delapan tahun dari jadwal awal. Tingkat bunga ketiga seri itu juga dipangkas drastis, dari 9,90 persen untuk Seri A, 10,50 persen untuk Seri B, dan 10,90 persen untuk Seri C, menjadi seragam 5,0 persen per tahun mulai bunga ke-16 hingga jatuh tempo baru. Pembayaran bunga ke-16 yang tertunda itu dijadwalkan cair pada 25 Januari 2027, berikut denda keterlambatan sebesar Rp19,86 juta yang dihitung dari 57 hari kalender keterlambatan.",
+   "Pemegang obligasi juga menyetujui perubahan sejumlah syarat keuangan dalam perjanjian perwaliamanatan. Mulai tahun buku yang berakhir 31 Desember 2030, WIKA wajib menjaga rasio aset lancar terhadap liabilitas lancar minimal 100 persen, mempertahankan ekuitas tetap positif, dan membatasi rasio utang berbunga terhadap ekuitas di bawah 6,5 kali. Rapat dihadiri perwakilan manajemen WIKA, yaitu Direktur Keuangan Mulyadi dan Senior Vice President Finance Division Farid Nur Aidy, bersama PT Bank Mega Tbk selaku wali amanat. Restrukturisasi Obligasi III Tahap I ini menyusul dua restrukturisasi utang WIKA lainnya dalam sepekan terakhir, yaitu Sukuk I dan Obligasi II, yang sama-sama dipicu kegagalan membayar kewajiban bunga."
+  ],
+  "fotoAdegan": "Wide view of an unfinished high-rise construction site with tower cranes against a hazy Jakarta skyline, workers in hard hats below",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena resmi mengonfirmasi perusahaan kembali gagal membayar kewajiban bunga, kali ini pada Obligasi Berkelanjutan III, sehingga jatuh tempo utang harus diundur hingga delapan tahun dan menambah daftar instrumen yang direstrukturisasi setelah Sukuk I dan Obligasi II. Yang tersentuh adalah beban bunga dan posisi utang: bunga obligasi memang turun jadi 5 persen sehingga meringankan beban pembayaran tahunan, tapi jatuh tempo yang mundur ke 2036 berarti utang ini akan membebani arus kas perusahaan lebih lama, dan pemegang obligasi kini mengikat syarat baru soal rasio utang terhadap ekuitas yang membatasi seberapa besar WIKA boleh berutang ke depan. Yang perlu dipantau berikutnya adalah apakah WIKA benar membayar bunga ke-16 beserta denda keterlambatannya pada 25 Januari 2027 sesuai jadwal baru, karena kegagalan kedua kalinya akan memperkuat sinyal tekanan likuiditas yang sudah terlihat dari rentetan restrukturisasi dalam sepekan terakhir.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPO atas Obligasi Berkelanjutan III Wijaya Karya Tahap I Tahun 2022",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bunga ke-16 dan denda keterlambatan obligasi"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku kewajiban rasio lancar minimal 100%"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru Obligasi Seri A, B, dan C"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-wika-30-des-restrukturisasi-sukuk-i-tahap-ii-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 30 Des: [Restrukturisasi] Sukuk I Tahap II ke 2036",
+  "deck": "RUPSU WIKA setujui restrukturisasi Sukuk I Tahap II: jatuh tempo mundur ke 2036, bagi hasil dipangkas jadi 5%, pembayaran ke-23 ditunda ke 25 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T18:22:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_285f26f5-6e1d-4f02-ba94-f03ab4192cc4-20261231182227.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "Sukuk Mudharabah",
+   "Restrukturisasi Utang",
+   "Gagal Bayar"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Sukuk (RUPSU) atas Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap II Tahun 2021 digelar Rabu, 30 Desember 2026, pukul 16.30 sampai 17.41 WIB di WIKA Tower 2, Jakarta Timur. Rapat dihadiri pemegang sukuk dan kuasanya yang mewakili Rp477,5 miliar suara atau 95,5 persen dari total sukuk beredar senilai Rp500 miliar, sehingga kuorum terpenuhi. Para pemegang sukuk menerima penjelasan WIKA soal kegagalan membayar bagi hasil ke-23 untuk Seri A, B, dan C yang jatuh tempo 3 Desember 2026, sekaligus menyetujui usulan restrukturisasinya. Hasil pemungutan suara tertulis mencatat 309 miliar suara (64,712 persen) setuju, 58,5 miliar suara (12,251 persen) menolak, dan 110 miliar suara (23,037 persen) abstain. Mengacu POJK Nomor 14 Tahun 2025, suara abstain dihitung sama dengan suara mayoritas selain abstain, sehingga total persetujuan efektif menjadi 419 miliar suara atau 87,749 persen.",
+   "Keputusan utama rapat adalah mengubah tanggal jatuh tempo Sukuk Seri A, B, dan C, dari semula 3 Maret 2029 menjadi 30 Desember 2036, mundur hampir delapan tahun. Jadwal pembayaran bagi hasil yang semula jatuh pada tanggal 3 setiap Maret, Juni, September, dan Desember juga diubah menjadi tanggal 30, berlaku mulai pembayaran ke-24. Besaran bagi hasil yang ditawarkan juga dipangkas: Seri A dari 8,50 persen menjadi 5,0 persen per tahun, Seri B dari 9,10 persen menjadi 5,0 persen, dan Seri C dari 9,75 persen menjadi 5,0 persen, berlaku sejak pembayaran ke-23 hingga jatuh tempo. WIKA menyatakan dana pelunasan sukuk nantinya bisa berasal dari kas perusahaan, hasil divestasi, pengembalian pinjaman pemegang saham, atau sumber pendanaan lain.",
+   "Pembayaran bagi hasil ke-23 yang tertunda akan dibayarkan pada 25 Januari 2027, bersama kompensasi keterlambatan sebesar Rp7,21 juta untuk keterlambatan 27 hari kalender. Rapat juga menyepakati syarat keuangan baru yang harus dijaga WIKA: rasio aset lancar terhadap liabilitas lancar minimal 100 persen mulai tahun buku yang berakhir 31 Desember 2030, ekuitas tetap positif, dan rasio utang berbunga terhadap ekuitas di bawah 6,5 kali. WIKA dalam rapat ini diwakili oleh Mulyadi selaku Direktur Keuangan, Farid Nur Aidy selaku Senior Vice President Finance Division, dan Sadono Iswahyudi yang mewakili PT Perusahaan Pengelola Aset (Persero) sebagai konsultan yang diberi kuasa direksi. PT Bank Mega Tbk bertindak sebagai wali amanat."
+  ],
+  "fotoAdegan": "Heavy cranes and scaffolding standing idle at a large infrastructure construction site under overcast skies",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena menegaskan satu lagi gagal bayar dalam rentetan sukuk dan obligasi perseroan pekan ini, kali ini pada Sukuk Mudharabah Berkelanjutan I Tahap II, dengan jatuh tempo yang mundur hampir delapan tahun. Pos yang tersentuh adalah beban bagi hasil, semacam bunga pada instrumen syariah, yang dipotong dari kisaran 8,5-9,75 persen menjadi 5 persen per tahun, meringankan kas WIKA dalam jangka pendek tapi menandakan investor menerima imbal hasil jauh lebih kecil dari perjanjian awal. Jatuh tempo yang mundur ke 2036 juga berarti beban utang jangka panjang WIKA bertambah lama tertahan di neraca, meski menunda tekanan pembayaran pokok dalam waktu dekat. Yang perlu dipantau berikutnya adalah pembayaran bagi hasil tertunda plus denda keterlambatan Rp7,21 juta pada 25 Januari 2027, penetapan rincian nisbah bagi hasil final dalam Addendum IV perjanjian perwaliamanatan, serta kepatuhan WIKA terhadap syarat rasio keuangan baru yang mulai berlaku pada laporan keuangan tahun buku 2030.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPSU atas Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap II Tahun 2021",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bagi hasil ke-23 tertunda dan denda keterlambatan"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku syarat rasio keuangan baru (current ratio, gearing ratio)"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru Sukuk Seri A, B, dan C"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-wika-30-desember-restrukturisasi-obligasi-i-tahap-ii-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Desember: [Restrukturisasi] Obligasi I Tahap II ke 2036",
+  "deck": "RUPO menyetujui 95,452% suara menunda bunga ke-23 ke 25 Januari 2027, memperpanjang jatuh tempo Obligasi I Tahap II ke 30 Desember 2036, dan memangkas bunga jadi 5% per tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T18:21:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_4f1a7943-657f-40d3-a400-dd5178ad0124-20261231182156.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPO",
+   "Restrukturisasi Obligasi",
+   "Gagal Bayar"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Obligasi (RUPO) atas Obligasi Berkelanjutan I Wijaya Karya Tahap II Tahun 2021 yang digelar Rabu, 30 Desember 2026, di WIKA Tower 2 Jakarta, menyetujui restrukturisasi penuh atas instrumen senilai Rp2,5 triliun ini. Pemegang obligasi memutuskan menunda pembayaran bunga ke-23 Seri A, B, dan C yang semestinya jatuh tempo 3 Desember 2026, menjadi dibayarkan 25 Januari 2027, sekaligus menyetujui perpanjangan jatuh tempo pokok obligasi dari semula 3 Maret 2029 menjadi 30 Desember 2036.",
+   "Persetujuan ini diambil dengan 95,052 persen suara setuju dari total suara yang hadir, mewakili obligasi senilai Rp2,138 triliun, berbanding 4,548 persen suara menolak senilai Rp102,3 miliar. Sebanyak 0,4 persen suara lainnya, atau senilai Rp9 miliar, memilih abstain, namun berdasarkan POJK Nomor 14 Tahun 2025, suara abstain dihitung mengikuti suara mayoritas sehingga total suara setuju naik menjadi 95,452 persen. Kuorum rapat terpenuhi karena dihadiri pemegang obligasi yang mewakili 90,333 persen dari total obligasi beredar non-afiliasi senilai Rp2,49 triliun. WIKA diwakili oleh Direktur Keuangan Mulyadi, Senior Vice President Finance Division Farid Nur Aidy, dan konsultan Sadono Iswahyudi dari PT Perusahaan Pengelola Aset (Persero), dengan PT Bank Mega Tbk bertindak sebagai wali amanat.",
+   "Selain penjadwalan ulang, RUPO juga menyetujui pemangkasan bunga Obligasi I Tahap II mulai pembayaran bunga ke-23 hingga jatuh tempo, dari semula 8,50 persen untuk Seri A, 9,10 persen untuk Seri B, dan 9,75 persen untuk Seri C, menjadi seragam 5,0 persen per tahun. WIKA juga wajib membayar denda keterlambatan sebesar Rp17,45 juta atas tertundanya bunga ke-23 selama 27 hari, yang akan dibayarkan bersamaan pada 25 Januari 2027. Sebagai bagian dari kesepakatan, ketentuan keuangan dalam perjanjian perwaliamanatan turut diperketat, antara lain kewajiban menjaga rasio lancar minimal 100 persen mulai tahun buku 2030 dan rasio utang berbunga terhadap ekuitas (gearing ratio) di bawah 6,5 kali."
+  ],
+  "fotoAdegan": "Construction workers walking past steel rebar and cranes on a large infrastructure site, overcast Jakarta afternoon",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena ini adalah RUPO restrukturisasi obligasi lain dalam rentetan gagal bayar yang mendera perseroan sepekan terakhir, kali ini pada Obligasi Berkelanjutan I Tahap II senilai Rp2,5 triliun, menyusul Obligasi II, Obligasi III, dan dua seri sukuk yang juga baru direstrukturisasi. Jatuh tempo pokok yang mundur tujuh tahun ke 2036 berarti utang ini membebani neraca WIKA lebih lama dari rencana awal, sementara pemangkasan bunga menjadi 5 persen justru meringankan beban bunga tahunan yang harus dibayar perseroan ke depan. Pos yang perlu dipantau pemegang saham adalah kemampuan WIKA memenuhi syarat keuangan baru dalam kesepakatan ini, yaitu menjaga rasio aset lancar di atas 100 persen mulai 2030 dan rasio utang berbunga terhadap ekuitas di bawah 6,5 kali, karena pelanggaran syarat ini bisa memicu persoalan baru. Yang perlu diperhatikan berikutnya adalah pembayaran bunga ke-23 beserta dendanya pada 25 Januari 2027, sebagai uji pertama apakah WIKA benar-benar mampu menjalankan skema baru ini.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPO atas Obligasi Berkelanjutan I Wijaya Karya Tahap II Tahun 2021",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bunga ke-23 dan denda keterlambatan"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku syarat rasio lancar minimal 100 persen"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru pokok Obligasi I Tahap II Seri A, B, C"
+   }
+  ]
+ },
+ {
+  "slug": "pmthmetd-tcpi-maks-500-juta-saham-rupslb-6-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "[PMTHMETD] TCPI Maks 500 Juta Saham, RUPSLB 6 Januari 2027",
+  "deck": "TCPI berencana menerbitkan maksimal 500 juta saham baru tanpa hak memesan efek terlebih dahulu, setara 10 persen modal disetor, menunggu persetujuan RUPSLB 6 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T17:32:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TCPI_E019_0465c7bd-717e-41ca-8c4b-47439f811499-20261231173238.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TCPI",
+  "tags": [
+   "TCPI",
+   "PMTHMETD",
+   "Private Placement",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Transcoal Pacific Tbk (TCPI) mengumumkan rencana penambahan modal tanpa memberikan hak memesan efek terlebih dahulu (PMTHMETD) kepada pemegang saham lama, atau yang biasa disebut private placement. Direksi perseroan berencana menerbitkan saham baru sebanyak-banyaknya 500 juta lembar, setara 10 persen dari total saham yang sudah beredar saat ini sebanyak 5 miliar lembar. Rencana ini mengacu pada anggaran dasar perseroan tahun 2021 dan harus disetujui pemegang saham independen lewat rapat umum pemegang saham luar biasa (RUPSLB) yang dijadwalkan Rabu, 6 Januari 2027.",
+   "Perseroan menyebut empat manfaat dari penambahan modal ini: memperbaiki struktur permodalan, mendapat dana segar untuk ekspansi usaha, menambah jumlah saham beredar sehingga diharapkan memperbaiki likuiditas perdagangan saham TCPI di bursa, dan mendiversifikasi sumber pendanaan selain pinjaman bank. Sampai keterbukaan informasi ini diterbitkan, TCPI mengaku belum memiliki calon pemodal yang pasti untuk membeli saham baru tersebut, termasuk belum bisa memastikan ada atau tidaknya hubungan afiliasi antara calon investor dan perseroan. Jika calon investor sudah ditemukan, perseroan berjanji akan mengumumkannya lewat keterbukaan informasi terpisah.",
+   "Dokumen ini juga mengungkap bahwa rencana serupa sebelumnya sempat disetujui pemegang saham pada 6 Januari 2025, namun sampai sekarang tidak pernah direalisasikan karena perseroan tidak kunjung menemukan calon pemodal. Perseroan menegaskan sampai saat ini tidak menerima keberatan dari pihak mana pun atas rencana penambahan modal yang baru, dan tidak sedang terlibat perkara hukum atau somasi yang bisa memengaruhi kelangsungan usahanya. TCPI bergerak di bisnis pelayaran, termasuk jasa angkutan laut domestik dan luar negeri, floating crane, transshipment, oil barge, hingga tug assist."
+  ],
+  "fotoAdegan": "Tugboat assisting a cargo vessel near a floating crane at a busy Indonesian seaport, early morning light",
+  "takeaway": "Laporan ini netral bagi TCPI, karena besaran pembatasan 500 juta saham dan jadwal RUPSLB pada dasarnya sudah pernah disampaikan sebelumnya, dan dokumen ini lebih banyak memformalkan proses tanpa kepastian baru soal siapa pembelinya atau berapa harganya. Yang tersentuh di sini adalah jumlah saham beredar: kalau seluruh jatah 500 juta saham baru benar diterbitkan, porsi kepemilikan pemegang saham lama otomatis mengecil dan laba perseroan akan dibagi ke lebih banyak lembar saham sehingga laba per saham berpotensi turun, meski di sisi lain perseroan mendapat dana segar yang bisa memperkuat modal dan membiayai ekspansi. Yang patut dicatat, rencana serupa yang disetujui pemegang saham pada 6 Januari 2025 tidak pernah jalan karena TCPI tak kunjung mendapat investor, jadi rencana kali ini pun belum tentu terealisasi. Yang perlu dipantau adalah hasil RUPSLB 6 Januari 2027 serta apakah perseroan akhirnya berhasil mengumumkan calon investor konkret, karena sampai dokumen ini terbit kursi pembeli saham baru itu masih kosong.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan atas Pengumuman Tentang Rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (“PMTHMETD”)",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-06",
+    "acara": "RUPSLB persetujuan pemegang saham independen atas PMTHMETD"
+   }
+  ]
+ },
+ {
   "slug": "petrokimia-gresik-siagakan-532-ribu-ton-pupuk-subsidi",
   "category": "BUMN",
   "title": "Petrokimia Gresik Siagakan [532 Ribu] Ton Pupuk Subsidi",
@@ -28,6 +226,39 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret adalah penyangga stok pupuk bersubsidi naik jauh di atas standar minimum, dari ketentuan 225.158 ton menjadi 531.850 ton, atau 236 persen dari batas aman, sementara produksi NPK sepanjang 2026 mencetak rekor tertinggi sepanjang sejarah perusahaan di 3,54 juta ton. Pihak yang langsung terdampak adalah petani penerima pupuk bersubsidi, karena stok besar di gudang berarti risiko kehabisan pupuk saat awal musim tanam 2027 lebih kecil, dan juga pekerja pabrik yang mengejar rekor hari operasi produksi. Pola produksi yang naik lima tahun berturut-turut sekaligus stok penyangga digenjot jauh di atas batas minimum ini mengarah ke strategi mengamankan pasokan di muka, bukan sekadar mengejar target produksi tahunan. Yang akan memastikan apakah stok sebesar ini benar sampai ke petani dan bukan menumpuk di gudang adalah data realisasi penyaluran pupuk bersubsidi pada awal 2027, saat musim tanam dimulai.",
   "imageV": "mybgej0p"
+ },
+ {
+  "slug": "good-ganti-kepala-audit-internal-efektif-31-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "GOOD [Ganti] Kepala Audit Internal, Efektif 31 Desember 2026",
+  "deck": "Kepala Unit Audit Internal GOOD beralih dari Herlina Setyawati ke Indra Yudhistira efektif 31 Desember 2026, disetujui Dewan Komisaris.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T16:57:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_GOOD_E019_081f9b32-9fe0-40c7-b5e1-aca1540ac9d0-20261231165736.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GOOD",
+  "tags": [
+   "GOOD",
+   "Garudafood",
+   "audit internal",
+   "tata kelola perusahaan"
+  ],
+  "body": [
+   "PT Garudafood Putra Putri Jaya Tbk (GOOD) mengumumkan pergantian Kepala Unit Audit Internal perseroan melalui Surat Keputusan Direksi No.005/BOD/LGL/XII/26. Jabatan yang sebelumnya dipegang oleh Herlina Setyawati kini diserahkan kepada Indra Yudhistira, berlaku efektif sejak 31 Desember 2026. Penunjukan ini telah mendapat persetujuan Dewan Komisaris perseroan melalui Keputusan Dewan Komisaris No.017/BOC/LGL/XII/26.",
+   "Pelaporan ini dilakukan untuk memenuhi Pasal 11 Peraturan OJK No. 56/POJK.04/2015 tentang Pembentukan dan Pedoman Penyusunan Piagam Unit Audit Internal, yang mewajibkan emiten melaporkan setiap pengangkatan, penggantian, atau pemberhentian Kepala Unit Audit Internal kepada OJK. Dalam surat keputusan itu disebutkan bahwa Kepala Unit Audit Internal bertanggung jawab langsung kepada Direktur Utama dan bertugas menjalankan fungsi sebagaimana diatur dalam POJK 56/2015 serta Piagam Unit Audit Internal perseroan.",
+   "Manajemen GOOD menyatakan bahwa pergantian ini tidak berdampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Quality control staff in uniforms inspecting rows of packaged snack products moving along a factory conveyor belt",
+  "takeaway": "Laporan ini netral bagi emiten karena hanya memindahkan posisi pengawasan internal, tanpa menyentuh angka keuangan atau operasional perusahaan. Unit Audit Internal adalah bagian yang bertugas memeriksa kepatuhan dan pengendalian internal perusahaan dari dalam, jadi yang dipantau pasar bukan laba atau arus kasnya, melainkan kesinambungan fungsi pengawasan itu sendiri saat terjadi pergantian pemimpinnya. Independensi fungsi ini penting karena berperan menjaga agar laporan keuangan dan praktik bisnis GOOD berjalan sesuai aturan, termasuk mendeteksi potensi masalah sebelum membesar. Dokumen ini tidak mencantumkan agenda atau tenggat lanjutan selain tanggal efektif pergantian itu sendiri, sehingga hal yang perlu dipantau berikutnya adalah bagaimana kinerja pengawasan internal GOOD berjalan di bawah kepemimpinan baru, yang biasanya baru terlihat lewat laporan tahunan atau temuan audit mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Kepala Unit Audit Internal",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Pergantian Kepala Unit Audit Internal GOOD efektif berlaku"
+   }
+  ]
  },
  {
   "slug": "wege-akuisisi-10-saham-wegesp-rp6-3-m-kepemilikan-jadi-100",
@@ -1142,8 +1373,8 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-soho-sip-dan-ppg-setor-rp525-94-miliar",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim SOHO: SIP dan PPG [Setor] Rp525,94 Miliar",
-  "deck": "Dua anak usaha SOHO, PT Soho Industri Pharmasi dan PT Parit Padang Global, membagikan dividen interim tahun buku 2026 senilai total Rp525,94 miliar ke perseroan.",
+  "title": "Dividen Interim SOHO Rp41 per Saham, [Cair] 29 Januari 2027",
+  "deck": "SOHO menjadwalkan dividen interim tunai Rp520,36 miliar atau Rp41 per saham ke pemegang saham publik, dibayar paling lambat 29 Januari 2027, menyusul setoran Rp525,94 miliar dari dua anak usahanya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 Desember 2026",
   "isoDate": "2026-12-30T23:17:49",
@@ -1153,19 +1384,55 @@ var ARTICLES = [
   "tags": [
    "SOHO",
    "dividen interim",
-   "Soho Industri Pharmasi",
-   "Parit Padang Global"
+   "jadwal dividen",
+   "Soho Global Health"
   ],
   "body": [
-   "PT Soho Global Health Tbk (SOHO) melaporkan penerimaan dividen interim tahun buku 2026 dari dua entitas anak usahanya, PT Soho Industri Pharmasi (SIP) dan PT Parit Padang Global (PPG), dengan total yang masuk ke kas perseroan mencapai Rp525,94 miliar. Keputusan pembagian dividen di kedua anak usaha sama-sama diambil lewat keputusan sirkuler, yaitu persetujuan tertulis seluruh anggota Direksi dan Dewan Komisaris sebagai pengganti rapat fisik, yang keduanya diteken pada 30 Desember 2026.",
-   "Di SIP, Direksi dan Dewan Komisaris yang antara lain terdiri dari Presiden Direktur Harry Salam menyetujui dividen interim total Rp275 miliar untuk seluruh pemegang saham seri A dan seri B, setara Rp1 miliar per lembar saham. Karena SOHO menguasai 99,64 persen saham SIP secara langsung, bagian yang diterima SOHO dari pos ini sebesar Rp274 miliar.",
-   "Di PPG, Direksi dan Dewan Komisaris menyetujui dividen interim total Rp251,94 miliar (Rp251.940.000.000), atau Rp285.000 per lembar saham, untuk seluruh pemegang saham seri A dan seri B. SOHO memegang 99,9999 persen saham PPG, sehingga menerima Rp251.939.715.000 dari jumlah tersebut. Perseroan menegaskan penerimaan dividen dari kedua anak usaha ini tidak berdampak material terhadap operasional, aspek hukum, maupun kondisi keuangan konsolidasiannya."
+   "PT Soho Global Health Tbk (SOHO) menjadwalkan pembagian dividen interim tunai tahun buku 2026 sebesar Rp520.358.977.990, atau Rp41 per saham, kepada seluruh pemegang sahamnya. Keputusan ini diambil lewat keputusan sirkuler Direksi yang disetujui Dewan Komisaris pada 31 Desember 2026, dengan memakai laporan keuangan triwulan III yang berakhir 30 September 2026 sebagai dasar perhitungan.",
+   "Perseroan menetapkan jadwal lengkapnya. Saham SOHO masih mengandung hak atas dividen ini, yang disebut status cum dividen, di pasar reguler dan negosiasi sampai 12 Januari 2027, lalu mulai diperdagangkan tanpa hak dividen itu (ex dividen) sejak 13 Januari 2027. Di pasar tunai, batas cum dividen jatuh pada 14 Januari 2027 dan status ex dividen mulai 15 Januari 2027. Daftar pemegang saham yang berhak menerima dividen ditutup pada 14 Januari 2027 pukul 16.00 WIB, dan dividen akan dibayarkan paling lambat 29 Januari 2027.",
+   "Dividen interim ini datang tak lama setelah SOHO melaporkan penerimaan dividen interim dari dua anak usahanya, PT Soho Industri Pharmasi (SIP) dan PT Parit Padang Global (PPG), senilai total Rp525,94 miliar yang masuk ke kas perseroan pada akhir Desember 2026. Dana dari dua anak usaha itu menjadi salah satu sumber yang kini disalurkan kembali menjadi dividen untuk pemegang saham publik SOHO.",
+   "Berdasarkan laporan keuangan per 30 September 2026, laba bersih yang diatribusikan ke SOHO sebagai induk usaha tercatat Rp558,75 miliar, saldo laba ditahan yang tidak dibatasi penggunaannya Rp780,99 miliar, dan total ekuitas perseroan Rp2,65 triliun. Perseroan menegaskan pembagian dividen ini akan mengurangi kas sebesar jumlah dividen yang dibagikan, namun tidak akan memengaruhi kemampuannya memenuhi kewajiban keuangan."
   ],
   "fotoAdegan": "Workers in uniforms stacking boxed medicine pallets inside a large pharmaceutical warehouse, forklift nearby, fluorescent lighting",
-  "takeaway": "Laporan ini netral bagi kondisi keuangan SOHO secara konsolidasi, karena dividen dari anak usaha ke induk hanya memindahkan kas dari satu entitas dalam grup ke entitas lain, tanpa menambah laba atau aset baru bagi grup secara keseluruhan, seperti yang ditegaskan sendiri oleh perseroan. Yang berubah justru posisi kas di laporan keuangan SOHO sebagai entitas tunggal, karena lebih dari Rp525 miliar dana segar kini ada di rekening induk usaha, bukan lagi tertahan di anak usaha, dan dana semacam ini biasanya jadi sumber untuk membayar dividen ke pemegang saham publik atau melunasi utang. Dokumen ini tidak mencantumkan tanggal realisasi transfer kas ke rekening SOHO maupun rencana penggunaan dananya, jadi yang perlu dipantau berikutnya adalah apakah dana ini kemudian tercermin dalam kebijakan dividen atau belanja modal SOHO ke depan.",
-  "sentimen": "netral",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham publik SOHO, karena perseroan mencairkan dividen tunai Rp520,36 miliar, setara sekitar 93 persen dari laba bersih periode Januari-September 2026, dana yang sebagian berasal dari setoran dividen anak usaha SIP dan PPG yang baru masuk ke kas induk akhir Desember lalu. Pos yang tersentuh adalah kas dan ekuitas, karena kas keluar sebesar nilai dividen sementara ekuitas yang jadi dasar perhitungan saat ini, Rp2,65 triliun, akan berkurang setelah pembayaran, meski perseroan memastikan hal ini tidak mengganggu kemampuannya membayar kewajiban lain. Pembagian dividen interim sebesar ini juga berarti pemegang saham menerima kas Rp41 per lembar lebih cepat, tanpa menunggu RUPS tahunan. Yang perlu dipantau berikutnya adalah dua tenggat administratif: batas kepemilikan saham untuk berhak atas dividen ini pada 14 Januari 2027 pukul 16.00 WIB, dan pembayarannya yang jatuh tempo paling lambat 29 Januari 2027.",
+  "sentimen": "positif",
   "peristiwa": "dividen",
-  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material lainnya, yakni pendapatan berupa dividen interim dari anak perusahaan Perseroan"
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material lainnya, yakni pendapatan berupa dividen interim dari anak perusahaan Perseroan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T17:54:35",
+    "ringkas": "SOHO menjadwalkan dividen interim Rp41 per saham (Rp520,36 miliar), dibayar paling lambat 29 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SOHO_E007_39ea1bf6-b9a2-4fab-9113-9fee87786aed-20261231175437.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim"
+   }
+  ],
+  "diperbarui": "2026-12-31T17:54:35",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Batas pencatatan pemegang saham berhak dividen (16.00 WIB)"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-29",
+    "acara": "Batas akhir pembayaran dividen interim"
+   }
+  ]
  },
  {
   "slug": "suspensi-adhi-restrukturisasi-utang-bank-dan-obligasi-capai-100",
@@ -21802,8 +22069,8 @@ var ARTICLES = [
  {
   "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",
   "category": "Aksi Korporasi",
-  "title": "Pengalihan UUS TUGU 22 Desember: [Perjanjian] Resmi Diteken",
-  "deck": "Tugu Insurance, Jasindo Syariah, dan BRI Asuransi Indonesia meneken perjanjian pengalihan Unit Usaha Syariah, proses tetap ditargetkan tuntas 31 Desember 2026.",
+  "title": "Pengalihan UUS TUGU 31 Desember: [Tuntas], Polis ke Jasindo Syariah",
+  "deck": "Tugu Insurance resmi mengalihkan portofolio kepesertaan Unit Usaha Syariah ke Jasindo Syariah pada 31 Desember 2026, tepat memenuhi tenggat OJK setelah perjanjian diteken 22 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T21:25:54",
@@ -21814,22 +22081,23 @@ var ARTICLES = [
    "TUGU",
    "Unit Usaha Syariah",
    "Jasindo Syariah",
-   "Pemisahan Usaha"
+   "Pemisahan Unit Syariah"
   ],
   "body": [
-   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) melaporkan bahwa pada 22 Desember 2026 telah dilakukan penandatanganan Perjanjian Pengalihan Unit Usaha Syariah (UUS) untuk Asuransi Umum Syariah, bersandi Project Cairo. Perjanjian ini diteken oleh tiga pihak, yaitu Tugu Insurance, PT Asuransi Jasindo Syariah, dan PT BRI Asuransi Indonesia yang baru disebut dalam laporan ini.",
-   "Penandatanganan tersebut menindaklanjuti dua persetujuan OJK yang sudah dikantongi TUGU, yaitu persetujuan atas penyesuaian Rencana Kerja Pemisahan Unit Usaha Syariah (RKPUS) melalui surat Nomor S-1267/PD.11/2026 tanggal 19 Oktober 2026, dan persetujuan pengalihan portofolio kepesertaan melalui surat Nomor S-183/PD.1/2026 tanggal 15 Desember 2026. Rencana pemisahan unit syariah ini sendiri sudah disetujui dalam RUPS TUGU pada 29 September 2026.",
-   "TUGU menyatakan dampak dari kejadian ini adalah berpindahnya portofolio kepesertaan UUS Tugu Insurance kepada PT Asuransi Jasindo Syariah. Perusahaan belum mengungkap nilai transaksi atau jumlah polis yang dipindahkan. Batas waktu penyelesaian seluruh proses pengalihan tetap mengikuti tenggat yang ditetapkan OJK, yaitu paling lambat 31 Desember 2026. Laporan ditandatangani oleh Corporate Secretary TUGU, Dudi Subekti."
+   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) melaporkan bahwa pada 31 Desember 2026, portofolio kepesertaan Unit Usaha Syariah atau UUS, yakni lini bisnis asuransi berbasis syariah yang sebelumnya menyatu dengan Tugu Insurance, resmi berpindah ke PT Asuransi Jasindo Syariah. Perpindahan ini menandai tuntasnya proses pemisahan unit syariah tepat pada tenggat yang ditetapkan Otoritas Jasa Keuangan (OJK), yaitu paling lambat 31 Desember 2026.",
+   "Pengalihan portofolio ini merupakan kelanjutan dari Perjanjian Pengalihan Unit Usaha Syariah bersandi Project Cairo, yang diteken pada 22 Desember 2026 oleh tiga pihak, yaitu Tugu Insurance, PT Asuransi Jasindo Syariah, dan PT BRI Asuransi Indonesia. TUGU belum mengungkap nilai transaksi maupun jumlah polis yang berpindah dalam laporan ini.",
+   "Proses ini berjalan setelah TUGU mengantongi dua persetujuan OJK, yaitu persetujuan penyesuaian Rencana Kerja Pemisahan Unit Usaha Syariah melalui surat Nomor S-1267/PD.11/2026 tanggal 19 Oktober 2026, dan persetujuan pengalihan portofolio kepesertaan melalui surat Nomor S-183/PD.1/2026 tanggal 15 Desember 2026. Rencana pemisahan unit syariah ini sendiri sudah disetujui dalam RUPS TUGU pada 29 September 2026.",
+   "Laporan pelaksanaan ini ditandatangani oleh Corporate Secretary TUGU, Dudi Subekti."
   ],
   "fotoAdegan": "Insurance office clerks discussing paperwork folders at a tidy desk, soft afternoon light through window blinds",
-  "takeaway": "Laporan ini netral bagi TUGU karena isinya hanya menandai formalitas penandatanganan perjanjian sesuai rencana pemisahan unit syariah yang sudah disetujui sejak September, tanpa angka premi, jumlah polis, atau nilai transaksi baru yang diungkap ke publik. Pengalihan portofolio kepesertaan semacam ini tidak langsung menyentuh ekuitas atau arus kas TUGU sebagai induk, karena yang berpindah adalah kumpulan polis nasabah syariah ke Jasindo Syariah, bukan aset modal atau kas perusahaan. Masuknya PT BRI Asuransi Indonesia sebagai pihak ketiga dalam perjanjian ini juga belum dijelaskan perannya secara rinci oleh TUGU. Yang perlu dipantau berikutnya adalah apakah proses pengalihan portofolio ini benar tuntas sebelum tenggat 31 Desember 2026 yang sudah ditetapkan OJK sejak awal.",
+  "takeaway": "Laporan ini netral bagi TUGU karena isinya menegaskan tuntasnya kewajiban formal yang sudah dijadwalkan sejak Oktober, tanpa ada angka premi, jumlah polis, atau nilai transaksi baru yang diungkap ke publik. Yang berpindah adalah kumpulan polis nasabah Unit Usaha Syariah ke Jasindo Syariah, bukan kas atau modal Tugu Insurance sebagai induk, sehingga dampaknya terhadap ekuitas dan arus kas perusahaan induk minim dan tidak bisa diukur dari dokumen ini. Peran PT BRI Asuransi Indonesia dalam perjanjian ini juga masih belum dijelaskan secara rinci oleh TUGU. Yang perlu dipantau berikutnya adalah apakah unit syariah yang sudah dilepas ini akan tercermin dalam laporan keuangan terpisah, serta apakah TUGU akan mengungkap nilai atau jumlah polis yang berpindah dalam laporan lanjutan ke bursa.",
   "sentimen": "netral",
   "peristiwa": "akuisisi",
   "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan",
   "jadwal": [
    {
     "tanggal": "2026-12-31",
-    "acara": "Batas akhir penyelesaian pengalihan portofolio UUS ke Jasindo Syariah"
+    "acara": "Pengalihan portofolio kepesertaan UUS Tugu Insurance ke Jasindo Syariah dilaksanakan"
    }
   ],
   "pembaruan": [
@@ -21838,9 +22106,15 @@ var ARTICLES = [
     "ringkas": "Tugu Insurance, Jasindo Syariah, dan BRI Asuransi Indonesia teken perjanjian pengalihan UUS pada 22 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TUGU_E019_6af00eca-ed65-4fa4-a758-b69d69228b04-20261223114757.pdf",
     "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan"
+   },
+   {
+    "tanggal": "2026-12-31T19:11:44",
+    "ringkas": "Tugu Insurance resmi mengalihkan portofolio kepesertaan UUS kepada Jasindo Syariah pada 31 Desember 2026, memenuhi tenggat OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TUGU_E019_40b111ac-c1b2-4e6a-a144-1de5d9d3d88d-20261231191146.pdf",
+    "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan"
    }
   ],
-  "diperbarui": "2026-12-23T11:47:55"
+  "diperbarui": "2026-12-31T19:11:44"
  },
  {
   "slug": "bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026",
@@ -46910,8 +47184,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-tcpi-6-januari-private-placement-maks-10-saham-baru",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TCPI 6 Januari: [Pemanggilan] Resmi Terbit, PMTHMETD 10%",
-  "deck": "TCPI resmi menerbitkan surat pemanggilan RUPSLB 6 Januari 2027, menambahkan agenda pemberian kuasa ke direksi untuk PMTHMETD dan tenggat kuasa elektronik 4 Januari pukul 12.00 WIB.",
+  "title": "RUPSLB TCPI 6 Januari: [PMTHMETD] Dibatasi 500 Juta Saham",
+  "deck": "TCPI meralat surat pemanggilan RUPSLB 6 Januari 2027: rencana PMTHMETD kini dibatasi maksimal 500 juta saham baru atau 10%, mana yang dilusinya bagi pemegang saham minoritas lebih kecil.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T16:17:48",
@@ -46921,18 +47195,17 @@ var ARTICLES = [
   "tags": [
    "TCPI",
    "RUPSLB",
-   "PMTHMETD",
-   "Private Placement"
+   "PMTHMETD"
   ],
   "body": [
-   "PT Transcoal Pacific Tbk (TCPI) resmi mengeluarkan surat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 15 Desember 2026, mengonfirmasi bahwa rapat akan digelar Rabu, 6 Januari 2027, pukul 14.00 WIB, di Caroline Astor Ballroom I, The St. Regis Jakarta. Agenda utama rapat tetap sama seperti yang diumumkan sebelumnya, yakni meminta persetujuan pemegang saham independen atas penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) berupa penerbitan saham baru bernilai nominal Rp100 per saham dari portepel, maksimal 10 persen dari jumlah saham yang telah ditempatkan dan disetor penuh.",
-   "Surat pemanggilan ini juga memuat agenda kedua yang belum disebutkan di pengumuman rencana sebelumnya, yaitu permintaan persetujuan untuk memberi wewenang dan kuasa, termasuk hak substitusi, kepada direksi perseroan untuk mengurus seluruh proses pelaksanaan PMTHMETD dan perubahan struktur permodalan, mulai dari menuangkannya dalam akta notaris, mengubah anggaran dasar, hingga melaporkannya ke instansi berwenang.",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham pada 14 Desember 2026 saat penutupan perdagangan di Bursa Efek Indonesia. Pemberian kuasa secara elektronik lewat eASY.KSEI atau deklarasi kehadiran paling lambat diberikan satu hari kerja sebelum rapat, yaitu Senin, 4 Januari 2027 pukul 12.00 WIB. Pemegang saham independen yang hadir juga wajib menyerahkan Surat Pernyataan Pemegang Saham Independen yang sudah diisi dan ditandatangani sebelum rapat dimulai. Proses RUPS ini dibantu notaris Rahayu Ningsih, S.H., dengan biro administrasi efek PT Adimitra Jasa Korpora.",
-   "Rencana PMTHMETD ini merupakan perpanjangan dari rencana serupa yang sudah disetujui RUPSLB pada 6 Januari 2025, namun belum direalisasikan oleh perseroan hingga kini. Karena PMTHMETD ini bukan untuk memperbaiki posisi keuangan, aturan Otoritas Jasa Keuangan mewajibkan persetujuan khusus dari pemegang saham independen, yaitu pemegang saham yang bukan direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan perseroan. Keputusan baru sah jika rapat dihadiri lebih dari separuh saham dengan hak suara milik kelompok independen tersebut, dan disetujui oleh lebih dari separuh suara yang hadir, dengan kuorum yang lebih longgar berlaku jika rapat kedua atau ketiga diperlukan."
+   "PT Transcoal Pacific Tbk (TCPI) mengirim surat ralat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) tertanggal 31 Desember 2026, mengoreksi surat pemanggilan resmi yang sudah terbit sebelumnya. Ralat ini mengubah rumusan agenda pertama rapat: semula hanya disebut 'maksimal 10 persen dari saham yang ditempatkan dan disetor', kini ditambahkan batas mutlak berupa jumlah lembar. Perseroan akan menerbitkan saham baru lewat skema penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) sebanyak-banyaknya 500 juta lembar saham bernilai nominal Rp100 per saham dari portepel, atau maksimal 10 persen dari jumlah saham yang telah ditempatkan dan disetor penuh, mana saja yang menghasilkan dilusi lebih kecil bagi pemegang saham minoritas.",
+   "Jadwal dan rincian pelaksanaan RUPSLB tidak berubah. Rapat tetap digelar Rabu, 6 Januari 2027 pukul 14.00 WIB di Caroline Astor Ballroom I, The St. Regis Jakarta. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham pada 14 Desember 2026 saat penutupan perdagangan di Bursa Efek Indonesia, dan batas akhir pemberian kuasa elektronik lewat eASY.KSEI tetap Senin, 4 Januari 2027 pukul 12.00 WIB.",
+   "Agenda kedua rapat juga tidak berubah, yaitu permintaan persetujuan pemegang saham independen untuk memberi wewenang dan kuasa, termasuk hak substitusi, kepada direksi perseroan guna mengurus seluruh proses pelaksanaan PMTHMETD dan perubahan struktur permodalan, mulai dari menuangkannya dalam akta notaris, mengubah anggaran dasar, hingga melaporkannya ke instansi berwenang. Proses RUPS ini tetap dibantu notaris Rahayu Ningsih, S.H., dengan biro administrasi efek PT Adimitra Jasa Korpora.",
+   "Rencana PMTHMETD ini merupakan perpanjangan dari rencana serupa yang sudah disetujui RUPSLB pada 6 Januari 2025, namun belum direalisasikan oleh perseroan hingga kini. Karena PMTHMETD ini bukan untuk memperbaiki posisi keuangan, aturan Otoritas Jasa Keuangan mewajibkan persetujuan khusus dari pemegang saham independen, yaitu pemegang saham yang bukan direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan perseroan."
   ],
   "fotoAdegan": "A tugboat towing a loaded coal barge along a calm tropical coastline under afternoon light",
-  "takeaway": "Laporan ini tetap condong negatif bagi pemegang saham minoritas TCPI, karena pemanggilan resmi ini mengonfirmasi perseroan melanjutkan rencana penerbitan saham baru tanpa hak memesan efek terlebih dahulu hingga 10 persen, dan kini menambahkan agenda pemberian kuasa luas kepada direksi untuk mengurus seluruh prosesnya tanpa rincian lebih lanjut soal calon pembeli atau penggunaan dananya. Penambahan saham sebesar itu memperbesar jumlah saham beredar, sehingga laba per saham dan persentase kepemilikan pemegang saham yang tidak ikut serta berpotensi terdilusi, sementara ekuitas perseroan baru akan bertambah kalau penambahan modal ini benar-benar terlaksana dan dananya cair. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pemegang saham independen pada RUPSLB 6 Januari 2027, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada 4 Januari 2027 pukul 12.00 WIB, mengingat rencana serupa yang disetujui pada RUPSLB 6 Januari 2025 ternyata tidak pernah direalisasikan oleh perseroan.",
-  "sentimen": "negatif",
+  "takeaway": "Ralat ini bersifat netral bagi TCPI, karena hanya memperjelas rumus pembatasan saham baru dalam rencana PMTHMETD yang sudah diumumkan sejak awal, tanpa menambah risiko baru bagi pemegang saham. Pos yang tersentuh tetap sama, yaitu jumlah saham beredar dan laba per saham: begitu saham baru terbit, laba perseroan akan terbagi ke lebih banyak lembar saham sehingga porsi laba per saham bisa mengecil, sementara ekuitas perseroan baru bertambah kalau dana dari penerbitan ini benar-benar cair. Batas pastinya kini lebih jelas, yaitu sebanyak-banyaknya 500 juta lembar saham baru atau 10 persen dari saham yang beredar, mana saja yang memberi dilusi lebih kecil bagi pemegang saham minoritas, sehingga kekhawatiran dilusi tanpa batas jumlah bisa sedikit mereda. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pemegang saham independen pada RUPSLB 6 Januari 2027, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada 4 Januari 2027 pukul 12.00 WIB, mengingat rencana serupa yang disetujui RUPSLB 6 Januari 2025 belum pernah direalisasikan oleh perseroan.",
+  "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
@@ -46943,6 +47216,10 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-15",
     "acara": "Penerbitan resmi surat pemanggilan RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Penerbitan surat ralat pemanggilan RUPSLB"
    },
    {
     "tanggal": "2027-01-04",
@@ -46959,9 +47236,15 @@ var ARTICLES = [
     "ringkas": "TCPI terbitkan pemanggilan RUPSLB 6 Januari, tambahkan agenda kuasa ke direksi untuk PMTHMETD, tenggat kuasa elektronik 4 Januari pukul 12.00 WIB.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TCPI_E002_28402a80-4694-40b6-ac13-bad8f50395b6-20261215113833.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Independen"
+   },
+   {
+    "tanggal": "2026-12-31T17:45:07",
+    "ringkas": "TCPI meralat pemanggilan RUPSLB: PMTHMETD dibatasi maksimal 500 juta saham atau 10%, mana yang dilusinya lebih kecil bagi minoritas.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TCPI_E002_27f4407a-bda9-4dbf-abaf-bff38cfc1f5b-20261231174509.pdf",
+    "judulIdx": "Pemberitahuan Perubahan Jadwal, Mata Acara, dan Pemanggilan Rapat Umum Pemegang Saham Independen"
    }
   ],
-  "diperbarui": "2026-12-15T11:38:31"
+  "diperbarui": "2026-12-31T17:45:07"
  },
  {
   "slug": "penggabungan-ppln-pln-nd-resmi-gabung-ke-pln-es-efektif-1-november",

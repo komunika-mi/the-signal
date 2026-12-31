@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bris-ojk-restui-dua-komisaris-baru-efektif-31-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "BRIS: OJK Restui Dua Komisaris Baru, [Efektif] 31 Desember 2026",
+  "deck": "OJK menyetujui Sigit Pramono sebagai Komisaris dan Muhammad Cholil Nafis sebagai Komisaris Independen BRIS, keduanya mulai menjabat 31 Desember 2026.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BRIS",
+   "Bank Syariah Indonesia",
+   "Dewan Komisaris",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_BRIS_E019_e0b565d5-0b35-43a9-a351-c7445b5f9d8a-20261231183022.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-wika-30-desember-restrukturisasi-obligasi-iii-disetujui-93",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Desember: [Restrukturisasi] Obligasi III Disetujui 93%",
+  "deck": "RUPO Obligasi Berkelanjutan III WIKA Tahap I 2022 menyetujui restrukturisasi dengan 93% suara setuju, menunda bunga ke-16 ke 25 Januari 2027 dan memundurkan jatuh tempo ke 2036.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "restrukturisasi obligasi",
+   "RUPO",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_75e11020-993c-43d6-8a0d-13dfe8251838-20261231182947.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-wika-30-des-restrukturisasi-sukuk-i-tahap-ii-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 30 Des: [Restrukturisasi] Sukuk I Tahap II ke 2036",
+  "deck": "RUPSU WIKA setujui restrukturisasi Sukuk I Tahap II: jatuh tempo mundur ke 2036, bagi hasil dipangkas jadi 5%, pembayaran ke-23 ditunda ke 25 Januari 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "Sukuk Mudharabah",
+   "Restrukturisasi Utang",
+   "Gagal Bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_285f26f5-6e1d-4f02-ba94-f03ab4192cc4-20261231182227.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-wika-30-desember-restrukturisasi-obligasi-i-tahap-ii-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Desember: [Restrukturisasi] Obligasi I Tahap II ke 2036",
+  "deck": "RUPO menyetujui 95,452% suara menunda bunga ke-23 ke 25 Januari 2027, memperpanjang jatuh tempo Obligasi I Tahap II ke 30 Desember 2036, dan memangkas bunga jadi 5% per tahun.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPO",
+   "Restrukturisasi Obligasi",
+   "Gagal Bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WIKA_E019_4f1a7943-657f-40d3-a400-dd5178ad0124-20261231182156.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-tcpi-maks-500-juta-saham-rupslb-6-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "[PMTHMETD] TCPI Maks 500 Juta Saham, RUPSLB 6 Januari 2027",
+  "deck": "TCPI berencana menerbitkan maksimal 500 juta saham baru tanpa hak memesan efek terlebih dahulu, setara 10 persen modal disetor, menunggu persetujuan RUPSLB 6 Januari 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TCPI",
+   "PMTHMETD",
+   "Private Placement",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TCPI_E019_0465c7bd-717e-41ca-8c4b-47439f811499-20261231173238.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "petrokimia-gresik-siagakan-532-ribu-ton-pupuk-subsidi",
   "category": "BUMN",
   "title": "Petrokimia Gresik Siagakan [532 Ribu] Ton Pupuk Subsidi",
@@ -20,6 +100,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/486407-tutup-2026-produksi-optimal-petrokimia-gresik-siagakan-532-ribu-ton-pupuk"
+ },
+ {
+  "slug": "good-ganti-kepala-audit-internal-efektif-31-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "GOOD [Ganti] Kepala Audit Internal, Efektif 31 Desember 2026",
+  "deck": "Kepala Unit Audit Internal GOOD beralih dari Herlina Setyawati ke Indra Yudhistira efektif 31 Desember 2026, disetujui Dewan Komisaris.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GOOD",
+   "Garudafood",
+   "audit internal",
+   "tata kelola perusahaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_GOOD_E019_081f9b32-9fe0-40c7-b5e1-aca1540ac9d0-20261231165736.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "wege-akuisisi-10-saham-wegesp-rp6-3-m-kepemilikan-jadi-100",
@@ -573,15 +669,15 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-soho-sip-dan-ppg-setor-rp525-94-miliar",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim SOHO: SIP dan PPG [Setor] Rp525,94 Miliar",
-  "deck": "Dua anak usaha SOHO, PT Soho Industri Pharmasi dan PT Parit Padang Global, membagikan dividen interim tahun buku 2026 senilai total Rp525,94 miliar ke perseroan.",
+  "title": "Dividen Interim SOHO Rp41 per Saham, [Cair] 29 Januari 2027",
+  "deck": "SOHO menjadwalkan dividen interim tunai Rp520,36 miliar atau Rp41 per saham ke pemegang saham publik, dibayar paling lambat 29 Januari 2027, menyusul setoran Rp525,94 miliar dari dua anak usahanya.",
   "date": "30 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SOHO",
    "dividen interim",
-   "Soho Industri Pharmasi",
-   "Parit Padang Global"
+   "jadwal dividen",
+   "Soho Global Health"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261230_SOHO_E019_372bca64-6593-46f8-b078-61f76515904e-20261230231751.pdf",
   "sourceLabel": "IDX"
@@ -6403,103 +6499,6 @@ var ARTICLES = [
    "Protelindo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E025B_455d4c51-4800-4c23-a73e-187534eeed32-20261221215603.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis",
-  "category": "BUMN",
-  "title": "BRI Rayakan HUT ke-131, Soroti [Keberlanjutan] Bisnis",
-  "deck": "BRI genap 131 tahun pada 16 Desember 2026 dan menegaskan kembali komitmen membuka akses keuangan bagi rakyat kecil sejak berdiri di Purwokerto tahun 1895.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis.jpg",
-  "imageV": "mxxew83r",
-  "tags": [
-   "BRI",
-   "BBRI",
-   "HUT BRI",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484878-131-tahun-bersama-rakyat-bri-terus-tumbuh-dan-berkontribusi-memajukan-negeri"
- },
- {
-  "slug": "wins-direksi-nely-layanto-tambah-2-22-juta-saham-hak-suara-0-947",
-  "category": "Aksi Korporasi",
-  "title": "WINS: Direksi Nely Layanto [Tambah] 2,22 Juta Saham, Hak Suara 0,947%",
-  "deck": "Direksi WINS Nely Layanto menambah kepemilikan 2.228.200 saham lewat reinvestasi dividen, hak suara naik dari 0,898% menjadi 0,947%.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WINS",
-   "Laporan Kepemilikan Saham",
-   "Direksi",
-   "Wintermar Offshore Marine"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9043-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
-  "category": "Aksi Korporasi",
-  "title": "CRAB [Gugat] Bank Mandiri Soal Dugaan 54 Cek Tanda Tangan Palsu",
-  "deck": "CRAB mendaftarkan gugatan ke PN Jakarta Selatan terkait penagihan kredit Rp124,4 miliar yang disebut berasal dari 54 cek bertandatangan palsu.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CRAB",
-   "Toba Surimi Industries",
-   "Bank Mandiri",
-   "gugatan hukum"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CRAB_E019_6fb1447c-04b9-4131-bc5c-3b296b1410c4-20261221204128.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sqmi-cgs-international-tambah-43-8-juta-saham-suara-16-02",
-  "category": "Aksi Korporasi",
-  "title": "SQMI: CGS International [Tambah] 43,8 Juta Saham, Suara 16,02%",
-  "deck": "CGS International Securities Singapore menambah kepemilikan di SQMI 43,8 juta saham pada 15 Desember 2026, hak suaranya naik dari 15,74% menjadi 16,02%.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SQMI",
-   "Wilton Makmur Indonesia",
-   "kepemilikan saham",
-   "CGS International"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-2368-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-futr-23-desember-kbli-rencana-jadi-holding-energi",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB FUTR 23 Desember: [KBLI] Rencana Jadi Holding Energi",
-  "deck": "FUTR mengajukan penambahan dua klasifikasi usaha baru, Aktivitas Perusahaan Induk dan Administrasi Kantor, untuk disetujui dalam RUPSLB 23 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FUTR",
-   "RUPSLB",
-   "KBLI",
-   "energi terbarukan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_FUTR_E019_a9eb094f-f954-4de5-916e-509547d265bb-20261221193831.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bcap-siapkan-dana-rp24-4-miliar-lunasi-obligasi-19-jan-2027",
-  "category": "Aksi Korporasi",
-  "title": "BCAP Siapkan [Dana] Rp24,4 Miliar Lunasi Obligasi 19 Jan 2027",
-  "deck": "MNC Kapital Indonesia (BCAP) menyatakan telah menyiapkan dana Rp24,375 miliar untuk melunasi Obligasi Berkelanjutan IV Tahap I 2023 Seri B yang jatuh tempo 19 Januari 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BCAP",
-   "obligasi",
-   "MNC Kapital Indonesia",
-   "pelunasan obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BCAP_E019_21cb754d-8b90-4ccc-ae00-66c2f4c9b619-20261221184755.pdf",
   "sourceLabel": "IDX"
  }
 ];

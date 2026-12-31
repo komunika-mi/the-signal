@@ -5,6 +5,90 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cabai-rp75-000-bulog-pastikan-stok-beras-aman-di-banjarmasin",
+  "category": "BUMN",
+  "title": "Cabai Rp75.000, BULOG Pastikan Stok [Beras] Aman di Banjarmasin",
+  "deck": "Sidak Dirut BULOG di Pasar Antasari Banjarmasin mencatat harga sejumlah bahan pokok serta stok beras, minyak goreng, dan gula di gudang wilayah jelang pergantian tahun.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/cabai-rp75-000-bulog-pastikan-stok-beras-aman-di-banjarmasin.jpg",
+  "imageV": "mybm7z7v",
+  "tags": [
+   "BULOG",
+   "harga pangan",
+   "beras SPHP",
+   "Banjarmasin"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/31/dirut-bulog-sidak-pasar-antasari-banjarmasin-kawal-stabilitas-harga-pangan-hingga-penghujung-2026/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "stok-beras-nasional-bulog-tembus-4-juta-ton-akhir-2026",
+  "category": "BUMN",
+  "title": "Stok Beras Nasional BULOG Tembus [4 Juta] Ton Akhir 2026",
+  "deck": "BULOG mengklaim stok beras nasional tembus 4 juta ton pada akhir 2026, sementara stok Kalsel naik 30 persen dan realisasi distribusi SPHP di provinsi itu sudah di atas target.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/stok-beras-nasional-bulog-tembus-4-juta-ton-akhir-2026.jpg",
+  "imageV": "mybm81vs",
+  "tags": [
+   "BULOG",
+   "Stok Beras",
+   "SPHP",
+   "Bantuan Pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/31/bulog-jaga-kepercayaan-publik-dirut-ajak-media-saksikan-langsung-standar-pengelolaan-beras/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "harga-patokan-ekspor-emas-naik-0-42-persen",
+  "category": "Industri",
+  "title": "Harga Patokan Ekspor Emas [Naik] 0,42 Persen",
+  "deck": "Kemendag menaikkan Harga Patokan Ekspor dan Harga Referensi emas untuk periode 1-14 Januari 2027, dasar perhitungan bea keluar ekspor emas.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "emas",
+   "bea keluar",
+   "ekspor",
+   "Kemendag"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hpe-dan-hr-emas-periode-i-januari-2027-meningkat",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kemendes-pdt-rangkul-10-asosiasi-desa-genjot-budi-daya-ikan",
+  "category": "Industri",
+  "title": "Kemendes PDT Rangkul 10 Asosiasi Desa Genjot [Budi Daya] Ikan",
+  "deck": "Kemendes PDT menggandeng 10 asosiasi desa dan ribuan BUM Desa mempercepat budi daya ikan tematik, program prioritas menuju kemandirian pangan hingga 2029.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/pabrik-gula.jpg",
+  "tags": [
+   "Kemendes PDT",
+   "kemandirian pangan",
+   "Prabowo Subianto",
+   "budi daya ikan"
+  ],
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486438-kemendes-pdt-gandeng-10-asosiasi-desa-sukseskan-budi-daya-ikan-tematik"
+ },
+ {
+  "slug": "refleksi-2026-pertamina-pacu-kemandirian-energi",
+  "category": "Energi",
+  "title": "Refleksi 2026, Pertamina Pacu [Kemandirian] Energi",
+  "deck": "Komisaris Utama Pertamina menyebut gejolak geopolitik 2026, termasuk penutupan Selat Hormuz dan lonjakan harga minyak, mendorong penguatan kemandirian energi nasional.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/refleksi-2026-pertamina-pacu-kemandirian-energi.jpg",
+  "imageV": "mybma772",
+  "tags": [
+   "Pertamina",
+   "Geopolitik Energi",
+   "Selat Hormuz",
+   "Subsidi BBM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486421-belajar-dari-gejolak-2026-pertamina-pacu-kemandirian-energi-nasional"
+ },
+ {
   "slug": "bris-ojk-restui-dua-komisaris-baru-efektif-31-desember-2026",
   "category": "Aksi Korporasi",
   "title": "BRIS: OJK Restui Dua Komisaris Baru, [Efektif] 31 Desember 2026",
@@ -752,7 +836,7 @@ var ARTICLES = [
   "title": "Investasi [Rp100 Triliun] Dikejar di KEK Gresik Sampai 2029",
   "deck": "Pemerintah mendorong percepatan realisasi investasi Rp100 triliun di KEK Gresik hingga 2029, menyusul komitmen investasi tiga perusahaan Tiongkok yang diteken di Shenzhen, November 2026.",
   "date": "30 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "KEK Gresik",
    "Investasi",
@@ -4218,7 +4302,7 @@ var ARTICLES = [
   "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",
   "deck": "Dewan Nasional KEK menyetujui perluasan KEK Galang Batang di Bintan, Kepulauan Riau, dengan proyeksi investasi Rp166,93 triliun dan 137.922 lapangan kerja dalam sepuluh tahun.",
   "date": "24 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "KEK Galang Batang",
    "Bintan",
@@ -4234,7 +4318,7 @@ var ARTICLES = [
   "title": "Pungutan Ekspor Sawit ke Uni Eropa Resmi [Dibebaskan] 2027",
   "deck": "Pemerintah membebaskan pungutan ekspor sawit ke Uni Eropa mulai 2027 lewat skema kuota IEU-CEPA, sambil mempercepat sistem sertifikasi ISPO dan melanjutkan subsidi solar khusus nelayan.",
   "date": "24 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "Sawit",
    "Ekspor",
@@ -5230,7 +5314,7 @@ var ARTICLES = [
   "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
   "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
   "date": "23 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/mesin-tekstil.jpg",
   "tags": [
    "Tempe",
    "Ekspor",
@@ -6393,7 +6477,7 @@ var ARTICLES = [
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
   "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
   "date": "21 Desember 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "KEK",
    "Investasi",
@@ -6419,86 +6503,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484891-petambak-babel-minta-pemerintah-stabilkan-harga-udang"
- },
- {
-  "slug": "public-expose-bsml-28-desember-target-pendapatan-naik-20-di-2027",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BSML 28 Desember: [Target] Pendapatan Naik 20% di 2027",
-  "deck": "BSML menyampaikan materi Public Expose Tahunan ke BEI untuk acara 28 Desember 2026, memuat kinerja 9 bulan 2026 dan target pertumbuhan pendapatan 20 persen pada 2027.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BSML",
-   "Public Expose",
-   "Pelayaran",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BSML_E003_0e3c65a8-71f4-4c1a-805d-7662e1581f0b-20261221233226.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ekonom-indef-phe-perlu-perluas-teknologi-migas-ke-blok-lain",
-  "category": "Energi",
-  "title": "Ekonom INDEF: PHE Perlu Perluas Teknologi [Migas] ke Blok Lain",
-  "deck": "Ekonom INDEF mendorong PHE memperluas teknologi tepat guna dari Sanga-Sanga ke wilayah kerja lain untuk mendongkrak produksi migas dan menekan impor.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/ekonom-indef-phe-perlu-perluas-teknologi-migas-ke-blok-lain.jpg",
-  "imageV": "mxxj0bbm",
-  "tags": [
-   "migas",
-   "Pertamina Hulu Energi",
-   "Kalimantan Timur",
-   "impor energi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484888-ekonom-dorong-phe-terapkan-inovasi-teknologi-di-seluruh-wilayah-kerja"
- },
- {
-  "slug": "ibst-perbarui-fasilitas-kredit-rp2-triliun-jaminan-protelindo",
-  "category": "Aksi Korporasi",
-  "title": "IBST Perbarui Fasilitas Kredit Rp2 Triliun, [Jaminan] Protelindo",
-  "deck": "IBST memperoleh sub-limit pinjaman Rp1 triliun dari total fasilitas kelompok usaha Rp2 triliun ke Bank SMBC Indonesia, dijamin penuh oleh induk usaha Protelindo tanpa perlu persetujuan RUPS.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IBST",
-   "Transaksi Material",
-   "Protelindo",
-   "Transaksi Afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IBST_E025B_65488600-2314-4ff0-b576-64551c17ed5e-20261221230548.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pege-direksi-tambah-2-92-juta-saham-suara-jadi-7-46",
-  "category": "Aksi Korporasi",
-  "title": "PEGE: Direksi Tambah 4,72 Juta Saham Dua Tahap, Suara jadi 7,46%",
-  "deck": "Dokumen baru mengungkap Optimus Vision Global lebih dulu menambah 1,8 juta saham pada 3 Desember 2026, sebelum tambahan 2,92 juta saham pada 18 Desember; hak suara naik dari 7,34% jadi 7,46%.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PEGE",
-   "laporan kepemilikan saham",
-   "Optimus Vision Global",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9704-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "supr-perpanjang-fasilitas-mufg-rp2-5-triliun-jatuh-tempo-2027",
-  "category": "Aksi Korporasi",
-  "title": "SUPR Perpanjang Fasilitas MUFG Rp2,5 Triliun, [Jatuh Tempo] 2027",
-  "deck": "SUPR, Protelindo, Iforte, dan IBST memperpanjang fasilitas pinjaman Rp2,5 triliun dari MUFG Bank hingga 30 November 2027, dengan jaminan perusahaan dari Protelindo.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SUPR",
-   "transaksi material",
-   "MUFG Bank",
-   "Protelindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E025B_455d4c51-4800-4c23-a73e-187534eeed32-20261221215603.pdf",
-  "sourceLabel": "IDX"
  }
 ];

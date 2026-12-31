@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "good-teken-cspa-jual-saham-mbr-ke-bel-s-a-nilai-belum-final",
+  "category": "Aksi Korporasi",
+  "title": "GOOD Teken CSPA Jual Saham MBR ke Bel S.A., [Nilai] Belum Final",
+  "deck": "Garudafood (GOOD) menandatangani perjanjian bersyarat untuk melepas sebagian sahamnya di PT Mulia Boga Raya Tbk kepada Bel S.A., tapi nilai dan jumlah sahamnya belum ditentukan.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GOOD",
+   "Mulia Boga Raya",
+   "divestasi saham",
+   "Bel S.A."
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202701/20270101_GOOD_E019_c3e9b0f1-67da-48ed-b63c-94566445183d-20270101020943.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "hgii-rampungkan-peralihan-saham-afiliasi-di-4-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "HGII Rampungkan [Peralihan Saham] Afiliasi di 4 Anak Usaha",
@@ -6484,22 +6500,6 @@ var ARTICLES = [
    "Keramika Indonesia Assosiasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KIAS_E001_024be089-40fc-4df2-b98a-041743741a71-20261222100930.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-bltz-28-januari-2027-jadwal-ditetapkan-dps-4-januari",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BLTZ 28 Januari 2027: [Jadwal] Ditetapkan, DPS 4 Januari",
-  "deck": "Graha Layar Prima (BLTZ) menjadwalkan RUPSLB 28 Januari 2027, dengan tanggal pencatatan pemegang saham 4 Januari dan batas usulan agenda 30 Desember 2026.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BLTZ",
-   "RUPSLB",
-   "Graha Layar Prima",
-   "CGV"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BLTZ_E001_3969774b-0a2a-4a60-a373-3cd3f158eb09-20261222094109.pdf",
   "sourceLabel": "IDX"
  }
 ];

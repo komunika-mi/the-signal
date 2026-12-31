@@ -1,6 +1,34 @@
-// Rangkuman editorial The Signal dari tvOneNews.com/ekonomi. Bukan salinan artikel asli.
-// Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
+// Rangkuman editorial The Signal. Berita dari tvOneNews.com/ekonomi,
+// aksi korporasi dari keterbukaan informasi IDX. Bukan salinan sumber asli.
+// Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
+ {
+  "slug": "good-teken-cspa-jual-saham-mbr-ke-bel-s-a-nilai-belum-final",
+  "category": "Aksi Korporasi",
+  "title": "GOOD Teken CSPA Jual Saham MBR ke Bel S.A., [Nilai] Belum Final",
+  "deck": "Garudafood (GOOD) menandatangani perjanjian bersyarat untuk melepas sebagian sahamnya di PT Mulia Boga Raya Tbk kepada Bel S.A., tapi nilai dan jumlah sahamnya belum ditentukan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T02:09:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202701/20270101_GOOD_E019_c3e9b0f1-67da-48ed-b63c-94566445183d-20270101020943.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GOOD",
+  "tags": [
+   "GOOD",
+   "Mulia Boga Raya",
+   "divestasi saham",
+   "Bel S.A."
+  ],
+  "body": [
+   "PT Garudafood Putra Putri Jaya Tbk (GOOD) menandatangani Perjanjian Jual Beli Saham Bersyarat atau Conditional Share Purchase Agreement (CSPA) dengan Bel S.A., perusahaan asal Prancis, pada 31 Desember 2026. Dalam perjanjian ini GOOD bertindak sebagai penjual dan Bel sebagai pembeli atas sebagian saham yang dimiliki GOOD di PT Mulia Boga Raya Tbk (MBR). Nilai transaksi dan jumlah saham yang akan dialihkan belum ditetapkan karena masih bergantung pada sejumlah syarat yang diatur dalam CSPA, dan baru akan disepakati terpisah oleh kedua pihak.",
+   "Penyelesaian transaksi (closing) baru bisa berjalan setelah syarat-syarat pendahuluan dalam CSPA terpenuhi atau dikesampingkan oleh para pihak. GOOD menegaskan bahwa transaksi ini tidak akan mengubah pengendalian atas MBR, karena setelah transaksi selesai, GOOD tetap menjadi pemegang saham mayoritas MBR, sementara GOOD dan Bel tetap berstatus pengendali bersama (joint controller) seperti sebelumnya. Tujuan transaksi adalah memperkuat permodalan GOOD untuk mendukung pengembangan usahanya, lewat pelepasan sebagian kepemilikan di MBR.",
+   "GOOD menyatakan tidak ada hubungan afiliasi dengan Bel, dan perseroan akan memenuhi ketentuan POJK No. 17/POJK.04/2020 tentang Transaksi Material serta POJK No. 42/POJK.04/2020 tentang Transaksi Afiliasi sepanjang relevan dengan pelaksanaan transaksi ini. Perseroan juga berjanji akan menyampaikan keterbukaan informasi lanjutan kepada pemegang saham dan publik jika ada perkembangan baru, termasuk setelah transaksi ini rampung."
+  ],
+  "fotoAdegan": "Workers monitoring packaged snack products moving along a conveyor belt inside a food factory, bright industrial lighting",
+  "takeaway": "Transaksi ini netral bagi GOOD karena sifatnya masih berupa kerangka kesepakatan, bukan deal yang sudah pasti besarannya: nilai penjualan saham MBR ke Bel S.A. dan jumlah sahamnya sendiri belum ditentukan, jadi belum bisa dinilai seberapa besar dana segar yang akan masuk ke kas perusahaan. Yang tersentuh di sini adalah arus kas dan aset GOOD di anak usahanya, karena melepas sebagian saham MBR berarti menukar sebagian kepemilikan itu dengan uang tunai yang rencananya dipakai memperkuat permodalan, sementara hak suara dan status pengendali di MBR tidak berubah karena GOOD tetap pemegang saham mayoritas dan Bel tetap pengendali bersama seperti sebelum transaksi. Yang perlu dipantau selanjutnya adalah pengumuman nilai transaksi dan jumlah saham final begitu syarat-syarat dalam perjanjian terpenuhi, serta keterbukaan informasi lanjutan yang dijanjikan GOOD saat proses penyelesaian transaksi ini rampung.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Jual Beli Saham Bersyarat antara Perseroan, sebagai penjual, dan Bel S.A. (“Bel”) sebagai pembeli."
+ },
  {
   "slug": "hgii-rampungkan-peralihan-saham-afiliasi-di-4-anak-usaha",
   "category": "Aksi Korporasi",

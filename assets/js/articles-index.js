@@ -5,6 +5,55 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "investasi-pariwisata-tembus-rp53-72-triliun-hingga-september-2026",
+  "category": "Makroekonomi",
+  "title": "Investasi Pariwisata Tembus [Rp53,72] Triliun hingga September 2026",
+  "deck": "Realisasi investasi pariwisata mencapai Rp53,72 triliun dalam sembilan bulan 2026, setara 85 persen target tahun ini dan sudah melampaui total investasi sepanjang 2024.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/terminal-bus.jpg",
+  "tags": [
+   "pariwisata",
+   "investasi pariwisata",
+   "UMKM",
+   "Mandalika"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7335/pariwisata-siap-menjadi-mesin-pertumbuhan-dengan-dukungan-event-dan-investasi-yang-saling-menguatkan",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "program-kredit-rumah-pertama-untuk-kelas-menengah-bunga-6-7-persen",
+  "category": "Makroekonomi",
+  "title": "Program Kredit Rumah Pertama untuk Kelas Menengah, Bunga [6-7] Persen",
+  "deck": "Pemerintah menyiapkan skema kredit rumah pertama bagi masyarakat berpenghasilan menengah dengan bunga tetap 6-7 persen per tahun dan tenor hingga 30 tahun, mulai Januari 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/konstruksi-perumahan.jpg",
+  "tags": [
+   "Perumahan",
+   "KPR",
+   "Stimulus Ekonomi",
+   "Kelas Menengah"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7337/pemerintah-perluas-akses-pembiayaan-rumah-pertama-bagi-masyarakat-sebagai-bagian-dari-stimulus-ekonomi-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "core-dukung-moratorium-smelter-nikel-setengah-jadi",
+  "category": "Industri",
+  "title": "CORE Dukung Moratorium Smelter Nikel [Setengah Jadi]",
+  "deck": "CORE menilai moratorium smelter nikel setengah jadi bisa menyeimbangkan pasokan bijih dan mendorong investasi ke produk olahan bernilai tambah lebih tinggi.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/core-dukung-moratorium-smelter-nikel-setengah-jadi.jpg",
+  "imageV": "mybbiiaq",
+  "tags": [
+   "nikel",
+   "smelter",
+   "hilirisasi",
+   "CORE Indonesia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486363-core-sependapat-dengan-bahlil-soal-moratorium-smelter-setengah-jadi"
+ },
+ {
   "slug": "suspensi-ptmr-negosiasi-pengambilalihan-lanjut-progres-80",
   "category": "Aksi Korporasi",
   "title": "Suspensi PTMR: [Negosiasi] Pengambilalihan Lanjut, Progres 80%",
@@ -6450,54 +6499,6 @@ var ARTICLES = [
    "Laporan Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_VOKS_E023A_a14a5737-d888-45a9-b3a4-826e30f75446-20261221174247.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tender-wajib-idea-nawasena-tawar-355-juta-saham-rp66-lembar",
-  "category": "Aksi Korporasi",
-  "title": "Tender Wajib IDEA: Nawasena [Tawar] 355 Juta Saham Rp66/Lembar",
-  "deck": "PT Nawasena Nugra Investama, pengendali baru IDEA, menawarkan beli maksimal 355,1 juta saham publik (33,42%) seharga Rp66 per saham mulai 22 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IDEA",
-   "tender offer",
-   "pengambilalihan",
-   "Nawasena Nugra Investama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IDEA_E010_a844e21b-4462-4d3e-ac18-2d4aacb7b1a8-20261221174149.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fasilitas-kredit-cbre-us-6-5-juta-lunasi-utang-ke-superkrane",
-  "category": "Aksi Korporasi",
-  "title": "Fasilitas Kredit CBRE US$6,5 Juta: [Lunasi] Utang ke Superkrane",
-  "deck": "CBRE meneken fasilitas kredit revolving senilai US$6,5 juta dari Maybank untuk melunasi promissory note ke PT Superkrane Mitra Utama Tbk dan modal kerja.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBRE",
-   "fasilitas kredit",
-   "Maybank",
-   "Superkrane"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CBRE_E019_7385d889-7fc2-467a-ae56-884d56d7cad8-20261221174121.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-kuartal-iii-hrme-rugi-melonjak-ke-rp294-6-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Kuartal III HRME: [Rugi] Melonjak ke Rp294,6 Miliar",
-  "deck": "Rugi bersih HRME melonjak jadi Rp294,59 miliar pada kuartal III 2026, dari Rp5,7 miliar tahun lalu, seiring beban lain-lain besar dan penjualan aset tetap untuk melunasi utang bank.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HRME",
-   "laporan keuangan",
-   "rugi bersih",
-   "properti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-90154418-60b2-43e8-82a2-8ff802770bf6-1/FinancialStatement-2026-III-HRME.pdf",
   "sourceLabel": "IDX"
  }
 ];

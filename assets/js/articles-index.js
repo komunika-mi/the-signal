@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wege-akuisisi-10-saham-wegesp-rp6-3-m-kepemilikan-jadi-100",
+  "category": "Aksi Korporasi",
+  "title": "WEGE [Akuisisi] 10% Saham WEGESP Rp6,3 M, Kepemilikan Jadi 100%",
+  "deck": "WEGE membeli 10% saham WEGESP senilai Rp6,33 miliar dari WPG, menaikkan kepemilikannya jadi 100% sebagai tahap awal sebelum merger vertikal yang ditargetkan rampung akhir Maret 2027.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WEGE",
+   "WIKA",
+   "transaksi afiliasi",
+   "WEGESP"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WEGE_E025A_b0ea6ba9-e015-45a8-9e09-8c61d2648ecf-20261231163613.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-arci-9-februari-2027-jadwal-dps-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARCI 9 Februari 2027: [Jadwal] DPS 15 Januari 2027",
+  "deck": "ARCI menjadwalkan RUPSLB pada 9 Februari 2027. Pemegang saham yang berhak hadir dicatat per 15 Januari 2027, rapat digelar elektronik lewat eASY.KSEI.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARCI",
+   "RUPSLB",
+   "Archi Indonesia",
+   "Tambang Emas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ARCI_E001_8c46089a-c58a-463b-913d-abfadb7056c1-20261231162722.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tyro-dana-sukuk-rp506-8-miliar-tuntas-dipakai-lunasi-utang",
+  "category": "Aksi Korporasi",
+  "title": "TYRO: Dana Sukuk Rp506,8 Miliar [Tuntas] Dipakai Lunasi Utang",
+  "deck": "PT Tamaris Hidro melaporkan seluruh dana sukuk ijarah Rp506,8 miliar yang efektif November 2026 sudah 100 persen terpakai per 31 Desember 2026 untuk melunasi obligasi lama dan kredit sindikasi.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TYRO",
+   "Tamaris Hidro",
+   "sukuk",
+   "realisasi dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TYRO_E022_64d2f82b-c1fc-4eec-a998-c6d820d28621-20261231162534.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "asli-realokasi-dana-ipo-rp14-1-miliar-ke-tongkang-tugboat",
+  "category": "Aksi Korporasi",
+  "title": "ASLI: [Realokasi] Dana IPO Rp14,1 Miliar ke Tongkang-Tugboat",
+  "deck": "RUPST ASLI mengalihkan sisa dana IPO Rp14,1 miliar dari rencana beli alat berat konstruksi menjadi tongkang dan tugboat; Dekom juga menunjuk KAP Jojo Sunarjo & Rekan sebagai auditor tahun buku 2026.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASLI",
+   "penggunaan dana IPO",
+   "RUPST",
+   "akuntan publik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASLI_E019_d6c7425d-df1d-4312-918e-12f65fc28e70-20261231162107.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-smgr-rp311-miliar-3-anak-usaha-beton-gabung-ke-vub",
+  "category": "Aksi Korporasi",
+  "title": "[Merger] SMGR Rp311 Miliar: 3 Anak Usaha Beton Gabung ke VUB",
+  "deck": "SIG menggabungkan SIB, SBB, dan RCI ke PT Varia Usaha Beton senilai Rp311,38 miliar, efektif 29 Desember 2026, setara 0,65% ekuitas perseroan.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMGR",
+   "merger",
+   "transaksi afiliasi",
+   "anak usaha beton"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SMGR_E025A_15baddf5-99c9-4371-9cfd-535c9dd0d1e2-20261231160818.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "afiliasi-eraa-erdi-suntik-modal-ke-ein-myr26-6-juta",
+  "category": "Aksi Korporasi",
+  "title": "Afiliasi ERAA: ERDI [Suntik Modal] ke EIN, MYR26,6 Juta",
+  "deck": "ERDI menyuntik modal tambahan MYR26,6 juta ke anak usaha EIN di Malaysia pada 30 Desember 2026, menaikkan kepemilikan tidak langsung ERAA di EIN dari 98,80% menjadi 99,50%.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "transaksi afiliasi",
+   "Erajaya Digital",
+   "Malaysia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ERAA_E019_a651a81e-3b67-4e3b-b8fb-bb521fb0a543-20261231155512.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wins-dirikan-etuda-evolusi-karya-kepemilikan-efektif-50-49",
+  "category": "Aksi Korporasi",
+  "title": "WINS [Dirikan] Etuda Evolusi Karya, Kepemilikan Efektif 50,49%",
+  "deck": "WINS melalui anak usahanya, Digitech Innovation Systems, mendirikan PT Etuda Evolusi Karya di bidang konsultasi sistem informasi, dengan kepemilikan efektif WINS 50,49%.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINS",
+   "Wintermar Offshore Marine",
+   "anak usaha",
+   "diversifikasi usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_13c99e16-f8e0-4d0d-9ac4-8867d000528d-20261231153932.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wins-dirikan-onboard-tech-systems-kepemilikan-efektif-98-01",
+  "category": "Aksi Korporasi",
+  "title": "WINS [Dirikan] Onboard Tech Systems, Kepemilikan Efektif 98,01%",
+  "deck": "WINS lewat anak usaha Digitech Innovation Systems mendirikan Onboard Tech Systems, pengembang aplikasi maritim, dengan kepemilikan efektif 98,01%.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINS",
+   "anak usaha",
+   "aplikasi maritim",
+   "fakta material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_d5e2086a-a3bf-4ab7-8f2a-01351dfae8ad-20261231153825.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "investasi-pariwisata-tembus-rp53-72-triliun-hingga-september-2026",
   "category": "Makroekonomi",
   "title": "Investasi Pariwisata Tembus [Rp53,72] Triliun hingga September 2026",
@@ -4092,15 +4220,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptps-30-des-laba-bersih-9m2026-rp25-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTPS 30 Des: [Laba Bersih] 9M2026 Rp25,6 Miliar",
-  "deck": "Materi public expose tahunan PTPS memuat laba bersih 9M2026 naik 7,7% jadi Rp25,6 miliar, arus kas operasi melonjak 37,5%, tanpa utang bank.",
+  "title": "Public Expose PTPS 30 Des: [Dividen] Minimum 30% Laba Bersih",
+  "deck": "Hasil public expose PTPS mengungkap kebijakan dividen minimum 30% dari laba bersih, rencana ekspansi lahan 800-1.000 hektare tanpa right issue, dan target pabrik kelapa sawit baru beroperasi 2027.",
   "date": "23 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PTPS",
-   "sawit",
-   "public expose",
-   "laporan keuangan"
+   "Public Expose",
+   "Dividen",
+   "Ekspansi Kebun"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PTPS_E003_12113321-9553-4bf9-aa81-7a061540a590-20261223225315.pdf",
   "sourceLabel": "IDX"
@@ -4468,15 +4596,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
-  "deck": "Materi public expose PACK ungkap laba bersih Rp294,1 miliar pada 8 bulan 2026, berbalik dari rugi Rp18,1 miliar, serta rincian penggunaan dana rights issue Rp8,18 triliun.",
+  "title": "Public Expose PACK 30 Desember: [Smelter] HMN Setop Operasi",
+  "deck": "Dalam paparan publik 30 Desember, PACK ungkap smelter HMN sudah tak beroperasi dan izin ESDM untuk akuisisi Bumanik diajukan November 2026, ditarget terbit 2-3 bulan.",
   "date": "23 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PACK",
-   "rights issue",
-   "nikel",
-   "laporan keuangan"
+   "Public Expose",
+   "Akuisisi Bumanik",
+   "Rights Issue"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PACK_E003_b17d770e-7a4e-464d-a803-b29299100cb7-20261223180032.pdf",
   "sourceLabel": "IDX"
@@ -6371,134 +6499,6 @@ var ARTICLES = [
    "pasar obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IIFF_B012_91f24ae5-d452-4f7a-a45c-15a266a3cd39-20261221183148.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "agii-obligasi-rp63-3-miliar-jatuh-tempo-22-desember-dana-siap",
-  "category": "Aksi Korporasi",
-  "title": "AGII: Obligasi Rp63,3 Miliar [Jatuh Tempo] 22 Desember, Dana Siap",
-  "deck": "PT Samator Indo Gas Tbk memastikan dana Rp63,3 miliar sudah tersedia untuk melunasi obligasi dan sukuk ijarah yang jatuh tempo 22 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AGII",
-   "obligasi",
-   "sukuk ijarah",
-   "Samator Indo Gas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_AGII_B012_dca60b35-e64c-455f-9481-357bf3a1d3c8-20261221183140.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pengalihan-saham-treasuri-ecii-8-95-dijual-30-des-31-mar-2027",
-  "category": "Aksi Korporasi",
-  "title": "Pengalihan Saham Treasuri ECII 8,95%: [Dijual] 30 Des-31 Mar 2027",
-  "deck": "ECII berencana menjual seluruh atau sebagian 119,45 juta saham treasuri (8,95%) mulai 30 Desember 2026 hingga 31 Maret 2027 untuk memenuhi syarat free float minimum.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ECII",
-   "saham treasuri",
-   "free float",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0-20261221180400.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "divestasi-tlkm-telkomsigma-lepas-collega-rp304-9-m-ke-vela",
-  "category": "Aksi Korporasi",
-  "title": "Divestasi TLKM: Telkomsigma Lepas Collega [Rp304,9 M] ke Vela",
-  "deck": "Telkomsigma, anak usaha Telkom, menuntaskan penjualan 70% saham PT Collega Inti Pratama senilai Rp304,9 miliar kepada Vela Indonesia One pada 21 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TLKM",
-   "Telkomsigma",
-   "divestasi",
-   "Vela Software"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TLKM_E019_2b2d7ebb-4b60-412e-b666-950e117e23b1-20261221180205.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sapx-dirikan-anak-usaha-baru-modal-rp100-juta",
-  "category": "Aksi Korporasi",
-  "title": "SAPX Dirikan [Anak Usaha] Baru, Modal Rp100 Juta",
-  "deck": "SAPX mendirikan anak usaha baru, PT Satria Antaran Prima Express, dengan modal disetor Rp100 juta untuk memperluas bisnis kurir dan logistik.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SAPX",
-   "anak usaha",
-   "transaksi afiliasi",
-   "ekspansi usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SAPX_E019_9e6b8335-3e51-43f4-bc7f-aa27599e7c52-20261221180010.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-krya-28-desember-panggilan-ketiga-usai-kuorum-gagal-2-kali",
-  "category": "Aksi Korporasi",
-  "title": "RUPST KRYA 28 Desember: [Kuorum Tercapai] Laporan Tahunan Disahkan",
-  "deck": "RUPST Ketiga KRYA akhirnya mencapai kuorum 30,66 persen pada 28 Desember 2026 setelah dua kali gagal, menyetujui bulat laporan tahunan 2025 dan remunerasi direksi-komisaris Rp200 juta untuk 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KRYA",
-   "RUPST",
-   "Kuorum",
-   "Remunerasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_KRYA_E002_a7a074bf-8862-417d-94b8-9f1e563afc2d-20261221175137.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-tgra-ekuitas-turun-47-8-imbas-impairment-aset",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TGRA 11 Januari 2027: [Private Placement] Rp210 Miliar",
-  "deck": "RUPSLB TGRA dijadwalkan 11 Januari 2027 membahas private placement Rp10 per saham senilai Rp210 miliar untuk melunasi utang bank dan direksi perseroan.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TGRA",
-   "private placement",
-   "RUPSLB",
-   "public expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TGRA_E003_44a6052b-1c1e-4685-b9b2-9a42c4d96d23-20261221175122.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kontrak-pltmg-itma-rp315-3-miliar-menang-tender-10-tahun",
-  "category": "Aksi Korporasi",
-  "title": "Kontrak PLTMG ITMA Rp315,3 Miliar: [Menang] Tender 10 Tahun",
-  "deck": "ITMA lewat anak usaha IEA memenangkan tender sewa PLTMG dari PT Imbang Tata Alam senilai Rp315,3 miliar untuk 10 tahun, mulai 23 Desember 2026.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ITMA",
-   "kontrak",
-   "PLTMG",
-   "tender"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ITMA_E019_e29ad89c-d069-4012-a4e5-ac0379b0ecad-20261221174324.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "voks-jawab-bursa-laba-9m26-rp14-66-m-berbalik-dari-rugi",
-  "category": "Aksi Korporasi",
-  "title": "VOKS Jawab Bursa: Laba 9M26 Rp14,66 M, [Berbalik] dari Rugi",
-  "deck": "VOKS jelaskan ke BEI: laba 9M-2026 Rp14,66 miliar, berbalik dari rugi Rp18,36 miliar tahun lalu, menanggapi permintaan penjelasan bursa soal pergerakan harga saham.",
-  "date": "21 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VOKS",
-   "Voksel Electric",
-   "Permintaan Penjelasan Bursa",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_VOKS_E023A_a14a5737-d888-45a9-b3a4-826e30f75446-20261221174247.pdf",
   "sourceLabel": "IDX"
  }
 ];

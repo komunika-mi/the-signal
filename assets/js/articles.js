@@ -3,6 +3,260 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wege-akuisisi-10-saham-wegesp-rp6-3-m-kepemilikan-jadi-100",
+  "category": "Aksi Korporasi",
+  "title": "WEGE [Akuisisi] 10% Saham WEGESP Rp6,3 M, Kepemilikan Jadi 100%",
+  "deck": "WEGE membeli 10% saham WEGESP senilai Rp6,33 miliar dari WPG, menaikkan kepemilikannya jadi 100% sebagai tahap awal sebelum merger vertikal yang ditargetkan rampung akhir Maret 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T16:36:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WEGE_E025A_b0ea6ba9-e015-45a8-9e09-8c61d2648ecf-20261231163613.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WEGE",
+  "tags": [
+   "WEGE",
+   "WIKA",
+   "transaksi afiliasi",
+   "WEGESP"
+  ],
+  "body": [
+   "PT Wijaya Karya Bangunan Gedung Tbk (WEGE) menandatangani Akta Jual Beli Saham No. 9 tertanggal 30 Desember 2026 untuk membeli 2.500 lembar saham, atau 10 persen dari seluruh modal disetor, PT WEGE Solusi Proklamasi (WEGESP) dari PT Wijaya Karya Pracetak Gedung (WPG). Nilai transaksinya Rp6.325.653.000, atau sekitar Rp6,33 miliar. Dengan transaksi ini, kepemilikan WEGE di WEGESP naik dari 90 persen menjadi 100 persen. WEGESP adalah anak usaha yang mengelola operasional Gedung Graha Mantap di Jalan Proklamasi, Jakarta Pusat, berdasarkan perjanjian bangun-kelola-serah (BOT) dengan PT Bank Mandiri (Persero) Tbk.",
+   "Transaksi ini digolongkan sebagai transaksi afiliasi karena WEGE memiliki 49 persen saham WPG secara langsung, dan keduanya, WEGE maupun WPG, berada di bawah pengendalian yang sama, yaitu PT Wijaya Karya (Persero) Tbk, badan usaha milik negara yang kini berada di bawah pengendalian Badan Pengelola Investasi Daya Anagata Nusantara (BPI Danantara). Penilai independen KJPP Febriman Siregar dan Rekan, melalui penilai Dra. Chalimatus Sakdiyah, menyatakan transaksi ini wajar. Nilai transaksi setara 0,34 persen dari ekuitas konsolidasian WEGE per 30 September 2026 yang sebesar Rp1.862,51 miliar, jauh di bawah ambang batas 20 persen yang membuatnya tergolong transaksi material menurut aturan OJK.",
+   "Pembelian ini merupakan tahap pertama dari program penataan anak usaha BUMN sesuai Instruksi Presiden Nomor 7 Tahun 2026, Keputusan Kepala BP BUMN Nomor 409 Tahun 2026, serta arahan PT Danantara Asset Management. Tahap berikutnya adalah penggabungan vertikal WEGESP ke dalam WEGE, dengan target tanggal efektif paling lambat 31 Maret 2027. Dokumen juga mencatat bahwa WPG, sang penjual, sedang menjalani proses Penundaan Kewajiban Pembayaran Utang (PKPU) di Pengadilan Niaga Jakarta Pusat dengan nomor perkara 298/Pdt.Sus-PKPU/2026/PN Niaga Jkt.Pst, meski penjelasan lanjutan soal status itu terpotong dalam dokumen yang diterima."
+  ],
+  "fotoAdegan": "Exterior view of a modern high-rise office building in Jakarta's business district, blurred traffic in the foreground, soft afternoon light.",
+  "takeaway": "Transaksi ini netral bagi fundamental WEGE karena nilainya cuma 0,34 persen dari ekuitas perusahaan dan uangnya berputar di dalam Grup WIKA sendiri, dari satu anak usaha ke anak usaha lain, bukan dana segar dari luar. Yang tersentuh adalah pos kepemilikan non-pengendali di laporan keuangan konsolidasi: begitu WEGE menguasai 100 persen WEGESP, seluruh laba WEGESP ke depan jadi milik WEGE tanpa perlu dibagi ke pemegang saham minoritas, meski dampaknya kecil karena skala WEGESP jauh di bawah skala WEGE secara keseluruhan. Yang perlu dipantau adalah kelanjutan rencana penggabungan vertikal WEGESP ke WEGE yang ditargetkan efektif paling lambat 31 Maret 2027, serta bagaimana proses PKPU yang sedang dijalani WPG sebagai pihak penjual bisa memengaruhi kelancaran rangkaian penataan ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Penandatanganan akta jual beli 10% saham WEGESP"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Target efektif merger vertikal WEGESP ke WEGE"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-arci-9-februari-2027-jadwal-dps-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARCI 9 Februari 2027: [Jadwal] DPS 15 Januari 2027",
+  "deck": "ARCI menjadwalkan RUPSLB pada 9 Februari 2027. Pemegang saham yang berhak hadir dicatat per 15 Januari 2027, rapat digelar elektronik lewat eASY.KSEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T16:27:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ARCI_E001_8c46089a-c58a-463b-913d-abfadb7056c1-20261231162722.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARCI",
+  "tags": [
+   "ARCI",
+   "RUPSLB",
+   "Archi Indonesia",
+   "Tambang Emas"
+  ],
+  "body": [
+   "PT Archi Indonesia Tbk (ARCI) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 9 Februari 2027, pukul 14.00 WIB, secara elektronik melalui fasilitas eASY.KSEI dengan mekanisme e-proxy dan e-voting. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan dan/atau rekening efek di KSEI paling lambat Jumat, 15 Januari 2027 pukul 16.15 WIB. Pemanggilan resmi RUPSLB, yang biasanya memuat agenda rapat, akan diumumkan lewat situs web KSEI, Bursa Efek Indonesia, dan Perseroan paling lambat Senin, 18 Januari 2027.",
+   "Perseroan membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara RUPSLB. Pemegang saham yang mewakili minimal 1/20 atau 5 persen dari total saham dengan hak suara berhak mengajukan usulan tertulis kepada Direksi, paling lambat Senin, 11 Januari 2027, yaitu tujuh hari sebelum tanggal pemanggilan. Usulan wajib disertai alasan dan bahan mata acara, sejalan dengan kepentingan Perseroan, serta mengikuti ketentuan POJK 15/2020 dan anggaran dasar Perseroan. Dokumen pengumuman ini sendiri belum merinci agenda RUPSLB yang akan dibahas.",
+   "Perseroan merekomendasikan pemegang saham memberikan kuasa dan suaranya lewat fasilitas eASY.KSEI, yang tersedia sejak tanggal pemanggilan RUPSLB hingga satu hari kerja sebelum rapat, yakni Senin, 8 Februari 2027 pukul 12.00 WIB. Surat pengumuman ditandatangani atas nama Direksi Perseroan oleh Hidayat Dwiputro Sulaksono, tertanggal 31 Desember 2026."
+  ],
+  "fotoAdegan": "Wide shot of an open-pit gold mine with haul trucks moving along terraced dirt roads under morning haze",
+  "takeaway": "Pengumuman ini netral bagi ARCI karena sifatnya murni administratif, sekadar jadwal rapat tanpa agenda atau angka transaksi yang bisa dinilai dampaknya ke kinerja perusahaan. Belum ada pos kinerja yang tersentuh di tahap ini, karena agenda RUPSLB baru akan terungkap lewat pemanggilan resmi, padahal forum inilah yang nantinya bisa memutuskan hal-hal yang memengaruhi ekuitas atau jumlah saham beredar, tergantung apa yang diajukan. Yang perlu dipantau pemegang saham: batas akhir usul mata acara 11 Januari 2027, pencatatan pemegang saham berhak hadir 15 Januari 2027, pemanggilan resmi berisi agenda lengkap paling lambat 18 Januari 2027, dan pelaksanaan RUPSLB sendiri pada 9 Februari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-18",
+    "acara": "Batas akhir pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-02-08",
+    "acara": "Batas akhir deklarasi kuasa dan suara lewat eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-02-09",
+    "acara": "Pelaksanaan RUPSLB secara elektronik"
+   }
+  ]
+ },
+ {
+  "slug": "tyro-dana-sukuk-rp506-8-miliar-tuntas-dipakai-lunasi-utang",
+  "category": "Aksi Korporasi",
+  "title": "TYRO: Dana Sukuk Rp506,8 Miliar [Tuntas] Dipakai Lunasi Utang",
+  "deck": "PT Tamaris Hidro melaporkan seluruh dana sukuk ijarah Rp506,8 miliar yang efektif November 2026 sudah 100 persen terpakai per 31 Desember 2026 untuk melunasi obligasi lama dan kredit sindikasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T16:25:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_TYRO_E022_64d2f82b-c1fc-4eec-a998-c6d820d28621-20261231162534.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TYRO",
+  "tags": [
+   "TYRO",
+   "Tamaris Hidro",
+   "sukuk",
+   "realisasi dana"
+  ],
+  "body": [
+   "PT Tamaris Hidro (TYRO) melaporkan kepada Bursa Efek Indonesia bahwa seluruh dana hasil penerbitan Sukuk Ijarah Berkelanjutan I Tamaris Hydro Tahap II Tahun 2026, yang efektif pada 9 November 2026, sudah terealisasi penuh per 31 Desember 2026. Dari total dana yang terhimpun Rp510,215 miliar, setelah dipotong biaya penawaran umum Rp3,38 miliar, hasil bersih yang diterima perusahaan adalah Rp506,84 miliar. Perusahaan menyatakan seluruh dana itu sudah digunakan tanpa sisa, dan laporan ini merupakan laporan realisasi dana terakhir untuk sukuk tersebut.",
+   "Rinciannya, Rp250 miliar atau 49,33 persen dari dana itu dipakai untuk melunasi pokok Obligasi Tamaris Hydro I Tahun 2022 Seri B. Sisanya, Rp256,84 miliar atau 50,67 persen, dipakai melunasi sebagian fasilitas kredit sindikasi perusahaan yang tersebar di 15 anak usaha pembangkit listrik tenaga air, lewat skema kredit investasi tranche A dan tranche B. Biaya penawaran umum sebesar Rp3,38 miliar itu sendiri terdiri dari biaya penjaminan emisi Rp2,55 miliar, biaya konsultan hukum Rp500 juta, biaya notaris Rp55 juta, biaya wali amanat Rp110 juta, dan biaya lain-lain Rp163,24 juta.",
+   "Laporan yang sama juga merekap status sukuk sebelumnya, yang efektif 30 Juni 2026 senilai Rp533,4 miliar, yang hampir seluruhnya sudah terpakai untuk tujuan serupa yakni melunasi sebagian kredit sindikasi di 15 anak usaha yang sama. Dari penerbitan itu masih tersisa dana Rp559,13 juta, sisa dari alokasi biaya jasa pemeringkatan yang realisasinya lebih kecil dari rencana, dan kini ditempatkan di rekening Bank Permata Syariah dengan imbal hasil 3,35 persen per tahun. Secara total, dua penerbitan sukuk ini menghimpun Rp1,043 triliun dengan dana bersih Rp1,033 triliun, dan 99,95 persen di antaranya sudah terealisasi sesuai rencana. Laporan ditandatangani Presiden Direktur Mohammad Syahrial di Jakarta pada 23 Desember 2026."
+  ],
+  "fotoAdegan": "Workers walking along a concrete spillway at a small hydroelectric dam in a green mountain valley, water rushing below, morning mist",
+  "takeaway": "Laporan ini netral bagi kinerja Tamaris Hidro karena isinya murni konfirmasi bahwa dana sukuk sudah dipakai persis sesuai rencana di prospektus, tanpa dana nganggur atau penyimpangan penggunaan. Yang tersentuh adalah arus kas dan beban bunga perusahaan: dana sukuk Rp506,8 miliar dipakai mengganti utang lama, yaitu obligasi 2022 dan sebagian fasilitas kredit sindikasi di 15 anak usaha pembangkit listriknya, sehingga struktur utang bergeser dari pinjaman bank ke surat utang syariah. Pergeseran semacam ini berpotensi menekan beban bunga kalau kupon sukuk lebih rendah dari bunga kredit sindikasi sebelumnya, tapi dokumen ini tidak menyebutkan selisih bunganya sehingga dampaknya belum bisa dipastikan. Sisa dana dari sukuk sebelumnya, Rp559,13 juta, masih mengendap di rekening bank dengan imbal hasil 3,35 persen per tahun sambil menunggu dipakai. Karena ini sudah menjadi laporan realisasi dana terakhir untuk sukuk tahap II, yang perlu dipantau berikutnya adalah apakah Tamaris Hidro kembali menerbitkan obligasi atau sukuk baru untuk membiayai ekspansi atau refinancing lanjutan.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum"
+ },
+ {
+  "slug": "asli-realokasi-dana-ipo-rp14-1-miliar-ke-tongkang-tugboat",
+  "category": "Aksi Korporasi",
+  "title": "ASLI: [Realokasi] Dana IPO Rp14,1 Miliar ke Tongkang-Tugboat",
+  "deck": "RUPST ASLI mengalihkan sisa dana IPO Rp14,1 miliar dari rencana beli alat berat konstruksi menjadi tongkang dan tugboat; Dekom juga menunjuk KAP Jojo Sunarjo & Rekan sebagai auditor tahun buku 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T16:21:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ASLI_E019_d6c7425d-df1d-4312-918e-12f65fc28e70-20261231162107.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASLI",
+  "tags": [
+   "ASLI",
+   "penggunaan dana IPO",
+   "RUPST",
+   "akuntan publik"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Saham Tahunan (RUPST) PT Asri Karya Lestari Tbk (ASLI) pada 27 April 2026 menyetujui perubahan rencana penggunaan sisa dana hasil penawaran umum saham senilai Rp14,1 miliar yang disalurkan melalui anak usaha PT Bumi Prima Konstruksi. Dana yang semula dialokasikan untuk membeli Rotary Drilling Rig senilai Rp9,5 miliar, Dolly Trailer Truck Rp2,5 miliar, dan Foco Crane Rp2,1 miliar, kini seluruhnya dialihkan untuk membeli kapal tongkang berkapasitas 678 gross ton senilai Rp11,6 miliar dan tugboat berkekuatan 2x310 HP senilai Rp2,5 miliar. Direksi diberi wewenang penuh untuk menandatangani dokumen terkait dan melaporkan realisasi penggunaan dana itu kepada otoritas pasar modal.",
+   "Manajemen menyebut perubahan ini sejalan dengan strategi bisnis baru Perseroan, karena tongkang dan tugboat dibutuhkan sebagai alat penunjang utama proyek konstruksi jembatan yang sedang digarap. Dalam RUPST yang sama, pemegang saham juga menyetujui agar seluruh laba ditahan tahun buku 2025 sebesar Rp13,08 miliar tidak dibagikan sebagai dividen, melainkan dipakai memperkuat struktur permodalan, sekaligus memberi kuasa kepada Dewan Komisaris untuk menunjuk auditor independen tahun buku 2026.",
+   "Menindaklanjuti kuasa tersebut, Dewan Komisaris melalui Surat Keputusan Nomor 002/ASRI-KOM/SK/EKSTERNAL/XII/2026 tanggal 28 Desember 2026 menunjuk Kantor Akuntan Publik Jojo Sunarjo & Rekan dengan akuntan penanggung jawab Mario Zulfa Nasution, nomor registrasi AP.1180, untuk mengaudit laporan keuangan konsolidasian Perseroan tahun buku 2026. Surat perjanjian kerja audit diteken 29 Desember 2026 dengan imbalan jasa Rp525 juta, dan KAP yang sama sebelumnya juga mengaudit laporan keuangan Perseroan tahun 2025."
+  ],
+  "fotoAdegan": "A tugboat pushing a loaded barge along a wide river near a partially built bridge, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi ASLI karena total dana yang dialokasikan tetap sama, Rp14,1 miliar, hanya jenis asetnya yang berubah dari alat berat pondasi menjadi tongkang dan tugboat untuk proyek jembatan. Yang tersentuh adalah rencana belanja modal, yaitu pos pengeluaran untuk membeli aset tetap dari sisa dana hasil penawaran umum saham, bukan utang baru atau penerbitan saham tambahan, sehingga tidak ada risiko dilusi bagi pemegang saham lama. Pemegang saham juga menyetujui seluruh laba ditahan tahun buku 2025 disimpan untuk memperkuat modal, bukan dibagi sebagai dividen, yang berarti ekuitas perusahaan sedikit lebih kuat tapi investor belum menerima kas dari laba itu tahun ini. Yang perlu dipantau selanjutnya adalah realisasi pembelian tongkang dan tugboat tersebut serta hasil audit laporan keuangan tahun buku 2026, mengingat perjanjian kerja dengan Akuntan Publik Jojo Sunarjo & Rekan baru diteken 29 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Penunjukan Akuntan Publik (AP) dan/atau Kantor Akuntan Publik (KAP) dalam Rangka Audit atas Informasi Keuangan Historis Tahunan untuk Tahun Buku yang Bera"
+ },
+ {
+  "slug": "merger-smgr-rp311-miliar-3-anak-usaha-beton-gabung-ke-vub",
+  "category": "Aksi Korporasi",
+  "title": "[Merger] SMGR Rp311 Miliar: 3 Anak Usaha Beton Gabung ke VUB",
+  "deck": "SIG menggabungkan SIB, SBB, dan RCI ke PT Varia Usaha Beton senilai Rp311,38 miliar, efektif 29 Desember 2026, setara 0,65% ekuitas perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T16:08:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_SMGR_E025A_15baddf5-99c9-4371-9cfd-535c9dd0d1e2-20261231160818.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMGR",
+  "tags": [
+   "SMGR",
+   "merger",
+   "transaksi afiliasi",
+   "anak usaha beton"
+  ],
+  "body": [
+   "PT Semen Indonesia (Persero) Tbk (SMGR) menggabungkan tiga anak usahanya di bisnis beton, yaitu PT Semen Indonesia Beton (SIB), PT Solusi Bangun Beton (SBB), dan PT Readymix Concrete Indonesia (RCI), ke dalam PT Varia Usaha Beton (VUB) yang berperan sebagai entitas penerima penggabungan. Transaksi ini bernilai Rp311,38 miliar dan dinyatakan efektif pada 29 Desember 2026, setelah Kementerian Hukum menyetujui perubahan anggaran dasar VUB melalui Keputusan Menteri Hukum No. AHU-0037095.AH.01.10.Tahun 2026. Setelah penggabungan ini, ketiga anak usaha tersebut bubar demi hukum tanpa likuidasi, dan SIG yang sebelumnya memiliki SIB secara langsung sebesar 99,99 persen kini hanya memegang 18,24 persen saham VUB secara langsung, meski tetap memegang kendali atas VUB lewat perjanjian pemegang saham dengan SBI, SILOG, dan dua mitra lain.",
+   "Nilai transaksi itu adalah hasil penjumlahan nilai 100 persen ekuitas keempat perusahaan yang terlibat, berdasarkan penilaian independen KJPP Ferdinand, Danar, Ichsan dan Rekan per 30 Juni 2026: ekuitas VUB dihargai Rp111,56 miliar, SBB Rp141,10 miliar, dan RCI Rp58,71 miliar, sementara ekuitas SIB dinilai nihil. Karena nilai itu setara 0,65 persen dari ekuitas SIG yang tercatat Rp47,88 triliun per Juni 2026, jauh di bawah ambang 20 persen, transaksi ini tidak tergolong material dan tidak memerlukan persetujuan RUPS, meski tetap wajib diumumkan sebagai transaksi afiliasi karena seluruh pihak dikendalikan SIG. Secara proforma, biaya pelaksanaan penggabungan sebesar Rp32,09 miliar akan menekan ekuitas dan laba tahun berjalan SIG dalam jumlah yang sama, membuat marjin laba bersih turun dari 1,17 persen menjadi 0,99 persen, sementara total aset dan pendapatan konsolidasi tidak berubah karena penggabungan ini hanya terjadi antar entitas yang sudah dikonsolidasikan SIG.",
+   "Dokumen menyebut transaksi ini sebagai bagian dari penataan ulang (streamlining) bisnis agregat dan beton di lingkungan SIG sesuai arahan PT Danantara Asset Management, pemegang saham pengendali SIG, dengan tujuan menyatukan empat entitas yang tadinya berjalan sendiri-sendiri menjadi satu perusahaan yang lebih efisien. Penilai independen mencatat seluruh anak usaha beton SIG masih mencatat marjin bersih negatif sepanjang 2025, dan porsi laba SIG dari VUB pasca merger baru diproyeksikan positif mulai 2027 dengan puncak Rp23,34 miliar pada 2030, dibandingkan kerugian Rp58,66 miliar yang disumbang SIB pada 2025. KJPP Ferdinand, Danar, Ichsan dan Rekan menyimpulkan nilai transaksi ini wajar karena berada dalam rentang kewajaran Rp288,03 miliar hingga Rp334,73 miliar."
+  ],
+  "fotoAdegan": "Workers inspecting ready-mix concrete mixer trucks parked in a batching plant yard under overcast sky",
+  "takeaway": "Transaksi ini netral bagi pemegang saham SIG: nilainya cuma 0,65 persen dari ekuitas perseroan, tidak ada uang tunai yang keluar, dan ini sekadar pertukaran saham antar anak usaha yang sudah dikonsolidasikan sehingga aset dan pendapatan gabungan SIG tidak berubah. Yang tersentuh adalah ekuitas dan laba tahun berjalan, keduanya turun Rp32,09 miliar akibat biaya pelaksanaan merger, sehingga marjin laba bersih, yaitu persentase pendapatan yang benar-benar jadi untung bersih, turun dari 1,17 persen menjadi 0,99 persen; pelaku pasar memperhatikan angka ini karena menunjukkan seberapa efisien perusahaan mengubah penjualan jadi laba. Yang juga perlu dicatat, kepemilikan langsung SIG di bisnis beton menyusut dari hampir seluruhnya lewat SIB menjadi hanya 18,24 persen di VUB, meski kendali tetap dipegang lewat perjanjian pemegang saham. Karena tanggal efektif penggabungan sudah berlalu pada 29 Desember 2026, yang perlu dipantau berikutnya adalah apakah proyeksi penilai independen soal kontribusi positif VUB terhadap laba SIG benar terwujud mulai 2027, mengingat bisnis beton ini masih merugi sepanjang 2025.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Tanggal efektif penggabungan SIB, SBB, RCI ke VUB"
+   }
+  ]
+ },
+ {
+  "slug": "afiliasi-eraa-erdi-suntik-modal-ke-ein-myr26-6-juta",
+  "category": "Aksi Korporasi",
+  "title": "Afiliasi ERAA: ERDI [Suntik Modal] ke EIN, MYR26,6 Juta",
+  "deck": "ERDI menyuntik modal tambahan MYR26,6 juta ke anak usaha EIN di Malaysia pada 30 Desember 2026, menaikkan kepemilikan tidak langsung ERAA di EIN dari 98,80% menjadi 99,50%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T15:55:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_ERAA_E019_a651a81e-3b67-4e3b-b8fb-bb521fb0a543-20261231155512.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "transaksi afiliasi",
+   "Erajaya Digital",
+   "Malaysia"
+  ],
+  "body": [
+   "PT Erajaya Swasembada Tbk (ERAA) melaporkan transaksi afiliasi antara dua anak usahanya di luar negeri, Erajaya Digital Pte. Ltd. (ERDI) di Singapura dan Era International Network Sdn. Bhd. (EIN) di Malaysia. Pada 30 Desember 2026, EIN menerbitkan 26.600.000 saham biasa baru dengan nilai nominal MYR1 per saham, yang seluruhnya diambil oleh ERDI senilai MYR26,6 juta. Dengan suntikan ini, modal ditempatkan dan disetor EIN naik dari MYR18,4 juta menjadi MYR45 juta, sebagaimana tercatat dalam dokumen Lodgement of Return of Allotment of Shares yang diterbitkan Suruhanjaya Syarikat Malaysia (SSM) pada tanggal yang sama.",
+   "Sebelum transaksi, ERDI menguasai 18.175.000 saham EIN atau 98,80%, sementara pemegang saham lainnya, Li Chau Ging, memegang 225.000 saham atau 1,22%. Setelah suntikan modal, kepemilikan ERDI naik menjadi 44.775.000 saham atau 99,50%, sedangkan porsi Li Chau Ging turun menjadi 0,50% karena tidak ikut menambah modal baru. Susunan direksi EIN tidak berubah, tetap diisi Budiarto Halim, Joy Wahjudi, Victor Fresdy Tan, dan Li Chau Ging.",
+   "EIN beroperasi sebagai distributor resmi perangkat telekomunikasi, telepon seluler, aksesori, serta produk teknologi informasi di Malaysia, sementara ERDI berstatus perusahaan induk yang juga menerbitkan obligasi tercatat di Bursa Singapura. Perseroan menyatakan transaksi ini wajib dilaporkan ke Otoritas Jasa Keuangan sesuai Pasal 6 ayat (2) POJK 42/2020 tentang Transaksi Afiliasi, karena EIN merupakan perusahaan yang dikendalikan ERAA secara tidak langsung melalui ERDI."
+  ],
+  "fotoAdegan": "Warehouse workers stacking smartphone boxes onto pallets near a loading dock, forklift nearby, daylight through open bay doors",
+  "takeaway": "Transaksi ini netral bagi pemegang saham ERAA karena intinya hanya memindahkan modal dari satu anak usaha ke anak usaha lain yang sama-sama berada di bawah kendali Erajaya, tanpa ada dana yang keluar dari grup atau utang baru yang ditambah. Pos yang tersentuh adalah modal ditempatkan dan disetor EIN, yang melonjak dari MYR18,4 juta menjadi MYR45 juta, sementara arus kas grup hanya berpindah dari ERDI di Singapura ke EIN di Malaysia tanpa memengaruhi jumlah saham ERAA yang beredar atau laba per saham ERAA. Kenaikan porsi ERDI di EIN dari 98,80% menjadi 99,50% juga berarti porsi pemegang saham minoritas Li Chau Ging terkikis dari 1,22% menjadi 0,50%, detail kecil yang menunjukkan minoritas itu tidak ikut menyetor modal baru. Dokumen ini tidak mencantumkan agenda atau tenggat lanjutan, sehingga yang perlu dicermati adalah apakah suntikan modal berulang ke anak usaha luar negeri ini, setelah beberapa transaksi afiliasi serupa dalam sepekan terakhir, menandakan konsolidasi operasional yang lebih luas di unit distribusi Malaysia.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Transaksi Afiliasi antara Erajaya Digital Pte. Ltd. (“ERDI”) dan Era International Network Sdn. Bhd. (“EIN”) selaku Perusahaan Afiliasi"
+ },
+ {
+  "slug": "wins-dirikan-etuda-evolusi-karya-kepemilikan-efektif-50-49",
+  "category": "Aksi Korporasi",
+  "title": "WINS [Dirikan] Etuda Evolusi Karya, Kepemilikan Efektif 50,49%",
+  "deck": "WINS melalui anak usahanya, Digitech Innovation Systems, mendirikan PT Etuda Evolusi Karya di bidang konsultasi sistem informasi, dengan kepemilikan efektif WINS 50,49%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T15:39:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_13c99e16-f8e0-4d0d-9ac4-8867d000528d-20261231153932.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WINS",
+  "tags": [
+   "WINS",
+   "Wintermar Offshore Marine",
+   "anak usaha",
+   "diversifikasi usaha"
+  ],
+  "body": [
+   "Wintermar Offshore Marine Tbk (WINS) mengumumkan pendirian PT Etuda Evolusi Karya, perusahaan yang bergerak di bidang konsultasi penggunaan dan penyediaan sistem informasi. Pendirian ini dilakukan melalui anak usaha WINS, PT Digitech Innovation Systems, yang memegang 51% saham Etuda Evolusi Karya. Dengan struktur kepemilikan berjenjang itu, WINS tercatat memiliki kepemilikan tidak langsung secara efektif sebesar 50,49% di Etuda Evolusi Karya.",
+   "Pendirian perusahaan ini telah mendapat pengesahan dari Menteri Hukum Republik Indonesia pada 31 Desember 2026, berdasarkan Surat Keputusan Nomor AHU-0103912.AH.01.01.TAHUN 2026. WINS menyatakan langkah ini bertujuan mendiversifikasi sumber pendapatan perseroan, dengan harapan membuka peluang bisnis baru dari jasa konsultasi sistem informasi. Perseroan juga menegaskan tidak ada dampak merugikan yang material terhadap aspek hukum, kondisi keuangan, atau kelangsungan usahanya dari aksi korporasi ini.",
+   "Pendirian Etuda Evolusi Karya ini menyusul pengumuman WINS pada hari yang sama soal pendirian Digitech Innovation Systems dengan kepemilikan 99%. Dengan begitu, Digitech yang baru dibentuk langsung melebarkan bisnisnya lewat kepemilikan mayoritas di Etuda Evolusi Karya, meski dokumen tidak menyebutkan siapa pemegang 49% saham sisanya."
+  ],
+  "fotoAdegan": "Software consultants working at multiple computer monitors in a modern Jakarta office, soft daylight through windows",
+  "takeaway": "Laporan ini netral karena pendirian Etuda Evolusi Karya tidak disertai angka modal disetor, nilai investasi, atau proyeksi pendapatan yang bisa dipakai menilai skala usahanya. Yang tersentuh adalah pos ekuitas dan struktur konsolidasi WINS, sebab anak usaha baru ini nantinya ikut dikonsolidasikan ke laporan keuangan perseroan sehingga bisa menambah aset sekaligus mencatat porsi kepemilikan pihak lain, mengingat Digitech cuma memegang 51% saham Etuda dan sisanya ada di pihak yang tidak disebutkan dalam dokumen ini. Yang perlu dipantau berikutnya adalah laporan keuangan WINS ke depan untuk melihat berapa modal yang sebenarnya disetor dan kapan Etuda mulai berkontribusi pada pendapatan, karena dokumen ini sama sekali tidak menyebutkan angka tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian PT Etuda Evolusi Karya"
+ },
+ {
+  "slug": "wins-dirikan-onboard-tech-systems-kepemilikan-efektif-98-01",
+  "category": "Aksi Korporasi",
+  "title": "WINS [Dirikan] Onboard Tech Systems, Kepemilikan Efektif 98,01%",
+  "deck": "WINS lewat anak usaha Digitech Innovation Systems mendirikan Onboard Tech Systems, pengembang aplikasi maritim, dengan kepemilikan efektif 98,01%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "31 Desember 2026",
+  "isoDate": "2026-12-31T15:38:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_WINS_E019_d5e2086a-a3bf-4ab7-8f2a-01351dfae8ad-20261231153825.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WINS",
+  "tags": [
+   "WINS",
+   "anak usaha",
+   "aplikasi maritim",
+   "fakta material"
+  ],
+  "body": [
+   "Wintermar Offshore Marine Tbk (WINS) melaporkan ke Bursa Efek Indonesia bahwa entitas anaknya, PT Digitech Innovation Systems, telah mendirikan perusahaan baru bernama PT Onboard Tech Systems. Digitech Innovation Systems memegang 99 persen saham Onboard Tech Systems, sehingga kepemilikan tidak langsung WINS di perusahaan baru ini secara efektif mencapai 98,01 persen. Pendirian ini telah disahkan Menteri Hukum Republik Indonesia pada 31 Desember 2026 melalui Surat Keputusan Nomor AHU-0103906.AH.01.01.TAHUN 2026.",
+   "Onboard Tech Systems bergerak di bidang teknologi informasi, khususnya pengembangan aplikasi untuk industri maritim. Menurut dokumen WINS, aplikasi yang akan dikembangkan mencakup portal lowongan kerja bagi awak kapal, sistem pemantauan pelatihan, dan pengelolaan data awak kapal.",
+   "WINS menyatakan langkah ini bertujuan meningkatkan efisiensi operasional perusahaan sekaligus membuka peluang pendapatan baru dari layanan teknologi digital untuk industri maritim. Perseroan menegaskan tidak ada dampak merugikan yang material terhadap aspek hukum, kondisi keuangan, atau kelangsungan usahanya akibat pendirian entitas baru ini. Dokumen tidak menyebutkan nilai modal disetor pada perusahaan baru tersebut."
+  ],
+  "fotoAdegan": "Offshore supply vessel crew checking equipment on deck at an Indonesian port, cargo cranes blurred in the background, daylight",
+  "takeaway": "Laporan ini netral bagi WINS karena dokumennya tidak mencantumkan nilai modal disetor, nilai investasi, atau proyeksi pendapatan dari Onboard Tech Systems, sehingga belum bisa dinilai seberapa besar dampaknya terhadap bisnis Perseroan. Pendirian anak usaha lapis kedua seperti ini pada dasarnya belum menyentuh pos keuangan utama seperti ekuitas atau arus kas WINS, karena belum ada angka setoran modal yang dilaporkan, jadi investor belum punya dasar untuk menghitung besarnya eksposur dana Perseroan di lini bisnis baru ini. Catatan ini adalah laporan ketiga WINS dalam sepekan terakhir soal pendirian entitas anak baru, setelah Etuda Evolusi Karya dan Digitech Innovation Systems sendiri, sehingga pola ekspansi ke bisnis non-inti pelayaran ini mulai terlihat berulang. Yang perlu dipantau selanjutnya adalah apakah WINS akan mengungkap nilai modal disetor atau target pendapatan dari lini teknologi digital ini di laporan berikutnya, karena baru dari angka itu dampaknya terhadap kinerja keuangan Perseroan bisa dinilai secara konkret.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian PT Onboard Tech Systems"
+ },
+ {
   "slug": "investasi-pariwisata-tembus-rp53-72-triliun-hingga-september-2026",
   "category": "Makroekonomi",
   "title": "Investasi Pariwisata Tembus [Rp53,72] Triliun hingga September 2026",
@@ -8083,8 +8337,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptps-30-des-laba-bersih-9m2026-rp25-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTPS 30 Des: [Laba Bersih] 9M2026 Rp25,6 Miliar",
-  "deck": "Materi public expose tahunan PTPS memuat laba bersih 9M2026 naik 7,7% jadi Rp25,6 miliar, arus kas operasi melonjak 37,5%, tanpa utang bank.",
+  "title": "Public Expose PTPS 30 Des: [Dividen] Minimum 30% Laba Bersih",
+  "deck": "Hasil public expose PTPS mengungkap kebijakan dividen minimum 30% dari laba bersih, rencana ekspansi lahan 800-1.000 hektare tanpa right issue, dan target pabrik kelapa sawit baru beroperasi 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Desember 2026",
   "isoDate": "2026-12-23T22:53:14",
@@ -8093,18 +8347,17 @@ var ARTICLES = [
   "emiten": "PTPS",
   "tags": [
    "PTPS",
-   "sawit",
-   "public expose",
-   "laporan keuangan"
+   "Public Expose",
+   "Dividen",
+   "Ekspansi Kebun"
   ],
   "body": [
-   "PT Pulau Subur Tbk (PTPS) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, ditandatangani Direktur Liawan Kristianto. Acara itu sendiri dijadwalkan berlangsung 30 Desember 2026. Materi memaparkan profil perusahaan kebun sawit yang berdiri di Palembang sejak 1980, dengan luas kebun 1.180 hektare, 1.090 hektare di antaranya sudah tertanam, tersebar di Kabupaten Banyuasin dan Ogan Komering Ilir, Sumatera Selatan. Volume penjualan tandan buah segar pada kuartal III 2026 naik 9,3% menjadi 16.508 ton dari 15.100 ton pada periode sama 2025, dengan harga rata rata naik 8,75% menjadi Rp3.480 per kilogram dari Rp3.200 per kilogram.",
-   "Untuk kinerja sembilan bulan 2026 yang belum diaudit, penjualan tercatat Rp58,12 miliar, naik 13,9% dari Rp51,05 miliar pada periode sama 2025. Laba bruto naik 16,1% menjadi Rp33,17 miliar. Laba usaha naik 10,7% menjadi Rp31,10 miliar, tertahan oleh turunnya keuntungan nilai wajar aset biologis sebesar Rp2,2 miliar. Tanpa faktor itu, laba usaha sebenarnya naik 22,0% menjadi Rp29,02 miliar. Laba bersih naik menjadi Rp25,60 miliar dari Rp23,76 miliar. Margin laba bruto membaik ke 57,1% dari 56,0%, tetapi margin laba bersih turun ke 44,0% dari 46,6% karena faktor nilai wajar dan pajak. Return on asset naik ke 12,6% dari 12%, dan return on equity naik ke 13% dari 12%.",
-   "Per 30 September 2026, total aset perusahaan tercatat Rp203 miliar, naik 9,1% dari Desember 2025, dengan ekuitas Rp196 miliar, naik 8,7%, dan sama sekali tanpa utang bank. Rasio lancar tercatat 14,85 kali dan rasio utang terhadap ekuitas hanya 3,7%. Liabilitas terbesar adalah biaya yang masih harus dibayar senilai Rp3,97 miliar, terutama akrual proyek pemeliharaan kanal dan parit, serta utang pajak. Arus kas operasi naik 37,5% menjadi Rp32,21 miliar, sementara dividen yang dibayarkan tahun ini Rp9,75 miliar atau Rp4,5 per saham, lebih kecil dari Rp14,74 miliar pada tahun sebelumnya. Dari sisi kepemilikan, PT Sekawan Kontrindo memegang 78,54% saham PTPS, Burhan dan Efendi masing masing 0,35%, dan publik 20,76%.",
-   "Untuk proyeksi setahun penuh 2026, perusahaan membidik penjualan Rp71 miliar dan laba bersih Rp25 miliar, naik dari Rp18 miliar pada 2025, dengan laba per saham diproyeksikan naik ke Rp11,6 dari Rp8,34. Materi juga memaparkan tantangan industri 2027, antara lain potensi penurunan produksi CPO dan PKO nasional dari 61,80 juta ton menjadi 59,87 juta ton akibat El Nino, kebutuhan domestik yang naik seiring program biodiesel sehingga ekspor berpotensi turun dari 33,89 juta ton menjadi 29,73 juta ton, serta simulasi harga TBS yang bisa berkisar antara Rp2.950 hingga di atas Rp5.000 per kilogram. Strategi pertumbuhan perusahaan ke depan mencakup perluasan atau akuisisi kebun, pengembangan industri hilir, adopsi teknologi, serta pengelolaan biaya dan risiko."
+   "PT Pulau Subur Tbk (PTPS) melaporkan hasil Public Expose Tahunan 2026 yang digelar 30 Desember 2026 secara daring, dihadiri 34 orang termasuk manajemen. Dalam sesi tanya jawab, manajemen mengungkapkan kebijakan dividen ke depan adalah minimum 30% dari laba bersih. Perusahaan juga membidik perluasan lahan kebun baru seluas 800 hingga 1.000 hektare, yang akan didanai dari kas internal dan kredit bank, bukan lewat right issue, karena kondisi pasar modal sedang terkoreksi.",
+   "Soal rencana pembangunan pabrik kelapa sawit (PKS), manajemen menyebut proses perizinan Analisis Mengenai Dampak Lingkungan (AMDAL) sudah memasuki tahap finalisasi dan ditargetkan rampung kuartal I 2027, disusul izin usaha lain seperti PBG dan izin industri. Izin Hak Guna Usaha (HGU) diperkirakan selesai kuartal II 2027. Manajemen memperkirakan pabrik mulai beroperasi pada kuartal III 2027, meski dalam jawaban lain disebutkan kemungkinan mundur ke semester kedua 2027 jika izin tambahan belum rampung. Untuk kuartal IV 2026, manajemen memperkirakan volume produksi tandan buah segar sekitar 4.000 ton, lebih rendah dibanding kuartal sebelumnya akibat kemarau panjang dan El Nino. Seluruh hasil panen saat ini masih dijual sepenuhnya ke pabrik kelapa sawit lokal PT GAS, tanpa aktivitas ekspor.",
+   "Manajemen juga menjelaskan laba bersih sembilan bulan 2026 yang hanya naik 7,7% kendati laba usaha inti naik 22%, karena laba usaha inti tidak memperhitungkan perubahan nilai wajar aset biologis sementara laba bersih memperhitungkannya. Materi public expose sebelumnya mencatat laba bersih sembilan bulan 2026 Rp25,60 miliar, arus kas operasi Rp32,21 miliar, dan perusahaan sama sekali tanpa utang bank per 30 September 2026."
   ],
   "fotoAdegan": "Workers harvesting palm oil fresh fruit bunches in a plantation under morning haze, a tractor waiting nearby",
-  "takeaway": "Laporan ini condong positif bagi PTPS: laba bersih sembilan bulan 2026 naik 7,7% menjadi Rp25,6 miliar, arus kas operasi melonjak 37,5% menjadi Rp32,21 miliar, dan perusahaan sama sekali tidak punya utang bank. Yang tersentuh adalah ekuitas, yaitu kekayaan bersih pemegang saham setelah dikurangi utang, yang naik 8,7% menjadi Rp196 miliar, serta arus kas operasi, uang tunai yang benar benar masuk dari penjualan sawit dan bukan dari pinjaman atau penjualan aset, yang menunjukkan perusahaan makin mandiri mendanai operasinya sendiri. Laba per saham, yakni bagian laba yang secara teoritis menjadi milik setiap lembar saham, diproyeksikan naik dari Rp8,34 pada 2025 menjadi Rp11,6 pada 2026, meski margin laba bersih sedikit turun dari 46,6% ke 44,0% karena pajak dan hilangnya keuntungan nilai wajar aset biologis. Yang perlu dipantau adalah acara Public Expose Tahunan pada 30 Desember 2026, saat manajemen akan menjelaskan langsung apakah proyeksi penjualan Rp71 miliar dan laba bersih Rp25 miliar untuk sepanjang 2026 bisa tercapai di tengah ancaman El Nino terhadap produksi sawit nasional.",
+  "takeaway": "Laporan hasil public expose ini condong positif bagi PTPS: manajemen mengunci kebijakan dividen minimum 30% dari laba bersih dan memilih mendanai ekspansi lahan 800-1.000 hektare lewat kas internal dan kredit bank, bukan right issue, sehingga jumlah saham beredar dan laba per saham pemegang saham lama tidak langsung terdilusi. Pos yang tersentuh adalah arus kas dan beban bunga, sebab opsi kredit bank berarti perusahaan yang sebelumnya bebas utang bank mulai membuka opsi pinjaman baru untuk membiayai pabrik kelapa sawit dan perluasan kebun, yang kelak bisa menambah beban bunga di laporan laba rugi. Kepastian rasio dividen minimum 30% juga memberi pegangan lebih jelas bagi pemegang saham dibanding sebelumnya yang tidak disebutkan angka pastinya. Yang perlu dipantau berikutnya adalah penyelesaian izin AMDAL yang ditargetkan kuartal I 2027, izin HGU pada kuartal II 2027, realisasi target operasional pabrik kelapa sawit baru pada kuartal III atau semester II 2027, serta data produksi kuartal IV 2026 yang diperkirakan manajemen sekitar 4.000 ton akibat tekanan El Nino.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -8113,7 +8366,16 @@ var ARTICLES = [
     "tanggal": "2026-12-30",
     "acara": "Public Expose Tahunan 2026 PTPS"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T16:44:08",
+    "ringkas": "Hasil public expose PTPS: dividen minimum 30% laba, ekspansi lahan 800-1.000 ha tanpa right issue, PKS ditarget beroperasi 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PTPS_E003_0e6faf57-f6ed-46ef-834b-1f70e2839e54-20261231164410.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-31T16:44:08"
  },
  {
   "slug": "antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan",
@@ -8845,8 +9107,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
-  "deck": "Materi public expose PACK ungkap laba bersih Rp294,1 miliar pada 8 bulan 2026, berbalik dari rugi Rp18,1 miliar, serta rincian penggunaan dana rights issue Rp8,18 triliun.",
+  "title": "Public Expose PACK 30 Desember: [Smelter] HMN Setop Operasi",
+  "deck": "Dalam paparan publik 30 Desember, PACK ungkap smelter HMN sudah tak beroperasi dan izin ESDM untuk akuisisi Bumanik diajukan November 2026, ditarget terbit 2-3 bulan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Desember 2026",
   "isoDate": "2026-12-23T18:00:30",
@@ -8855,20 +9117,29 @@ var ARTICLES = [
   "emiten": "PACK",
   "tags": [
    "PACK",
-   "rights issue",
-   "nikel",
-   "laporan keuangan"
+   "Public Expose",
+   "Akuisisi Bumanik",
+   "Rights Issue"
   ],
   "body": [
-   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menyampaikan materi public expose tahunan 2026, berisi kinerja keuangan delapan bulan pertama tahun ini (8M26) dibandingkan periode sama tahun lalu (8M25). Laba bersih perseroan berbalik dari rugi Rp18,1 miliar pada 8M25 menjadi laba Rp294,1 miliar pada 8M26, selisih Rp312,2 miliar. Pendapatan usaha naik dari Rp28,3 miliar menjadi Rp213 miliar, sementara laba kotor, yakni selisih pendapatan dengan biaya produksi langsung, melonjak dari hanya Rp40 juta menjadi Rp5,9 miliar. Perseroan menyebut lonjakan laba ini terutama berasal dari bagian laba yang dibukukan dari dua anak usaha asosiasi di sektor nikel, PT Karyatama Konawe Utara (KKU) dan PT Konatura Sejati (KS), bukan dari penjualan produk utama perseroan.",
-   "Dari sisi neraca, total aset perseroan tumbuh 78 persen menjadi Rp5,35 triliun pada 8M26 dari Rp3 triliun di akhir 2025. Total utang (liabilitas) justru turun 98 persen menjadi Rp53,8 miliar, sementara ekuitas atau modal sendiri perseroan melonjak sekitar 50 kali lipat menjadi Rp5,3 triliun. Kenaikan ekuitas ini terjadi karena dana dari rights issue yang baru disetujui pemegang saham dibukukan sebagai modal. Kas perseroan bertambah Rp741,9 miliar pada 8M26, tetapi sumbernya adalah aliran dana masuk Rp4,9 triliun dari aktivitas pendanaan, bukan dari operasi bisnis yang justru masih mencatat arus kas keluar Rp153,7 miliar dan aktivitas investasi yang keluar Rp4 triliun untuk akuisisi.",
-   "Materi ini juga merinci rencana penggunaan dana rights issue senilai Rp8,18 triliun atau sekitar US$462 juta dengan harga pelaksanaan Rp150 per saham untuk penerbitan hingga 54,5 miliar saham baru. Sebanyak 70,1 persen atau Rp5,74 triliun dialokasikan untuk mengakuisisi saham Denway Development Limited (DDL), yang memegang 40,5 persen saham KKU dan KS. Sebanyak 19,9 persen atau Rp1,63 triliun dipakai melunasi surat utang abadi (perpetual securities) yang dipegang PT Eco Energi Perkasa, yang mengakuisisi perseroan pada Oktober 2024, dan sisanya 10 persen atau Rp829 miliar disisihkan sebagai modal kerja. Dengan rencana ini, kepemilikan gabungan perseroan di KKU akan naik dari 34,5 persen menjadi 91,5 persen dan di KS dari 30 persen menjadi 85,125 persen, sejalan dengan strategi perseroan bertransformasi dari bisnis kemasan menjadi perusahaan investasi nikel sejak diakuisisi pada 2024 dan melepas bisnis kemasannya pada Juni 2025."
+   "PT Abadi Nusantara Hijau Investama Tbk (PACK) melaksanakan public expose tahunan 2026 pada Rabu, 30 Desember 2026, pukul 10.00 sampai 10.18 WIB, dihadiri 43 peserta di luar jajaran manajemen dan karyawan perseroan. Dalam sesi tanya jawab, manajemen mengungkap bahwa smelter milik HMN, perusahaan yang sekitar 75 persen sahamnya dipegang Denway Development Limited (DDL), sudah tidak memiliki aktivitas operasional aktif. Soal dampak Peraturan Menteri Keuangan (PMK) No 95 Tahun 2026 yang mewajibkan kontribusi ke negara sebesar 60 persen dari penerimaan negara bukan pajak sektor tambang, perseroan menyatakan masih mengkaji mekanisme dan implementasinya, dan baru akan menyiapkan langkah mitigasi setelah aturan itu jelas penerapannya. Soal rencana akuisisi PT Bumanik yang sudah disetujui pemegang saham dalam RUPSLB, perseroan mengonfirmasi sudah mengajukan izin ke Kementerian ESDM pada November 2026, dengan estimasi izin terbit dalam 2 sampai 3 bulan ke depan.",
+   "Perkembangan ini melengkapi materi public expose yang sebelumnya dirilis 23 Desember 2026, yang menunjukkan laba bersih perseroan berbalik dari rugi Rp18,1 miliar pada delapan bulan pertama 2025 menjadi laba Rp294,1 miliar pada periode sama 2026. Pendapatan usaha naik dari Rp28,3 miliar menjadi Rp213 miliar, meski perseroan menyebut lonjakan laba ini terutama berasal dari bagian laba yang dibukukan dari dua anak usaha asosiasi di sektor nikel, PT Karyatama Konawe Utara (KKU) dan PT Konatura Sejati (KS), bukan dari penjualan produk utama. Total aset perseroan tumbuh 78 persen menjadi Rp5,35 triliun, sementara total utang turun 98 persen menjadi Rp53,8 miliar dan ekuitas melonjak sekitar 50 kali lipat menjadi Rp5,3 triliun setelah dana rights issue dibukukan sebagai modal. Arus kas dari kegiatan operasi perseroan sendiri masih minus Rp153,7 miliar, artinya kenaikan kas sebesar Rp741,9 miliar lebih banyak berasal dari aliran dana masuk Rp4,9 triliun dari aktivitas pendanaan.",
+   "Dana rights issue senilai Rp8,18 triliun atau sekitar US$462 juta, yang diterbitkan dengan harga pelaksanaan Rp150 per saham untuk hingga 54,5 miliar saham baru, dialokasikan 70,1 persen atau Rp5,74 triliun untuk mengakuisisi saham DDL yang memegang 40,5 persen saham KKU dan KS, sementara 19,9 persen atau Rp1,63 triliun dipakai melunasi surat utang abadi yang dipegang PT Eco Energi Perkasa, dan sisanya 10 persen atau Rp829 miliar menjadi modal kerja. Dengan rencana ini, kepemilikan gabungan perseroan di KKU akan naik dari 34,5 persen menjadi 91,5 persen dan di KS dari 30 persen menjadi 85,125 persen, melanjutkan transformasi perseroan dari bisnis kemasan menjadi perusahaan investasi nikel sejak diakuisisi pada 2024."
   ],
   "fotoAdegan": "Workers inspecting stacked nickel ore stockpiles at an open-pit mine under bright tropical sunlight, heavy trucks nearby",
-  "takeaway": "Penilaian kami netral: materi ini memang menunjukkan sisi positif seperti ekuitas yang melonjak dan utang yang menyusut tajam, tetapi sumber utamanya bukan dari bisnis inti perseroan, melainkan dari suntikan dana rights issue dan pencatatan laba dari anak usaha asosiasi. Yang perlu dicermati pertama adalah ekuitas, yang melonjak sekitar 50 kali lipat menjadi Rp5,3 triliun karena dana rights issue dibukukan sebagai modal, bukan karena perseroan menghasilkan laba ditahan dari operasinya sendiri. Kedua, arus kas dari kegiatan operasi justru masih minus Rp153,7 miliar pada delapan bulan pertama 2026, artinya bisnis sehari-hari perseroan belum menghasilkan uang tunai sendiri dan masih bergantung pada suntikan dana dari luar. Ketiga, jumlah saham beredar bertambah hingga 54,5 miliar lembar baru akibat rights issue, sehingga laba per saham akan terdilusi meski labanya sendiri berbalik positif. Yang perlu dipantau selanjutnya adalah realisasi akuisisi Denway Development Limited dan Bumanik yang baru disetujui pemegang saham, serta apakah pendapatan dari KKU dan KS ini berlanjut stabil di laporan keuangan tahun penuh 2026, bukan sekadar kenaikan sesaat.",
+  "takeaway": "Penilaian kami tetap netral untuk rangkaian ini sampai dokumen terbaru: pengungkapan bahwa smelter HMN, aset yang sebagian besar sahamnya dipegang DDL yang justru sedang dibeli perseroan dengan dana rights issue Rp5,74 triliun, ternyata sudah tidak beroperasi, menambah pertanyaan soal kualitas aset yang dibeli, sementara progres izin akuisisi Bumanik yang berjalan sesuai jadwal menjadi sisi yang menenangkan. Pos yang tersentuh adalah kualitas aset di balik ekuitas Rp5,3 triliun yang baru terbentuk dari rights issue, serta potensi beban baru dari PMK No 95 Tahun 2026 yang mewajibkan kontribusi 60 persen penerimaan negara bukan pajak tambang, meski besarannya belum bisa dihitung karena perseroan sendiri masih mengkaji aturan itu. Jumlah saham beredar tetap akan bertambah hingga 54,5 miliar lembar dari rights issue, sehingga laba per saham, yaitu laba bersih dibagi jumlah saham beredar, berisiko terdilusi meski labanya sendiri sudah berbalik positif. Yang perlu dipantau selanjutnya adalah terbitnya izin Kementerian ESDM untuk akuisisi Bumanik yang diperkirakan keluar 2 sampai 3 bulan sejak pengajuan pada November 2026, serta kejelasan implementasi PMK No 95 Tahun 2026 yang masih dikaji perseroan.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T14:44:45",
+    "ringkas": "PACK ungkap smelter HMN tak beroperasi lagi; izin ESDM untuk akuisisi Bumanik diajukan November 2026, ditarget terbit 2-3 bulan lagi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_PACK_E003_2ea004f7-28b6-4551-89e6-f3046adae232-20261231144447.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-31T14:44:45"
  },
  {
   "slug": "public-expose-bnba-30-desember-laba-2025-anjlok-85-ke-rp9-m",
@@ -19940,8 +20211,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-kras-22-januari-2027-jadwal-diumumkan-dps-30-des",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB KRAS 22 Januari 2027: [Jadwal] Diumumkan, DPS 30 Des",
-  "deck": "Krakatau Steel menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan DPS 30 Desember 2026 dan pemanggilan resmi 31 Desember 2026.",
+  "title": "RUPSLB KRAS 22 Januari 2027: [Agenda] Pergantian Pengurus Diumumkan",
+  "deck": "Pemanggilan resmi RUPSLB Krakatau Steel terbit 31 Desember 2026 dengan agenda tunggal perubahan susunan pengurus. Rapat tetap digelar 22 Januari 2027 di Jakarta, DPS 30 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T16:49:06",
@@ -19951,40 +20222,47 @@ var ARTICLES = [
   "tags": [
    "KRAS",
    "RUPSLB",
-   "Krakatau Steel"
+   "Krakatau Steel",
+   "Pergantian Pengurus"
   ],
   "body": [
-   "Krakatau Steel (Persero) Tbk (KRAS) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Jumat, 22 Januari 2027 pukul 14.00 WIB di Jakarta. Rapat diselenggarakan secara elektronik melalui eASY.KSEI, fasilitas dari PT Kustodian Sentral Efek Indonesia, dengan mekanisme e-proxy dan e-voting. Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per 30 Desember 2026. Pemanggilan resmi RUPSLB, yang akan memuat agenda lengkap rapat, dijadwalkan terbit pada 31 Desember 2026.",
-   "Perseroan membuka ruang bagi pemegang saham untuk mengusulkan mata acara RUPSLB. Syaratnya, pengusul harus mewakili sedikitnya 1/20 atau 5 persen dari total saham berhak suara, dan usulan harus sudah diterima perseroan paling lambat 23 Desember 2026, yaitu tujuh hari sebelum tanggal pemanggilan. Usulan juga wajib beritikad baik, mempertimbangkan kepentingan perseroan, berupa agenda yang memang membutuhkan keputusan RUPSLB, disertai alasan dan bahan pendukung, serta tidak bertentangan dengan peraturan dan anggaran dasar perseroan.",
-   "Bagi pemegang saham yang tidak hadir langsung, fasilitas pemberian kuasa elektronik melalui eASY.KSEI tersedia sejak tanggal pemanggilan sampai satu hari kerja sebelum RUPSLB, yakni 21 Januari 2027."
+   "Krakatau Steel (Persero) Tbk (KRAS) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 31 Desember 2026, memastikan rapat digelar Jumat, 22 Januari 2027 pukul 14.00 WIB di Ruang Rapat Basement, Gedung Krakatau Steel, Jalan Jenderal Gatot Subroto Kavling 54, Jakarta. Rapat ini hanya membawa satu agenda, yaitu perubahan susunan pengurus perseroan, tanpa rincian nama atau jabatan yang akan diganti.",
+   "Pemegang saham yang berhak hadir atau diwakili adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per 30 Desember 2026, sesuai jadwal yang sebelumnya sudah diumumkan. Rapat digelar secara fisik dan elektronik melalui sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan mekanisme e-proxy dan e-voting.",
+   "Dokumen pemanggilan menambahkan sejumlah tenggat teknis. Batas akhir pemegang saham menyampaikan deklarasi kehadiran, kuasa, atau suara secara elektronik di eASY.KSEI adalah pukul 12.00 WIB pada 21 Januari 2027, sehari sebelum rapat. Bagi yang memberi kuasa secara fisik, surat kuasa harus sudah diterima Biro Administrasi Efek PT BSR Indonesia paling lambat tanggal yang sama, dan dokumen asli tetap harus dibawa saat rapat. Registrasi kehadiran fisik di lokasi rapat ditutup 30 menit sebelum acara dimulai, yaitu pukul 13.30 WIB pada 22 Januari 2027.",
+   "Dasar hukum agenda ini merujuk pada ketentuan Undang-Undang BUMN soal direksi serta aturan Otoritas Jasa Keuangan mengenai direksi dan dewan komisaris emiten, menunjukkan bahwa rapat ini berkaitan dengan penataan ulang kepengurusan perseroan, bukan aksi korporasi yang mengubah struktur permodalan seperti right issue atau buyback."
   ],
   "fotoAdegan": "Steel mill workers in protective gear monitoring hot rolled steel coils on an industrial production line",
-  "takeaway": "Pengumuman ini netral bagi Krakatau Steel karena isinya murni jadwal administratif RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya terhadap kinerja perusahaan. RUPSLB sendiri adalah forum tertinggi pemegang saham yang bisa memutuskan hal-hal yang menyentuh struktur modal, misalnya penambahan saham baru yang mengubah jumlah saham beredar, atau pergantian direksi dan komisaris, tapi agenda konkretnya baru akan terlihat saat pemanggilan resmi terbit. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 31 Desember 2026 yang akan membuka agenda lengkap, serta pelaksanaan RUPSLB pada 22 Januari 2027 yang menentukan keputusan finalnya. Pemegang saham dengan kepemilikan signifikan juga punya jendela sampai 23 Desember 2026 untuk mengusulkan agenda tambahan.",
+  "takeaway": "Pemanggilan resmi ini netral bagi Krakatau Steel karena baru memuat agenda administratif, perubahan susunan pengurus, tanpa menyebut nama atau alasan penggantian, sehingga pasar belum bisa menilai dampaknya. Pergantian direksi atau komisaris tidak langsung mengubah pos-pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi di perusahaan pelat merah seperti ini perubahan susunan pengurus sering mencerminkan evaluasi pemegang saham mayoritas, dalam hal ini pemerintah, atas kinerja manajemen yang berjalan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 22 Januari 2027 yang akan menentukan siapa yang diganti dan alasannya, serta batas akhir pemberian kuasa elektronik maupun fisik pada 21 Januari 2027 bagi pemegang saham yang tidak hadir langsung.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
-   {
-    "tanggal": "2026-12-23",
-    "acara": "Batas akhir usulan mata acara RUPSLB oleh pemegang saham"
-   },
    {
     "tanggal": "2026-12-30",
     "acara": "Tanggal DPS, penentuan pemegang saham berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-31",
-    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+    "acara": "Pemanggilan resmi RUPSLB terbit, memuat agenda perubahan pengurus"
    },
    {
     "tanggal": "2027-01-21",
-    "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI"
+    "acara": "Batas akhir kuasa elektronik eASY.KSEI dan kirim surat kuasa fisik ke BAE"
    },
    {
     "tanggal": "2027-01-22",
     "acara": "Pelaksanaan RUPSLB Krakatau Steel di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T16:17:48",
+    "ringkas": "Pemanggilan resmi RUPSLB KRAS terbit dengan agenda tunggal perubahan susunan pengurus perseroan, tanpa rincian direksi atau komisaris yang diganti.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_KRAS_E002_bd42d376-ddad-453d-9d3e-6d7642c7af92-20261231161750.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-31T16:17:48"
  },
  {
   "slug": "uma-bpfi-tak-ada-informasi-material-di-balik-volatilitas-saham",
@@ -107581,8 +107859,8 @@ var ARTICLES = [
  {
   "slug": "lsip-siapkan-buyback-saham-rp750-miliar-hingga-akhir-2026",
   "category": "Aksi Korporasi",
-  "title": "LSIP Siapkan [Buyback] Saham Rp750 Miliar hingga Akhir 2026",
-  "deck": "PP London Sumatra akan membeli kembali saham maksimal Rp750 miliar dari kas internal pada 26 Oktober hingga 31 Desember 2026, memakai aturan OJK untuk kondisi pasar berfluktuasi.",
+  "title": "Buyback LSIP Berakhir: [Realisasi] 1,3 Juta Saham",
+  "deck": "LSIP menutup periode buyback pada 31 Desember 2026 dengan realisasi 1.303.000 lembar saham, jauh di bawah target maksimal Rp750 miliar yang diumumkan Oktober lalu.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T18:51:42",
@@ -107591,18 +107869,29 @@ var ARTICLES = [
   "emiten": "LSIP",
   "tags": [
    "LSIP",
-   "buyback saham",
+   "buyback",
    "pasar modal",
-   "perkebunan"
+   "PP London Sumatra"
   ],
   "body": [
-   "PT PP London Sumatra Indonesia Tbk (LSIP) mengumumkan rencana pembelian kembali saham (buyback) dengan dana maksimal Rp750 miliar yang bersumber dari kas internal perusahaan. Rencana ini dijalankan berdasarkan Peraturan OJK No. 13 Tahun 2023 dan Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026, yang memberi kelonggaran bagi emiten untuk melakukan buyback tanpa persetujuan RUPS saat pasar modal berfluktuasi signifikan. Pembelian akan berlangsung mulai 26 Oktober hingga 31 Desember 2026, melalui perdagangan di Bursa Efek Indonesia dengan satu anggota bursa yang akan ditunjuk perseroan, dan tidak ada batas volume transaksi harian. Jumlah saham yang dibeli tidak akan lebih dari 20 persen dari modal disetor perseroan, dengan tetap memperhatikan aturan free float yang berlaku. Rencana ini berakhir lebih dulu antara berakhirnya periode tersebut atau tercapainya dana maksimal Rp750 miliar.",
-   "Dalam dokumen keterbukaan, perseroan menyertakan simulasi dampak keuangan berdasarkan laporan per 30 Juni 2026. Total aset diperkirakan turun dari Rp16,29 triliun menjadi Rp15,54 triliun, dan total ekuitas turun dari Rp14,32 triliun menjadi Rp13,57 triliun, keduanya berkurang Rp750 miliar sesuai dana buyback. Laba bersih yang dapat diatribusikan kepada pemilik entitas induk tetap di angka Rp890,99 miliar, namun laba bersih per saham diperkirakan naik dari Rp131 menjadi Rp141 per lembar karena jumlah saham yang beredar di pasar berkurang akibat pembelian kembali.",
-   "Perseroan menegaskan harga pembelian akan ditetapkan pada level yang dianggap wajar sesuai aturan yang berlaku, tanpa batas harga tetap yang diumumkan. Selama periode buyback, komisaris, direktur, pegawai, pemegang saham utama, dan pihak yang memiliki akses informasi orang dalam dilarang bertransaksi atas saham LSIP, termasuk pada hari yang sama dengan penjualan kembali saham treasuri hasil buyback. Manajemen menyatakan langkah ini tidak akan menurunkan pendapatan perseroan maupun berdampak negatif material terhadap kondisi keuangan, karena perseroan dinilai memiliki permodalan dan arus kas yang memadai."
+   "PT PP London Sumatra Indonesia Tbk (LSIP) menyatakan periode pembelian kembali sahamnya telah berakhir pada 31 Desember 2026, sesuai jadwal yang diumumkan sejak awal. Selama periode tersebut, perseroan membeli kembali total 1.303.000 lembar saham. Perseroan menyebut pengalihan saham hasil pembelian kembali ini, yang akan menjadi saham treasuri, akan dilaksanakan sesuai ketentuan yang berlaku, tanpa menyebut tanggal pastinya.",
+   "Rencana ini bermula dari pengumuman 23 Oktober 2026, saat LSIP menyiapkan dana maksimal Rp750 miliar dari kas internal untuk buyback, berdasarkan Peraturan OJK No. 13 Tahun 2023 dan Surat OJK No. S-112/D.04/2026 yang memberi kelonggaran bagi emiten melakukan buyback tanpa persetujuan RUPS saat pasar berfluktuasi signifikan. Pembelian berlangsung sejak 26 Oktober 2026, dengan batas maksimal 20 persen dari modal disetor perseroan dan tanpa batas volume transaksi harian.",
+   "Dalam pengumuman awal, perseroan menyertakan simulasi bila dana Rp750 miliar terserap penuh: total ekuitas diperkirakan turun dari Rp14,32 triliun menjadi Rp13,57 triliun, sementara laba bersih per saham diproyeksikan naik dari Rp131 menjadi Rp141 karena jumlah saham beredar di pasar mengecil. Dokumen terbaru tidak menyebutkan nilai rupiah yang terserap, hanya jumlah lembar saham yang dibeli, sehingga simulasi dampak keuangan di atas tidak lagi mencerminkan hasil akhir yang sesungguhnya jauh lebih kecil dari skenario itu.",
+   "Selama periode buyback, komisaris, direktur, pegawai, dan pemegang saham utama LSIP dilarang bertransaksi atas saham perseroan, termasuk pada hari yang sama dengan penjualan kembali saham treasuri. Larangan ini otomatis berakhir bersamaan dengan ditutupnya periode buyback pada 31 Desember 2026."
   ],
   "fotoAdegan": "Rows of oil palm trees stretching across a plantation in Sumatra, workers loading harvested fruit bunches onto a truck, early morning light",
-  "takeaway": "Laporan ini cenderung positif bagi pemegang saham karena rencana buyback diproyeksikan menaikkan laba per saham dari Rp131 menjadi Rp141, sekaligus menunjukkan keyakinan manajemen bahwa kondisi keuangan perseroan cukup kuat untuk menggunakan kas sendiri membeli saham di pasar. Pos yang tersentuh adalah ekuitas, yaitu dana milik pemegang saham dalam perusahaan, yang akan berkurang Rp750 miliar karena uang kas dipindahkan jadi saham yang dibeli kembali, dan laba per saham, yaitu laba bersih dibagi jumlah saham beredar, yang naik karena jumlah saham yang beredar di pasar mengecil sementara labanya tidak berubah. Pelaku pasar memperhatikan laba per saham karena angka ini sering jadi acuan menilai seberapa produktif setiap lembar saham menghasilkan keuntungan. Yang perlu dipantau berikutnya adalah realisasi pembelian selama periode 26 Oktober hingga 31 Desember 2026, apakah perseroan benar-benar menyerap dana sampai Rp750 miliar atau berhenti lebih awal, serta laporan realisasi akhir yang biasanya disampaikan ke OJK dan BEI setelah periode ini berakhir.",
-  "sentimen": "positif"
+  "takeaway": "Laporan ini netral bagi pemegang saham karena realisasi pembelian, 1.303.000 lembar saham, jauh lebih kecil dibanding batas maksimal 20 persen modal disetor atau dana Rp750 miliar yang direncanakan, sehingga dampaknya ke keuangan perseroan praktis tidak material meski arahnya tetap positif. Pos yang disinggung adalah ekuitas, yaitu dana milik pemegang saham yang tadinya diproyeksikan berkurang signifikan kalau dana buyback terserap penuh, dan laba per saham, yaitu laba bersih dibagi jumlah saham beredar, yang kenaikannya menuju Rp141 seperti diproyeksikan Oktober lalu praktis tidak akan terjadi karena jumlah saham yang ditarik dari pasar jauh lebih sedikit dari skenario itu. Pelaku pasar memperhatikan laba per saham karena jadi acuan menilai produktivitas tiap lembar saham, sehingga realisasi yang kecil ini berarti ekspektasi awal perlu dikoreksi turun jauh. Yang perlu dipantau berikutnya adalah proses pengalihan 1.303.000 lembar saham hasil buyback menjadi saham treasuri, yang menurut perseroan akan dilaksanakan sesuai ketentuan berlaku tanpa tanggal pasti yang diumumkan sejauh ini.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-31T14:45:37",
+    "ringkas": "LSIP rampungkan buyback pada 31 Desember 2026 dengan realisasi hanya 1.303.000 lembar saham, jauh di bawah target Rp750 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_LSIP_E019_294f2a86-dc2a-47d5-9792-75936695d10d-20261231144539.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi PT PP London Sumatra Indonesia Tbk sehubungan dengan Penyelesaian Transaksi Pembelian Kembali Saham dalam Kondisi Pasar yang Berfluktuasi secara Signifikan"
+   }
+  ],
+  "diperbarui": "2026-12-31T14:45:37",
+  "peristiwa": "buyback"
  },
  {
   "slug": "vtny-laba-bersih-anjlok-82-pada-kuartal-iii-2026",

@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "hgii-rampungkan-peralihan-saham-afiliasi-di-4-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "HGII Rampungkan [Peralihan Saham] Afiliasi di 4 Anak Usaha",
+  "deck": "HGII menyelesaikan peralihan saham afiliasi pada 29-30 Desember 2026, menaikkan kepemilikannya di empat anak usaha energi baru terbarukan menjadi 99,96-99,98%.",
+  "date": "31 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HGII",
+   "transaksi afiliasi",
+   "restrukturisasi internal",
+   "anak usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261231_HGII_E019_742e8718-e71b-4c90-9198-a1ed4322ea3c-20261231234622.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "transaksi-afiliasi-pgas-29-desember-kerja-sama-it-pertamina-rp75-m",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi PGAS 29 Desember: [Kerja Sama IT] Pertamina Rp75 M",
@@ -918,7 +934,7 @@ var ARTICLES = [
   "title": "Investasi [Rp100 Triliun] Dikejar di KEK Gresik Sampai 2029",
   "deck": "Pemerintah mendorong percepatan realisasi investasi Rp100 triliun di KEK Gresik hingga 2029, menyusul komitmen investasi tiga perusahaan Tiongkok yang diteken di Shenzhen, November 2026.",
   "date": "30 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "KEK Gresik",
    "Investasi",
@@ -4384,7 +4400,7 @@ var ARTICLES = [
   "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",
   "deck": "Dewan Nasional KEK menyetujui perluasan KEK Galang Batang di Bintan, Kepulauan Riau, dengan proyeksi investasi Rp166,93 triliun dan 137.922 lapangan kerja dalam sepuluh tahun.",
   "date": "24 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "KEK Galang Batang",
    "Bintan",
@@ -4400,7 +4416,7 @@ var ARTICLES = [
   "title": "Pungutan Ekspor Sawit ke Uni Eropa Resmi [Dibebaskan] 2027",
   "deck": "Pemerintah membebaskan pungutan ekspor sawit ke Uni Eropa mulai 2027 lewat skema kuota IEU-CEPA, sambil mempercepat sistem sertifikasi ISPO dan melanjutkan subsidi solar khusus nelayan.",
   "date": "24 Desember 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "Sawit",
    "Ekspor",
@@ -5396,7 +5412,7 @@ var ARTICLES = [
   "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
   "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
   "date": "23 Desember 2026",
-  "image": "assets/img/mesin-tekstil.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "Tempe",
    "Ekspor",
@@ -6485,22 +6501,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BLTZ_E001_3969774b-0a2a-4a60-a373-3cd3f158eb09-20261222094109.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-stagnan-di-rp2-458-000-per-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Stagnan] di Rp2.458.000 per Gram",
-  "deck": "Harga emas Antam tak bergerak dari kemarin, tetap Rp2.458.000 per gram, sementara harga buyback juga stagnan di Rp2.187.000 per gram.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-458-000-per-gram.jpg",
-  "imageV": "mxy3k1g8",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484930-harga-emas-antam-hari-ini-22-desember-2026-tak-bergerak-tetap-di-angka-rp2458000-per-gram"
  }
 ];

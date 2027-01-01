@@ -12,8 +12,30 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-31T03:59:21.446+07:00",
+ "diperbarui": "2027-01-02T04:33:32.762+07:00",
  "entri": [
+  {
+   "id": "2027-01-01-2",
+   "edisi": "2027-01-01",
+   "benang": "Pasokan minyak diperkuat, klaim cadangan disorot",
+   "klaim": "Klarifikasi resmi nanti lebih mungkin hanya menegaskan bahwa selisih angka Padang Pancuran adalah soal istilah reservoir versus sumber daya kontingen seperti sudah dipublikasikan sejak Februari 2025, ketimbang membuka selisih baru yang lebih besar antara klaim yang beredar dan angka yang bisa diambil secara ekonomis.",
+   "penanda": "Penjelasan teknis resmi dari Pertamina atau SKK Migas soal Padang Pancuran",
+   "tenggat": null,
+   "tenggatLabel": "begitu Pertamina atau SKK Migas merilis penjelasan teknis resmi soal Padang Pancuran",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2027-01-01-1",
+   "edisi": "2027-01-01",
+   "benang": "Target investasi jumbo, realisasi masih tertinggal",
+   "klaim": "Pola investasi proyek besar akan terus berulang, yaitu target dan komitmen investasi jumbo (KEK Batang, KEK Tanjung Sauh, delapan pabrik baru Pupuk Indonesia) diumumkan lebih cepat daripada dananya benar-benar mengalir, sehingga sebagian besar realisasi baru akan terjadi beberapa tahun ke depan.",
+   "penanda": "Laporan realisasi KEK Batang tahun 2027 senilai Rp9,87 triliun dan progres pembangunan pabrik Pupuk Indonesia di Papua Barat dan Maluku",
+   "tenggat": "2027-12-31",
+   "tenggatLabel": "laporan realisasi KEK Batang tahun 2027 senilai Rp9,87 triliun",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-30-3",
    "edisi": "2026-12-30",
@@ -1399,8 +1421,13 @@ var RAPOR = {
    "penanda": "RUPST CBMF terlaksana pada 4 Desember 2026 dan audit laporan keuangan POOL yang ditargetkan rampung Desember 2026",
    "tenggat": "2026-12-31",
    "tenggatLabel": "RUPST CBMF terlaksana pada 4 Desember 2026 dan audit POOL yang ditargetkan rampung Desember 2026",
-   "status": "menunggu",
-   "bukti": null
+   "status": "patah",
+   "bukti": {
+    "slug": "pemulihan-suspensi-pool-kepengurusan-lengkap-audit-70",
+    "judul": "Pemulihan Suspensi POOL: Kepengurusan Lengkap, Audit 70%",
+    "tanggal": "31 Desember 2026",
+    "alasan": "Artikel tertanggal 31 Desember 2026 menyebut audit laporan keuangan POOL baru rampung 70%, sehingga tenggat rampung Desember 2026 tidak tercapai dan arah klaim tidak terbukti untuk bagian ini."
+   }
   },
   {
    "id": "2026-10-28-2",

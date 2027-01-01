@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cabai-rawit-tembus-rp104-000-telur-rp30-150-per-kg",
+  "category": "Makroekonomi",
+  "title": "Cabai Rawit Tembus [Rp104.000], Telur Rp30.150 per Kg",
+  "deck": "PIHPS Nasional mencatat harga sejumlah komoditas pangan pada 1 Januari 2027, termasuk cabai rawit merah Rp104.000 dan telur ayam ras Rp30.150 per kilogram.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/cabai-rawit-tembus-rp104-000-telur-rp30-150-per-kg.jpg",
+  "imageV": "mycg6r6z",
+  "tags": [
+   "harga pangan hari ini",
+   "cabai rawit",
+   "telur",
+   "PIHPS"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486477-harga-pangan-1-januari-2027-cabai-rawit-merah-rp104000-per-kilogram-dan-telur-rp30150-per-kilogram-di-awal-tahun"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tipis-ke-rp2-427-000-di-awal-2027",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.427.000 di Awal 2027",
+  "deck": "Harga emas batangan Antam naik Rp2.000 menjadi Rp2.427.000 per gram pada 1 Januari 2027, sementara harga buyback berada di Rp2.143.000 per gram.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-427-000-di-awal-2027.jpg",
+  "imageV": "mycg6rb5",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486476-harga-emas-antam-hari-ini-1-januari-2027-jadi-rp2427000-per-gram-naik-tipis-di-tahun-baru"
+ },
+ {
   "slug": "good-teken-cspa-jual-saham-mbr-ke-bel-s-a-nilai-belum-final",
   "category": "Aksi Korporasi",
   "title": "GOOD Teken CSPA Jual Saham MBR ke Bel S.A., [Nilai] Belum Final",
@@ -6469,37 +6502,6 @@ var ARTICLES = [
    "pabrik booster"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_OKAS_E019_4c5fa829-5eb6-44c0-bd92-79f88f606cd4-20261222115924.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
-  "category": "Aksi Korporasi",
-  "title": "KKGI Rp129 Miliar: [Transaksi Afiliasi] Sewa PLTS ke PTS 15 Tahun",
-  "deck": "KHE, anak usaha KKGI, menyewakan pembangkit surya ke PT Prakarsa Tani Sejati senilai Rp86,82 miliar selama 15 tahun, dibiayai pinjaman Rp17,5 miliar dari PTS sendiri.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KKGI",
-   "transaksi afiliasi",
-   "PLTS",
-   "Khatulistiwa Hidro Energi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KKGI_E025A_2817fe26-3dd5-481f-a65c-252779fc79aa-20261222103045.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-kias-28-januari-2027-jadwal-ditetapkan-agenda-menyusul",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB KIAS 28 Januari 2027: [Jadwal] Ditetapkan, Agenda Menyusul",
-  "deck": "KIAS menjadwalkan RUPSLB pada 28 Januari 2027, pemegang saham berhak hadir adalah yang tercatat per 4 Januari 2027. Agenda rapat belum diumumkan.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KIAS",
-   "RUPSLB",
-   "Keramika Indonesia Assosiasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KIAS_E001_024be089-40fc-4df2-b98a-041743741a71-20261222100930.pdf",
   "sourceLabel": "IDX"
  }
 ];

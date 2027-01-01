@@ -2,6 +2,59 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "cabai-rawit-tembus-rp104-000-telur-rp30-150-per-kg",
+  "category": "Makroekonomi",
+  "title": "Cabai Rawit Tembus [Rp104.000], Telur Rp30.150 per Kg",
+  "deck": "PIHPS Nasional mencatat harga sejumlah komoditas pangan pada 1 Januari 2027, termasuk cabai rawit merah Rp104.000 dan telur ayam ras Rp30.150 per kilogram.",
+  "image": "assets/img/cabai-rawit-tembus-rp104-000-telur-rp30-150-per-kg.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T09:37:34+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486477-harga-pangan-1-januari-2027-cabai-rawit-merah-rp104000-per-kilogram-dan-telur-rp30150-per-kilogram-di-awal-tahun",
+  "tags": [
+   "harga pangan hari ini",
+   "cabai rawit",
+   "telur",
+   "PIHPS"
+  ],
+  "body": [
+   "Pusat Informasi Harga Pangan Strategis (PIHPS) Nasional merilis data harga pangan untuk 1 Januari 2027. Cabai rawit merah tercatat sebagai komoditas dengan harga tertinggi di kelompok cabai, yaitu Rp104.000 per kilogram, sementara telur ayam ras berada di Rp30.150 per kilogram. Data ini menjadi acuan bagi pedagang pasar dan konsumen untuk memantau pergerakan harga kebutuhan pokok di awal tahun.",
+   "Di kelompok cabai dan bumbu dapur, cabai merah besar tercatat Rp79.500 per kilogram, cabai merah keriting Rp88.950 per kilogram, dan cabai rawit hijau Rp72.400 per kilogram. Bawang merah dijual Rp43.500 per kilogram dan bawang putih Rp37.700 per kilogram.",
+   "Untuk kelompok protein hewani, selain telur ayam ras, daging ayam ras segar tercatat Rp41.150 per kilogram. Daging sapi kualitas I berada di Rp153.000 per kilogram, sedangkan daging sapi kualitas II Rp143.400 per kilogram.",
+   "Harga gula pasir kualitas premium tercatat Rp20.900 per kilogram dan gula pasir lokal Rp20.250 per kilogram. Minyak goreng curah dijual Rp20.150 per liter, minyak goreng kemasan bermerek I Rp24.100 per liter, dan kemasan bermerek II Rp23.650 per liter. Untuk beras, kualitas bawah I Rp15.200 per kilogram, kualitas bawah II Rp14.850 per kilogram, kualitas medium I Rp16.900 per kilogram, dan kualitas medium II Rp16.750 per kilogram, sementara beras kualitas super I Rp18.300 per kilogram dan kualitas super II Rp17.800 per kilogram."
+  ],
+  "fotoAdegan": "A market vendor arranging fresh red chili peppers and trays of eggs at a bustling traditional wet market stall in early morning",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2022/07/20/62d75b4fab185-telur_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Data PIHPS ini hanya potret harga pada satu hari, jadi belum bisa dipastikan apakah angka-angka tersebut sedang naik, turun, atau stabil dibanding pekan-pekan sebelumnya. Yang langsung terlihat adalah kesenjangan harga antar-jenis cabai, cabai rawit merah di Rp104.000 per kilogram jauh lebih mahal dibanding cabai rawit hijau yang hanya Rp72.400, dan selisih ini biasanya paling terasa bagi warung makan serta rumah tangga yang memakai cabai rawit merah sebagai bumbu utama. Sebaliknya, harga beras dan minyak goreng antar-kualitasnya tercatat relatif berdekatan, yang mengindikasikan pasokan dua komoditas itu tidak sedang bergejolak seperti cabai. Untuk mengetahui apakah harga cabai rawit merah ini sekadar fluktuasi awal tahun atau tanda tekanan harga pangan yang lebih panjang, perlu dibandingkan dengan data PIHPS pada pekan-pekan berikutnya serta rilis inflasi Januari 2027 dari BPS yang biasanya diumumkan awal Februari.",
+  "imageV": "mycg6r6z"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tipis-ke-rp2-427-000-di-awal-2027",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.427.000 di Awal 2027",
+  "deck": "Harga emas batangan Antam naik Rp2.000 menjadi Rp2.427.000 per gram pada 1 Januari 2027, sementara harga buyback berada di Rp2.143.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-427-000-di-awal-2027.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T08:29:46+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486476-harga-emas-antam-hari-ini-1-januari-2027-jadi-rp2427000-per-gram-naik-tipis-di-tahun-baru",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada perdagangan awal tahun, 1 Januari 2027, tercatat naik tipis menjadi Rp2.427.000 per gram. Kenaikan ini hanya Rp2.000 dibandingkan harga sehari sebelumnya yang berada di Rp2.425.000 per gram. Pergerakan kecil ini tetap relevan dipantau karena harga emas Antam kerap dijadikan patokan oleh masyarakat yang menyimpan emas sebagai aset nilai, terutama saat memasuki tahun baru.",
+   "Mengutip laman resmi Logam Mulia milik PT Aneka Tambang, harga beli kembali atau buyback berada di Rp2.143.000 per gram. Buyback adalah harga yang ditawarkan Antam ketika membeli kembali emas dari masyarakat, sehingga angkanya selalu lebih rendah dari harga jual. Selisih sekitar Rp284.000 per gram antara harga jual dan buyback ini pada dasarnya adalah biaya yang harus ditanggung pembeli kalau emasnya dijual kembali dalam waktu dekat.",
+   "Sehari sebelumnya, pada Kamis 31 Desember 2026 pukul 18.07 WIB, harga emas Antam sempat tercatat naik lebih tajam, yakni Rp13.000 dalam satu kali pembaruan. Fluktuasi semacam ini lumrah terjadi karena Antam memperbarui harga emas batangannya beberapa kali dalam sehari, mengikuti pergerakan harga emas dunia dan nilai tukar rupiah.",
+   "Karena harga bisa berubah sewaktu-waktu mengikuti kondisi pasar, masyarakat yang berencana membeli atau menjual emas batangan disarankan mengecek harga terbaru langsung di laman Logam Mulia sebelum bertransaksi."
+  ],
+  "fotoAdegan": "Close-up of small gold bullion bars arranged on a velvet tray inside a jewelry display counter, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/03/20/67dbcd5e179d5-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Kenaikan harga emas Antam hari ini sebenarnya sangat tipis, hanya Rp2.000 per gram menjadi Rp2.427.000, jauh lebih kecil dibandingkan lonjakan Rp13.000 yang sempat tercatat sehari sebelumnya. Yang terdampak langsung adalah masyarakat yang menyimpan emas batangan sebagai tabungan, terutama yang berencana menjualnya kembali ke Antam dengan harga buyback Rp2.143.000 per gram, yaitu harga beli balik yang memang selalu lebih rendah dari harga jual. Dari data satu hari ini saja belum bisa disimpulkan apakah harga emas sedang bergerak naik secara konsisten atau cuma berfluktuasi harian biasa, sebab harga Antam mengikuti harga emas dunia dan kurs rupiah yang bisa berubah kapan saja. Yang perlu dipantau adalah pergerakan harga emas dunia dan nilai tukar rupiah sepanjang pekan pertama Januari 2027, serta apakah kenaikan harga Antam ini berlanjut di hari-hari berikutnya atau justru berbalik turun.",
+  "imageV": "mycg6rb5"
+ },
+ {
   "slug": "good-teken-cspa-jual-saham-mbr-ke-bel-s-a-nilai-belum-final",
   "category": "Aksi Korporasi",
   "title": "GOOD Teken CSPA Jual Saham MBR ke Bel S.A., [Nilai] Belum Final",

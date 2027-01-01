@@ -1,7 +1,7 @@
 // Angka indikator ekonomi dari WebAPI BPS (webapi.bps.go.id).
 // Ditarik otomatis oleh scripts/bps-artikel.mjs - jangan diedit manual.
 var BPS = {
- "diperbarui": "2026-12-31T21:42:25.742Z",
+ "diperbarui": "2027-01-01T00:13:08.148Z",
  "indikator": {
   "inflasi": {
    "nama": "Inflasi bulanan",
@@ -14,78 +14,6 @@ var BPS = {
    "satuanBps": "Persen",
    "varId": 1,
    "titik": [
-    {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 0.04
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 0.37
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 0.52
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 0.25
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": -0.03
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": -0.08
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": -0.18
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": -0.03
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": -0.12
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 0.08
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 0.3
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 0.44
-    },
     {
      "tahun": 2025,
      "periode": "Januari",
@@ -238,30 +166,6 @@ var BPS = {
    "varId": 104,
    "titik": [
     {
-     "tahun": 2024,
-     "periode": "Triwulan I",
-     "urut": 31,
-     "nilai": 5.11
-    },
-    {
-     "tahun": 2024,
-     "periode": "Triwulan II",
-     "urut": 32,
-     "nilai": 5.05
-    },
-    {
-     "tahun": 2024,
-     "periode": "Triwulan III",
-     "urut": 33,
-     "nilai": 4.95
-    },
-    {
-     "tahun": 2024,
-     "periode": "Triwulan IV",
-     "urut": 34,
-     "nilai": 5.02
-    },
-    {
      "tahun": 2025,
      "periode": "Triwulan I",
      "urut": 31,
@@ -316,78 +220,6 @@ var BPS = {
    "satuanBps": "Juta US$",
    "varId": 196,
    "titik": [
-    {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 20569.8
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 19348.7
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 22620
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 19693.3
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": 22442
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": 21058.3
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": 22526.8
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": 23598.5
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": 22150.7
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 24808.8
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 24112.7
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 23599.6
-    },
     {
      "tahun": 2025,
      "periode": "Januari",
@@ -534,78 +366,6 @@ var BPS = {
    "varId": 497,
    "titik": [
     {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 18587.3
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 18507.7
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 18017.8
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 16993.6
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": 19505.2
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": 18539.3
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": 21855.6
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": 20843.4
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": 18974
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 22097.8
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 19768.3
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 21509.4
-    },
-    {
      "tahun": 2025,
      "periode": "Januari",
      "urut": 1,
@@ -750,78 +510,6 @@ var BPS = {
    "satuanBps": "Juta US$",
    "varId": 498,
    "titik": [
-    {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 1982.5
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 840.9
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 4602.2
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 2699.7
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": 2936.8
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": 2518.9
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": 671.2
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": 2755.1
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": 3176.7
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 2711
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 4344.4
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 2090.2
-    },
     {
      "tahun": 2025,
      "periode": "Januari",
@@ -968,18 +656,6 @@ var BPS = {
    "varId": 543,
    "titik": [
     {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 189,
-     "nilai": 4.82
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 190,
-     "nilai": 4.91
-    },
-    {
      "tahun": 2025,
      "periode": "Februari",
      "urut": 189,
@@ -1017,18 +693,6 @@ var BPS = {
    "varId": 98,
    "titik": [
     {
-     "tahun": 2024,
-     "periode": "Semester 1 (Maret)",
-     "urut": 61,
-     "nilai": 0.379
-    },
-    {
-     "tahun": 2024,
-     "periode": "Semester 2 (September)",
-     "urut": 62,
-     "nilai": 0.381
-    },
-    {
      "tahun": 2025,
      "periode": "Semester 1 (Maret)",
      "urut": 61,
@@ -1059,78 +723,6 @@ var BPS = {
    "satuanBps": "Kunjungan",
    "varId": 1150,
    "titik": [
-    {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 927746
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 1062149
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 1041861
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 1066958
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": 1145499
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": 1197941
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": 1310756
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": 1339946
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": 1279258
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 1193867
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 1092067
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 1228630
-    },
     {
      "tahun": 2025,
      "periode": "Januari",
@@ -1277,78 +869,6 @@ var BPS = {
    "varId": 122,
    "titik": [
     {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 46.72
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 49.45
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 43.41
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 47.14
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": 54.03
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": 54.69
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": 56.36
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": 54.85
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": 54.68
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 55.67
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 54.96
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 58.06
-    },
-    {
      "tahun": 2025,
      "periode": "Januari",
      "urut": 1,
@@ -1493,78 +1013,6 @@ var BPS = {
    "satuanBps": "Ribu Orang",
    "varId": 72,
    "titik": [
-    {
-     "tahun": 2024,
-     "periode": "Januari",
-     "urut": 1,
-     "nilai": 39860
-    },
-    {
-     "tahun": 2024,
-     "periode": "Februari",
-     "urut": 2,
-     "nilai": 37166
-    },
-    {
-     "tahun": 2024,
-     "periode": "Maret",
-     "urut": 3,
-     "nilai": 38335
-    },
-    {
-     "tahun": 2024,
-     "periode": "April",
-     "urut": 4,
-     "nilai": 40459
-    },
-    {
-     "tahun": 2024,
-     "periode": "Mei",
-     "urut": 5,
-     "nilai": 41704
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juni",
-     "urut": 6,
-     "nilai": 41888
-    },
-    {
-     "tahun": 2024,
-     "periode": "Juli",
-     "urut": 7,
-     "nilai": 45605
-    },
-    {
-     "tahun": 2024,
-     "periode": "Agustus",
-     "urut": 8,
-     "nilai": 43230
-    },
-    {
-     "tahun": 2024,
-     "periode": "September",
-     "urut": 9,
-     "nilai": 42481
-    },
-    {
-     "tahun": 2024,
-     "periode": "Oktober",
-     "urut": 10,
-     "nilai": 45499
-    },
-    {
-     "tahun": 2024,
-     "periode": "November",
-     "urut": 11,
-     "nilai": 42590
-    },
-    {
-     "tahun": 2024,
-     "periode": "Desember",
-     "urut": 12,
-     "nilai": 45829
-    },
     {
      "tahun": 2025,
      "periode": "Januari",

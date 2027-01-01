@@ -5,6 +5,72 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kek-batang-proyeksikan-investasi-rp87-62-triliun-hingga-2029",
+  "category": "Industri",
+  "title": "KEK Batang Proyeksikan Investasi [Rp87,62] Triliun hingga 2029",
+  "deck": "KEK Industropolis Batang di Jawa Tengah menargetkan investasi Rp87,62 triliun hingga 2029, didukung kerja sama dengan Provinsi Fujian, Tiongkok, dan program hunian pekerja.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/industri-tekstil.jpg",
+  "tags": [
+   "KEK Batang",
+   "Investasi Industri",
+   "TCTP Fujian",
+   "Perumahan Pekerja"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7338/kek-industropolis-batang-perkuat-transformasi-industri-proyeksikan-potensi-investasi-rp8762-triliun-hingga-2029",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "kek-tanjung-sauh-catat-investasi-rp7-22-triliun-hingga-2026",
+  "category": "Industri",
+  "title": "KEK Tanjung Sauh [Catat] Investasi Rp7,22 Triliun hingga 2026",
+  "deck": "Realisasi investasi di KEK Tanjung Sauh, Batam, mencapai Rp7,22 triliun hingga triwulan III 2026, dengan pembangkit listrik baru ditargetkan beroperasi awal 2027.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "KEK Tanjung Sauh",
+   "Investasi",
+   "Batam",
+   "Energi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7339/pemerintah-perkuat-pengembangan-energi-dan-logistik-terintegrasi-di-kek-tanjung-sauh-dorong-investasi-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pnm-catat-laba-rp1-65-triliun-layani-16-1-juta-nasabah",
+  "category": "UMKM",
+  "title": "[PNM] Catat Laba Rp1,65 Triliun, Layani 16,1 Juta Nasabah",
+  "deck": "Sepanjang 2026, PNM mencatat laba bersih Rp1,65 triliun dan melayani 16,1 juta nasabah lewat program kredit bunga rendah bagi perempuan pengusaha ultra mikro.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/pnm-catat-laba-rp1-65-triliun-layani-16-1-juta-nasabah.jpg",
+  "imageV": "mycqf1p4",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "Pembiayaan Ultra Mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486498-kilas-balik-2026-pnm-terus-hadir-membuka-kesempatan-bagi-masyarakat"
+ },
+ {
+  "slug": "pengamat-minta-kejelasan-data-migas-padang-pancuran",
+  "category": "Energi",
+  "title": "Pengamat Minta Kejelasan Data Migas [Padang Pancuran]",
+  "deck": "Pengamat energi mendesak Pertamina menjelaskan secara teknis klaim potensi minyak di Padang Pancuran agar tidak disalahpahami sebagai cadangan siap produksi.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/pengamat-minta-kejelasan-data-migas-padang-pancuran.jpg",
+  "imageV": "mycqf23a",
+  "tags": [
+   "pertamina",
+   "migas",
+   "padang pancuran",
+   "hulu migas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486494-pengamat-dorong-kejelasan-data-teknis-potensi-migas-padang-pancuran"
+ },
+ {
   "slug": "cabai-rawit-tembus-rp104-000-telur-rp30-150-per-kg",
   "category": "Makroekonomi",
   "title": "Cabai Rawit Tembus [Rp104.000], Telur Rp30.150 per Kg",
@@ -143,7 +209,7 @@ var ARTICLES = [
   "title": "Harga Patokan Ekspor Emas [Naik] 0,42 Persen",
   "deck": "Kemendag menaikkan Harga Patokan Ekspor dan Harga Referensi emas untuk periode 1-14 Januari 2027, dasar perhitungan bea keluar ekspor emas.",
   "date": "31 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "emas",
    "bea keluar",
@@ -983,7 +1049,7 @@ var ARTICLES = [
   "title": "Investasi [Rp100 Triliun] Dikejar di KEK Gresik Sampai 2029",
   "deck": "Pemerintah mendorong percepatan realisasi investasi Rp100 triliun di KEK Gresik hingga 2029, menyusul komitmen investasi tiga perusahaan Tiongkok yang diteken di Shenzhen, November 2026.",
   "date": "30 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "KEK Gresik",
    "Investasi",
@@ -1321,7 +1387,7 @@ var ARTICLES = [
   "title": "Pemerintah Kenakan Bea Masuk [Pengamanan] ke Terpal Plastik Impor",
   "deck": "Pemerintah mengenakan bea masuk pengamanan atas impor terpal plastik polietilena mulai 5 Januari 2027 selama tiga tahun, menyusul temuan KPPI bahwa lonjakan impor merugikan industri dalam negeri.",
   "date": "30 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "bea masuk pengamanan",
    "terpal plastik",
@@ -4449,7 +4515,7 @@ var ARTICLES = [
   "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",
   "deck": "Dewan Nasional KEK menyetujui perluasan KEK Galang Batang di Bintan, Kepulauan Riau, dengan proyeksi investasi Rp166,93 triliun dan 137.922 lapangan kerja dalam sepuluh tahun.",
   "date": "24 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "KEK Galang Batang",
    "Bintan",
@@ -4465,7 +4531,7 @@ var ARTICLES = [
   "title": "Pungutan Ekspor Sawit ke Uni Eropa Resmi [Dibebaskan] 2027",
   "deck": "Pemerintah membebaskan pungutan ekspor sawit ke Uni Eropa mulai 2027 lewat skema kuota IEU-CEPA, sambil mempercepat sistem sertifikasi ISPO dan melanjutkan subsidi solar khusus nelayan.",
   "date": "24 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/mesin-tekstil.jpg",
   "tags": [
    "Sawit",
    "Ekspor",
@@ -5461,7 +5527,7 @@ var ARTICLES = [
   "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
   "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
   "date": "23 Desember 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "Tempe",
    "Ekspor",
@@ -6436,72 +6502,6 @@ var ARTICLES = [
    "POJK 9/2025"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DOSS_E019_fdb9c4c6-5a22-45bd-ad57-511a8cd95117-20261222132220.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemeringkatan-fore-pefindo-tetapkan-ida-stabil",
-  "category": "Aksi Korporasi",
-  "title": "Pemeringkatan FORE: PEFINDO Tetapkan [idA] Stabil",
-  "deck": "PEFINDO menetapkan peringkat korporasi idA dengan prospek stabil untuk FORE, berlaku 10 September 2026 hingga 1 September 2027.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FORE",
-   "PEFINDO",
-   "pemeringkatan korporasi",
-   "rating idA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FORE_E019_602699d1-c464-4899-84c0-900dcdb28cae-20261222131716.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-kdsi-rp25-per-saham-cair-20-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim KDSI Rp25 per Saham, [Cair] 20 Januari 2027",
-  "deck": "KDSI membagikan dividen interim Rp40,5 miliar atau Rp25 per saham untuk tahun buku berjalan hingga September 2026, dibayarkan 20 Januari 2027.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KDSI",
-   "dividen interim",
-   "dividen tunai",
-   "jadwal corporate action"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KDSI_E007_fa09ae0d-ef9c-4dfa-a598-242f4c43c142-20261222131359.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028",
-  "category": "Global",
-  "title": "Indonesia Siapkan [Portal] Data untuk Tinjauan Dagang WTO 2028",
-  "deck": "Kemendag meluncurkan portal digital untuk menyiapkan Tinjauan Kebijakan Perdagangan Indonesia ke-8 di WTO pada 2028, delapan tahun setelah peninjauan terakhir pada 2020.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028.jpg",
-  "imageV": "mxya0db0",
-  "tags": [
-   "WTO",
-   "Kemendag",
-   "Trade Policy Review",
-   "Perdagangan Internasional"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-transparansi-indonesia-di-wto-kemendag-luncurkan-portal-tpr-indonesia-ke-8",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "kontrak-peledakan-okas-us-13-juta-diperpanjang-hingga-2028",
-  "category": "Aksi Korporasi",
-  "title": "Kontrak Peledakan OKAS US$13 Juta: [Diperpanjang] hingga 2028",
-  "deck": "OKAS memperpanjang kontrak jasa peledakan tambang senilai sekitar US$13 juta hingga akhir 2028, sembari menyiapkan pabrik booster baru yang ditargetkan beroperasi kuartal II 2027.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OKAS",
-   "Ancora Indonesia Resources",
-   "kontrak pertambangan",
-   "pabrik booster"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_OKAS_E019_4c5fa829-5eb6-44c0-bd92-79f88f606cd4-20261222115924.pdf",
   "sourceLabel": "IDX"
  }
 ];

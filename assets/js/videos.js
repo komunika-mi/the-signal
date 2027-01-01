@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "ybejtVCoUAk",
+  "title": "AS Larang Jual Mobil China, Beijing Siapkan Balasan",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Amerika Serikat melarang penjualan mobil asal China ke pasarnya hingga batas waktu tertentu, dan China menyatakan akan mengambil langkah balasan atas kebijakan tersebut.",
+  "takeaway": "Ketegangan dagang AS-China berpotensi mengganggu rantai pasok industri otomotif global, termasuk arus investasi kendaraan listrik ke negara lain.",
+  "terbit": "2027-01-01T10:30:09+00:00"
+ },
+ {
+  "id": "MrD1DDPO_hg",
+  "title": "Alokasi KUR Perumahan Jakarta Sebesar Rp2 Triliun",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait mengalokasikan dana Kredit Usaha Rakyat (KUR) Perumahan sebesar Rp2 triliun untuk wilayah Jakarta pada 2027.",
+  "takeaway": "Kebijakan ini relevan karena menyangkut akses pembiayaan perumahan bagi masyarakat berpenghasilan terbatas di Jakarta.",
+  "terbit": "2027-01-01T09:30:46+00:00"
+ },
+ {
   "id": "fvTSV06hdUU",
   "title": "Presiden Trump Larang Mobil China Masuk AS 15 Tahun",
   "category": "Global",

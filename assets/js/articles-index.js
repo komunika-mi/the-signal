@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pupuk-indonesia-siapkan-rp125-triliun-bangun-pabrik-di-papua-maluku",
+  "category": "BUMN",
+  "title": "Pupuk Indonesia Siapkan [Rp125 Triliun] Bangun Pabrik di Papua-Maluku",
+  "deck": "Pupuk Indonesia menyiapkan investasi Rp125 triliun untuk delapan pabrik baru, termasuk di Papua Barat dan Maluku, guna mengganti pabrik tua dan menopang ketahanan pangan di Indonesia Timur.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/pupuk-indonesia-siapkan-rp125-triliun-bangun-pabrik-di-papua-maluku.jpg",
+  "imageV": "mycw8trw",
+  "tags": [
+   "Pupuk Indonesia",
+   "Papua Barat",
+   "Maluku",
+   "ketahanan pangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486516-pupuk-indonesia-siapkan-investasi-rp125-triliun-bangun-pabrik-pupuk-baru-di-pap"
+ },
+ {
   "slug": "kek-batang-proyeksikan-investasi-rp87-62-triliun-hingga-2029",
   "category": "Industri",
   "title": "KEK Batang Proyeksikan Investasi [Rp87,62] Triliun hingga 2029",
@@ -6486,22 +6503,6 @@ var ARTICLES = [
    "Puncak Jaya Sejahtera"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ANDI_E019_27dfa3e8-57b3-45b6-8921-f4056d9af3d9-20261222134337.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doss-dematerialisasi-saham-warkat-tenggat-konversi-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "DOSS: [Dematerialisasi] Saham Warkat, Tenggat Konversi 6 Mei 2030",
-  "deck": "PT Global Sukses Digital Tbk (DOSS) mewajibkan pemegang saham berbentuk sertifikat fisik mengembalikan dan mengonversinya, dengan batas waktu 6 Mei 2030.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOSS",
-   "dematerialisasi saham",
-   "pemegang saham",
-   "POJK 9/2025"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DOSS_E019_fdb9c4c6-5a22-45bd-ad57-511a8cd95117-20261222132220.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "ybejtVCoUAk",
+  "title": "AS Larang Jual Mobil China, Beijing Siapkan Balasan",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Amerika Serikat melarang penjualan mobil asal China ke pasarnya hingga batas waktu tertentu, dan China menyatakan akan mengambil langkah balasan atas kebijakan tersebut.",
+  "takeaway": "Ketegangan dagang AS-China berpotensi mengganggu rantai pasok industri otomotif global, termasuk arus investasi kendaraan listrik ke negara lain."
+ },
+ {
+  "id": "MrD1DDPO_hg",
+  "title": "Alokasi KUR Perumahan Jakarta Sebesar Rp2 Triliun",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait mengalokasikan dana Kredit Usaha Rakyat (KUR) Perumahan sebesar Rp2 triliun untuk wilayah Jakarta pada 2027.",
+  "takeaway": "Kebijakan ini relevan karena menyangkut akses pembiayaan perumahan bagi masyarakat berpenghasilan terbatas di Jakarta."
+ },
+ {
   "id": "fvTSV06hdUU",
   "title": "Presiden Trump Larang Mobil China Masuk AS 15 Tahun",
   "category": "Global",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Ratusan petambak udang berunjuk rasa di sejumlah daerah menolak masuknya impor udang vaname, terutama dari Ekuador, yang dinilai merugikan pasar domestik.",
   "takeaway": "Penolakan ini menyoroti ketegangan antara kebijakan impor dan perlindungan pendapatan petambak lokal di sektor perikanan."
- },
- {
-  "id": "2cNLbdftdH0",
-  "title": "Stok Beras Nasional Dipastikan Aman Jelang Nataru",
-  "category": "Makroekonomi",
-  "program": "Kabar Utama",
-  "summary": "Pemerintah memastikan stok beras nasional dalam kondisi aman dan mencukupi menjelang libur Natal 2026 dan Tahun Baru 2027.",
-  "takeaway": "Kepastian stok pangan pokok ini penting untuk menjaga stabilitas harga beras dan daya beli masyarakat di akhir tahun."
- },
- {
-  "id": "PmHsahNJQBM",
-  "title": "Jelang Nataru, Wapres Amran Minta Pemerintah Jaga Harga Pangan",
-  "category": "Makroekonomi",
-  "program": "Kabar Petang",
-  "summary": "Wakil Presiden Andi Amran Sulaiman meminta Perum Bulog dan Kementerian Pertanian menjaga pasokan dan stabilitas harga pangan menjelang Natal 2026 dan Tahun Baru 2027.",
-  "takeaway": "Stabilitas harga pangan jelang Nataru jadi penanda penting bagi inflasi dan daya beli masyarakat yang relevan dipantau pelaku usaha."
  }
 ];

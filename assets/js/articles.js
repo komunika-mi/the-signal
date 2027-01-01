@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pupuk-indonesia-siapkan-rp125-triliun-bangun-pabrik-di-papua-maluku",
+  "category": "BUMN",
+  "title": "Pupuk Indonesia Siapkan [Rp125 Triliun] Bangun Pabrik di Papua-Maluku",
+  "deck": "Pupuk Indonesia menyiapkan investasi Rp125 triliun untuk delapan pabrik baru, termasuk di Papua Barat dan Maluku, guna mengganti pabrik tua dan menopang ketahanan pangan di Indonesia Timur.",
+  "image": "assets/img/pupuk-indonesia-siapkan-rp125-triliun-bangun-pabrik-di-papua-maluku.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T16:24:34+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486516-pupuk-indonesia-siapkan-investasi-rp125-triliun-bangun-pabrik-pupuk-baru-di-pap",
+  "tags": [
+   "Pupuk Indonesia",
+   "Papua Barat",
+   "Maluku",
+   "ketahanan pangan"
+  ],
+  "body": [
+   "PT Pupuk Indonesia (Persero) tengah menyiapkan dana investasi sampai Rp125 triliun untuk mendirikan sejumlah pabrik pupuk baru di berbagai wilayah Indonesia, termasuk Papua Barat dan Maluku. Langkah ini penting karena menyasar kawasan timur yang selama ini kurang tersentuh industri pupuk skala besar, sekaligus disebut sebagai bagian dari upaya memperkuat ketahanan pangan nasional.",
+   "Rencana ini terungkap setelah Direktur Utama Pupuk Indonesia Rahmad Pribadi menghadiri rapat bersama Wakil Presiden Andi Amran Sulaiman di Kantor Wakil Presiden, Jakarta, pada Rabu, 30 Desember 2026. Dalam pertemuan itu dibahas percepatan pembangunan fasilitas produksi pupuk baru untuk menggantikan pabrik-pabrik lama sekaligus mengantisipasi kebutuhan pupuk yang diproyeksikan terus naik.",
+   "Dua proyek yang sudah punya titik lokasi berada di Kabupaten Fakfak, Papua Barat, dan Pulau Yamdena, Maluku. Keduanya direncanakan menjadi pusat pengolahan amonia dan urea, bahan baku utama pupuk, untuk menopang pertanian, perkebunan, dan pengembangan komoditas pangan di Indonesia Timur. Pembangunan ini merupakan bagian dari delapan proyek strategis yang sedang disiapkan Pupuk Indonesia secara keseluruhan.",
+   "Rahmad menjelaskan bahwa kebutuhan pupuk di kawasan timur diperkirakan terus meningkat seiring berkembangnya komoditas seperti sagu dan tebu. \"Pabrik pupuk yang kita bangun itu memang satu untuk menggantikan yang tua-tua, kedua menambah kapasitas karena kebutuhan pangan kan naik terus. Tadi disampaikan ada sagu, nanti mungkin ada berbagai macam perkebunan pangan lagi, ada tebu, ada macam-macam di Indonesia Timur. Oleh karenanya kita akan bangun dua pabrik baru di Indonesia Timur, satu di Papua Barat, satu lagi di Masela,\" ujar Rahmad.",
+   "Kehadiran pabrik baru di kawasan timur diharapkan memperluas jangkauan infrastruktur industri pupuk yang selama ini terpusat di wilayah tertentu, sekaligus mendukung pengembangan komoditas lokal di Papua Barat dan Maluku."
+  ],
+  "fotoAdegan": "Workers and cranes at a coastal industrial construction site for a fertilizer plant, steel pipelines and scaffolding, humid tropical sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2027/01/01/6b3770410aa84-pupuk-indonesia-siapkan-investasi-rp125-triliun-bangun-pabrik-pupuk-baru-di-papua-dan-maluku_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini, Pupuk Indonesia menyiapkan dana sampai Rp125 triliun untuk delapan proyek pabrik baru, dan dua di antaranya sudah punya lokasi pasti, yaitu Fakfak di Papua Barat dan Pulau Yamdena atau Masela di Maluku. Pabrik itu akan mengolah amonia dan urea, dua bahan baku utama pupuk, dengan tujuan mengganti pabrik lama yang sudah tua sekaligus menambah kapasitas karena kebutuhan pupuk diproyeksikan naik seiring berkembangnya perkebunan sagu dan tebu di Indonesia Timur. Yang kena dampak langsung adalah petani dan pekebun di kawasan timur yang selama ini bergantung pada pasokan dari pusat produksi pupuk yang sudah ada, serta daerah Papua Barat dan Maluku yang berpotensi kebagian proyek konstruksi besar ini. Arahnya terlihat jelas, Pupuk Indonesia mulai menyebar lokasi pabriknya keluar dari wilayah yang selama ini jadi pusat produksi, menuju Indonesia Timur, mengikuti proyeksi pertumbuhan komoditas pangan di sana. Yang belum terjawab dari rencana ini adalah rincian sumber dana Rp125 triliun dan jadwal pasti konstruksinya, jadi itu yang perlu dicermati dari pengumuman proyek strategis berikutnya.",
+  "imageV": "mycw8trw"
+ },
+ {
   "slug": "kek-batang-proyeksikan-investasi-rp87-62-triliun-hingga-2029",
   "category": "Industri",
   "title": "KEK Batang Proyeksikan Investasi [Rp87,62] Triliun hingga 2029",
@@ -28,7 +56,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah lompatan targetnya: realisasi investasi di kawasan ini baru Rp5,13 triliun pada 2026, sementara target tahun 2027 naik jadi Rp9,87 triliun, dan total proyeksi sampai 2029 mencapai Rp87,62 triliun. Artinya, sebagian besar dari angka itu, sekitar Rp77 triliun, baru diharapkan masuk pada 2028 dan 2029, sehingga target besar ini masih berupa proyeksi di atas kertas, bukan investasi yang sudah terjadi. Pihak yang langsung terdampak adalah pelaku industri tekstil di Batang dan Kendal yang ditarget saling terhubung, serta pekerja kawasan yang jumlahnya diperkirakan naik dari sekitar 15 ribu menjadi hampir 40 ribu orang pada 2030, sehingga kebutuhan tempat tinggal mereka ikut melonjak. Arah ini terlihat dari nota kesepahaman dengan BP Tapera, lembaga pengelola tabungan perumahan untuk pekerja, dan BPJS Ketenagakerjaan yang diteken akhir Desember 2026, yang menunjukkan kawasan ini mulai menyiapkan skema cicilan rumah murah bagi pekerja, bukan sekadar menjaring investor baru. Yang akan memastikan apakah lonjakan investasi setelah 2027 ini benar terjadi adalah data realisasi investasi tahun 2027 dan 2028 yang akan diumumkan pemerintah berikutnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "kek-tanjung-sauh-catat-investasi-rp7-22-triliun-hingga-2026",
@@ -56,7 +84,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Data yang konkret di sini adalah kesenjangan antara capaian tenaga kerja dan investasi: penyerapan kerja sudah melebihi target 2026 sebesar 109 persen, tapi realisasi investasi baru 85 persen dari target Rp1,229 triliun. Pola seperti ini biasa terjadi saat kawasan masih dalam tahap pembangunan, perusahaan sudah mempekerjakan banyak pekerja proyek sebelum nilai investasi mesin dan infrastruktur produksi benar-benar tercatat penuh. Pihak yang paling terdampak oleh fase ini adalah pekerja konstruksi di Batam dan empat perusahaan energi yang sudah menanam modal, yaitu PT Tanjung Sauh Power, PT Helios Power Technology, PT Dongfang Electric Indonesia, dan PT Harapan Jaya Sentosa, karena bisnis mereka baru akan berjalan penuh setelah pembangkit listrik kawasan beroperasi. Yang perlu dipantau adalah apakah pembangkit listrik itu benar-benar mulai beroperasi pada triwulan I 2027 seperti dijadwalkan, sebab kalau meleset, realisasi investasi 2027 kemungkinan besar ikut tertunda.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pnm-catat-laba-rp1-65-triliun-layani-16-1-juta-nasabah",

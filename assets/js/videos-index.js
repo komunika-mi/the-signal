@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "yBLHhbkA7tI",
+  "title": "Warga Tolak Kenaikan Tarif Transjakarta Jadi Rp5.000",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Penolakan warga mengemuka menjelang pemberlakuan tarif baru Transjakarta sebesar Rp5.000 mulai 2 Januari 2027, karena dinilai menambah beban pengeluaran rutin dan berpotensi menekan daya beli.",
+  "takeaway": "Kenaikan tarif transportasi publik menyentuh biaya hidup dan pola belanja masyarakat, sehingga relevan dipantau dari sisi dampak ekonominya."
+ },
+ {
   "id": "mhgmXRya0bI",
   "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah, dan Kelas Menengah",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang menyerahkan Rp23,97 triliun kepada negara dan melaporkan penguasaan kembali 7,06 juta hektare kawasan hutan.",
   "takeaway": "Data luas lahan yang dikuasai kembali memberi gambaran skala pemulihan aset negara di sektor kehutanan yang berdampak pada ekonomi daerah."
- },
- {
-  "id": "6wqAQu46sbo",
-  "title": "Presiden Prabowo Soroti HGU dan Laporan Ekspor Sawit yang Tak Sesuai",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto menyoroti dugaan manipulasi laporan volume ekspor kelapa sawit terkait hak guna usaha lahan, bersamaan dengan penyerahan Rp23,97 triliun dan 7,06 juta hektare kawasan hutan oleh Satgas PKH kepada negara.",
-  "takeaway": "Isu validitas laporan ekspor sawit dan HGU menyentuh tata kelola industri perkebunan serta penerimaan negara dari sektor kehutanan."
  }
 ];

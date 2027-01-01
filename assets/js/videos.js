@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "yBLHhbkA7tI",
+  "title": "Warga Tolak Kenaikan Tarif Transjakarta Jadi Rp5.000",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Penolakan warga mengemuka menjelang pemberlakuan tarif baru Transjakarta sebesar Rp5.000 mulai 2 Januari 2027, karena dinilai menambah beban pengeluaran rutin dan berpotensi menekan daya beli.",
+  "takeaway": "Kenaikan tarif transportasi publik menyentuh biaya hidup dan pola belanja masyarakat, sehingga relevan dipantau dari sisi dampak ekonominya.",
+  "terbit": "2027-01-01T15:58:39+00:00"
+ },
+ {
   "id": "mhgmXRya0bI",
   "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah, dan Kelas Menengah",
   "category": "Makroekonomi",

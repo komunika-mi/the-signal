@@ -2,6 +2,69 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "mhgmXRya0bI",
+  "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah, dan Kelas Menengah",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Mayoritas lembaga memproyeksikan ekonomi Indonesia tumbuh 5,2-5,4 persen pada 2027, sementara isu subsidi, nilai tukar rupiah, dan tekanan pada kelas menengah menjadi sorotan.",
+  "takeaway": "Proyeksi ini penting bagi pembaca karena memberi gambaran arah kebijakan ekonomi dan daya beli sepanjang tahun 2027.",
+  "terbit": "2027-01-01T15:20:21+00:00"
+ },
+ {
+  "id": "Yh66NCfRy2g",
+  "title": "Wamenko Perekonomian: UMP Naik, tapi Pengusaha Menjerit",
+  "category": "Ketenagakerjaan",
+  "program": "Indonesia Business Forum",
+  "summary": "Wakil Menteri Koordinator Perekonomian menyebut kenaikan upah riil membutuhkan UMP yang lebih tinggi, namun kalangan pengusaha menilai kebijakan itu memberatkan dunia usaha.",
+  "takeaway": "Topik ini relevan karena menyangkut keseimbangan antara daya beli pekerja dan daya tahan dunia usaha.",
+  "terbit": "2027-01-01T15:17:28+00:00"
+ },
+ {
+  "id": "Jqbl8fUwT6M",
+  "title": "Ancaman Siber ke Perbankan Meningkat Saat Libur Akhir Tahun",
+  "category": "Perbankan",
+  "program": "AKIM",
+  "summary": "Ancaman serangan siber terhadap industri perbankan meningkat selama libur Natal 2026 dan Tahun Baru 2027, seiring perkembangan kecerdasan buatan yang mempercepat pencarian celah keamanan.",
+  "takeaway": "Penting bagi nasabah dan pelaku industri keuangan untuk mewaspadai risiko keamanan digital di sektor perbankan.",
+  "terbit": "2027-01-01T14:51:52+00:00"
+ },
+ {
+  "id": "taA6Qop7t3U",
+  "title": "Waketum Kadin: Dua Hal yang Dibutuhkan Pengusaha di 2027",
+  "category": "Bisnis",
+  "program": "Indonesia Business Forum",
+  "summary": "Wakil Ketua Umum Kadin Indonesia memaparkan dua hal utama yang dibutuhkan pelaku usaha untuk menghadapi tantangan ekonomi sepanjang 2027.",
+  "takeaway": "Pandangan pelaku usaha ini memberi konteks bagi pembaca tentang kesiapan dunia bisnis menyambut tahun baru.",
+  "terbit": "2027-01-01T14:49:53+00:00"
+ },
+ {
+  "id": "hJK2ZHWddjc",
+  "title": "INDEF: Kebijakan Fiskal RI Tertekan, Inflasi Pangan Tinggi",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "INDEF menilai kebijakan fiskal Indonesia menghadapi tekanan berat, dengan inflasi yang didorong oleh harga pangan tercatat cukup besar.",
+  "takeaway": "Analisis ini membantu pembaca memahami risiko fiskal dan tekanan harga pangan yang memengaruhi ekonomi rumah tangga.",
+  "terbit": "2027-01-01T14:44:14+00:00"
+ },
+ {
+  "id": "v7AdvpIvOBs",
+  "title": "Wamenko Perekonomian Akui Birokrasi Investasi Kurang Kondusif",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Wakil Menteri Koordinator Perekonomian mengakui regulasi dan birokrasi investasi di Indonesia masih kurang kondusif bagi iklim usaha.",
+  "takeaway": "Pengakuan pejabat ini relevan bagi investor dan pelaku usaha yang menilai kemudahan berinvestasi di dalam negeri.",
+  "terbit": "2027-01-01T14:33:23+00:00"
+ },
+ {
+  "id": "PB86sSEuKK0",
+  "title": "LPEM FEB UI: Pertumbuhan Ekonomi Tak Sejalan dengan Daya Beli",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Peneliti LPEM FEB UI menyebut pertumbuhan ekonomi Indonesia belum sejalan dengan daya beli masyarakat yang masih tertekan.",
+  "takeaway": "Temuan ini penting karena menyoroti kesenjangan antara angka pertumbuhan makro dan kondisi ekonomi riil masyarakat.",
+  "terbit": "2027-01-01T14:00:33+00:00"
+ },
+ {
   "id": "WYoO6QW0y2M",
   "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah dan Kelas Menengah",
   "category": "Makroekonomi",

@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-kirim-397-ribu-barel-minyak-dari-aljazair",
+  "category": "Energi",
+  "title": "Pertamina Kirim 397 Ribu Barel Minyak dari [Aljazair]",
+  "deck": "Anak usaha Pertamina mengirim 397.179 barel minyak mentah hasil produksi sendiri dari ladang di Aljazair, bagian dari strategi memperkuat pasokan energi nasional.",
+  "image": "assets/img/pertamina-kirim-397-ribu-barel-minyak-dari-aljazair.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T22:46:28+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486546-pertamina-kirim-397-ribu-barel-minyak-dari-aljazair-ini-dampaknya-bagi-ketahana",
+  "tags": [
+   "pertamina",
+   "minyak mentah",
+   "aljazair",
+   "ketahanan energi"
+  ],
+  "body": [
+   "PT Pertamina Internasional EP (PIEP) mengirimkan 397.179 barel minyak mentah dari Aljazair ke Indonesia pada penghujung 2026. Langkah ini menjadi contoh bahwa upaya menjaga ketahanan energi nasional tidak hanya bersandar pada produksi migas di dalam negeri, tetapi juga pada operasi hulu yang dikelola perusahaan pelat merah di luar negeri.",
+   "Pengapalan dilakukan pada 8 Desember 2026 dari Port Arzew, Aljazair, menggunakan kapal Pertamina Halmahera yang mengangkut minyak mentah jenis Saharan Blend. Kapal tersebut dijadwalkan tiba di Indonesia pada pertengahan Januari 2027. Minyak ini merupakan hasil produksi ladang migas yang dioperasikan Pertamina Algeria EP (PAEP), anak usaha PIEP, sehingga berbeda dari impor minyak yang biasanya dibeli dari produsen atau pemasok negara lain.",
+   "Pengamat BUMN, Herry Gunawan, menilai pengiriman ini sebagai perkembangan positif bagi Pertamina Group. Ia menyebut perusahaan energi besar dunia pada umumnya tidak hanya mengandalkan operasi di negara asal, tetapi juga mengembangkan produksi di berbagai wilayah internasional, sehingga langkah PAEP di Aljazair sejalan dengan pola tersebut.",
+   "Menurut Herry, kerja sama ini sekaligus menjadi portofolio penting bagi Pertamina Group dalam memperkuat posisinya sebagai perusahaan energi kelas dunia, dan bisa menjadi acuan bagi ekspansi bisnis BUMN lain ke depan. Pernyataan tersebut disampaikan kepada awak media di Jakarta pada Jumat, 1 Januari 2027."
+  ],
+  "fotoAdegan": "A large oil tanker docked at an industrial port with loading pipelines, desert coastline in the background, bright midday sun",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2027/01/01/6b37c99c4b3d5-pertamina-kirim-397-ribu-barel-minyak-dari-aljazair-ini-dampaknya-bagi-ketahanan-energi-indonesia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret berubah adalah satu kali pengiriman 397.179 barel minyak mentah jenis Saharan Blend dari ladang yang dioperasikan anak usaha Pertamina di Aljazair, diberangkatkan 8 Desember 2026 dan dijadwalkan tiba pertengahan Januari 2027. Bedanya dengan impor biasa, minyak ini hasil produksi sendiri dari ladang yang dikelola Pertamina Algeria EP, bukan dibeli dari produsen lain, sehingga tercatat sebagai tambahan pasokan dari aset Pertamina di luar negeri, bukan transaksi beli putus. Yang langsung terdampak adalah portofolio bisnis internasional Pertamina Group, sementara dampaknya terhadap ketahanan energi nasional secara luas masih berupa potensi, karena berita ini hanya mencatat satu pengiriman, bukan angka produksi tahunan ladang tersebut atau jadwal pengiriman rutin ke depan. Supaya bisa dibaca apakah langkah ini menuju pasokan tetap dari ladang luar negeri atau sekadar pengiriman sesekali, yang perlu dipantau adalah apakah Pertamina mengumumkan pengiriman serupa berikutnya dan berapa total produksi ladang Aljazair itu dalam setahun.",
+  "imageV": "myd6zuun"
+ },
+ {
+  "slug": "menhub-tinjau-posko-siaga-telkomgroup-di-yogyakarta-12",
+  "category": "Teknologi",
+  "title": "Menhub Tinjau Posko Siaga TelkomGroup di Yogyakarta [12%]",
+  "deck": "Menteri Perhubungan Dudy Purwagandhi meninjau kesiapan jaringan TelkomGroup di Yogyakarta untuk Nataru, saat trafik internet internasional diproyeksikan naik 12 persen menjadi 29,73 Tbps.",
+  "image": "assets/img/menhub-tinjau-posko-siaga-telkomgroup-di-yogyakarta-12.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T22:03:43+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486542-menteri-perhubungan-kunjungi-posko-telkomgroup-siaga-nataru-di-yogyakarta",
+  "tags": [
+   "TelkomGroup",
+   "Nataru 2027",
+   "Kementerian Perhubungan",
+   "Konektivitas Internet"
+  ],
+  "body": [
+   "Menteri Perhubungan Dudy Purwagandhi mengunjungi Posko TelkomGroup Siaga Natal dan Tahun Baru 2026/2027 di Kantor Telkom Kota Baru, Yogyakarta, pada Jumat (1/1/2027), didampingi Komisaris Utama Telkom Indonesia Angga Raka Prabowo dan Direktur Utama Telkom Nanang Hendarno. Kunjungan ini untuk mengecek langsung kesiapan jaringan telekomunikasi yang sudah disiagakan sejak 22 Desember, baik dari sisi peralatan maupun petugas yang berjaga. Hal ini penting karena jutaan orang yang bepergian saat libur akhir tahun sangat bergantung pada koneksi internet dan telepon untuk mengatur perjalanan mereka.",
+   "Untuk mengantisipasi lonjakan pemakaian internet, TelkomGroup memperkuat dua gerbang koneksi internasional di Batam dan Manado, yang ditopang oleh 23 jalur kabel bawah laut dengan sistem cadangan berlapis. Artinya, kalau satu jalur kabel bermasalah, lalu lintas data bisa otomatis dialihkan ke jalur lain sehingga koneksi ke luar negeri tidak terputus. Perusahaan memproyeksikan trafik data internasional naik 12 persen dibanding periode Nataru tahun lalu, dengan kapasitas yang disiapkan mencapai 29,73 Tbps, satuan yang menggambarkan seberapa besar volume data yang bisa mengalir setiap detik lewat kabel-kabel itu.",
+   "Selain di jalur internasional, TelkomGroup juga menambah kekuatan jaringan di titik-titik padat seperti bandara, pelabuhan, terminal, stasiun, jalan tol, rest area, jalur arteri, dan kawasan wisata, sekaligus menunjang operasional posko-posko Kementerian Perhubungan di berbagai daerah. Dudy mengapresiasi petugas Telkom yang tetap bekerja di hari libur demi menjaga layanan tetap berjalan, dan menyebut transportasi serta telekomunikasi memiliki misi yang sama, yaitu menghubungkan masyarakat dan memperluas akses ke berbagai kesempatan."
+  ],
+  "fotoAdegan": "Technicians inspecting fiber optic cable conduits at a coastal cable landing station near a harbor, overcast tropical sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2027/01/01/6b37bdb5a37f0-menteri-perhubungan-dudy-purwagandhi-kunjungan-ke-posko-telkomgroup-siaga-nataru-20262027-di-kantor-telkom-kota-baru-yogyakarta-jumat-112027_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret di balik kunjungan ini adalah penambahan kapasitas jaringan internasional, lewat dua gerbang koneksi di Batam dan Manado yang kini ditopang 23 jalur kabel laut bersistem cadangan, disiapkan untuk menampung trafik yang diproyeksikan naik 12 persen dibanding Nataru tahun lalu menjadi 29,73 Tbps, ukuran kecepatan maksimal data yang bisa mengalir tiap detik. Yang terdampak langsung adalah masyarakat yang bepergian dan mengakses internet selama libur Nataru, terutama di titik padat seperti bandara, pelabuhan, dan jalur tol yang disebut dalam kunjungan ini. Polanya menunjukkan TelkomGroup menaikkan kapasitas setiap tahun mengikuti pertumbuhan trafik musiman, bukan investasi satu kali, sehingga arahnya adalah penguatan bertahap infrastruktur konektivitas setiap periode liburan panjang. Yang akan memastikan apakah proyeksi ini akurat adalah data realisasi trafik setelah masa Siaga Nataru berakhir, yang akan menunjukkan apakah lonjakan benar mendekati 29,73 Tbps atau meleset dari perkiraan.",
+  "imageV": "myd6zvrc"
+ },
+ {
   "slug": "pupuk-indonesia-siapkan-rp125-triliun-bangun-pabrik-di-papua-maluku",
   "category": "BUMN",
   "title": "Pupuk Indonesia Siapkan [Rp125 Triliun] Bangun Pabrik di Papua-Maluku",
@@ -56,7 +109,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah lompatan targetnya: realisasi investasi di kawasan ini baru Rp5,13 triliun pada 2026, sementara target tahun 2027 naik jadi Rp9,87 triliun, dan total proyeksi sampai 2029 mencapai Rp87,62 triliun. Artinya, sebagian besar dari angka itu, sekitar Rp77 triliun, baru diharapkan masuk pada 2028 dan 2029, sehingga target besar ini masih berupa proyeksi di atas kertas, bukan investasi yang sudah terjadi. Pihak yang langsung terdampak adalah pelaku industri tekstil di Batang dan Kendal yang ditarget saling terhubung, serta pekerja kawasan yang jumlahnya diperkirakan naik dari sekitar 15 ribu menjadi hampir 40 ribu orang pada 2030, sehingga kebutuhan tempat tinggal mereka ikut melonjak. Arah ini terlihat dari nota kesepahaman dengan BP Tapera, lembaga pengelola tabungan perumahan untuk pekerja, dan BPJS Ketenagakerjaan yang diteken akhir Desember 2026, yang menunjukkan kawasan ini mulai menyiapkan skema cicilan rumah murah bagi pekerja, bukan sekadar menjaring investor baru. Yang akan memastikan apakah lonjakan investasi setelah 2027 ini benar terjadi adalah data realisasi investasi tahun 2027 dan 2028 yang akan diumumkan pemerintah berikutnya.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "kek-tanjung-sauh-catat-investasi-rp7-22-triliun-hingga-2026",
@@ -84,7 +137,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Data yang konkret di sini adalah kesenjangan antara capaian tenaga kerja dan investasi: penyerapan kerja sudah melebihi target 2026 sebesar 109 persen, tapi realisasi investasi baru 85 persen dari target Rp1,229 triliun. Pola seperti ini biasa terjadi saat kawasan masih dalam tahap pembangunan, perusahaan sudah mempekerjakan banyak pekerja proyek sebelum nilai investasi mesin dan infrastruktur produksi benar-benar tercatat penuh. Pihak yang paling terdampak oleh fase ini adalah pekerja konstruksi di Batam dan empat perusahaan energi yang sudah menanam modal, yaitu PT Tanjung Sauh Power, PT Helios Power Technology, PT Dongfang Electric Indonesia, dan PT Harapan Jaya Sentosa, karena bisnis mereka baru akan berjalan penuh setelah pembangkit listrik kawasan beroperasi. Yang perlu dipantau adalah apakah pembangkit listrik itu benar-benar mulai beroperasi pada triwulan I 2027 seperti dijadwalkan, sebab kalau meleset, realisasi investasi 2027 kemungkinan besar ikut tertunda.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "pnm-catat-laba-rp1-65-triliun-layani-16-1-juta-nasabah",

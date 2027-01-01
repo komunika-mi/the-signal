@@ -4,6 +4,62 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "mhgmXRya0bI",
+  "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah, dan Kelas Menengah",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Mayoritas lembaga memproyeksikan ekonomi Indonesia tumbuh 5,2-5,4 persen pada 2027, sementara isu subsidi, nilai tukar rupiah, dan tekanan pada kelas menengah menjadi sorotan.",
+  "takeaway": "Proyeksi ini penting bagi pembaca karena memberi gambaran arah kebijakan ekonomi dan daya beli sepanjang tahun 2027."
+ },
+ {
+  "id": "Yh66NCfRy2g",
+  "title": "Wamenko Perekonomian: UMP Naik, tapi Pengusaha Menjerit",
+  "category": "Ketenagakerjaan",
+  "program": "Indonesia Business Forum",
+  "summary": "Wakil Menteri Koordinator Perekonomian menyebut kenaikan upah riil membutuhkan UMP yang lebih tinggi, namun kalangan pengusaha menilai kebijakan itu memberatkan dunia usaha.",
+  "takeaway": "Topik ini relevan karena menyangkut keseimbangan antara daya beli pekerja dan daya tahan dunia usaha."
+ },
+ {
+  "id": "Jqbl8fUwT6M",
+  "title": "Ancaman Siber ke Perbankan Meningkat Saat Libur Akhir Tahun",
+  "category": "Perbankan",
+  "program": "AKIM",
+  "summary": "Ancaman serangan siber terhadap industri perbankan meningkat selama libur Natal 2026 dan Tahun Baru 2027, seiring perkembangan kecerdasan buatan yang mempercepat pencarian celah keamanan.",
+  "takeaway": "Penting bagi nasabah dan pelaku industri keuangan untuk mewaspadai risiko keamanan digital di sektor perbankan."
+ },
+ {
+  "id": "taA6Qop7t3U",
+  "title": "Waketum Kadin: Dua Hal yang Dibutuhkan Pengusaha di 2027",
+  "category": "Bisnis",
+  "program": "Indonesia Business Forum",
+  "summary": "Wakil Ketua Umum Kadin Indonesia memaparkan dua hal utama yang dibutuhkan pelaku usaha untuk menghadapi tantangan ekonomi sepanjang 2027.",
+  "takeaway": "Pandangan pelaku usaha ini memberi konteks bagi pembaca tentang kesiapan dunia bisnis menyambut tahun baru."
+ },
+ {
+  "id": "hJK2ZHWddjc",
+  "title": "INDEF: Kebijakan Fiskal RI Tertekan, Inflasi Pangan Tinggi",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "INDEF menilai kebijakan fiskal Indonesia menghadapi tekanan berat, dengan inflasi yang didorong oleh harga pangan tercatat cukup besar.",
+  "takeaway": "Analisis ini membantu pembaca memahami risiko fiskal dan tekanan harga pangan yang memengaruhi ekonomi rumah tangga."
+ },
+ {
+  "id": "v7AdvpIvOBs",
+  "title": "Wamenko Perekonomian Akui Birokrasi Investasi Kurang Kondusif",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Wakil Menteri Koordinator Perekonomian mengakui regulasi dan birokrasi investasi di Indonesia masih kurang kondusif bagi iklim usaha.",
+  "takeaway": "Pengakuan pejabat ini relevan bagi investor dan pelaku usaha yang menilai kemudahan berinvestasi di dalam negeri."
+ },
+ {
+  "id": "PB86sSEuKK0",
+  "title": "LPEM FEB UI: Pertumbuhan Ekonomi Tak Sejalan dengan Daya Beli",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Peneliti LPEM FEB UI menyebut pertumbuhan ekonomi Indonesia belum sejalan dengan daya beli masyarakat yang masih tertekan.",
+  "takeaway": "Temuan ini penting karena menyoroti kesenjangan antara angka pertumbuhan makro dan kondisi ekonomi riil masyarakat."
+ },
+ {
   "id": "WYoO6QW0y2M",
   "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah dan Kelas Menengah",
   "category": "Makroekonomi",
@@ -426,61 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Presiden Prabowo Subianto menyoroti dugaan manipulasi laporan volume ekspor kelapa sawit terkait hak guna usaha lahan, bersamaan dengan penyerahan Rp23,97 triliun dan 7,06 juta hektare kawasan hutan oleh Satgas PKH kepada negara.",
   "takeaway": "Isu validitas laporan ekspor sawit dan HGU menyentuh tata kelola industri perkebunan serta penerimaan negara dari sektor kehutanan."
- },
- {
-  "id": "2GNUQgGeIkg",
-  "title": "Presiden Prabowo Subianto Puji Kinerja Satgas Penertiban Kawasan Hutan",
-  "category": "Makroekonomi",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang berhasil mengembalikan Rp23,97 triliun kepada negara serta menata kembali penguasaan 7,06 juta hektare kawasan hutan.",
-  "takeaway": "Pemulihan aset negara senilai triliunan rupiah dan jutaan hektare lahan hutan berdampak langsung pada penerimaan negara dan tata kelola sumber daya alam."
- },
- {
-  "id": "tzGUCOMTpUo",
-  "title": "Satgas PKH Serahkan Rp23,97 Triliun ke Kas Negara",
-  "category": "Makroekonomi",
-  "program": "tvOneNews",
-  "summary": "Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara dan melaporkan pemulihan kawasan hutan seluas lebih dari 7 juta hektare yang sebelumnya dikuasai tanpa izin.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut tambahan penerimaan negara dari penertiban penguasaan lahan hutan yang tidak berizin."
- },
- {
-  "id": "BYT0VBLIKLQ",
-  "title": "Tol Fungsional Yogya-Bawen Dibuka Jelang Nataru",
-  "category": "Industri",
-  "program": "Kabar Siang",
-  "summary": "Ruas tol fungsional Yogyakarta-Bawen seksi satu sepanjang 8,8 km mulai dibuka saat libur Natal dan Tahun Baru hingga 5 Januari 2027.",
-  "takeaway": "Pembukaan ruas tol ini relevan bagi pembaca ekonomi karena berpotensi memperlancar arus logistik dan mobilitas selama musim libur."
- },
- {
-  "id": "YLbHF_R7xKM",
-  "title": "Harga Bahan Pangan di Sejumlah Pasar Daerah Naik",
-  "category": "Makroekonomi",
-  "program": "Kabar Siang",
-  "summary": "Harga sejumlah bahan pangan di berbagai daerah terus merangkak naik menjelang Natal dan Tahun Baru, membebani konsumen dan menekan omzet pedagang.",
-  "takeaway": "Pemantauan harga pangan ini penting bagi pembaca ekonomi untuk melihat tekanan inflasi musiman menjelang Nataru."
- },
- {
-  "id": "CI_F3p7cAWI",
-  "title": "Surabaya Genjot Inovasi Parkir Digital untuk Tingkatkan PAD",
-  "category": "Teknologi",
-  "program": "Inspirasi Pagi",
-  "summary": "Pemkot Surabaya mempercepat penerapan sistem parkir digital dengan pembayaran non-tunai pada 2026 untuk meningkatkan transparansi Pendapatan Asli Daerah sekaligus menata kota.",
-  "takeaway": "Relevan karena menyangkut optimalisasi pendapatan daerah lewat digitalisasi layanan publik."
- },
- {
-  "id": "u-O_OfSRi_A",
-  "title": "Presiden Prabowo Bahas Isu Ekonomi dengan Kabinet di Hambalang",
-  "category": "Makroekonomi",
-  "program": "Kabar Siang",
-  "summary": "Presiden Prabowo Subianto memanggil jajaran menteri bidang ekonomi dalam rapat terbatas di kediamannya, Hambalang, Jawa Barat, untuk membahas perkembangan terkini perekonomian nasional.",
-  "takeaway": "Penting untuk memantau arah kebijakan ekonomi pemerintah yang dibahas langsung oleh kepala negara bersama kabinetnya."
- },
- {
-  "id": "IfCsTdbnIHI",
-  "title": "Penumpang Kereta Cepat Whoosh Meningkat Jelang Nataru",
-  "category": "Industri",
-  "program": "Kabar Utama",
-  "summary": "Jumlah penumpang Kereta Cepat Whoosh mulai meningkat menjelang libur Natal 2026 dan Tahun Baru 2027, seiring tingginya mobilitas masyarakat di masa liburan.",
-  "takeaway": "Tren kenaikan penumpang ini jadi indikator permintaan transportasi publik yang relevan untuk menilai kinerja industri perkeretaapian menjelang akhir tahun."
  }
 ];

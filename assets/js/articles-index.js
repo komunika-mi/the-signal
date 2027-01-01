@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-kirim-397-ribu-barel-minyak-dari-aljazair",
+  "category": "Energi",
+  "title": "Pertamina Kirim 397 Ribu Barel Minyak dari [Aljazair]",
+  "deck": "Anak usaha Pertamina mengirim 397.179 barel minyak mentah hasil produksi sendiri dari ladang di Aljazair, bagian dari strategi memperkuat pasokan energi nasional.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/pertamina-kirim-397-ribu-barel-minyak-dari-aljazair.jpg",
+  "imageV": "myd6zuun",
+  "tags": [
+   "pertamina",
+   "minyak mentah",
+   "aljazair",
+   "ketahanan energi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486546-pertamina-kirim-397-ribu-barel-minyak-dari-aljazair-ini-dampaknya-bagi-ketahana"
+ },
+ {
+  "slug": "menhub-tinjau-posko-siaga-telkomgroup-di-yogyakarta-12",
+  "category": "Teknologi",
+  "title": "Menhub Tinjau Posko Siaga TelkomGroup di Yogyakarta [12%]",
+  "deck": "Menteri Perhubungan Dudy Purwagandhi meninjau kesiapan jaringan TelkomGroup di Yogyakarta untuk Nataru, saat trafik internet internasional diproyeksikan naik 12 persen menjadi 29,73 Tbps.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/menhub-tinjau-posko-siaga-telkomgroup-di-yogyakarta-12.jpg",
+  "imageV": "myd6zvrc",
+  "tags": [
+   "TelkomGroup",
+   "Nataru 2027",
+   "Kementerian Perhubungan",
+   "Konektivitas Internet"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486542-menteri-perhubungan-kunjungi-posko-telkomgroup-siaga-nataru-di-yogyakarta"
+ },
+ {
   "slug": "pupuk-indonesia-siapkan-rp125-triliun-bangun-pabrik-di-papua-maluku",
   "category": "BUMN",
   "title": "Pupuk Indonesia Siapkan [Rp125 Triliun] Bangun Pabrik di Papua-Maluku",
@@ -6472,37 +6506,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "uma-klas-22-desember-tak-ada-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "UMA KLAS 22 Desember: [Tak Ada] Informasi Material Baru",
-  "deck": "Merespons surat BEI soal lonjakan transaksi saham periode 11-21 Desember 2026, KLAS menyatakan tak ada informasi material tersembunyi maupun rencana aksi korporasi dalam waktu dekat.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KLAS",
-   "UMA",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KLAS_E023A_016703e4-5aa9-499c-97ad-422db94d45e0-20261222134751.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tender-wajib-andi-pjs-tawar-rp30-saham-maks-rp120-m-mto",
-  "category": "Aksi Korporasi",
-  "title": "Tender Wajib ANDI: PJS Tawar Rp30/Saham, Maks Rp120 M [MTO]",
-  "deck": "PT Puncak Jaya Sejahtera wajib menawar beli saham publik ANDI sebanyak-banyaknya 4 miliar lembar seharga Rp30 per saham, mulai 23 Desember 2026 hingga 21 Januari 2027.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ANDI",
-   "tender offer",
-   "akuisisi",
-   "Puncak Jaya Sejahtera"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ANDI_E019_27dfa3e8-57b3-45b6-8921-f4056d9af3d9-20261222134337.pdf",
-  "sourceLabel": "IDX"
  }
 ];

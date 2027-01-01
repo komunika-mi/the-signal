@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "WYoO6QW0y2M",
+  "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah dan Kelas Menengah",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Diskusi membahas proyeksi ekonomi Indonesia 2027 dari sisi subsidi, nilai tukar rupiah, dan daya beli kelas menengah. Mayoritas lembaga memperkirakan pertumbuhan 5,2 hingga 5,4 persen, sementara pemerintah menargetkan 6 persen.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyajikan angka proyeksi pertumbuhan yang jadi acuan dunia usaha dan investor di awal tahun."
+ },
+ {
   "id": "ybejtVCoUAk",
   "title": "AS Larang Jual Mobil China, Beijing Siapkan Balasan",
   "category": "Global",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Jumlah penumpang Kereta Cepat Whoosh mulai meningkat menjelang libur Natal 2026 dan Tahun Baru 2027, seiring tingginya mobilitas masyarakat di masa liburan.",
   "takeaway": "Tren kenaikan penumpang ini jadi indikator permintaan transportasi publik yang relevan untuk menilai kinerja industri perkeretaapian menjelang akhir tahun."
- },
- {
-  "id": "1CzcgnNK21w",
-  "title": "Petani Tambak Tolak Rencana Impor Udang Vaname",
-  "category": "UMKM",
-  "program": "Kabar Utama",
-  "summary": "Ratusan petambak udang berunjuk rasa di sejumlah daerah menolak masuknya impor udang vaname, terutama dari Ekuador, yang dinilai merugikan pasar domestik.",
-  "takeaway": "Penolakan ini menyoroti ketegangan antara kebijakan impor dan perlindungan pendapatan petambak lokal di sektor perikanan."
  }
 ];

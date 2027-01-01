@@ -56,7 +56,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah lompatan targetnya: realisasi investasi di kawasan ini baru Rp5,13 triliun pada 2026, sementara target tahun 2027 naik jadi Rp9,87 triliun, dan total proyeksi sampai 2029 mencapai Rp87,62 triliun. Artinya, sebagian besar dari angka itu, sekitar Rp77 triliun, baru diharapkan masuk pada 2028 dan 2029, sehingga target besar ini masih berupa proyeksi di atas kertas, bukan investasi yang sudah terjadi. Pihak yang langsung terdampak adalah pelaku industri tekstil di Batang dan Kendal yang ditarget saling terhubung, serta pekerja kawasan yang jumlahnya diperkirakan naik dari sekitar 15 ribu menjadi hampir 40 ribu orang pada 2030, sehingga kebutuhan tempat tinggal mereka ikut melonjak. Arah ini terlihat dari nota kesepahaman dengan BP Tapera, lembaga pengelola tabungan perumahan untuk pekerja, dan BPJS Ketenagakerjaan yang diteken akhir Desember 2026, yang menunjukkan kawasan ini mulai menyiapkan skema cicilan rumah murah bagi pekerja, bukan sekadar menjaring investor baru. Yang akan memastikan apakah lonjakan investasi setelah 2027 ini benar terjadi adalah data realisasi investasi tahun 2027 dan 2028 yang akan diumumkan pemerintah berikutnya.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "kek-tanjung-sauh-catat-investasi-rp7-22-triliun-hingga-2026",
@@ -84,7 +84,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Data yang konkret di sini adalah kesenjangan antara capaian tenaga kerja dan investasi: penyerapan kerja sudah melebihi target 2026 sebesar 109 persen, tapi realisasi investasi baru 85 persen dari target Rp1,229 triliun. Pola seperti ini biasa terjadi saat kawasan masih dalam tahap pembangunan, perusahaan sudah mempekerjakan banyak pekerja proyek sebelum nilai investasi mesin dan infrastruktur produksi benar-benar tercatat penuh. Pihak yang paling terdampak oleh fase ini adalah pekerja konstruksi di Batam dan empat perusahaan energi yang sudah menanam modal, yaitu PT Tanjung Sauh Power, PT Helios Power Technology, PT Dongfang Electric Indonesia, dan PT Harapan Jaya Sentosa, karena bisnis mereka baru akan berjalan penuh setelah pembangkit listrik kawasan beroperasi. Yang perlu dipantau adalah apakah pembangkit listrik itu benar-benar mulai beroperasi pada triwulan I 2027 seperti dijadwalkan, sebab kalau meleset, realisasi investasi 2027 kemungkinan besar ikut tertunda.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "pnm-catat-laba-rp1-65-triliun-layani-16-1-juta-nasabah",

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "WYoO6QW0y2M",
+  "title": "Proyeksi Ekonomi 2027: Subsidi, Rupiah dan Kelas Menengah",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Diskusi membahas proyeksi ekonomi Indonesia 2027 dari sisi subsidi, nilai tukar rupiah, dan daya beli kelas menengah. Mayoritas lembaga memperkirakan pertumbuhan 5,2 hingga 5,4 persen, sementara pemerintah menargetkan 6 persen.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyajikan angka proyeksi pertumbuhan yang jadi acuan dunia usaha dan investor di awal tahun.",
+  "terbit": "2026-12-30T06:58:48+00:00"
+ },
+ {
   "id": "ybejtVCoUAk",
   "title": "AS Larang Jual Mobil China, Beijing Siapkan Balasan",
   "category": "Global",

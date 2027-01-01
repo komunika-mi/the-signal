@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-naik-ke-rp2-427-000-per-gram-awal-2027",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] ke Rp2.427.000 per Gram Awal 2027",
+  "deck": "Harga emas Antam naik Rp2.000 menjadi Rp2.427.000 per gram pada 1 Januari 2027, sementara harga buyback naik Rp4.000 menjadi Rp2.143.000 per gram.",
+  "date": "1 Januari 2027",
+  "image": "assets/img/harga-emas-antam-naik-ke-rp2-427-000-per-gram-awal-2027.jpg",
+  "imageV": "myd9rpdt",
+  "tags": [
+   "harga emas antam",
+   "harga emas hari ini",
+   "buyback emas",
+   "investasi emas batangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486549-harga-emas-antam-hari-ini-1-januari-2027-naik-tembus-rp2427-juta-per-gram-cek"
+ },
+ {
   "slug": "pertamina-kirim-397-ribu-barel-minyak-dari-aljazair",
   "category": "Energi",
   "title": "Pertamina Kirim 397 Ribu Barel Minyak dari [Aljazair]",
@@ -6488,23 +6505,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_JSMR_E025A_b2f8cc38-fd86-4aac-835f-68e55434869b-20261222143622.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang",
-  "category": "Bisnis",
-  "title": "Pengawasan Kemendag: Baru [47] Persen Usaha Patuh Aturan Dagang",
-  "deck": "Kemendag memberi penghargaan ke daerah dan UMK, tapi data pengawasannya sendiri menunjukkan kepatuhan pelaku usaha dan barang beredar masih di bawah separuh.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang.jpg",
-  "imageV": "mxye8hwb",
-  "tags": [
-   "Kemendag",
-   "pengawasan pasar",
-   "sertifikat halal",
-   "perlindungan konsumen"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

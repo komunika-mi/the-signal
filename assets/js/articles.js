@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-naik-ke-rp2-427-000-per-gram-awal-2027",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] ke Rp2.427.000 per Gram Awal 2027",
+  "deck": "Harga emas Antam naik Rp2.000 menjadi Rp2.427.000 per gram pada 1 Januari 2027, sementara harga buyback naik Rp4.000 menjadi Rp2.143.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-ke-rp2-427-000-per-gram-awal-2027.jpg",
+  "date": "1 Januari 2027",
+  "isoDate": "2027-01-01T23:16:08+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486549-harga-emas-antam-hari-ini-1-januari-2027-naik-tembus-rp2427-juta-per-gram-cek",
+  "tags": [
+   "harga emas antam",
+   "harga emas hari ini",
+   "buyback emas",
+   "investasi emas batangan"
+  ],
+  "body": [
+   "Harga emas Antam mengawali tahun 2027 dengan kenaikan tipis. Pada Jumat pagi, 1 Januari 2027, harga emas batangan ukuran 1 gram tercatat Rp2.427.000, naik Rp2.000 dibanding posisi sebelumnya di Rp2.425.000. Pergerakan ini tetap menjadi acuan bagi masyarakat yang membeli emas sebagai tempat menyimpan nilai uang di tengah ketidakpastian ekonomi.",
+   "Harga buyback, yakni nilai yang dibayarkan Antam ketika seseorang menjual kembali emas batangannya, juga naik Rp4.000 menjadi Rp2.143.000 per gram. Dengan begitu, selisih antara harga beli dan harga jual kembali mencapai sekitar Rp284.000 per gram, angka yang perlu diperhitungkan sebelum memutuskan membeli emas untuk kebutuhan jangka pendek. Data ini merujuk pembaruan resmi laman Logam Mulia pada pukul 06.32 WIB.",
+   "Sehari sebelumnya, pada Kamis 31 Desember 2026, harga emas Antam sempat diperbarui dua kali. Pada pagi hari harga tercatat Rp2.412.000 per gram, lalu naik Rp13.000 pada sore harinya. Dibandingkan lonjakan sore itu, kenaikan Rp2.000 pada pagi tahun baru ini jauh lebih kecil.",
+   "Pergerakan harga emas dalam satu hari belum cukup menggambarkan arah tren jangka panjang. Faktor seperti kondisi ekonomi global, nilai tukar rupiah, dan permintaan pasar tetap menjadi penentu utama naik turunnya harga emas batangan ke depan."
+  ],
+  "fotoAdegan": "Close-up of stacked small gold bars on a velvet tray inside a jewelry counter, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2027/01/01/6b37d0dd66cea-harga-emas-antam-hari-ini-1-januari-2027-naik-tembus-rp2427-juta-per-gram-cek-daftar-lengkapnya_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret ada dua angka: harga jual emas Antam naik Rp2.000 menjadi Rp2.427.000 per gram, sementara harga buyback, yaitu harga beli ulang oleh Antam, naik Rp4.000 menjadi Rp2.143.000 per gram. Selisih keduanya, sekitar Rp284.000 per gram, adalah biaya yang harus ditanggung siapa pun yang membeli emas batangan lalu menjualnya kembali dalam waktu dekat, jadi paling terasa bagi pembeli ritel yang menganggap emas sebagai tabungan jangka pendek. Dibandingkan dengan kenaikan Rp13.000 pada sore 31 Desember 2026, laju kenaikan pagi ini jauh lebih kecil, yang bisa berarti kenaikan harga emas mulai melambat setelah momentum akhir tahun, atau bisa juga sekadar jeda sesaat sebelum naik lagi. Data yang ada baru mencakup dua hari sehingga belum cukup untuk memastikan arah mana yang benar. Yang akan menjawabnya adalah pembaruan harga Logam Mulia pada hari-hari kerja berikutnya serta pergerakan harga emas dunia dan nilai tukar rupiah yang biasanya ikut menggerakkan harga emas di dalam negeri.",
+  "imageV": "myd9rpdt"
+ },
+ {
   "slug": "pertamina-kirim-397-ribu-barel-minyak-dari-aljazair",
   "category": "Energi",
   "title": "Pertamina Kirim 397 Ribu Barel Minyak dari [Aljazair]",
@@ -109,7 +136,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah lompatan targetnya: realisasi investasi di kawasan ini baru Rp5,13 triliun pada 2026, sementara target tahun 2027 naik jadi Rp9,87 triliun, dan total proyeksi sampai 2029 mencapai Rp87,62 triliun. Artinya, sebagian besar dari angka itu, sekitar Rp77 triliun, baru diharapkan masuk pada 2028 dan 2029, sehingga target besar ini masih berupa proyeksi di atas kertas, bukan investasi yang sudah terjadi. Pihak yang langsung terdampak adalah pelaku industri tekstil di Batang dan Kendal yang ditarget saling terhubung, serta pekerja kawasan yang jumlahnya diperkirakan naik dari sekitar 15 ribu menjadi hampir 40 ribu orang pada 2030, sehingga kebutuhan tempat tinggal mereka ikut melonjak. Arah ini terlihat dari nota kesepahaman dengan BP Tapera, lembaga pengelola tabungan perumahan untuk pekerja, dan BPJS Ketenagakerjaan yang diteken akhir Desember 2026, yang menunjukkan kawasan ini mulai menyiapkan skema cicilan rumah murah bagi pekerja, bukan sekadar menjaring investor baru. Yang akan memastikan apakah lonjakan investasi setelah 2027 ini benar terjadi adalah data realisasi investasi tahun 2027 dan 2028 yang akan diumumkan pemerintah berikutnya.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "kek-tanjung-sauh-catat-investasi-rp7-22-triliun-hingga-2026",
@@ -137,7 +165,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Data yang konkret di sini adalah kesenjangan antara capaian tenaga kerja dan investasi: penyerapan kerja sudah melebihi target 2026 sebesar 109 persen, tapi realisasi investasi baru 85 persen dari target Rp1,229 triliun. Pola seperti ini biasa terjadi saat kawasan masih dalam tahap pembangunan, perusahaan sudah mempekerjakan banyak pekerja proyek sebelum nilai investasi mesin dan infrastruktur produksi benar-benar tercatat penuh. Pihak yang paling terdampak oleh fase ini adalah pekerja konstruksi di Batam dan empat perusahaan energi yang sudah menanam modal, yaitu PT Tanjung Sauh Power, PT Helios Power Technology, PT Dongfang Electric Indonesia, dan PT Harapan Jaya Sentosa, karena bisnis mereka baru akan berjalan penuh setelah pembangkit listrik kawasan beroperasi. Yang perlu dipantau adalah apakah pembangkit listrik itu benar-benar mulai beroperasi pada triwulan I 2027 seperti dijadwalkan, sebab kalau meleset, realisasi investasi 2027 kemungkinan besar ikut tertunda.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pnm-catat-laba-rp1-65-triliun-layani-16-1-juta-nasabah",

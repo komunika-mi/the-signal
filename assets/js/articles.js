@@ -1,6 +1,34 @@
-// Rangkuman editorial The Signal dari tvOneNews.com/ekonomi. Bukan salinan artikel asli.
-// Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
+// Rangkuman editorial The Signal. Berita dari tvOneNews.com/ekonomi,
+// aksi korporasi dari keterbukaan informasi IDX. Bukan salinan sumber asli.
+// Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
+ {
+  "slug": "keju-gppj-bel-teken-cspa-jual-beli-saham-bersyarat",
+  "category": "Aksi Korporasi",
+  "title": "KEJU: GPPJ-Bel Teken [CSPA] Jual Beli Saham Bersyarat",
+  "deck": "GPPJ menandatangani Perjanjian Jual Beli Saham Bersyarat dengan Bel S.A untuk melepas sebagian sahamnya di KEJU, tanpa mengubah susunan pengendali perusahaan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Januari 2027",
+  "isoDate": "2027-01-02T07:43:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202701/20270102_KEJU_E019_4128cf99-7da9-43f6-8df2-f30cf23cf2d5-20270102074401.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KEJU",
+  "tags": [
+   "KEJU",
+   "GOOD",
+   "Bel S.A",
+   "CSPA"
+  ],
+  "body": [
+   "PT Mulia Boga Raya Tbk (KEJU) menyampaikan keterbukaan informasi bahwa pemegang saham pengendalinya, PT Garudafood Putra Putri Jaya Tbk (GOOD), telah menandatangani Perjanjian Jual Beli Saham Bersyarat atau CSPA dengan Bel S.A, perusahaan asal Perancis, pada akhir Desember 2026. Dalam perjanjian itu, GPPJ bertindak sebagai penjual dan Bel sebagai pembeli atas sebagian saham yang dimiliki GPPJ di KEJU. KEJU sendiri bukan pihak dalam perjanjian ini, dan informasinya diterima dari surat GPPJ tertanggal 31 Desember 2026 yang juga disampaikan GPPJ kepada Otoritas Jasa Keuangan.",
+   "Nilai transaksi dan jumlah saham yang akan berpindah tangan belum ditentukan karena masih bergantung pada sejumlah syarat pendahuluan yang diatur dalam CSPA. Kedua angka itu baru akan disepakati GPPJ dan Bel secara terpisah begitu syarat-syarat tersebut terpenuhi atau dikesampingkan. GPPJ menyatakan rencana penjualan sebagian sahamnya di KEJU ini bertujuan memperkuat permodalan GPPJ sendiri untuk mendukung pengembangan usahanya, bukan untuk kebutuhan KEJU.",
+   "Meski sebagian saham berpindah dari GPPJ ke Bel, susunan pengendalian KEJU tidak berubah. GPPJ akan tetap menjadi pemegang saham mayoritas KEJU, sementara Bel dan GPPJ tetap berstatus pengendali bersama atau joint controller perusahaan, sama seperti sebelum transaksi ini. GPPJ menyebut akan memenuhi ketentuan POJK Nomor 17/2020 tentang transaksi material dan POJK Nomor 42/2020 tentang transaksi afiliasi sepanjang relevan, dan KEJU menyatakan tidak ada dampak langsung terhadap kegiatan operasional, hukum, atau kondisi keuangan perseroan akibat rencana transaksi ini."
+  ],
+  "fotoAdegan": "A factory worker in hairnet and apron packaging blocks of processed cheese on a stainless steel production line under bright lights",
+  "takeaway": "Laporan ini netral bagi KEJU: yang berpindah adalah sebagian saham antara dua pemegang saham pengendali yang sama-sama sudah ada di perusahaan, bukan penerbitan saham baru atau perubahan kendali, dan besaran transaksinya sendiri belum diketahui sehingga belum bisa dibaca sebagai sinyal kuat ke arah mana pun. Yang tersentuh hanya komposisi kepemilikan di level pengendali, bukan pos keuangan KEJU seperti ekuitas, arus kas, atau laba per saham, karena KEJU bukan pihak yang menerbitkan atau melepas saham dan jumlah saham beredarnya tidak bertambah. Yang perlu dipantau adalah keterbukaan informasi susulan yang dijanjikan GPPJ dan KEJU begitu nilai transaksi, jumlah saham, dan tanggal penyelesaian (closing) CSPA ini disepakati, karena dokumen ini sendiri belum mencantumkan tanggal pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Jual Beli Saham Bersyarat antara PT Garudafood Putra Putri Jaya Tbk sebagai penjual dan Bel S.A sebagai pembeli."
+ },
  {
   "slug": "harga-emas-antam-naik-ke-rp2-427-000-per-gram-awal-2027",
   "category": "Bisnis",

@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "keju-gppj-bel-teken-cspa-jual-beli-saham-bersyarat",
+  "category": "Aksi Korporasi",
+  "title": "KEJU: GPPJ-Bel Teken [CSPA] Jual Beli Saham Bersyarat",
+  "deck": "GPPJ menandatangani Perjanjian Jual Beli Saham Bersyarat dengan Bel S.A untuk melepas sebagian sahamnya di KEJU, tanpa mengubah susunan pengendali perusahaan.",
+  "date": "2 Januari 2027",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KEJU",
+   "GOOD",
+   "Bel S.A",
+   "CSPA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202701/20270102_KEJU_E019_4128cf99-7da9-43f6-8df2-f30cf23cf2d5-20270102074401.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-emas-antam-naik-ke-rp2-427-000-per-gram-awal-2027",
   "category": "Bisnis",
   "title": "Harga Emas Antam [Naik] ke Rp2.427.000 per Gram Awal 2027",
@@ -6488,22 +6504,6 @@ var ARTICLES = [
    "likuiditas"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_LION_E019_125ae396-cb3c-45e1-ad4e-dca9dc7c2154-20261222151331.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "merger-jsmr-rp4-18-triliun-lmj-tol-digabung-ke-jtt",
-  "category": "Aksi Korporasi",
-  "title": "[Merger] JSMR Rp4,18 Triliun: LMJ-TOL Digabung ke JTT",
-  "deck": "JTT menggabungkan dua anak usahanya, LMJ dan TOL, dalam transaksi afiliasi senilai Rp4,18 triliun berdasarkan nilai ekuitas per 30 November 2026.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JSMR",
-   "Transaksi Afiliasi",
-   "Merger",
-   "Jasa Marga"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_JSMR_E025A_b2f8cc38-fd86-4aac-835f-68e55434869b-20261222143622.pdf",
   "sourceLabel": "IDX"
  }
 ];

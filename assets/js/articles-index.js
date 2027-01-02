@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-siapkan-stimulus-rp31-7-triliun-untuk-2027",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Siapkan Stimulus [Rp31,7 Triliun] untuk 2027",
+  "deck": "Kemenko Perekonomian merangkum agenda ekonomi 2027: sistem ekspor satu pintu, perluasan akses pasar Uni Eropa, dan stimulus Rp31,7 triliun untuk menjaga daya beli serta lapangan kerja.",
+  "date": "2 Januari 2027",
+  "image": "assets/img/pasar-beras.jpg",
+  "tags": [
+   "IEU-CEPA",
+   "Ekspor",
+   "Stimulus Ekonomi",
+   "APBN 2027"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7340/pemerintah-perkuat-reformasi-2027-untuk-meningkatkan-daya-saing-global-dan-pertumbuhan-ekonomi",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Stagnan] di Rp2.427.000 Awal Tahun 2027",
@@ -5612,7 +5628,7 @@ var ARTICLES = [
   "title": "Pemerintah Luncurkan Aksi Antikorupsi [SDA] dan Logistik 2027-2028",
   "deck": "Kemenko Perekonomian mengemban empat aksi pencegahan korupsi 2027-2028, dari tata kelola dagang-logistik hingga integrasi data penerimaan negara sektor sumber daya alam.",
   "date": "23 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "antikorupsi",
    "tata kelola SDA",
@@ -5952,7 +5968,7 @@ var ARTICLES = [
   "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
   "deck": "Kemenko Perekonomian melaporkan proses aksesi RI ke OECD sudah 80 persen pada tahap pengumpulan informasi, sembari sejumlah perjanjian dagang internasional mulai berlaku akhir tahun ini.",
   "date": "22 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "OECD",
    "Perdagangan Internasional",
@@ -6489,22 +6505,6 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_AREA_E023A_a4c7846b-edfb-483f-a462-383bf0614967-20261222153011.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ranc-jawab-permintaan-bursa-tak-ada-fakta-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "RANC Jawab Permintaan Bursa: [Tak Ada] Fakta Material Baru",
-  "deck": "Supra Boga Lestari menegaskan tak ada informasi material tersembunyi di balik volatilitas sahamnya, menyusul RUPSLB 9 Desember yang menyetujui perluasan bidang usaha.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RANC",
-   "Supra Boga Lestari",
-   "Volatilitas Saham",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_RANC_E023A_d08425c3-2170-44ae-b3d8-e410ad6ab0f5-20261222152906.pdf",
   "sourceLabel": "IDX"
  }
 ];

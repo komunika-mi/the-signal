@@ -1,6 +1,6 @@
 // Data pasar harian. Dibuat otomatis - jangan diedit manual.
 var MARKET = {
- "diperbarui": "2027-01-02T11:05:55.058Z",
+ "diperbarui": "2027-01-02T13:36:08.043Z",
  "ihsg": {
   "nilai": "5.151,49",
   "delta": "▲0,60%",
@@ -23,5 +23,5 @@ var MARKET = {
   "delta": "▼4,91%",
   "naik": false
  },
- "tanggalWIB": "Sabtu, 2 Januari 2027 &middot; 18.05 WIB"
+ "tanggalWIB": "Sabtu, 2 Januari 2027 &middot; 20.36 WIB"
 };

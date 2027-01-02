@@ -28,7 +28,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Rilis ini sebenarnya bukan kebijakan baru, melainkan rangkuman program yang sudah berjalan, yaitu sistem ekspor satu pintu lewat portal NADI, perjanjian dagang IEU-CEPA, dan stimulus Rp31,7 triliun, yang dikemas ulang sebagai agenda 2027. Yang benar-benar baru hanya tahapannya: portal NADI baru masuk Tahap I pada awal tahun ini dan akan lanjut ke Tahap II, sementara ekspor sawit ke Uni Eropa diproyeksikan naik ke 2,04 juta ton tahun ini dari 1,94 juta ton tahun lalu. Pihak yang paling terdampak adalah eksportir batu bara, sawit, dan ferroalloy yang wajib memakai sistem satu pintu itu, pekebun sawit rakyat yang harus memenuhi syarat ketertelusuran agar tetap bisa menjual ke Eropa, serta penerima manfaat stimulus seperti peserta magang, peserta pelatihan vokasi, dan pembeli rumah dengan KPR bersubsidi. Arah kebijakan ini tampak melanjutkan konsolidasi sistem ekspor lewat satu portal digital, tetapi bagian yang belum tuntas adalah pengakuan Uni Eropa atas ISPO sebagai setara EUDR, sebab rilis ini hanya menyebut pemerintah sedang mendorong pengakuan itu, bukan memastikan sudah tercapai, dan kejelasan soal itu sepanjang tahun ini akan menentukan apakah target ekspor sawit ke Eropa benar-benar tercapai.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027",

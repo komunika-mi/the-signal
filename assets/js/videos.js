@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "cllznMZEgcQ",
+  "title": "Wapres: Indonesia Diprediksi Jadi Kekuatan Ekonomi Keempat Dunia",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wakil Presiden Andi Amran Sulaiman menghadiri pelantikan Pengurus Pusat Ikatan Alumni Universitas Hasanuddin sekaligus menyampaikan proyeksi bahwa Indonesia akan menjadi kekuatan ekonomi keempat terbesar dunia.",
+  "takeaway": "Proyeksi posisi ekonomi Indonesia di panggung global ini penting bagi pembaca yang ingin memahami arah dan target pertumbuhan ekonomi nasional ke depan.",
+  "terbit": "2027-01-02T10:58:31+00:00"
+ },
+ {
   "id": "yBLHhbkA7tI",
   "title": "Warga Tolak Kenaikan Tarif Transjakarta Jadi Rp5.000",
   "category": "Bisnis",

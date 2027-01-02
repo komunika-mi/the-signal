@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "cllznMZEgcQ",
+  "title": "Wapres: Indonesia Diprediksi Jadi Kekuatan Ekonomi Keempat Dunia",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wakil Presiden Andi Amran Sulaiman menghadiri pelantikan Pengurus Pusat Ikatan Alumni Universitas Hasanuddin sekaligus menyampaikan proyeksi bahwa Indonesia akan menjadi kekuatan ekonomi keempat terbesar dunia.",
+  "takeaway": "Proyeksi posisi ekonomi Indonesia di panggung global ini penting bagi pembaca yang ingin memahami arah dan target pertumbuhan ekonomi nasional ke depan."
+ },
+ {
   "id": "yBLHhbkA7tI",
   "title": "Warga Tolak Kenaikan Tarif Transjakarta Jadi Rp5.000",
   "category": "Bisnis",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Kejaksaan Agung bersama Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara melalui Kementerian Keuangan, hasil denda administratif penertiban kawasan hutan.",
   "takeaway": "Rincian nilai denda hingga satuan rupiah penting bagi pembaca yang mengikuti arus penerimaan negara bukan pajak dari sektor sumber daya alam."
- },
- {
-  "id": "CWqaUC7nGDQ",
-  "title": "Presiden Prabowo Apresiasi Kinerja Satgas PKH",
-  "category": "Makroekonomi",
-  "program": "Kabar Utama",
-  "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang menyerahkan Rp23,97 triliun kepada negara dan melaporkan penguasaan kembali 7,06 juta hektare kawasan hutan.",
-  "takeaway": "Data luas lahan yang dikuasai kembali memberi gambaran skala pemulihan aset negara di sektor kehutanan yang berdampak pada ekonomi daerah."
  }
 ];

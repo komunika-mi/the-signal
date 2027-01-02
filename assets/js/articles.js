@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Stagnan] di Rp2.427.000 Awal Tahun 2027",
+  "deck": "Harga emas Antam tak berubah pada hari kedua 2027, bertahan di Rp2.427.000 per gram, sementara buyback tetap di Rp2.143.000 per gram.",
+  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027.jpg",
+  "date": "2 Januari 2027",
+  "isoDate": "2027-01-02T08:33:05+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486581-harga-emas-antam-hari-ini-2-januari-tak-bergerak-sejak-hari-pertama-2027-tetap-di-angka-rp2427000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada 2 Januari 2027 tidak mengalami perubahan dibandingkan sehari sebelumnya, tetap bertahan di Rp2.427.000 per gram. Stagnasi dua hari beruntun di awal tahun ini menjadi acuan bagi masyarakat yang menjadikan emas sebagai instrumen simpanan maupun investasi jangka panjang.",
+   "Harga pembelian kembali atau buyback juga tidak bergerak, tetap berada di Rp2.143.000 per gram sejak 1 Januari. Dengan begitu, selisih antara harga jual dan harga beli kembali emas Antam masih berkisar Rp284.000 per gram, menurut data yang tercantum di laman resmi Logam Mulia.",
+   "Antam mengingatkan bahwa harga emas batangan bisa berubah sewaktu-waktu mengikuti pergerakan pasar. Transaksi buyback dengan nilai di atas Rp10.000.000 akan dipotong PPh Pasal 22 sebesar 1,5 persen langsung dari total nilai transaksi saat pencairan.",
+   "Sementara itu, pembelian emas Antam dikenakan pajak PPh sebesar 0,25 persen dari harga dasar yang tercantum di laman resmi. Ketentuan pajak ini berlaku umum dan tidak bergantung pada naik turunnya harga harian."
+  ],
+  "fotoAdegan": "Close-up of small stacked gold bullion bars on a velvet tray inside a jewelry shop display case, soft warm lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah sebenarnya nihil: harga jual Rp2.427.000 dan harga buyback Rp2.143.000 per gram sama persis dengan hari sebelumnya, sehingga selisih jual-beli tetap di kisaran Rp284.000 per gram. Yang merasakan dampaknya adalah pemilik emas Antam yang berniat menjual kembali dalam jumlah besar, karena transaksi buyback di atas Rp10 juta tetap kena potongan PPh Pasal 22 sebesar 1,5 persen, sementara pembelian baru kena pajak 0,25 persen dari harga dasar. Dua hari data saja belum cukup untuk membaca apakah stagnasi ini sekadar efek sepinya transaksi di awal tahun baru atau tanda harga emas domestik mulai melandai. Yang perlu ditunggu adalah pergerakan harga dalam sepekan ke depan serta arah harga emas dunia, karena harga Antam biasanya mengikuti keduanya.",
+  "imageV": "mye0xap6"
+ },
+ {
   "slug": "keju-gppj-bel-teken-cspa-jual-beli-saham-bersyarat",
   "category": "Aksi Korporasi",
   "title": "KEJU: GPPJ-Bel Teken [CSPA] Jual Beli Saham Bersyarat",

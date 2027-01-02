@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Stagnan] di Rp2.427.000 Awal Tahun 2027",
+  "deck": "Harga emas Antam tak berubah pada hari kedua 2027, bertahan di Rp2.427.000 per gram, sementara buyback tetap di Rp2.143.000 per gram.",
+  "date": "2 Januari 2027",
+  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027.jpg",
+  "imageV": "mye0xap6",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486581-harga-emas-antam-hari-ini-2-januari-tak-bergerak-sejak-hari-pertama-2027-tetap-di-angka-rp2427000-per-gram"
+ },
+ {
   "slug": "keju-gppj-bel-teken-cspa-jual-beli-saham-bersyarat",
   "category": "Aksi Korporasi",
   "title": "KEJU: GPPJ-Bel Teken [CSPA] Jual Beli Saham Bersyarat",
@@ -6488,22 +6505,6 @@ var ARTICLES = [
    "Keterbukaan Informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_RANC_E023A_d08425c3-2170-44ae-b3d8-e410ad6ab0f5-20261222152906.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lion-teken-perubahan-kredit-bca-limit-rp35-miliar",
-  "category": "Aksi Korporasi",
-  "title": "LION Teken Perubahan Kredit BCA: [Limit] Rp35 Miliar",
-  "deck": "Lion Metal Works menandatangani perubahan fasilitas kredit multiguna dengan BCA senilai Rp35 miliar untuk memperkuat arus kas, berlaku hingga November 2027.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LION",
-   "Bank BCA",
-   "fasilitas kredit",
-   "likuiditas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_LION_E019_125ae396-cb3c-45e1-ad4e-dca9dc7c2154-20261222151331.pdf",
   "sourceLabel": "IDX"
  }
 ];

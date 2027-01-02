@@ -3,6 +3,88 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "plts-cirata-baru-pakai-15-persen-waduk-bisa-tiga-kali-lipat",
+  "category": "Energi",
+  "title": "PLTS Cirata Baru Pakai 15 Persen Waduk, Bisa [Tiga] Kali Lipat",
+  "deck": "Panel surya di Waduk Cirata baru menutupi 15 persen permukaan waduk, menyisakan ruang pengembangan hingga tiga kali kapasitas yang sudah terpasang menurut PLN.",
+  "image": "assets/img/plts-cirata-baru-pakai-15-persen-waduk-bisa-tiga-kali-lipat.jpg",
+  "date": "2 Januari 2027",
+  "isoDate": "2027-01-02T15:37:43.968Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/baru-15-persen-waduk-terpakai-plts-terapung-cirata-berpeluang-tumbuh-tiga-kali-lipat",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "PLTS Cirata",
+   "Energi Terbarukan",
+   "PLN",
+   "Purwakarta"
+  ],
+  "body": [
+   "Panel surya terapung di Waduk Cirata, Purwakarta, saat ini hanya menutupi sekitar 15 persen permukaan waduk. Artinya masih ada sekitar 85 persen area yang belum dimanfaatkan, sehingga kapasitas Pembangkit Listrik Tenaga Surya (PLTS) Terapung Cirata berpeluang tumbuh hingga tiga kali lipat dari yang terpasang saat ini. Rencana itu disampaikan oleh Wahyudi, yang menegaskan proyek perluasan ini masih sebatas perencanaan dan kajian, belum ada kepastian jadwal pembangunan.",
+   "Dengan kapasitas yang beroperasi sekarang, PLTS Cirata diklaim mampu memenuhi 10 hingga 11 persen kebutuhan listrik Kabupaten Purwakarta, setara dengan pemakaian sekitar 190 ribu pelanggan rumah tangga. Salah satu keunggulan lokasi ini adalah jaringannya sudah tersambung dengan Pembangkit Listrik Tenaga Air (PLTA) Cirata, sehingga listrik yang dihasilkan panel surya bisa langsung dialirkan ke sistem kelistrikan Jawa-Bali tanpa perlu disimpan dulu. Infrastruktur yang sudah ada ini disebut jadi modal utama kalau rencana perluasan benar dijalankan.",
+   "Seperti pembangkit surya pada umumnya, produksi listriknya bergantung penuh pada cuaca. Saat langit cerah, pembangkit bisa beroperasi optimal sekitar 12 jam sehari, tapi produksinya berkurang saat mendung dan berhenti sama sekali pada malam hari. Sejak diresmikan pada 9 November 2023, PLTS ini disebut beroperasi tanpa gangguan berarti di luar pemeliharaan rutin, dengan petugas yang berjaga 24 jam.",
+   "Pada kesempatan yang sama, Wahyudi juga melaporkan hasil pemantauan Posko Nasional selama libur Natal dan Tahun Baru. Pasokan listrik di Jawa, Sumatera, Kalimantan, Sulawesi, Nusa Tenggara, Maluku, hingga Papua dilaporkan aman tanpa kekurangan daya, didukung kesiapan pembangkit PLN Group seperti PLTS, PLTA, dan PLTGU, serta ketersediaan bahan bakar selama masa libur."
+  ],
+  "fotoAdegan": "Rows of dark floating solar panels covering part of a large mountain-ringed reservoir, a small maintenance boat passing nearby.",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-baru-15-persen-waduk-terpakai-plts-terapung-cirata-berpeluang-tumbuh-tiga-kali-lipat-x53dcsm.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah di sini bukan kapasitas PLTS Cirata yang sudah berjalan, melainkan pengakuan resmi bahwa baru 15 persen permukaan waduk yang dipakai, sehingga ada ruang perluasan sampai tiga kali lipat dari yang ada sekarang. Yang kena dampak langsung adalah sistem kelistrikan Jawa-Bali dan warga Purwakarta, karena kapasitas yang ada saja sudah menutupi 10-11 persen kebutuhan listrik kabupaten itu, setara pemakaian 190 ribu rumah tangga. Tapi rencana perluasan tiga kali lipat itu sendiri, menurut Wahyudi, masih sebatas perencanaan dan kajian, tanpa kepastian kapan studi itu rampung atau kapan keputusan investasi diambil. Yang perlu dipantau adalah apakah PLN atau pengelola PLTS nantinya mengumumkan target kapasitas dan jadwal konkret, karena tanpa itu potensi tiga kali lipat ini baru sebatas wacana, belum jadi proyek yang berjalan.",
+  "imageV": "myeldrej"
+ },
+ {
+  "slug": "hba-batubara-januari-naik-ke-usd140-50-tertinggi-sejak-2023",
+  "category": "Energi",
+  "title": "HBA Batubara Januari [Naik] ke USD140,50, Tertinggi sejak 2023",
+  "deck": "Kementerian ESDM menetapkan Harga Batubara Acuan periode pertama Januari 2027 sebesar USD140,50 per ton, naik 2,95 persen dari Desember dan tertinggi sejak Agustus 2023.",
+  "image": "assets/img/hba-batubara-januari-naik-ke-usd140-50-tertinggi-sejak-2023.jpg",
+  "date": "2 Januari 2027",
+  "isoDate": "2027-01-02T15:37:43.231Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/hba-januari-2027-naik-ke-usd14050-per-ton-tertinggi-sejak-agustus-2023",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "HBA",
+   "Batubara",
+   "ESDM",
+   "Royalti"
+  ],
+  "body": [
+   "Pemerintah melalui Kementerian ESDM menetapkan Harga Batubara Acuan (HBA) periode pertama Januari 2027 sebesar USD140,50 per ton, naik 2,95 persen dibanding periode kedua Desember 2026 yang sebesar USD136,48 per ton. Level ini menjadi yang tertinggi sejak Agustus 2023, saat HBA sempat mencapai USD179,90 per ton. Kenaikan ini penting karena HBA menjadi dasar perhitungan royalti, yakni setoran wajib yang harus dibayar perusahaan tambang batubara ke negara, sehingga ikut mempengaruhi penerimaan negara dari sektor ini.",
+   "Secara tahunan, kenaikannya jauh lebih tajam. Dibandingkan periode pertama Januari 2026 yang sebesar USD103,30 per ton, HBA kali ini naik USD37,20 per ton atau sekitar 36 persen. Selain HBA utama, pemerintah juga menetapkan tiga kategori harga acuan lain berdasarkan kesetaraan nilai kalori, yang seluruhnya juga naik: HBA I untuk kalori 5.300 kcal/kg GAR sebesar USD112,32 per ton (naik 1,97 persen), HBA II untuk kalori 4.100 kcal/kg GAR sebesar USD78,22 per ton (naik 2,03 persen), dan HBA III untuk kalori 3.400 kcal/kg GAR sebesar USD57,61 per ton, dengan kenaikan 6,43 persen, yang terbesar di antara semuanya.",
+   "Kenaikan HBA dipicu oleh menguatnya harga jual aktual batubara dalam transaksi yang menjadi dasar perhitungannya, yakni data pengapalan atau penjualan sepanjang 8 November hingga 7 Desember 2026 yang dilaporkan lewat aplikasi ePNBP Minerba untuk pembayaran royalti. HBA periode pertama Januari 2027 ini berlaku selama 1-14 Januari 2027 dan menjadi dasar perhitungan Harga Patokan Batubara untuk batubara dengan nilai kalori di atas 6.000 kcal/kg GAR.",
+   "Penetapan HBA mengacu pada Keputusan Menteri ESDM Nomor 268 Tahun 2025, dengan perhitungan berdasarkan rata-rata tertimbang volume harga jual batubara pada titik serah free on board (FOB) di atas kapal, untuk rentang kalori tertentu. Dari angka itu, pemerintah menghitung Harga Patokan Batubara dengan mempertimbangkan kualitas masing-masing batubara, mulai dari nilai kalori, kandungan air, kandungan belerang, hingga kandungan abu, sehingga harga yang dipakai untuk menghitung royalti mengikuti spesifikasi batubara yang sebenarnya diperdagangkan."
+  ],
+  "fotoAdegan": "Excavator loading coal onto a large haul truck at an open-pit mine, dusty morning light, distant hills",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-hba-januari-2027-naik-ke-usd14050-per-ton-tertinggi-sejak-agustus-2023-v02llxn.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah adalah acuan harga batubara yang dipakai pemerintah untuk menghitung setoran wajib atau royalti dari perusahaan tambang, yang kini naik ke USD140,50 per ton, tertinggi dalam lebih dari tiga tahun terakhir dan naik 36 persen dibanding Januari tahun lalu. Karena setoran royalti dihitung dari harga patokan yang mengikuti acuan ini, kenaikan tersebut langsung berarti kewajiban pembayaran perusahaan tambang batubara ke negara ikut membesar, sekaligus mendongkrak penerimaan negara dari sektor pertambangan. Pola kenaikan yang konsisten, baik dibanding bulan sebelumnya maupun setahun terakhir, mengarah pada harga batubara global yang masih menguat, bukan lonjakan sesaat. Yang akan memastikan apakah tren ini berlanjut atau mulai mereda adalah penetapan HBA periode kedua Januari 2027, yang biasanya diumumkan pertengahan bulan ini.",
+  "imageV": "myeldtd7"
+ },
+ {
+  "slug": "pnm-padukan-modal-dan-pendampingan-bagi-nasabah-2027",
+  "category": "UMKM",
+  "title": "PNM Padukan Modal dan [Pendampingan] bagi Nasabah 2027",
+  "deck": "PNM menargetkan pembiayaan dan pendampingan usaha berjalan beriringan pada 2027, setelah program kredit bunga 8% untuk perempuan prasejahtera melampaui target pada 2026.",
+  "image": "assets/img/pnm-padukan-modal-dan-pendampingan-bagi-nasabah-2027.jpg",
+  "date": "2 Januari 2027",
+  "isoDate": "2027-01-02T20:42:56+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486638-bukan-sekadar-modal-pnm-siap-dampingi-perempuan-prasejahtera-tumbuh-lebih-kuat",
+  "tags": [
+   "PNM",
+   "UMKM",
+   "KPPS 8%",
+   "perempuan prasejahtera"
+  ],
+  "body": [
+   "Memasuki 2027, PT Permodalan Nasional Madani (PNM) menegaskan bahwa dukungan bagi pengusaha ultra mikro, yaitu pelaku usaha berskala sangat kecil, tidak lagi cukup hanya berupa pinjaman modal. Perusahaan pembiayaan milik negara ini akan memadukan penyaluran kredit dengan pendampingan usaha, mulai dari pelatihan keterampilan hingga penguatan kepercayaan diri nasabah, agar usaha yang dibiayai bisa tumbuh lebih mandiri. Arah ini penting bagi pembaca karena menyasar jutaan pelaku usaha mikro yang selama ini menopang ekonomi rumah tangga di berbagai daerah.",
+   "Komitmen ini berpijak pada capaian PNM sepanjang 2026. Kredit Program Perempuan Prasejahtera (KPPS) dengan bunga 8 persen berhasil menjangkau lebih dari 2 juta nasabah, melampaui target awal sebanyak 1,7 juta orang. Secara keseluruhan, PNM kini melayani 16,1 juta nasabah lewat 58 kantor cabang dan 4.655 unit layanan yang tersebar di 36 provinsi, didukung lebih dari 64 ribu karyawan. Perusahaan membukukan laba bersih Rp1,65 triliun, yakni keuntungan setelah dikurangi biaya dan pajak, yang menjadi modal PNM untuk terus memperluas jangkauan pembiayaan dan pendampingan.",
+   "Di luar penyaluran kredit, PNM mencatat lebih dari 50 ribu kegiatan pemberdayaan sepanjang 2026, menjangkau sekitar 1,4 juta penerima manfaat yang terdiri dari nasabah dan warga sekitar. Lewat kegiatan itu, nasabah mendapat pelatihan keterampilan dan wawasan usaha yang diharapkan membuat usaha kecil mereka bertahan lebih lama, bukan sekadar menerima pinjaman lalu dilepas begitu saja. Direktur Utama PNM, Kindaris, menyebut keberhasilan program ini diukur dari perubahan nyata yang dirasakan nasabah dan keluarganya, bukan sekadar pertumbuhan angka pembiayaan."
+  ],
+  "fotoAdegan": "Women small traders arranging woven baskets and snacks at a busy Indonesian traditional market stall, early morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2027/01/02/6b38fdc9cb73c-bukan-sekadar-modal-pnm-siap-dampingi-perempuan-prasejahtera-tumbuh-lebih-kuat-di-2027_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah PNM menegaskan pola bahwa pinjaman murah saja tidak cukup, sehingga Kredit Program Perempuan Prasejahtera (KPPS) berbunga 8 persen dibarengi pendampingan usaha, dan pada 2026 program ini sudah menjangkau lebih dari 2 juta nasabah, jauh melampaui target awal 1,7 juta. Yang terkena dampak langsung adalah perempuan pelaku usaha ultra mikro, yakni usaha rumahan berskala sangat kecil, yang menjadi bagian besar dari 16,1 juta nasabah PNM di seluruh Indonesia. Lonjakan realisasi KPPS 8% yang jauh melampaui target tahun lalu bisa dibaca sebagai sinyal bahwa PNM akan memperbesar cakupan program serupa pada 2027, tetapi data yang tersedia belum menyebut angka target baru atau alokasi dana pemberdayaan untuk tahun ini. Yang masih perlu ditunggu adalah target resmi PNM untuk 2027, baik jumlah nasabah KPPS 8% maupun anggaran program pemberdayaan, karena tanpa itu belum bisa dipastikan apakah perluasan tahun ini akan sebesar lonjakan 2026 atau sekadar mempertahankan capaian yang sudah ada.",
+  "imageV": "myeldtz1"
+ },
+ {
   "slug": "pemerintah-siapkan-stimulus-rp31-7-triliun-untuk-2027",
   "category": "Makroekonomi",
   "title": "Pemerintah Siapkan Stimulus [Rp31,7 Triliun] untuk 2027",
@@ -28,7 +110,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Rilis ini sebenarnya bukan kebijakan baru, melainkan rangkuman program yang sudah berjalan, yaitu sistem ekspor satu pintu lewat portal NADI, perjanjian dagang IEU-CEPA, dan stimulus Rp31,7 triliun, yang dikemas ulang sebagai agenda 2027. Yang benar-benar baru hanya tahapannya: portal NADI baru masuk Tahap I pada awal tahun ini dan akan lanjut ke Tahap II, sementara ekspor sawit ke Uni Eropa diproyeksikan naik ke 2,04 juta ton tahun ini dari 1,94 juta ton tahun lalu. Pihak yang paling terdampak adalah eksportir batu bara, sawit, dan ferroalloy yang wajib memakai sistem satu pintu itu, pekebun sawit rakyat yang harus memenuhi syarat ketertelusuran agar tetap bisa menjual ke Eropa, serta penerima manfaat stimulus seperti peserta magang, peserta pelatihan vokasi, dan pembeli rumah dengan KPR bersubsidi. Arah kebijakan ini tampak melanjutkan konsolidasi sistem ekspor lewat satu portal digital, tetapi bagian yang belum tuntas adalah pengakuan Uni Eropa atas ISPO sebagai setara EUDR, sebab rilis ini hanya menyebut pemerintah sedang mendorong pengakuan itu, bukan memastikan sudah tercapai, dan kejelasan soal itu sepanjang tahun ini akan menentukan apakah target ekspor sawit ke Eropa benar-benar tercapai.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "harga-emas-antam-stagnan-di-rp2-427-000-awal-tahun-2027",

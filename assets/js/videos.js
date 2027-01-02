@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "6PlaNa5LpHw",
+  "title": "Tarif Transjakarta Naik Jadi Rp5.000 per Tiga Jam",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Tarif baru Transjakarta sebesar Rp5.000 per tiga jam resmi berlaku mulai 2 Januari 2027, menggantikan tarif lama Rp3.500 per perjalanan sesuai Pergub DKI Jakarta.",
+  "takeaway": "Kenaikan tarif transportasi publik ini berpengaruh langsung pada biaya hidup harian dan daya beli warga Jakarta.",
+  "terbit": "2027-01-02T14:50:00+00:00"
+ },
+ {
   "id": "cllznMZEgcQ",
   "title": "Wapres: Indonesia Diprediksi Jadi Kekuatan Ekonomi Keempat Dunia",
   "category": "Makroekonomi",

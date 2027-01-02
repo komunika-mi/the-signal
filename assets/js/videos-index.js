@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "6PlaNa5LpHw",
+  "title": "Tarif Transjakarta Naik Jadi Rp5.000 per Tiga Jam",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Tarif baru Transjakarta sebesar Rp5.000 per tiga jam resmi berlaku mulai 2 Januari 2027, menggantikan tarif lama Rp3.500 per perjalanan sesuai Pergub DKI Jakarta.",
+  "takeaway": "Kenaikan tarif transportasi publik ini berpengaruh langsung pada biaya hidup harian dan daya beli warga Jakarta."
+ },
+ {
   "id": "cllznMZEgcQ",
   "title": "Wapres: Indonesia Diprediksi Jadi Kekuatan Ekonomi Keempat Dunia",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Satgas Penertiban Kawasan Hutan menyerahkan denda administratif Rp23,9 triliun kepada negara, disaksikan Presiden Prabowo Subianto, serta menyerahkan lahan hasil penguasaan kembali.",
   "takeaway": "Angka ini relevan karena menunjukkan tambahan penerimaan negara dari sektor kehutanan yang bisa memperkuat kas negara menjelang tahun anggaran baru."
- },
- {
-  "id": "r_XGoiXNatY",
-  "title": "Kejagung Serahkan Denda Administratif Rp23,97 Triliun ke Negara",
-  "category": "Makroekonomi",
-  "program": "Breaking News",
-  "summary": "Kejaksaan Agung bersama Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara melalui Kementerian Keuangan, hasil denda administratif penertiban kawasan hutan.",
-  "takeaway": "Rincian nilai denda hingga satuan rupiah penting bagi pembaca yang mengikuti arus penerimaan negara bukan pajak dari sektor sumber daya alam."
  }
 ];

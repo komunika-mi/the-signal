@@ -5,6 +5,59 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "plts-cirata-baru-pakai-15-persen-waduk-bisa-tiga-kali-lipat",
+  "category": "Energi",
+  "title": "PLTS Cirata Baru Pakai 15 Persen Waduk, Bisa [Tiga] Kali Lipat",
+  "deck": "Panel surya di Waduk Cirata baru menutupi 15 persen permukaan waduk, menyisakan ruang pengembangan hingga tiga kali kapasitas yang sudah terpasang menurut PLN.",
+  "date": "2 Januari 2027",
+  "image": "assets/img/plts-cirata-baru-pakai-15-persen-waduk-bisa-tiga-kali-lipat.jpg",
+  "imageV": "myeldrej",
+  "tags": [
+   "PLTS Cirata",
+   "Energi Terbarukan",
+   "PLN",
+   "Purwakarta"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/baru-15-persen-waduk-terpakai-plts-terapung-cirata-berpeluang-tumbuh-tiga-kali-lipat",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "hba-batubara-januari-naik-ke-usd140-50-tertinggi-sejak-2023",
+  "category": "Energi",
+  "title": "HBA Batubara Januari [Naik] ke USD140,50, Tertinggi sejak 2023",
+  "deck": "Kementerian ESDM menetapkan Harga Batubara Acuan periode pertama Januari 2027 sebesar USD140,50 per ton, naik 2,95 persen dari Desember dan tertinggi sejak Agustus 2023.",
+  "date": "2 Januari 2027",
+  "image": "assets/img/hba-batubara-januari-naik-ke-usd140-50-tertinggi-sejak-2023.jpg",
+  "imageV": "myeldtd7",
+  "tags": [
+   "HBA",
+   "Batubara",
+   "ESDM",
+   "Royalti"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/hba-januari-2027-naik-ke-usd14050-per-ton-tertinggi-sejak-agustus-2023",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "pnm-padukan-modal-dan-pendampingan-bagi-nasabah-2027",
+  "category": "UMKM",
+  "title": "PNM Padukan Modal dan [Pendampingan] bagi Nasabah 2027",
+  "deck": "PNM menargetkan pembiayaan dan pendampingan usaha berjalan beriringan pada 2027, setelah program kredit bunga 8% untuk perempuan prasejahtera melampaui target pada 2026.",
+  "date": "2 Januari 2027",
+  "image": "assets/img/pnm-padukan-modal-dan-pendampingan-bagi-nasabah-2027.jpg",
+  "imageV": "myeldtz1",
+  "tags": [
+   "PNM",
+   "UMKM",
+   "KPPS 8%",
+   "perempuan prasejahtera"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/486638-bukan-sekadar-modal-pnm-siap-dampingi-perempuan-prasejahtera-tumbuh-lebih-kuat"
+ },
+ {
   "slug": "pemerintah-siapkan-stimulus-rp31-7-triliun-untuk-2027",
   "category": "Makroekonomi",
   "title": "Pemerintah Siapkan Stimulus [Rp31,7 Triliun] untuk 2027",
@@ -6457,54 +6510,6 @@ var ARTICLES = [
    "refinancing"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WISL_E019_ad1b5c99-5115-4627-92c2-eaf2e353276e-20261222162718.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inkp-teken-ajb-37-bidang-tanah-karawang-afiliasi-sejak-2023",
-  "category": "Aksi Korporasi",
-  "title": "INKP Teken AJB 37 Bidang Tanah Karawang, [Afiliasi] Sejak 2023",
-  "deck": "INKP menandatangani akta jual beli 37 bidang tanah di Karawang pada 21 Desember 2026, bagian dari transaksi afiliasi yang sudah diumumkan sejak Maret 2023.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "transaksi afiliasi",
-   "akuisisi tanah",
-   "Karawang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_INKP_E019_4809f625-59ce-4588-91d6-cbfdc9dcaf3d-20261222161817.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "divestasi-sbg-bipi-rp1-79-triliun-tenggat-diperpanjang-ke-2027",
-  "category": "Aksi Korporasi",
-  "title": "Divestasi SBG BIPI Rp1,79 Triliun: Tenggat [Diperpanjang] ke 2027",
-  "deck": "BIPI amendemen perjanjian jual beli 99,90% saham SBG ke BMB: tenggat penyelesaian mundur ke 21 Juni 2027, jumlah saham disesuaikan jadi 1.781.217 lembar, nilai transaksi tetap Rp1,79 triliun.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIPI",
-   "divestasi",
-   "SBG",
-   "BMB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BIPI_E019_0e122c65-4ce6-47ed-aef3-95daf6d4544a-20261222160109.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "area-jawab-bursa-soal-volatilitas-saham-tidak-ada-aksi-korporasi",
-  "category": "Aksi Korporasi",
-  "title": "AREA Jawab Bursa soal Volatilitas Saham: [Tidak Ada] Aksi Korporasi",
-  "deck": "Menanggapi permintaan penjelasan Bursa atas volatilitas transaksi saham, AREA menyatakan tidak ada informasi material baru dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "22 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AREA",
-   "UMA",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_AREA_E023A_a4c7846b-edfb-483f-a462-383bf0614967-20261222153011.pdf",
   "sourceLabel": "IDX"
  }
 ];
